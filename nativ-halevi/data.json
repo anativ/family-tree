@@ -1,0 +1,3091 @@
+{
+ "tree": "נתיב הלוי",
+ "language": "he",
+ "unverifiedLabel": "השערה לא מבוססת",
+ "people": [
+  {
+   "id": "yakir",
+   "name": "יקיר לוי",
+   "gender": "m",
+   "generation": 0,
+   "about": "אביו של אליעזר דב ושל גיטל טובה, והדור הקדום ביותר שידוע במשפחת לוי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "havay"
+   ],
+   "children": [
+    "gitel",
+    "edov"
+   ],
+   "stories": [
+    "s1"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "havay",
+   "name": "חוה לוי",
+   "gender": "f",
+   "generation": 0,
+   "about": "אמו של אליעזר דב ואשתו של יקיר. חוה, נכדתה של שפרה, נושאת אותו שם.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "yakir"
+   ],
+   "children": [
+    "gitel",
+    "edov"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "isser",
+   "name": "איסר מאיכל",
+   "gender": "m",
+   "generation": 0,
+   "about": "אביה של שפרה צינה.",
+   "facts": [],
+   "unverified": [
+    "נינו מרדכי מיכאל, שנרשם בדרכון ״מאיכל״, אולי נקרא על שמו."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "shifra"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "klein",
+   "name": "שמואל קליין",
+   "gender": "m",
+   "generation": 1,
+   "about": "בעלה של גיטל טובה. הדוד שבביתו גדל חיים נתן אחרי שהתייתם מאביו.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "gitel"
+   ],
+   "children": [
+    "sfish",
+    "pbaum"
+   ],
+   "stories": [
+    "s2"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "gitel",
+   "name": "גיטל טובה קליין",
+   "gender": "f",
+   "generation": 1,
+   "about": "אחותו של אליעזר דב. פנינה טובה, שנקראה גם פרלה וגיטל, נושאת את שמה.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "לוי"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "yakir",
+    "havay"
+   ],
+   "spouses": [
+    "klein"
+   ],
+   "children": [
+    "sfish",
+    "pbaum"
+   ],
+   "stories": [
+    "s2",
+    "s27"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "edov",
+   "name": "אליעזר דב לוי",
+   "gender": "m",
+   "generation": 1,
+   "about": "ממשפחת רבנים, מנהל חשבונות וחסיד קוצק. למד בחדר ובישיבה במינסק מזובייצקי. נפטר צעיר, כשבנו חיים נתן היה בן שבע ושפרה בהיריון נוסף.",
+   "facts": [
+    {
+     "name": "נפטר",
+     "value": "סביב 1906 עד 1908, לפי גיל בנו"
+    },
+    {
+     "name": "מקום",
+     "value": "קאלושין, פולין"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "yakir",
+    "havay"
+   ],
+   "spouses": [
+    "shifra"
+   ],
+   "children": [
+    "rivka",
+    "machla",
+    "hn"
+   ],
+   "stories": [
+    "s1"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "מצבת חיים נתן לוי, מאגר הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+    }
+   ]
+  },
+  {
+   "id": "shifra",
+   "name": "שפרה צינה לוי",
+   "gender": "f",
+   "label": "1879–1961",
+   "generation": 1,
+   "about": "התאלמנה צעירה וגידלה לבדה את שלושת ילדיה. ב-1933 עלתה לארץ עם בתה מחלה, והשתיים גרו בחדר אחד בשכונת משכנות בירושלים.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1879"
+    },
+    {
+     "name": "נפטרה",
+     "value": "15 במרץ 1961"
+    },
+    {
+     "name": "קבורה",
+     "value": "הר המנוחות, חלקת החסידים, גוש ח׳ חלקה א׳"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "isser"
+   ],
+   "spouses": [
+    "edov"
+   ],
+   "children": [
+    "rivka",
+    "machla",
+    "hn"
+   ],
+   "stories": [
+    "s2",
+    "s11",
+    "s15"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "ymeir",
+   "name": "יצחק מאיר",
+   "gender": "m",
+   "generation": 1,
+   "about": "אביה של צילה. שם המשפחה אינו ידוע בוודאות.",
+   "facts": [
+    {
+     "name": "נכד שנקרא על שמו",
+     "value": "יצחק (איציק) נתיב"
+    }
+   ],
+   "unverified": [
+    "שם המשפחה היה נטרמן. השם נטרן בספר לוקוב מחזק את האפשרות הזאת על פני נתנזון.",
+    "הייתה למשפחה תחנת קמח, או שהוא היה סנדלר."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "shindel"
+   ],
+   "children": [
+    "zila",
+    "havaz",
+    "yona",
+    "gershon"
+   ],
+   "stories": [
+    "s10",
+    "s27"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "מצבת צלה (צירל) לוי, מאגר הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    },
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "shindel",
+   "name": "שינדל",
+   "gender": "f",
+   "generation": 1,
+   "about": "אמה של צילה. נכדתה פנינה זכרה אותה חולה, בחלוק עם כיס של קוביות סוכר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "ymeir"
+   ],
+   "children": [
+    "zila",
+    "havaz",
+    "yona",
+    "gershon"
+   ],
+   "stories": [
+    "s4",
+    "s10"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "izik",
+   "name": "איזיק גולדבלום",
+   "gender": "m",
+   "generation": 1,
+   "about": "סופר סת״ם וסוחר בלוקוב, אביהן של רוחל ושל אשתו של גרשון. בספר לוקוב הוא מופיע בשם יצחק (Isak) וגם יצחק שלמה, ברשימת הקדושים.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "mela"
+   ],
+   "children": [
+    "gwife",
+    "ruchel",
+    "gester",
+    "gperl",
+    "gfeige",
+    "gshein",
+    "gbaruch",
+    "gyosef"
+   ],
+   "stories": [
+    "s5",
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "mela",
+   "name": "מלה גולדבלום",
+   "gender": "f",
+   "generation": 1,
+   "about": "אמן של רוחל ושל אשתו של גרשון. נהרגה בלוקוב עם אחת מבנותיה, מכבל חשמל שקרס בשלג.",
+   "facts": [],
+   "unverified": [
+    "נכדתה מלי אולי נקראה על שמה."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "izik"
+   ],
+   "children": [
+    "gwife",
+    "ruchel",
+    "gester",
+    "gperl",
+    "gfeige",
+    "gshein",
+    "gbaruch",
+    "gyosef"
+   ],
+   "stories": [
+    "s5"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "sfish",
+   "name": "שרה פישמן",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של שמואל וגיטל קליין ובת דודתו של חיים נתן.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "קליין"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "klein",
+    "gitel"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s2",
+    "s26"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "pbaum",
+   "name": "פנינה באום",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של שמואל וגיטל קליין ובת דודתו של חיים נתן.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "קליין"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "klein",
+    "gitel"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s2",
+    "s26"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "cnd",
+   "name": "חיים דן קוקר",
+   "gender": "m",
+   "label": "1888–1964",
+   "generation": 2,
+   "about": "אביו של אברהם צבי. נולד בארץ, גר בשערי חסד בירושלים והיה מלמד בבית היתומים עץ חיים. אחרי הגירושים עבר לחיפה ונישא בשנית לנעמי אשכנזי.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1888"
+    },
+    {
+     "name": "נפטר",
+     "value": "4 ביוני 1964, כ״ד בסיוון תשכ״ד"
+    },
+    {
+     "name": "קבור",
+     "value": "כפר סמיר, חיפה, חלקה ה׳ שורה 73 קבר 27"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "crv"
+   ],
+   "children": [
+    "azvi"
+   ],
+   "stories": [
+    "s29"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "עץ משפחת קוקר",
+     "url": "../kuker/"
+    }
+   ]
+  },
+  {
+   "id": "crv",
+   "name": "חיה רבקה קוקר",
+   "gender": "f",
+   "label": "1888–1960",
+   "generation": 2,
+   "about": "אמו של אברהם צבי ואם לשמונה. נולדה בעיירה ליד אודסה, עלתה לארץ בגיל 12, נישאה בגיל 20 וגרה בשערי חסד.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1888, עיירה ליד אודסה"
+    },
+    {
+     "name": "נפטרה",
+     "value": "22 בפברואר 1960, אחרי השקיעה, כ״ה בשבט תש״כ"
+    },
+    {
+     "name": "קבורה",
+     "value": "גבעת שאול, ירושלים, ליד אחיה אליהו סגל"
+    },
+    {
+     "name": "שם נעורים",
+     "value": "סגל"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "cnd"
+   ],
+   "children": [
+    "azvi"
+   ],
+   "stories": [
+    "s28"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "עץ משפחת קוקר",
+     "url": "../kuker/"
+    }
+   ]
+  },
+  {
+   "id": "asher",
+   "name": "אשר ניסן בלומנקרנץ",
+   "gender": "m",
+   "label": "1897–1983",
+   "generation": 2,
+   "about": "בעלה של רבקה אסתר, חסיד ביאלא. הוא ביקש מהבריטים את אישור העלייה של חיים נתן, ובזכותו התחילה העלייה של כל המשפחה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1897"
+    },
+    {
+     "name": "נפטר",
+     "value": "13 בפברואר 1983"
+    },
+    {
+     "name": "הורים",
+     "value": "משה וחיה גיטל בלומנקרנץ"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "rivka"
+   ],
+   "children": [],
+   "stories": [
+    "s6",
+    "s17",
+    "s26"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "rivka",
+   "name": "רבקה אסתר בלומנקרנץ",
+   "gender": "f",
+   "label": "ילידת 1900",
+   "generation": 2,
+   "about": "הבכורה של אליעזר דב ושפרה. גרה בביאלה עם בעלה, והשניים היו הראשונים במשפחה שעלו לארץ, ב-1925. צאצאיהם הם ענף גדול, רובו חסידי.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1900"
+    },
+    {
+     "name": "עלתה",
+     "value": "1925"
+    },
+    {
+     "name": "שם נעורים",
+     "value": "לוי"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "edov",
+    "shifra"
+   ],
+   "spouses": [
+    "asher"
+   ],
+   "children": [],
+   "stories": [
+    "s6",
+    "s17",
+    "s26"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "machla",
+   "name": "מחלה דובריש לוי",
+   "gender": "f",
+   "label": "1904–1965",
+   "generation": 2,
+   "about": "בתם הצעירה של אליעזר דב ושפרה. חלתה בפוליו ונותרה משותקת. גרה עם אמה כל חייה, בלוקוב ואחר כך בירושלים. ״מחלה״ הוא שמה של אחת מבנות צלפחד.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1904"
+    },
+    {
+     "name": "עלתה",
+     "value": "1933"
+    },
+    {
+     "name": "נפטרה",
+     "value": "1 באפריל 1965"
+    },
+    {
+     "name": "קבורה",
+     "value": "הר המנוחות, חלקת החסידים, גוש ח׳ חלקה א׳"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "edov",
+    "shifra"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s11"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "hn",
+   "name": "חיים נתן לוי",
+   "gender": "m",
+   "label": "1899–1990",
+   "generation": 2,
+   "about": "נולד בקאלושין, התייתם בגיל שבע ולמד בלוקוב לתכנן נעליים. ב-1932 נסע לבדו לארץ ישראל, ושנתיים אחר כך הביא את כל משפחתו. בירושלים היה טייח, עובד בנק הפועלים וגבאי.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1899 (תר״ס). בדרכון רשום 1901"
+    },
+    {
+     "name": "עלה",
+     "value": "5 בדצמבר 1932, נמל יפו"
+    },
+    {
+     "name": "נפטר",
+     "value": "25 בפברואר 1990, ל׳ בשבט תש״ן"
+    },
+    {
+     "name": "קבור",
+     "value": "הר הזיתים, גוש חדש 4 חלקה ה׳. לפי איציק שורה ג׳ קבר 24, ולפי מאגר הקברים שורה 5 קבר 25"
+    },
+    {
+     "name": "על המצבה",
+     "value": "אבינו מורנו סבנו האהוב, רודף צדק וחסד, כרך תורה ועבודה"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "edov",
+    "shifra"
+   ],
+   "spouses": [
+    "zila"
+   ],
+   "children": [
+    "b1",
+    "pnina",
+    "rachel",
+    "b2",
+    "hava",
+    "menucha",
+    "mordechai",
+    "hana",
+    "haya"
+   ],
+   "stories": [
+    "s2",
+    "s3",
+    "s6",
+    "s7",
+    "s8",
+    "s10",
+    "s12",
+    "s13",
+    "s15",
+    "s16",
+    "s17",
+    "s24"
+   ],
+   "links": [
+    {
+     "name": "מיקום הקבר במפה",
+     "url": "https://www.google.com/maps/search/?api=1&query=31.7747975578677,35.2455543948963"
+    },
+    {
+     "name": "כרטיס הקבר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+    }
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "מצבת חיים נתן לוי, מאגר הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+    },
+    {
+     "name": "מצבת פנינה טובה נתיב, באר שבע"
+    }
+   ]
+  },
+  {
+   "id": "zila",
+   "name": "צילה (צירל) לוי",
+   "gender": "f",
+   "label": "1902–1986",
+   "generation": 2,
+   "about": "נולדה בדומביה שליד לוקוב. ילדה תשעה ילדים, ושניים מהם נפטרו. ב-1935 הביאה לבדה את שבעת הנותרים מפולין לחיפה. בשבתות אירחה בחורי ישיבה, ותפרה לנזקקים בלי לקחת כסף.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1902 לפי תעודת הזהות. בדרכון רשום 1892"
+    },
+    {
+     "name": "עלתה",
+     "value": "אפריל 1935, נמל חיפה"
+    },
+    {
+     "name": "נפטרה",
+     "value": "1 בפברואר 1986, כ״ב בשבט תשמ״ו"
+    },
+    {
+     "name": "קבורה",
+     "value": "הר הזיתים, ליד חיים נתן. לפי איציק קבר 25, ולפי מאגר הקברים קבר 26"
+    },
+    {
+     "name": "על המצבה",
+     "value": "אמנו מורתנו סבתנו האהובה, רודפת צדקה וחסד, אוהבת שלום ובריות"
+    }
+   ],
+   "unverified": [
+    "שם נעוריה היה נטרמן. ברשימת הקדושים של לוקוב מופיע יונה נטרן, ומי שמסרה את שמו היא רוחל רוזן, גיסתו של גרשון, אחיה של צילה."
+   ],
+   "photos": [],
+   "parents": [
+    "ymeir",
+    "shindel"
+   ],
+   "spouses": [
+    "hn"
+   ],
+   "children": [
+    "b1",
+    "pnina",
+    "rachel",
+    "b2",
+    "hava",
+    "menucha",
+    "mordechai",
+    "hana",
+    "haya"
+   ],
+   "stories": [
+    "s4",
+    "s9",
+    "s10",
+    "s12",
+    "s14",
+    "s16"
+   ],
+   "links": [
+    {
+     "name": "מיקום הקבר במפה",
+     "url": "https://www.google.com/maps/search/?api=1&query=31.774789045617,35.2455535962209"
+    },
+    {
+     "name": "כרטיס הקבר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    }
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "מצבת צלה (צירל) לוי, מאגר הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    },
+    {
+     "name": "מצבת פנינה טובה נתיב, באר שבע"
+    },
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "havaz",
+   "name": "חוה",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של צילה. גורלה אינו ידוע. רוב משפחתה של צילה שנשארה בפולין נספתה בשואה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "ymeir",
+    "shindel"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s10"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "yona",
+   "name": "יונה",
+   "gender": "m",
+   "generation": 2,
+   "about": "מופיע בעבודה של איציק כאח נוסף של צילה, בהערה שיש לאמת. ברשימת הקדושים של לוקוב מופיע יונה נטרן, ורוחל רוזן היא שמסרה את שמו.",
+   "facts": [],
+   "unverified": [
+    "יונה נטרן שבספר לוקוב הוא יונה, אחיה של צילה."
+   ],
+   "photos": [],
+   "parents": [
+    "ymeir",
+    "shindel"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s10",
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gershon",
+   "name": "גרשון",
+   "gender": "m",
+   "generation": 2,
+   "about": "אחיה של צילה. היה נשוי לאחותה של רוחל רוזן. גורלו אינו ידוע.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "ymeir",
+    "shindel"
+   ],
+   "spouses": [
+    "gwife"
+   ],
+   "children": [],
+   "stories": [
+    "s5",
+    "s10",
+    "s23"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "gwife",
+   "name": "אשת גרשון",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של רוחל, לבית גולדבלום. שמה אינו ידוע. אחת מאחיותיה של רוחל נהרגה עם אמן מכבל חשמל בלוקוב, ולא כתוב מי מהן.",
+   "facts": [],
+   "unverified": [
+    "היא זו שנהרגה מהכבל.",
+    "היא אסתר, האחות הנשואה היחידה ברשימת לוקוב."
+   ],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [
+    "gershon"
+   ],
+   "children": [],
+   "stories": [
+    "s5"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "ruchel",
+   "name": "רוחל רוזן",
+   "gender": "f",
+   "generation": 2,
+   "about": "גיסתו של גרשון. עלתה ב-1949 עם בעלה יוסף ובתם מלי. לספר לוקוב מסרה את שמות אביה, ששת אחיה ואחיותיה ויונה נטרן.",
+   "facts": [
+    {
+     "name": "עלתה",
+     "value": "1949"
+    },
+    {
+     "name": "גרה",
+     "value": "חיפה"
+    },
+    {
+     "name": "שם נעורים",
+     "value": "גולדבלום"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [
+    "yrosen"
+   ],
+   "children": [
+    "mali"
+   ],
+   "stories": [
+    "s5",
+    "s23",
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "yrosen",
+   "name": "יוסף רוזן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בעלה של רוחל ואביה של מלי.",
+   "facts": [
+    {
+     "name": "עלה",
+     "value": "1949"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "ruchel"
+   ],
+   "children": [
+    "mali"
+   ],
+   "stories": [
+    "s23"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "gester",
+   "name": "אסתר לבית גולדבלום",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של רוחל. רשומה כנשואה, בלי שם הבעל.",
+   "facts": [
+    {
+     "name": "הופיעה ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gperl",
+   "name": "פרל גולדבלום",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של רוחל.",
+   "facts": [
+    {
+     "name": "הופיעה ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gfeige",
+   "name": "פייגה גולדבלום",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של רוחל.",
+   "facts": [
+    {
+     "name": "הופיעה ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gshein",
+   "name": "שינדל גולדבלום",
+   "gender": "f",
+   "generation": 2,
+   "about": "אחותה של רוחל.",
+   "facts": [
+    {
+     "name": "הופיעה ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gbaruch",
+   "name": "ברוך גולדבלום",
+   "gender": "m",
+   "generation": 2,
+   "about": "אחיה של רוחל.",
+   "facts": [
+    {
+     "name": "הופיע ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "gyosef",
+   "name": "יוסף גולדבלום",
+   "gender": "m",
+   "generation": 2,
+   "about": "אחיה של רוחל.",
+   "facts": [
+    {
+     "name": "הופיע ב",
+     "value": "ספר לוקוב, רשימת הקדושים, עמ׳ 631"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s25"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    }
+   ]
+  },
+  {
+   "id": "frida",
+   "name": "חיה (פרידה) בוצן",
+   "gender": "f",
+   "label": "בת דודה של חיים נתן",
+   "generation": 2,
+   "about": "בת דודתו של חיים נתן, לבית עורב. לא כתוב מאיזה צד הקרבה, ולכן היא מופיעה בעץ בלי קו אל משפחת לוי.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "עורב"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "ybotz"
+   ],
+   "children": [
+    "botzer"
+   ],
+   "stories": [
+    "s24"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "ybotz",
+   "name": "יוסף בוצן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בעלה של חיה פרידה ואביו של אברהם בוצר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "frida"
+   ],
+   "children": [
+    "botzer"
+   ],
+   "stories": [
+    "s24"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "azvi",
+   "name": "אברהם צבי נתיב",
+   "gender": "m",
+   "label": "1914–1985",
+   "generation": 3,
+   "about": "נולד בשם קוקר בירושלים. עבד בחנות הצבעים של שקולניק ברחוב לונץ, ושם הכיר את פנינה. הוא ושניים מאחיו החליפו את השם קוקר לנתיב.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "16 בינואר 1914, אחרי השקיעה, י״ט בטבת תרע״ד"
+    },
+    {
+     "name": "נישא",
+     "value": "16 בספטמבר 1937, י״א בתשרי תרצ״ח"
+    },
+    {
+     "name": "נפטר",
+     "value": "5 בנובמבר 1985, כ״א בחשוון תשמ״ו"
+    },
+    {
+     "name": "קבור",
+     "value": "באר שבע, חלקה 37 גוש 4"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "cnd",
+    "crv"
+   ],
+   "spouses": [
+    "pnina"
+   ],
+   "children": [
+    "hedva",
+    "hagai",
+    "itzik"
+   ],
+   "stories": [
+    "s18",
+    "s19",
+    "s21"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "עץ משפחת קוקר",
+     "url": "../kuker/"
+    }
+   ]
+  },
+  {
+   "id": "pnina",
+   "name": "פנינה טובה נתיב",
+   "gender": "f",
+   "label": "1919–2007",
+   "generation": 3,
+   "about": "הבת הבכורה, שנקראה גם פרלה וגיטל. עלתה ב-1935 בדרכון משלה, יצאה לעבוד כדי לעזור בפרנסה וניהלה את אחיותיה ביד רמה. אמם של חדוה, חגי ויצחק.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "5 באוגוסט 1919, ט׳ באב תרע״ט"
+    },
+    {
+     "name": "עלתה",
+     "value": "אפריל 1935, נמל חיפה"
+    },
+    {
+     "name": "נפטרה",
+     "value": "כ״ט בשבט תשס״ז, 16 בפברואר 2007 אחרי השקיעה"
+    },
+    {
+     "name": "קבורה",
+     "value": "באר שבע, חלקה 37 גוש 4"
+    },
+    {
+     "name": "שם נעורים",
+     "value": "לוי"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/pnina.jpg",
+     "caption": "פנינה במימונה, מאלבום המשפחה"
+    }
+   ],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [
+    "azvi"
+   ],
+   "children": [
+    "hedva",
+    "hagai",
+    "itzik"
+   ],
+   "stories": [
+    "s4",
+    "s6",
+    "s9",
+    "s13",
+    "s18",
+    "s19",
+    "s21",
+    "s27"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת פנינה טובה נתיב, באר שבע"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "name": "בן שנפטר",
+   "gender": "m",
+   "generation": 3,
+   "about": "הילד הראשון של חיים נתן וצילה, לפני פנינה. שמו אינו מוזכר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "rachel",
+   "name": "רחל",
+   "gender": "f",
+   "generation": 3,
+   "about": "הבת השנייה, השלישית בין תשעת הילדים. יצאה לעבוד עם פנינה כדי לעזור בפרנסת הבית, ונישאה לשרגא.",
+   "facts": [],
+   "unverified": [
+    "היא ״רחל קורמן״ משדרות הרצל, שמלי ביקרה אצלה בימי לימודיה באוניברסיטה."
+   ],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [
+    "shraga"
+   ],
+   "children": [],
+   "stories": [
+    "s9",
+    "s12",
+    "s13",
+    "s19",
+    "s20"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "shraga",
+   "name": "שרגא",
+   "gender": "m",
+   "generation": 3,
+   "about": "בעלה של רחל.",
+   "facts": [],
+   "unverified": [
+    "שם המשפחה היה קורמן."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "rachel"
+   ],
+   "children": [],
+   "stories": [
+    "s20"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "בן שנפטר",
+   "gender": "m",
+   "generation": 3,
+   "about": "הילד הרביעי של חיים נתן וצילה, בין רחל לחוה. שמו אינו מוזכר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "hava",
+   "name": "חוה",
+   "gender": "f",
+   "generation": 3,
+   "about": "הבת השלישית, החמישית בין הילדים. נישאה לשמואל בביתם של פנינה ואברהם.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [
+    "shmuel"
+   ],
+   "children": [],
+   "stories": [
+    "s9",
+    "s19",
+    "s21"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "shmuel",
+   "name": "שמואל",
+   "gender": "m",
+   "generation": 3,
+   "about": "בעלה של חוה. שם המשפחה אינו מוזכר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "hava"
+   ],
+   "children": [],
+   "stories": [
+    "s21"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "menucha",
+   "name": "מנוחה מרים קויפמן",
+   "gender": "f",
+   "generation": 3,
+   "about": "הילדה השישית. נישאה לחיים צבי במרץ 1947, בימי העוצר בירושלים.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [
+    "hzvi"
+   ],
+   "children": [],
+   "stories": [
+    "s9",
+    "s19",
+    "s22"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "hzvi",
+   "name": "חיים צבי קויפמן",
+   "gender": "m",
+   "generation": 3,
+   "about": "בעלה של מנוחה מרים.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "menucha"
+   ],
+   "children": [],
+   "stories": [
+    "s22"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "mordechai",
+   "name": "מרדכי מיכאל לוי",
+   "gender": "m",
+   "generation": 3,
+   "about": "הילד השביעי והבן היחיד שגדל.",
+   "facts": [],
+   "unverified": [
+    "הוא ״מוטקה״, שקיבל מאיציק בהשאלה את ספר לוקוב ועוד לא החזיר אותו."
+   ],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s9"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "hana",
+   "name": "חנה",
+   "gender": "f",
+   "generation": 3,
+   "about": "הילדה השמינית. לפני כל פסח הלכה עם חיה לנקות את ביתן של סבתא שפרה ומחלה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s9",
+    "s11",
+    "s19"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "haya",
+   "name": "חיה",
+   "gender": "f",
+   "generation": 3,
+   "about": "הצעירה מתשעת הילדים. הייתה תינוקת כשאביה נסע לארץ ישראל.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s9",
+    "s11",
+    "s19"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "mali",
+   "name": "מלי",
+   "gender": "f",
+   "generation": 3,
+   "about": "בתם של רוחל ויוסף רוזן. עלתה איתם מפולין. חיים נתן, צירל ומשפחתם הצטלמו בחתונתה ב-1969.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "ruchel",
+    "yrosen"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s23"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "botzer",
+   "name": "אברהם בוצר",
+   "gender": "m",
+   "label": "1929–2012",
+   "generation": 3,
+   "about": "מפקד חיל הים בשנים 1968 עד 1972, אלוף, המכונה ״ציטה״. החליף את השם בוצן לבוצר.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "יולי 1929, לוקוב. ב-25 בחודש לפי ויקיפדיה, ב-15 לפי עמותת חיל הים"
+    },
+    {
+     "name": "עלה",
+     "value": "1936"
+    },
+    {
+     "name": "למד",
+     "value": "בית הספר אחד העם ותיכון חדש, תל אביב"
+    },
+    {
+     "name": "נפטר",
+     "value": "2 או 3 ביוני 2012, תל אביב"
+    },
+    {
+     "name": "קבור",
+     "value": "בית העלמין הצבאי קריית שאול"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "frida",
+    "ybotz"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [
+    "s24"
+   ],
+   "links": [
+    {
+     "name": "תצלום וקורות חיים, עמותת חיל הים",
+     "url": "https://amutayam.org.il/memorial/%D7%91%D7%95%D7%A6%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%A6%D7%99%D7%98%D7%94-%D7%96%D7%9C/"
+    }
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "אברהם בוצר, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/Avraham_Botzer"
+    },
+    {
+     "name": "אברהם בוצר, אתר הפלי״ם",
+     "url": "https://www.palyam.org/English/IS/Botzer_Avraham_Chita.pdf"
+    },
+    {
+     "name": "אברהם בוצר, עמותת חיל הים",
+     "url": "https://amutayam.org.il/memorial/%D7%91%D7%95%D7%A6%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%A6%D7%99%D7%98%D7%94-%D7%96%D7%9C/"
+    },
+    {
+     "name": "אברהם בוצר, אתר הפלמ״ח",
+     "url": "https://www.palmach.org.il/memorial/fighterpage/?itemId=74258"
+    }
+   ]
+  },
+  {
+   "id": "zvib",
+   "name": "צבי בוגר",
+   "gender": "m",
+   "generation": 4,
+   "about": "בעלה של חדוה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "hedva"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  },
+  {
+   "id": "hedva",
+   "name": "חדוה בוגר",
+   "gender": "f",
+   "generation": 4,
+   "about": "בתם הבכורה של פנינה ואברהם צבי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "azvi",
+    "pnina"
+   ],
+   "spouses": [
+    "zvib"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  },
+  {
+   "id": "hagai",
+   "name": "חגי נתיב",
+   "gender": "m",
+   "generation": 4,
+   "about": "בנם של פנינה ואברהם צבי, אביהם של יואב, אורי ואלון.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "azvi",
+    "pnina"
+   ],
+   "spouses": [
+    "zehava"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "zehava",
+   "name": "זהבה נתיב",
+   "gender": "f",
+   "generation": 4,
+   "about": "בתם של אהרון ושרה ברומברג. דרכה מתחבר העץ הזה לעץ ברומברג חלפין.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "ברומברג"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "hagai"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "itzik",
+   "name": "יצחק (איציק) נתיב",
+   "gender": "m",
+   "generation": 4,
+   "about": "בנם של פנינה ואברהם צבי, וזה שאסף את כל מה שכתוב כאן. הוא חיבר את עבודת השורשים של משפחת לוי וערך את דוח משפחת קוקר. נקרא על שם יצחק מאיר, אביה של צילה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "azvi",
+    "pnina"
+   ],
+   "spouses": [
+    "liora"
+   ],
+   "children": [],
+   "stories": [
+    "s23",
+    "s26",
+    "s27",
+    "s29"
+   ],
+   "links": [],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  },
+  {
+   "id": "liora",
+   "name": "ליאורה נתיב",
+   "gender": "f",
+   "generation": 4,
+   "about": "אשתו של איציק, בתם של יצחק ורבקה דבורה דויטש.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "דויטש"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "itzik"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  },
+  {
+   "id": "yael",
+   "name": "יעל נתיב",
+   "gender": "f",
+   "generation": 5,
+   "about": "אשתו של יואב.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "yoav"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "yoav",
+   "name": "יואב נתיב",
+   "gender": "m",
+   "generation": 5,
+   "about": "בנם של חגי וזהבה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hagai",
+    "zehava"
+   ],
+   "spouses": [
+    "yael"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "tamar",
+   "name": "תמר נתיב",
+   "gender": "f",
+   "generation": 5,
+   "about": "אשתו של אורי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "uri"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "uri",
+   "name": "אורי נתיב",
+   "gender": "m",
+   "generation": 5,
+   "about": "בנם של חגי וזהבה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hagai",
+    "zehava"
+   ],
+   "spouses": [
+    "tamar"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    }
+   ]
+  },
+  {
+   "id": "dina",
+   "name": "דינה נתיב",
+   "gender": "f",
+   "generation": 5,
+   "about": "אשתו של אלון. דרכה מתחבר העץ הזה לעץ דאין קוגן, ושם מופיעים גם ילדיהם.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "alon"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "עץ משפחת דאין קוגן",
+     "url": "../dain-kogan/"
+    }
+   ]
+  },
+  {
+   "id": "alon",
+   "name": "אלון נתיב",
+   "gender": "m",
+   "generation": 5,
+   "about": "בנם של חגי וזהבה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "hagai",
+    "zehava"
+   ],
+   "spouses": [
+    "dina"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "עץ משפחת ברומברג חלפין",
+     "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "עץ משפחת דאין קוגן",
+     "url": "../dain-kogan/"
+    }
+   ]
+  }
+ ],
+ "families": [
+  {
+   "parents": [
+    "yakir",
+    "havay"
+   ],
+   "children": [
+    "gitel",
+    "edov"
+   ]
+  },
+  {
+   "parents": [
+    "isser"
+   ],
+   "children": [
+    "shifra"
+   ]
+  },
+  {
+   "parents": [
+    "klein",
+    "gitel"
+   ],
+   "children": [
+    "sfish",
+    "pbaum"
+   ]
+  },
+  {
+   "parents": [
+    "edov",
+    "shifra"
+   ],
+   "children": [
+    "rivka",
+    "machla",
+    "hn"
+   ]
+  },
+  {
+   "parents": [
+    "asher",
+    "rivka"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "ymeir",
+    "shindel"
+   ],
+   "children": [
+    "zila",
+    "havaz",
+    "yona",
+    "gershon"
+   ]
+  },
+  {
+   "parents": [
+    "izik",
+    "mela"
+   ],
+   "children": [
+    "gwife",
+    "ruchel",
+    "gester",
+    "gperl",
+    "gfeige",
+    "gshein",
+    "gbaruch",
+    "gyosef"
+   ]
+  },
+  {
+   "parents": [
+    "gershon",
+    "gwife"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "ruchel",
+    "yrosen"
+   ],
+   "children": [
+    "mali"
+   ]
+  },
+  {
+   "parents": [
+    "frida",
+    "ybotz"
+   ],
+   "children": [
+    "botzer"
+   ]
+  },
+  {
+   "parents": [
+    "cnd",
+    "crv"
+   ],
+   "children": [
+    "azvi"
+   ]
+  },
+  {
+   "parents": [
+    "hn",
+    "zila"
+   ],
+   "children": [
+    "b1",
+    "pnina",
+    "rachel",
+    "b2",
+    "hava",
+    "menucha",
+    "mordechai",
+    "hana",
+    "haya"
+   ]
+  },
+  {
+   "parents": [
+    "azvi",
+    "pnina"
+   ],
+   "children": [
+    "hedva",
+    "hagai",
+    "itzik"
+   ]
+  },
+  {
+   "parents": [
+    "rachel",
+    "shraga"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "hava",
+    "shmuel"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "menucha",
+    "hzvi"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "zvib",
+    "hedva"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "hagai",
+    "zehava"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ]
+  },
+  {
+   "parents": [
+    "itzik",
+    "liora"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "yoav",
+    "yael"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "uri",
+    "tamar"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "alon",
+    "dina"
+   ],
+   "children": []
+  }
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "chapter": "פולין",
+   "title": "חסיד קוצק שניהל חשבונות",
+   "people": [
+    "edov",
+    "yakir"
+   ],
+   "text": [
+    "אליעזר דב בא ממשפחת רבנים ועבד כמנהל חשבונות. הוא היה חסיד קוצק, חסידות שנודעה בחריפות בלימוד ובמנהגים שנראו זרים למי שבא מבחוץ. הוא חי בקאלושין, עיירה שרוב תושביה היו יהודים."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "קאלושין, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/Ka%C5%82uszyn"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "chapter": "פולין",
+   "title": "הילד שגדל אצל הדוד שמואל",
+   "people": [
+    "hn",
+    "shifra",
+    "klein",
+    "gitel",
+    "pbaum",
+    "sfish"
+   ],
+   "text": [
+    "כשאליעזר דב נפטר, חיים נתן היה בן שבע ושפרה הייתה בהיריון. היא נשארה לבד עם שלושה ילדים. בני המשפחה בוורשה שלחו כסף ועזרו בחינוך הבן, וחיים נתן גדל תקופה ארוכה אצל הדודים שמואל וגיטל קליין."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "chapter": "פולין",
+   "title": "שבע שנים ללמוד נעל אחת",
+   "people": [
+    "hn"
+   ],
+   "text": [
+    "בלוקוב התמחה חיים נתן בתכנון דוגמאות לנעליים, ובעיקר בחלק העליון של הנעל. הוא למד את המקצוע שבע שנים, נעשה אומן ופתח עסק משלו. את צילה הכיר בשידוך. הם גרו ברחוב שרוב החנויות בו היו חנויות בשר."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "chapter": "פולין",
+   "title": "קוביות הסוכר של סבתא שינדל",
+   "people": [
+    "shindel",
+    "pnina",
+    "zila"
+   ],
+   "text": [
+    "איציק שאל את אמו פנינה מה היא זוכרת מסבתה, אמא של צילה. התשובה: היא הייתה חולה, היה לה חלוק עם כיס, והיא חילקה מתוכו קוביות סוכר לנכדים."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "chapter": "פולין",
+   "title": "הכבל שנפל בשלג",
+   "people": [
+    "mela",
+    "gwife",
+    "gershon",
+    "ruchel",
+    "izik"
+   ],
+   "text": [
+    "בחורף אחד בלוקוב קרס כבל חשמל תחת עומס השלג. מלה גולדבלום ואחת מבנותיה התחשמלו ונהרגו. בת אחרת, רוחל, עלתה לארץ ב-1949. עשרות שנים אחר כך, דווקא הסיפור הזה הוביל אליה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "chapter": "העלייה",
+   "title": "התמונה שנועדה להפוך בת לאישה",
+   "people": [
+    "hn",
+    "pnina",
+    "asher",
+    "rivka"
+   ],
+   "text": [
+    "כדי לעלות נדרש קרוב בארץ שיבקש אישור. אשר ניסן, גיסו של חיים נתן, פנה לבריטים, והאישור ניתן ב-22 בספטמבר 1932.",
+    "חיים נתן רצה לקחת איתו את פנינה, הבכורה. ניסו לשנות את תאריך הלידה שלה ולצלם אותה מקרוב, כדי שתיראה גדולה ותעבור כאשתו. זה לא הצליח, והוא נסע לבדו. הדרכון המשותף של האב והבת נשמר."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "chapter": "העלייה",
+   "title": "״רק שיגצים נוסעים לארץ ישראל״",
+   "people": [
+    "hn"
+   ],
+   "text": [
+    "לפני הנסיעה בא חיים נתן להיפרד מהרב. הרב אמר לו שרק שיגצים נוסעים לארץ ישראל, וסירב להיפרד ממנו. חיים נתן נסע בכל זאת, חלוץ ראשון."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "chapter": "העלייה",
+   "title": "מהגבול הפולני ליפו בשבוע",
+   "people": [
+    "hn"
+   ],
+   "text": [
+    "החותמות בדרכון מספרות את כל הדרך. ב-28 בנובמבר 1932 חצה ברכבת את הגבול לצ׳כיה. למחרת עבר בברז׳צלב, בארנולדשטיין שבאוסטריה ובטרוויזיו שבאיטליה. ב-30 בנובמבר הפליג מטרייסטה, וב-5 בדצמבר ירד ביפו ונרשם כעולה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "chapter": "העלייה",
+   "title": "אם אחת, שבעה ילדים ואונייה",
+   "people": [
+    "zila",
+    "pnina",
+    "rachel",
+    "hava",
+    "menucha",
+    "mordechai",
+    "hana",
+    "haya"
+   ],
+   "text": [
+    "ב-9 באפריל 1935 יצאה צירל מפולין דרך שניאטין. שישה ילדים היו רשומים בדרכון שלה, ופנינה נסעה בדרכון משלה. הם חצו את רומניה עד קונסטנצה ועלו על ״פולוניה״, אוניית קו שהפליגה משם לחיפה פעם בשבועיים מאז סתיו 1933. בחיפה ירדו באמצע אפריל, אחרי יותר משנתיים בלי האב."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "האונייה פולוניה, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/SS_Polonia_(1910)"
+    },
+    {
+     "name": "קו קונסטנצה חיפה, סוכנות JTA, יולי 1933",
+     "url": "https://www.jta.org/archive/s-s-polonia-trans-atlantic-boat-to-start-fortnightly-constanza-to-haifa-journey"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "chapter": "העלייה",
+   "title": "מי שנשארו בלוקוב",
+   "people": [
+    "zila",
+    "hn",
+    "havaz",
+    "gershon",
+    "yona",
+    "ymeir",
+    "shindel"
+   ],
+   "text": [
+    "רק בדיעבד הבינה המשפחה ממה נמלטה. רוב משפחתה של צילה שנשארה בפולין נספתה בשואה.",
+    "בלוקוב הוקם גטו ב-1941. בסתיו 1942 נשלחו כ-9,000 יהודים ממנו לטרבלינקה, ובמאי 1943 נשלחו האחרונים. כ-150 מיהודי העיר שרדו. בבית העלמין בחולון עומדת אנדרטה לזכרם, ומדי שנה מתקיימת שם עצרת."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "לוקוב, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/%C5%81uk%C3%B3w"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "chapter": "ירושלים",
+   "title": "המרתף ליד הרב אריה לוין",
+   "people": [
+    "shifra",
+    "machla",
+    "hana",
+    "haya"
+   ],
+   "text": [
+    "שפרה ומחלה עלו ב-1933 וגרו בחדר אחד, מרתף למחצה עם מטבח של מטר מרובע, ברחוב הר גריזים בשכונת משכנות. השכן היה הרב אריה לוין, ״צדיק ירושלים״ ו״אבי האסירים״. הוא נפטר ב-1969, והיום הרחוב נקרא על שמו.",
+    "כל שנה לקראת פסח הלכו האחיות חנה וחיה לנקות להן את הבית."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "הרב אריה לוין, ויקישיבה",
+     "url": "https://www.yeshiva.org.il/wiki/index.php/%D7%94%D7%A8%D7%91_%D7%90%D7%A8%D7%99%D7%94_%D7%9C%D7%95%D7%99%D7%9F"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "chapter": "ירושלים",
+   "title": "השכנים ברוממה",
+   "people": [
+    "hn",
+    "zila",
+    "rachel"
+   ],
+   "text": [
+    "המשפחה התיישבה ברוממה, בשכנות למשפחתו של אליהו נאווי, שעלה מבצרה בגיל שש ולימים היה ראש עיריית באר שבע, מ-1963 עד 1986. ילדי שתי המשפחות שיחקו יחד ונקשרו ביניהם."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "אליהו נאווי, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/Eliyahu_Nawi"
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "chapter": "ירושלים",
+   "title": "טיח, אשלג ובנק",
+   "people": [
+    "hn",
+    "pnina",
+    "rachel"
+   ],
+   "text": [
+    "חיים נתן ניסה להיות קבלן בניין ולא הצליח, ועבר לטייח. כשנבנה מפעל האשלג בים המלח נסע לשם כל בוקר וחזר בערב. המצב בבית היה קשה, ופנינה ורחל יצאו לעבוד. אחר כך התקבל לבנק הפועלים, למחלקת ההלוואות, ועבד שם עד הפנסיה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "chapter": "ירושלים",
+   "title": "הדג הממולא של צילה",
+   "people": [
+    "zila"
+   ],
+   "text": [
+    "עם הילדים דיברה צילה יידיש, ועם חיים נתן גם פולנית. בשבתות אירחה בחורי ישיבה, ובכל יום שישי אפתה עוגות לבית וגם לרב ולגבאי.",
+    "היא תפרה לנשים, ובהן נשות רבנים, ותיקנה בגדים בטלאים. ממי שלא היה לו לא לקחה כסף."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "chapter": "ירושלים",
+   "title": "מבית הכנסת לאמא",
+   "people": [
+    "hn",
+    "shifra"
+   ],
+   "text": [
+    "חיים נתן היה גבאי בבית הכנסת שבבית הספר דוגמא ברחוב הלל, והוא שהעלה את המתפללים לתורה. לפעמים הצטרפו אליו נכדים. בדרך חזרה עבר תמיד בשכונת כנסת, ביקר את אמו ודאג למה שחסר לה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "chapter": "ירושלים",
+   "title": "הבתים של חיים נתן וצירל",
+   "people": [
+    "hn",
+    "zila"
+   ],
+   "text": [
+    "מרוממה עברו לרחוב הטורים, לבניין של הרב מרגולין. אחר כך שכרו חצי בית עם חצר ושירותים משותפים ברחוב זהב, צמוד לגדר בית הספר תחכמוני, ולבסוף גרו ברחוב הזית 5.",
+    "בשנתיים האחרונות לחייה אושפזה צירל בשערי צדק. אחרי מותה עבר חיים נתן לבית האבות באייר בסנהדריה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "chapter": "ירושלים",
+   "title": "האותיות האחרונות",
+   "people": [
+    "hn",
+    "asher",
+    "rivka"
+   ],
+   "text": [
+    "לעת זקנה כתב חיים נתן ספר תורה בעזרת סופר סת״ם. ב-16 בנובמבר 1982, ל׳ בחשוון תשמ״ג, כינס את כל המשפחה באולם נהדר, ומכובדים כתבו את האותיות האחרונות. משם יצאה תהלוכה עם הספר לבית המדרש של חסידי ביאלא ברחוב האמרכלים, שבו התפלל אשר, גיסו."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "chapter": "חתונות",
+   "title": "חנות הצבעים של שקולניק",
+   "people": [
+    "pnina",
+    "azvi"
+   ],
+   "text": [
+    "פנינה נכנסה לקנות בחנות הצבעים של שקולניק ברחוב לונץ, ואברהם צבי עבד שם. כשהתחילו לצאת, נשלחו שתיים מהאחיות אחריהם כדי לוודא שלא ייגעו זה בזה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "chapter": "חתונות",
+   "title": "האחיות חגגו פעמיים",
+   "people": [
+    "pnina",
+    "azvi",
+    "rachel",
+    "hava",
+    "menucha",
+    "hana",
+    "haya"
+   ],
+   "text": [
+    "החתונה הייתה בביתו הקטן של הטייח חיים לוי ברחוב יפו, ליד רוממה. פנינה, הבכורה, משלה באחיותיה ודרשה סדר וניקיון. כשעזבה את הבית הן חגגו שוב: הפעם את סוף ״הטרור״."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "chapter": "חתונות",
+   "title": "הבשורה שהוסתרה מהחתן",
+   "people": [
+    "rachel",
+    "shraga"
+   ],
+   "text": [
+    "גם רחל ושרגא נישאו בבית של חיים נתן. יומיים לפני החתונה נפטר אחד מהוריו של שרגא, ולא סיפרו לו. יום אחרי החתונה הוא ישב שבעה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "chapter": "חתונות",
+   "title": "חתונה אצל האחות הגדולה",
+   "people": [
+    "hava",
+    "shmuel",
+    "pnina",
+    "azvi"
+   ],
+   "text": [
+    "חוה ושמואל נישאו בביתם של פנינה ואברהם, ברחוב אדלר (חגיז) 2."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "chapter": "חתונות",
+   "title": "חתונה בעוצר",
+   "people": [
+    "menucha",
+    "hzvi"
+   ],
+   "text": [
+    "החתונה נקבעה ל-12 במרץ 1947, בשלוש וחצי אחר הצהריים, באולם אלטשולר בשכונת אבן יהושע. אבל ב-2 במרץ הטילו הבריטים משטר צבאי על מאה שערים, גאולה, כרם אברהם ושכונות נוספות. במשך שבועיים היה שם עוצר, חוץ משלוש שעות ביום, והחופה עברה לבית פרטי. אצל מי? איציק השאיר שם שלושה סימני שאלה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "המשטר הצבאי במרץ 1947, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/March_1947_martial_law_in_Mandatory_Palestine"
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "chapter": "קרובים",
+   "title": "״רוחל!״ צעק הקול בטלפון",
+   "people": [
+    "ruchel",
+    "yrosen",
+    "mali",
+    "itzik",
+    "gershon"
+   ],
+   "text": [
+    "משפחת רוזן ביקרה כמה פעמים אצל חיים נתן וצירל, והקשר נותק אחרי שמלי התחתנה ב-1969. איציק חיפש את רוחל בלי לדעת את שם משפחתה.",
+    "הוא התקשר ליעקב קסלברנר, ראש ארגון יוצאי לוקוב, וסיפר לו על הכבל שנפל בשלג. עוד לפני שסיים, צעק קסלברנר בטלפון: ״רוחל!״ והיו לו גם מספרי הטלפון שלה ושל מלי.",
+    "קסלברנר, יליד קוצק ב-1923, איבד את משפחתו בשואה ועלה לבדו ב-1946. הוא נפטר ב-2012. נכדתו כתבה את סיפור חייו."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "סיפור חייו של יעקב קסלברנר, הבלוג של נכדתו",
+     "url": "https://keselbrener-jacob.blogspot.com/"
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "chapter": "קרובים",
+   "title": "בן הדוד שפיקד על חיל הים",
+   "people": [
+    "botzer",
+    "frida",
+    "ybotz",
+    "hn"
+   ],
+   "text": [
+    "יוסף וחיה פרידה בוצן היו קרובים של חיים נתן. בנם אברהם שינה את השם לבוצר, וכינויו היה ציטה. הוא נולד בלוקוב, עלה בגיל שבע, ובגיל 14 כבר הפליג עם צופי ים בירקון.",
+    "ב-1947 עזר להוריד מעפילים מהאונייה ״שבתאי לוז׳ינסקי״, נתפס וגורש לקפריסין, והוחזר אחרי שבועיים בגלל גילו. ב-1956 השתתף בלכידת המשחתת המצרית איברהים אל-אוואל, ב-1967 פיקד על זירת ים סוף, ומ-1968 עד 1972 על חיל הים כולו."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    },
+    {
+     "name": "אברהם בוצר, אתר הפלי״ם",
+     "url": "https://www.palyam.org/English/IS/Botzer_Avraham_Chita.pdf"
+    },
+    {
+     "name": "אברהם בוצר, אתר הפלמ״ח",
+     "url": "https://www.palmach.org.il/memorial/fighterpage/?itemId=74258"
+    },
+    {
+     "name": "אברהם בוצר, עמותת חיל הים",
+     "url": "https://amutayam.org.il/memorial/%D7%91%D7%95%D7%A6%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%A6%D7%99%D7%98%D7%94-%D7%96%D7%9C/"
+    },
+    {
+     "name": "אברהם בוצר, ויקיפדיה באנגלית",
+     "url": "https://en.wikipedia.org/wiki/Avraham_Botzer"
+    }
+   ]
+  },
+  {
+   "id": "s25",
+   "chapter": "פולין",
+   "title": "השמות שרוחל מסרה לספר לוקוב",
+   "people": [
+    "ruchel",
+    "izik",
+    "gester",
+    "gperl",
+    "gfeige",
+    "gshein",
+    "gbaruch",
+    "gyosef",
+    "yona"
+   ],
+   "text": [
+    "בספר הזיכרון של לוקוב, ברשימת הקדושים, חוזר שמה של רחל גולדבלום רוזן מחיפה שמונה פעמים. היא מסרה את שמו של אביה יצחק, ושל אחיה ואחיותיה: אסתר, פרל, פייגה, שינדל, ברוך ויוסף.",
+    "השם השמיני הוא יונה נטרן. זה כמעט אותו שם שאיציק רשם בסימן שאלה כשם משפחתה של צילה, נטרמן, ויונה הוא גם השם שרשם לאח הנוסף שלה."
+   ],
+   "sources": [
+    {
+     "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+     "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+    },
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "chapter": "קרובים",
+   "title": "הענפים שאיציק עוד שומר",
+   "people": [
+    "asher",
+    "rivka",
+    "pbaum",
+    "sfish",
+    "itzik"
+   ],
+   "text": [
+    "אצל איציק שמורים עץ שורשים של משפחת בלומנקרנץ, מעודכן ל-2006, והעץ של משפחות פישמן ובאום, עם סיפורים מהשואה ומהאקסודוס. יש אצלו גם תמונות ועץ חלקי של משפחת בוצן. הם עדיין לא כאן."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "chapter": "קרובים",
+   "title": "השמות שעברו הלאה",
+   "people": [
+    "gitel",
+    "pnina",
+    "ymeir",
+    "itzik"
+   ],
+   "text": [
+    "פנינה נקראה פרלה טובה גיטל, על שם גיטל טובה, הדודה שגידלה את אביה. בנה יצחק נקרא על שם יצחק מאיר, אביה של צילה."
+   ],
+   "sources": [
+    {
+     "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "chapter": "קרובים",
+   "title": "הילדה שלמדה לקרוא בסתר",
+   "people": [
+    "crv"
+   ],
+   "text": [
+    "חיה רבקה גדלה בעיירה ליד אודסה. לבנות היה אסור ללמוד, והיא למדה קרוא וכתוב בסתר. היא סיפרה איך הלכה לאיבוד בשדה חיטה, איך רחצה את הפנים בחלב של הפרות, ואיך תקעו גרזנים בעצים ואספו בדלי את הנוזל המתוק שטפטף.",
+    "בגיל 12 עלתה עם משפחתה לארץ. היא ואמה פרנסו את הבית בתיקון לבנים. אביה המשיך ללמוד תורה, ומת מרעב במלחמת העולם הראשונה."
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "chapter": "קרובים",
+   "title": "הבקשה לנתינות מ-1930",
+   "people": [
+    "cnd",
+    "itzik"
+   ],
+   "text": [
+    "חיים דן היה נתין אוסטרו-הונגרי אף שנולד בארץ. ב-1930 ביקש נתינות פלסטינאית, והמסמך המקורי שמור אצל איציק."
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    }
+   ]
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "מה היה שם המשפחה של צילה לפני הנישואים?",
+   "detail": "איציק מציע נטרמן או נתנזון ומבקש לאמת. בספר לוקוב נמצא יונה נטרן, וזה הרמז החזק ביותר לנטרמן. דפי העד של יד ושם יכולים להכריע. גם האח יונה, ותחנת הקמח של ההורים או הסנדלרות של האב, מסומנים אצלו כלא ודאיים."
+  },
+  {
+   "question": "באיזו דומביה נולדה צילה?",
+   "detail": "בעמוד 1 של העבודה זה כפר ליד לוקוב. בעמוד 6 זו עיירה במחוז קולו, במרחק מאות קילומטרים. הקרבה ללוקוב מחזקת את הכפר, אבל במפקד 1931 נרשמו בכל הנפה הכפרית שלו רק עשרה יהודים, והקהילה הגדולה שאיציק מזכיר לא הייתה שם."
+  },
+  {
+   "question": "באיזו שנה נולדו חיים נתן וצילה?",
+   "detail": "הוא: 1899 או 1901. היא: 1902 בתעודת הזהות ו-1892 בדרכון."
+  },
+  {
+   "question": "באיזה יום ירדו בחיפה?",
+   "detail": "14 באפריל 1935 בעמוד 2, ו-13 באפריל בעמוד 4. גם המסלול אחרי קונסטנצה לא ודאי: איציק משער שעברו בטורקיה ובפיראוס."
+  },
+  {
+   "question": "למי נישאו חנה, חיה ומרדכי?",
+   "detail": "העבודה מזכירה בני זוג רק לארבע מהאחיות. חסרים גם שם המשפחה של שמואל, אישור לשם קורמן, והילדים של כולם."
+  },
+  {
+   "question": "באיזה קבר טמונים חיים נתן וצילה?",
+   "detail": "איציק כתב קברים 24 ו-25 בשורה ג׳. מאגר הר הזיתים רושם קברים 25 ו-26 בשורה 5. התאריכים ושמות האבות זהים."
+  },
+  {
+   "question": "מאיזה צד הייתה חיה פרידה בת דודה?",
+   "detail": "ידוע רק שהיא לבית עורב. התשובה תחבר את בוצן ובוצר לעץ."
+  },
+  {
+   "question": "איך קראו לשני הבנים שנפטרו?",
+   "detail": "הילד הראשון והילד הרביעי של חיים נתן וצילה."
+  }
+ ],
+ "sources": [
+  {
+   "id": "r",
+   "name": "עבודת שורשים משפחת לוי, איציק נתיב"
+  },
+  {
+   "id": "k",
+   "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+  },
+  {
+   "id": "mp",
+   "name": "מצבת פנינה טובה נתיב, באר שבע"
+  },
+  {
+   "id": "zh",
+   "name": "מצבת חיים נתן לוי, מאגר הר הזיתים",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+  },
+  {
+   "id": "zt",
+   "name": "מצבת צלה (צירל) לוי, מאגר הר הזיתים",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+  },
+  {
+   "id": "lk",
+   "name": "לוקוב, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/%C5%81uk%C3%B3w"
+  },
+  {
+   "id": "kl",
+   "name": "קאלושין, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/Ka%C5%82uszyn"
+  },
+  {
+   "id": "db",
+   "name": "דומביה שליד לוקוב, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/D%C4%85bie,_%C5%81uk%C3%B3w_County"
+  },
+  {
+   "id": "po",
+   "name": "האונייה פולוניה, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/SS_Polonia_(1910)"
+  },
+  {
+   "id": "bz",
+   "name": "אברהם בוצר, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/Avraham_Botzer"
+  },
+  {
+   "id": "pl",
+   "name": "אברהם בוצר, אתר הפלי״ם",
+   "url": "https://www.palyam.org/English/IS/Botzer_Avraham_Chita.pdf"
+  },
+  {
+   "id": "ly",
+   "name": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
+   "url": "https://www.jewishgen.org/yizkor/lukow/luk620.html"
+  },
+  {
+   "id": "am",
+   "name": "אברהם בוצר, עמותת חיל הים",
+   "url": "https://amutayam.org.il/memorial/%D7%91%D7%95%D7%A6%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%A6%D7%99%D7%98%D7%94-%D7%96%D7%9C/"
+  },
+  {
+   "id": "pm",
+   "name": "אברהם בוצר, אתר הפלמ״ח",
+   "url": "https://www.palmach.org.il/memorial/fighterpage/?itemId=74258"
+  },
+  {
+   "id": "al",
+   "name": "הרב אריה לוין, ויקישיבה",
+   "url": "https://www.yeshiva.org.il/wiki/index.php/%D7%94%D7%A8%D7%91_%D7%90%D7%A8%D7%99%D7%94_%D7%9C%D7%95%D7%99%D7%9F"
+  },
+  {
+   "id": "nw",
+   "name": "אליהו נאווי, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/Eliyahu_Nawi"
+  },
+  {
+   "id": "ml",
+   "name": "המשטר הצבאי במרץ 1947, ויקיפדיה באנגלית",
+   "url": "https://en.wikipedia.org/wiki/March_1947_martial_law_in_Mandatory_Palestine"
+  },
+  {
+   "id": "jt",
+   "name": "קו קונסטנצה חיפה, סוכנות JTA, יולי 1933",
+   "url": "https://www.jta.org/archive/s-s-polonia-trans-atlantic-boat-to-start-fortnightly-constanza-to-haifa-journey"
+  },
+  {
+   "id": "zs",
+   "name": "תולדות דומביה, zastawie.pl (פולנית)",
+   "url": "https://zastawie.pl/dabie-zarys-historii/"
+  },
+  {
+   "id": "ks",
+   "name": "סיפור חייו של יעקב קסלברנר, הבלוג של נכדתו",
+   "url": "https://keselbrener-jacob.blogspot.com/"
+  },
+  {
+   "id": "bh",
+   "name": "עץ משפחת ברומברג חלפין",
+   "url": "../bromberg-halpin/"
+  },
+  {
+   "id": "kk",
+   "name": "עץ משפחת קוקר",
+   "url": "../kuker/"
+  },
+  {
+   "id": "dk",
+   "name": "עץ משפחת דאין קוגן",
+   "url": "../dain-kogan/"
+  }
+ ]
+}

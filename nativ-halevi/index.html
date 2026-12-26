@@ -69,6 +69,7 @@ summary{cursor:pointer;font:700 19px/1.3 "Frank Ruhl Libre",David,serif;padding:
 .who{font-size:16px;color:var(--soft)}
 .open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;list-style:none;margin:20px 0 0;padding:0}
 .open li{border-top:1px solid var(--hair);padding:16px 0}.open b{display:block}
+.save{margin-top:26px;min-height:48px;padding:8px 22px;border:0;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
 .srcs{padding-inline-start:20px;margin:18px 0 0}
 @media(max-width:1000px){#wrap{position:static}.work,.way{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr);margin-top:28px}}
 @media(max-width:760px){.ch>div{columns:1}.open{grid-template-columns:minmax(0,1fr)}.key{margin-inline-start:0}.trip li{grid-template-columns:116px minmax(0,1fr)}.find,select{width:100%}}
@@ -88,14 +89,16 @@ summary{cursor:pointer;font:700 19px/1.3 "Frank Ruhl Libre",David,serif;padding:
 <section class="tales"><div class="in"><h2>הסיפורים</h2><div id="tales"></div></div></section>
 
 <section><div class="in"><h2>מה עדיין לא סגור</h2><ol class="open" id="open"></ol></div></section>
-<section style="padding-top:0"><div class="in"><h2>מקורות</h2><ul class="srcs" id="srcs"></ul></div></section>
+<section style="padding-top:0"><div class="in"><h2>מקורות</h2><ul class="srcs" id="srcs"></ul><button class="save" id="save">הורדת כל הנתונים (JSON)</button></div></section>
 </main>
 <script src="data.js"></script>
+<script src="export.js"></script>
 <script>
 {
+const FILE=JSON.stringify(exportData(DATA),null,1);
 const {people:P,families:F,stories:S,sources:R,open:O}=DATA,$=i=>document.getElementById(i);
 // ממזג את השדות הפרטיים, אם הם קיימים בגרסה הזאת
-for(const p of Object.values(P)){const v=p.priv||{};if(v.bio)p.bio=v.bio;p.facts=[...(p.facts||[]),...(v.facts||[])]}
+for(const p of Object.values(P)){const v=p.priv||{};if(v.bio)p.bio=v.bio;p.facts=[...(p.facts||[]),...(v.facts||[])];p.pics=[...(p.pics||[]),...(v.pics||[])]}
 for(const s of S)s.h=s.h.map(x=>x.priv||x);
 const bd=t=>t.replace(/\d+–\d+/g,m=>`<bdi dir="ltr">${m}</bdi>`);
 const src=s=>s.split(' ').map(k=>R[k][1]?`<a href="${R[k][1]}">${R[k][0]}</a>`:R[k][0]).join(', ');
@@ -112,7 +115,7 @@ for(const [a,c] of F){
  d+=`M${m} ${top}V${b}M${Math.min(...xs)} ${b}H${Math.max(...xs)}`;
  for(const k of c){d+=`M${cx(k)} ${b}V${ty(k)}`;if(P[k].d&&a.some(i=>P[i].d))hot+=`M${m} ${top}V${b}H${cx(k)}V${ty(k)}`}}
 const T=$('tree');T.style.width=wd+'px';T.style.height=ht+'px';
-T.innerHTML=`<svg width="${wd}" height="${ht}" fill="none"><path d="${d}" stroke="var(--line)" stroke-width="2"/><path d="${hot}" stroke="var(--red)" stroke-width="4" stroke-linejoin="round"/></svg>`+Object.entries(P).sort((a,b)=>a[1].r-b[1].r||a[1].x-b[1].x).map(([i,p])=>`<button class="n${p.d?' d':''}${p.q?' q':''}" data-p="${i}" aria-pressed="false" style="left:${cx(i)-W/2}px;top:${ty(i)}px"><i${p.img?` style="background-image:url(${p.img[0]})"`:''}>${p.img?'':p.n[0]}</i>${p.n}${p.y?`<small>${bd(p.y)}</small>`:''}</button>`).join('');
+T.innerHTML=`<svg width="${wd}" height="${ht}" fill="none"><path d="${d}" stroke="var(--line)" stroke-width="2"/><path d="${hot}" stroke="var(--red)" stroke-width="4" stroke-linejoin="round"/></svg>`+Object.entries(P).sort((a,b)=>a[1].r-b[1].r||a[1].x-b[1].x).map(([i,p])=>`<button class="n${p.d?' d':''}${p.q?' q':''}" data-p="${i}" aria-pressed="false" style="left:${cx(i)-W/2}px;top:${ty(i)}px"><i${p.pics.length?` style="background-image:url(${p.pics[0][0]})"`:''}>${p.pics.length?'':p.n[0]}</i>${p.n}${p.y?`<small>${bd(p.y)}</small>`:''}</button>`).join('');
 
 // כרטיס אדם
 const wrap=$('wrap'),card=$('card');
@@ -123,9 +126,10 @@ const show=i=>{
  if(up){add('הורים',up[0]);add('אחים ואחיות',up[1].filter(x=>x!=i))}
  add(p.f?'בן זוג':'בת זוג',mine.flatMap(f=>f[0]).filter(x=>x!=i));add('ילדים',mine.flatMap(f=>f[1]));
  const st=S.filter(s=>s.p.includes(i));
- card.innerHTML=(p.img?`<img class="pic" src="${p.img[0]}" alt="${p.n}"><p class="cap">${p.img[1]}</p>`:'')+`<h3>${p.n}</h3>${p.y?`<p style="color:var(--soft)">${bd(p.y)}</p>`:''}<p style="margin-top:8px">${p.bio}</p>`
+ card.innerHTML=p.pics.map(g=>`<img class="pic" src="${g[0]}" alt="${p.n}"><p class="cap">${g[1]}</p>`).join('')+`<h3>${p.n}</h3>${p.y?`<p style="color:var(--soft)">${bd(p.y)}</p>`:''}<p style="margin-top:8px">${p.bio}</p>`
  +(p.guess?`<div class="guess"><b>השערה לא מבוססת</b>${p.guess.map(g=>`<p>${g}</p>`).join('')}</div>`:'')
  +`<dl>${row.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`
+ +(p.links?`<p>${p.links.map(l=>`<a href="${l[1]}">${l[0]}</a>`).join('<br>')}</p>`:'')
  +st.map((s,j)=>`<details${j?'':' open'}><summary>${s.t}</summary>${s.h.map(x=>`<p>${x}</p>`).join('')}</details>`).join('')
  +`<p class="src">מקור: ${src(p.s)}</p>`;
  for(const b of T.querySelectorAll('.n'))b.setAttribute('aria-pressed',b.dataset.p==i);
@@ -143,6 +147,7 @@ show('hn');go('hn','instant');
 // סיפורים, שאלות ומקורות
 $('tales').innerHTML=[...new Set(S.map(s=>s.g))].map(g=>`<div class="ch"><h3>${g}</h3><div>${S.filter(s=>s.g==g).map(s=>`<article><h3>${s.t}</h3>${s.h.map(x=>`<p>${x}</p>`).join('')}<div class="who">${s.p.map(lk).join(', ')}</div></article>`).join('')}</div></div>`).join('');
 $('open').innerHTML=O.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
+$('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([FILE],{type:'application/json'}));a.download='nativ-halevi.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)};
 $('srcs').innerHTML=Object.keys(R).map(k=>`<li>${src(k)}</li>`).join('');
 
 // המפה. הקואורדינטות בהיטל מרקטור
