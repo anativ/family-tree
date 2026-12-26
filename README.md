@@ -22,6 +22,7 @@
 - `bromberg-halpin/docs.js`: מיקום כל אדם בצילום העץ המקורי
 - `bromberg-halpin/original.jpg`: צילום העץ המקורי
 - `dain-kogan/index.html`: העמוד כולו, כולל הנתונים
+- `dain-kogan/data.json`: כל הנתונים של העץ, אותו קובץ שכפתור ההורדה בעמוד שומר
 - `dain-kogan/*.jpg`: תצלומי המשפחה, מאתר הקשר הרב-דורי
 - `kuker/index.html`: העמוד, העיצוב והלוגיקה
 - `kuker/people.js`: האנשים, הסיפורים, השאלות הפתוחות והמקורות
