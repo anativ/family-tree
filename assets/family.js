@@ -55,6 +55,8 @@ function FamilyTree(DATA,options) {
   let cursor = 0;
   const card = $('card');
   const board = one('.board');
+  const inspector = one('.inspector');
+  const near = $('near');
   const expanded = one('.expanded');
   const sheet = one('.sheet');
   const kin = $('kin');
@@ -71,7 +73,21 @@ function FamilyTree(DATA,options) {
     nav.className = 'sections';
     nav.setAttribute('aria-label','ניווט בעמוד');
     nav.innerHTML = links.map(([id,label,key]) => `<a href="#${id}">${icon(key)}${label}</a>`).join('');
-    one('.brand').after(nav);
+    one('.brand').after(one('.tree-heading'),nav);
+    const menuLinks = one('.chapters nav');
+    const tools = one('.masthead .tools');
+    const masthead = one('.masthead .shell');
+    const narrow = matchMedia('(max-width:760px)');
+    const legend = one('.key');
+    const moveLegend = matchMedia('(max-width:970px)');
+    function arrangeHeader() {
+      if (moveLegend.matches) menuLinks.append(legend);
+      else one('.zoom').before(legend);
+      (narrow.matches ? menuLinks : masthead).append(tools);
+    }
+    arrangeHeader();
+    narrow.addEventListener('change',arrangeHeader);
+    moveLegend.addEventListener('change',arrangeHeader);
     one('.chapters summary').innerHTML = 'תפריט' + icon('down');
     const storyLink = one('.chapters [href="#stories"]');
     if (storyLink) storyLink.textContent = 'סיפורי המשפחה';
@@ -126,6 +142,11 @@ function FamilyTree(DATA,options) {
       const positions = kids.map(rect);
       const branch = (rect(parents).bottom + positions[0].top) / 2;
       for (const child of positions) {
+        if (parents.closest('.elders')) {
+          // Separate adjacent lines when several grandparents are on the same side.
+          path.push(`M${joint.x},${y} V${rect(parents).bottom} C${joint.x},${branch} ${child.x},${branch} ${child.x},${child.top}`);
+          continue;
+        }
         const dx = child.x - joint.x;
         const r = Math.min(9, Math.abs(dx)/2);
         const turn = Math.sign(dx)*r;
@@ -133,15 +154,30 @@ function FamilyTree(DATA,options) {
       }
     }
     const center = kin.querySelector('.center .couple');
+    for (const col of kin.querySelectorAll('[data-parent]')) {
+      const node = kin.querySelector(`.parents [data-p="${col.dataset.parent}"]`);
+      descend(col.querySelector('.couple'),[node]);
+    }
     for (const col of kin.querySelectorAll('[data-for]')) {
       const node = center.querySelector(`[data-p="${col.dataset.for}"]`);
       descend(col.querySelector('.couple'),[node]);
     }
     // One line connects both parents to the whole group when children fill multiple rows.
     const group = kin.querySelector('.children.group');
-    descend(center, group ? [group] : [...kin.querySelectorAll('.children .person')]);
+    descend(center, group ? [group] : [...kin.querySelectorAll('.children > .person, .children > .couple > .person:first-child')]);
     kin.querySelector('.links path').setAttribute('d',path.join(' '));
   }
+  // Show another generation and the children's partners when there is room.
+  let extended = false;
+  new ResizeObserver(() => {
+    if (near.hidden || !near.clientWidth) return;
+    const wide = near.clientWidth>=1030 && near.clientHeight>=525;
+    if (extended!==wide) {
+      extended=wide;
+      drawFamily();
+    } else connect();
+    revealCurrent();
+  }).observe(near);
   new ResizeObserver(connect).observe(kin);
   document.fonts.ready.then(connect);
 
@@ -157,9 +193,18 @@ function FamilyTree(DATA,options) {
     const parents = pair.map(id => parentsOf(id)?.[0] || []);
     const siblings = others(parentsOf(current)?.[1] || [], current);
     const above = parents.filter(list => list.length).length;
-    const children = kids.map(id=>person(id)).join('');
+    const grandparents = extended ? parents.flat().map(id=>[id,parentsOf(id)?.[0]]) : [];
+    const elders = grandparents.some(([,pair])=>pair)
+      ? grandparents.map(([id,pair])=>pair ? `<div data-parent="${id}">${couple(pair)}</div>` : '<div></div>').join('')
+      : '';
+    const children = kids.map(id=>{
+      const homes = households(id);
+      if (!extended || kids.length>3 || homes.length!==1 || homes[0][0].length!==2) return person(id);
+      return couple([id,...others(homes[0][0],id)]);
+    }).join('');
     kin.innerHTML = `<svg class="links" aria-hidden="true"><path/></svg>
       ${choices}
+      ${elders?`<div class="elders" style="--columns:${grandparents.length}">${elders}</div>`:''}
       ${above?`<div class="parents" style="--columns:${above}">${parents.map((list,index) =>
         list.length ? `<div data-for="${pair[index]}">${couple(list)}</div>` : '').join('')}</div>`:''}
       <div class="center">${couple(pair)}</div>
@@ -178,10 +223,17 @@ function FamilyTree(DATA,options) {
   });
 
   // Keep the original branch coordinates. Each family also supplies its child positions.
-  const unit = 210, step = 162, width = 188, inset = 32;
-  tree.style.setProperty('--full-width',width+'px');
+  const phone = matchMedia('(max-width:580px)');
+  phone.addEventListener('change',()=>{
+    displayed = null;
+    if (whole) {
+      ensureLayout();
+      centerAll();
+      updateNavigator();
+    }
+  });
 
-  let chartKey = 'main', displayed;
+  let chartKey = 'main', displayed, rowStep;
   const charts = options.charts || {main:{
     N:ids.map(id=>({id,g:people[id].r,x:people[id].x})),
     E:families.map(([pair,kids,off=0])=>({
@@ -195,7 +247,14 @@ function FamilyTree(DATA,options) {
     if (!contains(chartKey)) chartKey = Object.keys(charts).find(contains) || 'main';
     if (displayed===chartKey) return;
     const {N,E} = charts[chartKey];
-    const height = options.showRoles && me.value ? 124 : 96;
+    const narrow = phone.matches;
+    const width = narrow ? 108 : 188;
+    const unit = narrow ? 124 : 210;
+    const height = (narrow ? 126 : 96) + (options.showRoles && me.value ? 28 : 0);
+    const step = Math.max(162,height+34);
+    rowStep = step;
+    const inset = narrow ? 16 : 32;
+    tree.style.setProperty('--full-width',width+'px');
     tree.style.setProperty('--full-height',height+'px');
     displayed = chartKey;
     const xs = N.map(n=>n.x);
@@ -220,39 +279,133 @@ function FamilyTree(DATA,options) {
       [...N].sort((a,b)=>a.g-b.g || a.x-b.x)
         .map(n=>person(n.id,`style="left:${cx(n.x)-width/2}px;top:${top(n.g)}px"`)).join('');
     if (options.charts) one('.key').textContent = options.charts[chartKey].title;
+    const map = one('#navigator svg');
+    map.setAttribute('viewBox',`0 0 ${parseFloat(tree.style.width)} ${parseFloat(tree.style.height)}`);
+    map.innerHTML = N.map(n=>`<rect x="${cx(n.x)-width/2}" y="${top(n.g)}" width="${width}" height="${height}" rx="15"/>`).join('')+
+      `<rect id="window-marker"/><rect id="current-marker" width="${width}" height="${height}"/>`;
   }
+  function updateNavigator() {
+    if (!whole) return;
+    const marker = $('window-marker');
+    const selected = tree.querySelector('[aria-pressed=true]');
+    if (!marker || !selected) return;
+    const w = wrap.clientWidth, h = wrap.clientHeight;
+    const box = selected.getBoundingClientRect();
+    const viewport = wrap.getBoundingClientRect();
+    $('locate').hidden = box.right>viewport.left && box.left<viewport.right &&
+      box.bottom>viewport.top && box.top<viewport.bottom;
+    const max = wrap.scrollWidth-w;
+    range.max = max;
+    range.value = wrap.scrollLeft;
+    range.disabled = !max && wrap.scrollHeight <= h;
+    const currentMark = $('current-marker');
+    currentMark.setAttribute('x',selected.offsetLeft);
+    currentMark.setAttribute('y',selected.offsetTop);
+    marker.setAttribute('x',Math.max(0,wrap.scrollLeft/scale));
+    marker.setAttribute('y',Math.max(0,wrap.scrollTop/scale));
+    marker.setAttribute('width',Math.min(tree.offsetWidth,w/scale));
+    marker.setAttribute('height',Math.min(tree.offsetHeight,h/scale));
+  }
+  const navigatorMap = $('navigator');
+  const range = $('seek');
+  range.oninput = () => { wrap.scrollLeft = Number(range.value); };
+  // Use both axes when the user drags the map. The range also works with a keyboard.
+  function seek(event) {
+    const box = range.getBoundingClientRect();
+    const x = (event.clientX-box.left)/box.width;
+    const y = (event.clientY-box.top)/box.height;
+    wrap.scrollTo(x*wrap.scrollWidth-wrap.clientWidth/2, y*wrap.scrollHeight-wrap.clientHeight/2);
+  }
+  navigatorMap.addEventListener('pointerdown',event=>{
+    if (event.button!==0) return;
+    event.preventDefault();
+    navigatorMap.setPointerCapture(event.pointerId);
+    if (range.disabled && scale<1) resize(1);
+    seek(event);
+  });
+  navigatorMap.addEventListener('pointermove',event=>{
+    if (navigatorMap.hasPointerCapture(event.pointerId)) seek(event);
+  });
+  range.addEventListener('keydown',event=>{
+    const directions = {ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
+    const delta = directions[event.key];
+    if (!delta) return;
+    event.preventDefault();
+    wrap.scrollBy(delta[0]*wrap.clientWidth/2,delta[1]*wrap.clientHeight/2);
+  });
+  wrap.addEventListener('scroll',updateNavigator,{passive:true});
+  let lastWidth;
+  new ResizeObserver(()=>{
+    if (whole && wrap.clientWidth!==lastWidth) centerAll();
+    lastWidth = wrap.clientWidth;
+    updateNavigator();
+  }).observe(wrap);
   function centerAll(behavior = 'instant') {
     if (!whole) return;
     const target = tree.querySelector('[aria-pressed=true]').getBoundingClientRect();
     const viewport = wrap.getBoundingClientRect();
-    wrap.scrollBy({left:target.left+target.width/2-viewport.left-viewport.width/2,
-      top:target.top+target.height/2-viewport.top-viewport.height/2,behavior});
+    // Keep whole generations in view when a centered card would cut off two rows.
+    const step = rowStep*scale;
+    const rows = Math.max(1,Math.floor((viewport.height-target.height)/step)+1);
+    const inset = (viewport.height-target.height-(rows-1)*step)/2;
+    const top = target.top-viewport.top-inset-Math.floor((rows-1)/2)*step;
+    wrap.scrollBy({left:target.left+target.width/2-viewport.left-viewport.width/2,top,behavior});
   }
   function switchMode(full) {
     whole = full;
     $('overview').hidden = !whole;
-    $('preview').hidden = !whole || !compact();
-    kin.hidden = whole;
+    one('.key').hidden = !whole;
+    near.hidden = kin.hidden = whole;
     $('close-kin').setAttribute('aria-pressed',!whole);
     $('all-kin').setAttribute('aria-pressed',whole);
-    $('hint').textContent = whole ? 'גררו את העץ כדי לראות ענפים נוספים' : 'בחרו אדם כדי לראות את משפחתו הקרובה';
-    if (whole) { ensureLayout(); centerAll(); }
-    else connect();
+    if (whole) {
+      ensureLayout();
+      centerAll();
+      updateNavigator();
+    } else {
+      connect();
+      revealCurrent();
+    }
   }
+  $('locate').onclick = () => {
+    centerAll(motion());
+    wrap.focus({preventScroll:true});
+  };
   $('close-kin').onclick = () => switchMode(false);
   $('all-kin').onclick = () => switchMode(true);
   const [plus,minus,fit,original] = one('.zoom').children;
   let scale = 1;
-  function resize(value) {
+  function resize(value,point) {
+    const previous = scale;
+    const bounds = tree.getBoundingClientRect();
     scale = Math.min(1.6,Math.max(.01,value));
     tree.style.zoom = scale;
     original.textContent = Math.round(scale*100)+'%';
+    original.setAttribute('aria-label',original.textContent+' · '+original.title);
     plus.disabled = scale >= 1.6;
-    minus.disabled = scale <= .4;
-    centerAll();
+    minus.disabled = scale <= .25;
+    if (point && whole) {
+      const newBounds = tree.getBoundingClientRect();
+      const ratio = scale/previous;
+      wrap.scrollBy(newBounds.left+(point.clientX-bounds.left)*ratio-point.clientX,
+                    newBounds.top+(point.clientY-bounds.top)*ratio-point.clientY);
+    } else centerAll();
+    updateNavigator();
   }
-  plus.onclick = () => resize(Math.max(.4,scale+.2));
-  minus.onclick = () => resize(Math.max(.4,scale-.2));
+  function zoomStep(value,point) {
+    resize(Math.max(.25,Math.min(1.6,value)),point);
+  }
+  const middle = () => {
+    const r = wrap.getBoundingClientRect();
+    return {clientX:r.left+r.width/2,clientY:r.top+r.height/2};
+  };
+  plus.onclick = () => zoomStep(scale+.2,middle());
+  minus.onclick = () => zoomStep(scale-.2,middle());
+  wrap.addEventListener('wheel',e=>{
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    zoomStep(scale*Math.exp(-e.deltaY*.008),e);
+  },{passive:false});
   original.onclick = () => resize(1);
   fit.onclick = () => resize(Math.min(1,wrap.clientWidth/tree.offsetWidth,wrap.clientHeight/tree.offsetHeight));
   let pinch = null;
@@ -263,9 +416,14 @@ function FamilyTree(DATA,options) {
   wrap.addEventListener('touchmove',event=>{
     if (!pinch || event.touches.length!==2 || !pinch.gap) return;
     event.preventDefault();
-    resize(Math.max(.2,pinch.initial*distance(event.touches)/pinch.gap));
+    const [a,b] = event.touches;
+    zoomStep(pinch.initial*distance(event.touches)/pinch.gap,{
+      clientX:(a.clientX+b.clientX)/2,clientY:(a.clientY+b.clientY)/2
+    });
   },{passive:false});
-  wrap.addEventListener('touchend',()=>{pinch=null});
+  for (const type of ['touchend','touchcancel']) {
+    wrap.addEventListener(type,()=>{pinch=null});
+  }
 
   function storyRow(story, includePeople) {
     return `<details class="story"><summary>${story.t}${icon('down')}</summary>
@@ -325,6 +483,7 @@ function FamilyTree(DATA,options) {
       <p class="notice" role="status"></p>`;
     sheet.scrollTop = 0;
     card.scrollTop = 0;
+    one('#locate span').textContent = 'חזרה אל '+(p.short || p.n);
     $('preview').innerHTML = `${portrait(current)}<strong>${p.n}</strong><span>לכרטיס האישי ${icon('left')}</span>`;
   }
 
@@ -359,27 +518,42 @@ function FamilyTree(DATA,options) {
   function dock() {
     if (compact()) sheet.append(card);
     else {
+      if (sheet.open) inspector.hidden = false;
       sheet.close();
-      one('.workspace').append(card);
+      inspector.append(card);
     }
-    $('preview').hidden = !whole || !compact();
     centerAll();
     connect();
   }
-  function showProfileHeading() {
-    if (card.getBoundingClientRect().top < one('.masthead').offsetHeight) {
-      card.scrollIntoView({block:'start',behavior:motion()});
+  function revealCurrent() {
+    if (whole || !near.clientHeight) return;
+    const bounds = near.getBoundingClientRect();
+    const focus = kin.querySelector('.center').getBoundingClientRect();
+    if (focus.bottom > bounds.bottom || focus.top < bounds.top) {
+      near.scrollTop += focus.top-bounds.top+(focus.height-bounds.height)/2;
     }
   }
+  function closeProfile() {
+    inspector.hidden = true;
+    const active = one('.diagram > :not([hidden]) .person[aria-pressed=true]');
+    active?.focus({preventScroll:true});
+  }
+  one('.close-profile').onclick = closeProfile;
+  document.addEventListener('keydown',e=>{
+    if (e.key==='Escape' && !inspector.hidden && !compact() && !one('dialog[open]') && !e.defaultPrevented) closeProfile();
+  });
   function details() {
     if (compact()) {
       if (!sheet.open) sheet.showModal();
-    } else showProfileHeading();
+    } else {
+      inspector.hidden = false;
+      card.scrollTop = 0;
+    }
     card.querySelector('h3').focus({preventScroll:true});
   }
   $('preview').onclick = details;
   small.addEventListener('change',dock);
-  addEventListener('resize',()=>{centerAll();connect()});
+
   for (const dialog of [sheet,$('album'),$('path')]) dialog.addEventListener('click', e => {
     if (e.target === dialog) dialog.close();
   });
@@ -426,8 +600,13 @@ function FamilyTree(DATA,options) {
     if (whole) ensureLayout();
     tree.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed',false);
     tree.querySelector(`[data-p="${id}"]`)?.setAttribute('aria-pressed',true);
-    if (whole && scale<.4) resize(1);
+    if (whole && scale<.5) resize(.9);
     else centerAll(motion());
+    updateNavigator();
+    if (!whole) {
+      near.scrollTop = 0;
+      revealCurrent();
+    }
   }
   addEventListener('hashchange', () => {
     clearTimeout(linkTimer);
@@ -440,7 +619,12 @@ function FamilyTree(DATA,options) {
   });
   one('.previous').onclick = () => select(visited[--cursor],false);
   one('.next').onclick = () => select(visited[++cursor],false);
-  $('reset').onclick = () => { select(first); switchMode(false); resize(1); };
+  $('reset').onclick = () => {
+    inspector.hidden = true;
+    select(first);
+    switchMode(false);
+    resize(1);
+  };
   document.addEventListener('click',event=>{
     const button = event.target.closest('[data-p]');
     if (!button) return;
@@ -460,10 +644,6 @@ function FamilyTree(DATA,options) {
     } else {
       const active = one('.diagram > :not([hidden]) .person[aria-pressed=true]');
       if (event.detail === 0) active.focus({preventScroll:true});
-      if (!compact()) showProfileHeading();
-      else if (!whole && active.getBoundingClientRect().top < one('.masthead').offsetHeight) {
-        active.scrollIntoView({block:'center',behavior:motion()});
-      }
     }
   });
   $('jump').onchange = () => {
@@ -477,7 +657,10 @@ function FamilyTree(DATA,options) {
   TreeUI.search(ids.map(id=>({
     id,name:people[id].n,detail:options.searchHint?.(id)||people[id].y||''
   })), id=>{select(id); details()});
-  $('browse').onclick = () => $('find').focus();
+  $('browse').onclick = () => {
+    board.scrollIntoView({block:'start'});
+    $('find').focus({preventScroll:true});
+  };
 
   // Build paths from recorded parent and partner links only.
   const edges = new Map(ids.map(id=>[id,[]]));
@@ -569,7 +752,7 @@ function FamilyTree(DATA,options) {
   select(current,false);
   dock();
   switchMode(false);
-  if (linked && compact()) details();
+  if (linked) details();
   function visitChart(id,key) {
     if (sheet.open) sheet.close();
     chartKey = key;

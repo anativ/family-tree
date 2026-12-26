@@ -1,5 +1,5 @@
 :root {
-  --header-height: 68px;
+  --header-height: 60px;
   --gutter: clamp(24px,4vw,72px);
   --width: 1370px;
   --paper: #f7f7f1;
@@ -43,21 +43,30 @@ button,summary { touch-action: manipulation }
 button:disabled { cursor: default; opacity: .4 }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
 h3[tabindex]:focus { outline: none }
-.masthead { background: var(--card) }
-.masthead .shell { gap: clamp(16px,2vw,36px) }
-.masthead .brand { font-size: 30px }
-.masthead .brand img { width: 42px; height: 42px }
-.masthead .tools { gap: 12px }
-.masthead .home-button, .masthead #download { font-size: 16px }
+.masthead { background: #093e37; color: #fffaf0; border-color: #ffffff20 }
+.masthead .shell { width: calc(100% - 44px); gap: clamp(12px,1.35vw,25px) }
+.masthead .brand { font-size: 0; gap: 0 }
+.masthead .brand img { width: 39px; height: 39px; filter: brightness(0) invert(.95) }
+.tree-heading { display: flex; gap: 10px; align-items: center; position: relative }
+.tree-heading h1 { color: inherit; font-size: clamp(23px,2.2vw,32px); letter-spacing: -.02em; white-space: nowrap }
+.switcher { display: grid; place-items: center; width: 28px; height: 28px; border: 1px solid #e8dcc477; color: #fff4d6; border-radius: 50% }
+.switcher select { appearance: none; position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; font-size: 16px; cursor: pointer }
+.tree-heading:is(:hover,:focus-within) .switcher { background: #ffffff20; outline: 2px solid #ebc586 }
+.switcher .symbol { width: 18px; height: 18px }
+.masthead .tools { gap: 10px }
+.masthead :is(#download,#theme) { min-height: 40px; min-width: 40px; border-color: #ffffff54; font-size: 16px }
+.masthead .home-button { background: #faf6e9; color: #0e4338; font-size: 16px; min-height: 40px; margin-inline-start: auto }
+.masthead .home-button:hover { color: #093e37; background: #f7d89d }
 .masthead .chapters { position: static }
-.masthead .chapters nav { left: var(--gutter) }
-.masthead summary { white-space: nowrap; gap: 4px; padding-inline: 4px }
+.masthead .chapters nav { left: 14px; color: var(--forest) }
+.masthead summary { white-space: nowrap; gap: 4px; padding-inline: 5px }
 .masthead summary .symbol { width: 16px }
-.masthead .sections { align-self: stretch; display: flex; gap: clamp(15px,2vw,32px); margin-inline-start: 20px }
-.sections a { border-radius: 0; font-size: 17px; font-weight: 620; color: var(--muted); position: relative }
-.sections a[aria-current] { color: var(--accent); font-weight: 730 }
-.sections a[aria-current]::after { content: ""; position: absolute; bottom: 0; width: 100%; height: 3px; background: var(--accent); border-radius: 2px 2px 0 0 }
-.sections .symbol { width: 19px; height: 19px }
+.masthead :is(summary:hover,.chapters[open] summary,.shell > .tools button:hover) { background: #ffffff1a }
+.masthead .sections { align-self: stretch; display: flex; gap: clamp(15px,2vw,32px); margin-inline-start: 1.5vw }
+.masthead .sections a { border-radius: 0; font-size: 16px; font-weight: 550; color: #d9e9e0; position: relative; white-space: nowrap }
+.masthead .sections a:is(:hover,[aria-current]) { color: #ffdf9e }
+.sections a[aria-current]::after { content: ""; position: absolute; bottom: 0; width: 100%; height: 3px; background: currentColor; border-radius: 2px 2px 0 0 }
+.sections .symbol { width: 18px; height: 18px }
 .hero { position: relative; background: #053a35; isolation: isolate; color: white; overflow: hidden }
 .hero::before {
   content: "";
@@ -68,30 +77,53 @@ h3[tabindex]:focus { outline: none }
   background: url(../nativ-halevi/img/jerusalem.webp) left 50% / cover no-repeat;
   mask-image: linear-gradient(to right, #000 55%, transparent 99%);
 }
-.hero .shell { padding-block: clamp(23px,2.25vw,40px) }
-.hero h1 { font: 730 clamp(44px,4.05vw,66px)/1.13 var(--serif); letter-spacing: -.025em; color: #fffaf0 }
-.stats, .stats > *, .controls, .branches, .modes, .modes button, .board-foot, #reset, #preview, #preview > span:last-child, .relative, .who, .profile-actions, .zoom {
+.hero .shell { padding-block: 20px }
+.stats, .stats > *, .controls, .branches, .modes, .modes button, #reset, #preview, #preview > span:last-child, .relative, .who, .profile-actions, .zoom {
   display: flex;
   align-items: center;
 }
-.stats { margin-top: 10px; font-size: 18px; line-height: 1.25; font-weight: 550; color: #fffcf2; gap: 20px }
+.stats { font-size: 18px; line-height: 1.25; font-weight: 550; color: #fffcf2; gap: 20px }
 .stats > * { color: inherit; gap: 9px; min-height: 32px; text-decoration: none }
 .stats :is(a,button):hover { text-decoration: underline }
 .stats .symbol { color: #ebc586; width: 21px; height: 21px }
 .stats > * + *::before { content: ""; height: 16px; width: 1px; background: #fff6; margin-inline-end: 11px }
 .stats :focus-visible { outline-color: #ebc586 }
 
-/* The diagram and the profile have separate controls and share the selection. */
-.workspace { display: grid; grid-template-columns: minmax(0,1fr) clamp(332px,28vw,396px); align-items: start; gap: clamp(16px,1.7vw,28px); margin-block: clamp(20px,2vw,32px) 52px }
-.board, .workspace > #card {
-  border: 1px solid var(--edge);
-  border-radius: 20px;
-  min-width: 0;
+/* The tree fills the first screen. The profile opens beside it on request. */
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  grid-template-rows: minmax(0,1fr);
+  height: calc(100dvh - var(--header-height) - 1px);
   background: var(--card);
-  box-shadow: var(--shadow);
 }
-.board { display: flex; flex-direction: column; scroll-margin-top: 12px; position: sticky; top: calc(var(--header-height) + 12px) }
-.controls { padding: 15px 18px; gap: 12px; border-bottom: 1px solid var(--edge) }
+.inspector { width: clamp(320px,26vw,392px); min-height: 0; position: relative; border-inline-start: 1px solid var(--edge) }
+.inspector #card { height: 100%; overflow-y: auto }
+.close-profile { position: absolute; z-index: 1; top: 12px; right: 14px; background: var(--card); border: 1px solid var(--edge); border-radius: 50% }
+.board {
+  container: board / inline-size;
+  display: grid;
+  grid-template-rows: auto minmax(0,1fr);
+  grid-template-columns: minmax(0,1fr);
+  min-width: 0;
+}
+.controls { padding: 9px 22px; gap: 12px; border-bottom: 1px solid var(--edge); background: var(--card) }
+.tree-actions { display: flex; align-items: center; margin-inline-start: auto; gap: 4px }
+#connection, #reset, .all-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--accent);
+  gap: 6px;
+  padding: 0 9px;
+  font-size: 16px;
+  font-weight: 650;
+  min-height: 44px;
+  white-space: nowrap;
+  border-radius: 10px;
+}
+#connection:hover, #reset:hover { background: var(--wash) }
+:is(#connection,#reset) .symbol { width: 19px; height: 19px }
 .finder { min-width: 0; flex: 1; max-width: 338px; position: relative; z-index: 4 }
 #find, .branches, .expand {
   border: 1px solid color-mix(in srgb,var(--edge) 80%,var(--muted));
@@ -133,22 +165,26 @@ h3[tabindex]:focus { outline: none }
 .tool { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 10px; color: var(--forest) }
 .tool .symbol { width: 19px; height: 19px }
 .diagram {
-  --chart-height: clamp(420px,51svh,564px);
   background: radial-gradient(var(--dot) .9px, transparent 1px) 0 0/16px 16px var(--canvas);
-  container-type: inline-size;
+  container-type: size;
+  position: relative;
 }
+#near { height: 100%; overflow: auto; scrollbar-width: thin }
 #kin {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: var(--chart-height);
+  min-height: 100%;
   align-items: center;
   position: relative;
-  padding: 26px 18px;
-  gap: clamp(39px,5svh,66px);
-  --node-width: clamp(128px,17cqw,166px);
+  padding: 24px 18px;
+  gap: clamp(34px,6.5cqh,78px);
+  --node-width: clamp(128px,16cqw,170px);
   --pair-space: clamp(30px,4.5cqw,44px);
 }
+.elders { display: grid; grid-template-columns: repeat(var(--columns),1fr); justify-items: center; gap: 2.6cqw; --node-width: min(10cqw,156px); --pair-space: min(2.3cqw,36px) }
+.elders .couple, .parents .couple { height: 100% }
+.children:has(.couple) { --node-width: min(13cqw,170px); --pair-space: 2.5cqw }
 .parents, .center, .children, .siblings, .couple { position: relative }
 .parents { display: grid; grid-template-columns: repeat(var(--columns),1fr); gap: clamp(32px,6cqw,76px) }
 .parents:has(> :only-child) .person { width: min(35cqw,161px) }
@@ -237,26 +273,74 @@ h3[tabindex]:focus { outline: none }
 .person .avatar { margin-bottom: 4px }
 .center .avatar { width: 52px }
 .person[aria-pressed=true] .avatar { box-shadow: 0 0 0 2px #fffc }
-.board-foot { font-size: 15px; line-height: 1.25; font-weight: 520; color: var(--muted); padding: 5px 12px; border-top: 1px solid var(--edge) }
-#hint { margin-inline-start: 8px }
-#reset { margin-inline-start: auto; gap: 6px; padding: 0 6px; font-weight: 650; color: var(--accent); min-height: 44px }
-#reset:hover { text-decoration: underline }
-#reset .symbol { width: 18px }
-
-/* The full six-generation tree has a separate scroll area. */
-#overview { min-width: 0; display: grid; grid-template-columns: minmax(0,1fr) auto; align-content: start; align-items: center; background: var(--card) }
-#wrap { grid-column: 1/-1; grid-row: 1; height: max(305px,calc(var(--chart-height) - 36px)); border-bottom: 1px solid var(--edge); background: radial-gradient(var(--dot) .9px, transparent 1px) 0 0/16px 16px var(--canvas); overflow: auto; direction: ltr; overscroll-behavior-x: contain; cursor: grab; user-select: none; scrollbar-width: thin; scrollbar-color: var(--rail) transparent }
+#kin .details-cta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #f9d5a4;
+  font-weight: 650;
+  font-size: 15px;
+  margin-top: 2px;
+}
+.details-cta .symbol { width: 16px; height: 16px }
+/* The full tree scrolls independently of its controls. */
+#overview { display: grid; height: 100%; grid-template-columns: minmax(0,1fr); grid-template-rows: minmax(0,1fr) auto }
+#wrap { overflow: auto; direction: ltr; overscroll-behavior-x: contain; cursor: grab; user-select: none; scrollbar-width: thin; scrollbar-color: var(--rail) transparent }
 #wrap:active { cursor: grabbing }
 #wrap:focus-visible { outline-offset: -3px }
 #tree { position: relative; margin: auto }
 #tree .person { position: absolute; width: var(--full-width); height: var(--full-height); display: grid; grid-template-columns: 40px 1fr; align-content: center; justify-items: start; direction: rtl; gap: 2px 8px; padding: 6px 9px; text-align: start; font-size: 16px }
 #tree .avatar { grid-row: 1/3; width: 40px; margin: 0 }
 #tree small { font-size: 13px }
-.zoom { grid-column: 2; grid-row: 2; margin: 6px 12px; border: 1px solid var(--edge); border-radius: 11px; background: var(--card); color: var(--forest) }
+#locate {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  translate: -50%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding-inline: 16px;
+  border-radius: 24px;
+  color: var(--paper);
+  background: var(--forest);
+  box-shadow: 0 4px 16px #0c413435;
+  font-weight: 650;
+  font-size: 16px;
+  white-space: nowrap;
+  max-width: 94%;
+}
+#locate:hover { background: var(--accent) }
+#locate span { overflow: hidden; text-overflow: ellipsis }
+.locator {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--edge);
+  padding: 6px 22px;
+  background: var(--card);
+}
+#preview { min-height: 44px; max-width: 34%; gap: 9px; color: var(--forest); text-align: start }
+#preview strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+#preview > span:last-child { gap: 4px; font-size: 15px; color: var(--accent); font-weight: 650; white-space: nowrap }
+#preview:hover strong { text-decoration: underline }
+#preview .avatar { width: 40px }
+#preview .symbol { width: 18px }
+#navigator { touch-action: none; cursor: pointer; flex: 1; max-width: 620px; position: relative; height: 44px; background: var(--wash); border: 1px solid var(--rail); border-radius: 8px; overflow: hidden }
+#navigator svg, #seek { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0 }
+#seek { opacity: 0; pointer-events: none }
+#navigator:focus-within { outline: 2px solid var(--gold); outline-offset: 2px }
+#navigator svg { fill: var(--rail) }
+#window-marker { fill: var(--accent); fill-opacity: .18; stroke: var(--accent); stroke-width: 2; vector-effect: non-scaling-stroke }
+#current-marker { fill: var(--red) }
+.zoom { border: 1px solid var(--edge); border-radius: 11px; background: var(--card); color: var(--forest) }
 .zoom button { width: 44px; height: 44px; font: 620 24px var(--sans); border-radius: inherit }
 .zoom button:last-child { font-size: 15px; width: 56px }
 .zoom button:hover { background: var(--wash) }
-.key { grid-column: 1; grid-row: 2; padding: 8px 13px; display: flex; gap: 12px; font-size: 15px }
+.key { display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 15px; max-width: 21% }
+.chapters .key { display: grid; border-top: 1px solid var(--edge); padding: 12px 14px; max-width: none; gap: 10px }
 .key span::before { display: inline-block; content: ''; width: 20px; border-top: 3px solid var(--copper); margin-inline-end: 6px; vertical-align: middle }
 .key span + span::before { border-top-style: dashed }
 
@@ -337,43 +421,53 @@ dialog::backdrop { background: #061f1bb8 }
 #album figure { padding: 12px 18px 20px; text-align: center }
 #album img { max-width: 100%; max-height: 64svh }
 .expanded { max-width: none; max-height: none; width: 100vw; height: 100dvh; border-radius: 0 }
-.expanded .board { top: 0; border: none; border-radius: 0; position: static; min-height: 100% }
-.expanded .diagram { flex: 1; display: grid; grid-template-columns: minmax(0,1fr); --chart-height: calc(100dvh - 249px) }
-.expanded .home-button { position: absolute; z-index: 2; right: 16px; top: 16px }
-.expanded .controls { padding-inline-start: 164px }
-#preview { padding: 12px 18px; border-top: 1px solid var(--edge); gap: 10px; color: var(--forest); text-align: start }
-#preview > span:last-child { gap: 5px; font-size: 16px; color: var(--accent); font-weight: 670; margin-inline-start: auto; white-space: nowrap }
-#preview .symbol { width: 18px }
-
-@media (max-width:1220px) {
-  .masthead .sections { margin-inline-start: 0; gap: 18px }
-  .masthead #download span { display: none }
+.expanded .board { height: 100% }
+.expanded > .home-button { position: absolute; z-index: 2; right: 14px; top: 10px }
+.expanded .controls { padding-inline-start: 160px }
+@media (max-width:1310px) {
+  .masthead .sections { margin-inline-start: 0; gap: 16px }
+  .masthead #download span, .masthead .sections .symbol { display: none }
   .masthead #download { padding: 0 }
-  .controls { padding-inline: 12px; gap: 8px }
-  .modes button { padding-inline: 10px }
-  .modes .symbol { display: none }
-  .workspace { gap: 16px }
   :root { --gutter: 2.6vw }
-  .person { font-size: 16px }
 }
 @media (max-width:1080px) {
   .masthead .sections { display: none }
+}
+@container board (max-width: 1200px) {
+  .controls { padding-inline: 12px; gap: 8px }
+  .tree-actions { gap: 0 }
+  #reset span, .modes .symbol { display: none }
+  #reset { width: 44px }
+  .modes button { padding-inline: 10px }
+  .locator { gap: 12px; padding-inline: 14px }
+  #preview > span:last-child { font-size: 0 }
+  .key { font-size: 14px }
+}
+@container board (max-width: 970px) {
   .branches select { width: 110px; padding-inline-start: 10px }
-  .branches .symbol:first-child { display: none }
+  .branches .symbol:first-child, #connection span { display: none }
+  #connection { width: 44px }
+  .key { font-size: 13px; max-width: 23% }
 }
-.expanded:has(#kin:not([hidden])) .diagram { --chart-height: calc(100dvh - 150px) }
-#kin .details-cta {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  color: #f9d5a4;
-  font-weight: 650;
-  font-size: 15px;
-  margin-top: 2px;
+@container board (max-width: 800px) {
+  .controls {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto auto;
+    gap: 6px 8px;
+    padding: 8px 12px;
+  }
+  .expanded .controls { padding-inline-start: 12px }
+  .expanded .finder { margin-inline-start: 49px }
+  .finder { max-width: none }
+  .branches select { width: 110px }
+  .modes { grid-row: 2; grid-column: 1/-1; justify-self: start; margin: 0; padding: 3px; gap: 2px }
+  .modes button { font-size: 15px; padding-inline: 10px; min-height: 34px }
+  .tree-actions { grid-row: 2; grid-column: 1/-1; justify-self: end }
+  .tree-actions .tool, #connection, #reset { width: clamp(36px,10.5cqw,44px); height: 42px; min-height: 42px }
+  .locator { gap: 8px; padding-inline: 10px }
 }
-.details-cta .symbol { width: 16px; height: 16px }
-@media (min-width:961px) {
-  .workspace #kin .details-cta { display: none }
+@media (max-width: 800px) {
+  .expanded > .home-button { right: 10px; top: 8px; width: 42px; padding: 0; gap: 0; font-size: 0 }
 }
 @media (max-width:960px) {
   #tree .person[aria-pressed=true]::after {
@@ -391,39 +485,29 @@ dialog::backdrop { background: #061f1bb8 }
     text-align: center;
     font-size: 16px;
   }
-  .workspace { grid-template-columns: minmax(0,1fr); margin-block: 18px 36px }
-  .board { position: static }
-  #preview { background: var(--card); border-radius: 0 0 18px 18px }
-  .hero h1 { font-size: 42px }
+  .inspector { display: none }
   .hero::before { width: 65%; mask-image: linear-gradient(to right,#000 32%,transparent 99%) }
   .stats { font-size: 17px; gap: 14px }
   .stats > * + *::before { margin-inline-end: 5px }
-  .expanded .controls { padding-inline-start: 140px }
 }
 @media (max-width:760px) {
-  :root { --gutter: 14px; --header-height: 62px }
-  .masthead .shell { gap: 4px }
-  .masthead .tools { gap: 1px }
-  .masthead .home-button { font-size: 16px }
-  .hero .shell { padding-block: 21px }
-  .hero h1 { font-size: 37px }
+  :root { --gutter: 14px; --header-height: 54px }
+  .masthead .shell { width: calc(100% - 20px); gap: 8px }
+  .masthead .brand img { width: 32px; height: 32px }
+  .tree-heading { gap: 6px }
+  .tree-heading h1 { font-size: clamp(20px,5.7vw,26px) }
+  .bromberg-halpin .tree-heading h1 { font-size: clamp(16px,4.5vw,25px) }
+  .masthead .home-button { font-size: 15px; gap: 4px; padding-inline: 9px }
+  .masthead summary { font-size: 15px; padding-inline: 1px }
+  .masthead .tools { padding: 6px; border-top: 1px solid var(--edge) }
+  .masthead .tools #download span { display: inline }
+  .masthead .tools :is(#download,#theme) { border-color: var(--edge); padding-inline: 10px }
+  .masthead .tools #theme { margin-inline-start: auto }
   .hero::before { width: 100%; opacity: .72; mask-image: linear-gradient(to right,#000 0%,transparent 60%) }
-  .stats { gap: 10px; font-size: 16px; margin-top: 7px }
+  .stats { gap: 10px; font-size: 16px; margin-top: 0 }
   .stats > * { gap: 5px }
   .stats .symbol { width: 17px }
   .stats > * + *::before { height: 13px }
-  .workspace { margin-top: 14px }
-  .board { border-radius: 16px }
-  .controls { flex-wrap: wrap; padding: 10px; gap: 8px }
-  .finder { max-width: none }
-  .branches select { width: 113px }
-  .modes { order: 3; width: 100%; justify-content: stretch; border: 0; background: var(--wash); padding: 3px }
-  .modes button { flex: 1; justify-content: center; font-size: 15px; min-height: 38px }
-  .modes .symbol { display: block; width: 17px }
-  .board-foot { padding: 2px 6px }
-  .board-foot .tool { width: 40px; height: 40px }
-  #reset { font-size: 15px }
-  #hint { display: none }
   #tales, #open, .way { grid-template-columns: minmax(0,1fr) }
   #topics { gap: 6px; margin-top: 18px }
   #topics button { font-size: 16px; padding-inline: 10px }
@@ -431,14 +515,31 @@ dialog::backdrop { background: #061f1bb8 }
   .story summary { font-size: 21px }
   #map text { font-size: 23px }
   .trip li { grid-template-columns: 6.25em 1fr }
-  .expanded .home-button { top: 8px; right: 10px }
-  .expanded .controls { padding: 60px 10px 10px }
-  .expanded .expand { position: absolute; top: 8px; left: 10px }
-  .expanded .diagram { --chart-height: calc(100dvh - 310px) }
-  .expanded:has(#kin:not([hidden])) .diagram { --chart-height: calc(100dvh - 216px) }
+}
+@media (max-width: 520px) {
+  .tree-page .masthead .brand { display: none }
+  .switcher { width: 26px; height: 26px }
+}
+@media (max-width: 370px) {
+  .masthead .shell { width: calc(100% - 12px); gap: 3px }
+  .masthead summary .symbol { display: none }
+  .masthead .home-button { padding-inline: 6px }
+}
+@container (min-width: 1030px) and (max-height: 720px) {
+  #kin { padding-block: 14px; gap: clamp(25px,5.2cqh,38px) }
+  .person { padding-block: 8px }
+  .center .person { padding-block: 9px }
+  .elders .person { font-size: 16px }
+  .elders .avatar { width: 34px }
+}
+@container (min-height: 835px) {
+  #kin { gap: clamp(54px,7.5cqh,96px) }
+  .person { padding-block: 16px; font-size: 18px }
+  .person .avatar { width: 54px }
+  .center .avatar { width: 66px }
 }
 @container (max-width: 690px) {
-  #kin { padding: 20px 8px; --node-width: 18.5cqw; --pair-space: 5cqw; gap: 36px; min-height: 0 }
+  #kin { padding: 20px 8px; --node-width: 18.5cqw; --pair-space: 5cqw; gap: 36px }
   .parents { gap: 5cqw }
   .person { font-size: 15px; padding: 8px 4px; border-radius: 11px }
   .person small { font-size: 13px }
@@ -454,11 +555,12 @@ dialog::backdrop { background: #061f1bb8 }
 
 }
 @container (max-width: 480px) {
-  .key { font-size: 14px; padding: 5px 8px; display: grid; gap: 0 }
-  .key span::before { width: 14px; margin-inline-end: 4px }
-  .zoom { margin: 6px }
-  .zoom button { width: 40px }
-  .zoom button:last-child { width: 48px }
+  .zoom button { width: 38px; height: 42px }
+  .zoom button:last-child { width: 46px }
+  #preview { gap: 2px; font-size: 14px; max-width: 29%; line-height: 1.15 }
+  #preview strong { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
+  #preview .avatar { display: none }
+  #preview > span:last-child { gap: 0 }
   #kin { gap: 32px; --node-width: 20cqw; --pair-space: 4.4cqw; padding-block: 16px }
   .parents .avatar { width: 32px }
   .children.group, .children.group.even {
@@ -481,41 +583,29 @@ dialog::backdrop { background: #061f1bb8 }
   :root { --gutter: 9px }
   .masthead .home-button { font-size: 15px }
   #topics button { font-size: 15px; padding-inline: 8px }
-  .hero h1 { font-size: 32px }
   .stats { font-size: 15px }
-  .controls { gap: 5px }
   #find { padding-inline: 30px 4px; font-size: 16px }
   .finder > .symbol { right: 8px; width: 16px }
-  .branches select { width: 101px; font-size: 15px }
-  #preview { padding-inline: 9px }
 }
-
-@media (min-width:961px) and (max-height:850px) {
-  .hero .shell { padding-block: clamp(12px,2svh,18px) }
-  .hero h1 { font-size: 48px }
-  .hero .stats { margin-top: 6px }
-  .workspace { margin-top: 18px }
-  .controls { padding-block: 10px }
-  #kin { padding-block: 15px; gap: clamp(28px,4svh,34px) }
-  .person { padding-block: 8px }
-  .center .person { padding-block: 9px }
-  .board-foot { padding-block: 2px }
+@container (max-width: 405px) {
+  .controls { padding-inline: 8px; gap: 6px }
+  .expanded .controls { padding-inline-start: 8px }
+  .modes button { padding-inline: 7px }
+  .branches select { width: 104px; font-size: 15px }
 }
-@media (max-width:760px) and (max-height:799px) {
-  .hero .shell { padding-block: 14px }
-  .hero .stats { margin-top: 3px }
-  .workspace { margin-top: 10px }
-  #kin { gap: 26px; padding-block: 12px }
-  .center .person { padding-block: 7px }
+@container (max-width: 355px) {
+  .modes button { padding-inline: 4px; font-size: 14px }
+  .zoom button { width: 34px }
+  .locator { gap: 5px; padding-inline: 6px }
 }
-
-/* Tree controls shared by the four archives. */
-.tree-heading { display: flex; gap: 12px; align-items: center; width: fit-content; max-width: 100%; position: relative }
-.switcher { display: grid; place-items: center; flex: none; width: 35px; height: 35px; border: 1px solid #e8dcc477; color: #fff4d6; border-radius: 50% }
-.switcher select { appearance: none; position:absolute; inset:0; width: 100%; height: 100%; opacity: 0; font-size: 16px }
-.switcher:hover, .switcher:focus-within { color: var(--paper); background: var(--forest); outline: 2px solid #ebc586 }
-.switcher .symbol { width: 18px; height: 18px }
-
+@container (max-width:690px) and (min-height:590px) {
+  #kin { gap: clamp(40px,7.6cqh,72px) }
+  .parents .person { padding-block: 12px; font-size: 15px }
+  .parents .avatar { width: 38px }
+  .center .person { padding-block: 15px; font-size: 18px }
+  .center .avatar { width: 53px }
+  .children:not(.group) .person { padding-block: 12px; font-size: 16px }
+}
 :is(.bromberg-halpin,.dain-kogan) .hero::before {
   background: url(landscapes.webp) var(--scene) / 201% auto;
   top: 50%;
@@ -552,12 +642,7 @@ dialog::backdrop { background: #061f1bb8 }
 .households button { padding: 5px 12px; min-height: 44px; background: var(--card); color: var(--accent); border: 1px solid var(--rail); border-radius: 12px; font-weight: 650 }
 .households button[aria-pressed=true] { color: var(--paper); background: var(--forest) }
 mark { background: light-dark(#fff0cb,#563e19); color: inherit; padding-inline: 3px }
-#connection,.all-details { display: flex; align-items: center; color: var(--accent); gap: 6px; padding: 0 8px; font-weight: 650; min-height: 44px }
 .all-details { margin-bottom: 15px; border-radius: 10px; background: var(--wash); width: 100%; padding-inline: 14px; justify-content: space-between }
-#connection:hover,.all-details:hover { text-decoration: underline }
-#connection .symbol { width: 18px }
-#connection { margin-inline-start: auto }
-#reset { margin-inline-start: 6px }
 #path { width: min(94vw,510px); max-width: 100%; max-height: 90dvh }
 .path-body { padding: 12px 24px 32px }
 .path-body h2 { font-size: 30px; margin-bottom: 18px }
@@ -568,30 +653,11 @@ mark { background: light-dark(#fff0cb,#563e19); color: inherit; padding-inline: 
 #steps strong { margin-bottom: 8px }
 #steps > span { color: var(--muted); font-size: 15px }
 #steps > span::before, #steps > span::after { content:''; width: 1px; height: 8px; background: var(--rail); display: block; margin: 0 auto }
-@media (min-width:1081px) and (max-width:1310px) {
-  .masthead .sections { margin-inline-start: 0; gap: 15px }
-  .masthead #download span,.masthead .sections .symbol { display: none }
-  .masthead #download { padding: 0 }
-}
-@media (max-width:1230px) {
-  #hint { display: none }
-}
 @media (max-width:760px) {
-  .switcher { width: 28px; height: 28px }
-  .tree-heading { gap: 7px }
-  .bromberg-halpin .hero h1 { font-size: clamp(26px,7.85vw,37px) }
-  #connection { padding-inline: 4px; font-size: 15px }
   .story-mark { top: 6px; left: 5px }
   .story-mark .symbol { width: 13px; height: 13px }
   .households { font-size: 15px }
 }
-@media (max-width:380px) {
-  #reset .symbol, #connection .symbol { display: none }
-  .board-foot .tool { width: 37px }
-  #connection, #reset { padding-inline: 3px }
-}
-
-
 #fit .symbol { display: block; margin: auto; width: 19px }
 .bromberg-halpin .avatar img { object-position: 50% 12% }
 .bromberg-halpin .avatar img:is([src$="m03.jpg"],[src$="m04.jpg"]) { object-position: 50% 0; transform: scale(1.38); transform-origin: 50% 26% }
@@ -605,15 +671,21 @@ mark { background: light-dark(#fff0cb,#563e19); color: inherit; padding-inline: 
   .tree-heading, .stats { text-shadow: 0 1px 6px #002e2b }
   .switcher { background: #053a3580 }
 }
-@container (max-width:380px) {
-  .zoom button { width: 36px }
-  .key { font-size: 13px }
-  .key span::before { width: 9px; margin-inline-end: 3px }
-}
-
 .person .role { font-size: 14px; font-weight: 650; color: var(--gold); overflow-wrap: anywhere }
 .person[aria-pressed=true] .role { color: #ffe4b8 }
 #tree .role { grid-column: 1/-1; line-height: 1.15 }
+@media (max-width:580px) {
+  #tree .person, #tree .person:has(.story-mark) {
+    display: flex;
+    padding: 4px;
+    text-align: center;
+    gap: 3px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+  #tree .avatar { width: 32px }
+  #tree .story-mark { top: 3px; left: 2px }
+}
 .all-stories { margin-top: 22px }
 .all-stories summary { font-size: 18px; font-weight: 680; color: var(--accent); min-height: 44px; padding-block: 6px }
 #story-index { max-height: min(50svh,460px); overflow-y: auto; padding: 10px; margin-block: 8px }

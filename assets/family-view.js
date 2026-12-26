@@ -8,6 +8,8 @@ function familyView(icon) {
     <g id="i-pin"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></g>
     <g id="i-layers"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
     <g id="i-find"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5.5 5.5"/></g>
+    <g id="i-locate"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></g>
+    <path id="i-reset" d="M3 10a9 9 0 1 1 2.2 8M3 4v6h6"/>
     <path id="i-down" d="m6 9 6 6 6-6"/>
     <path id="i-left" d="M20 12H4m7-7-7 7 7 7"/>
     <path id="i-right" d="M4 12h16m-7-7 7 7-7 7"/>
@@ -32,7 +34,9 @@ function familyView(icon) {
   </defs>
 </svg>
 `);
-  document.querySelector('#family').insertAdjacentHTML('afterend',`  <div class="shell workspace">
+  const banner = document.querySelector('#family');
+  banner.removeAttribute('id');
+  banner.insertAdjacentHTML('beforebegin',`<div class="workspace" id="family">
     <div class="board">
       <div class="controls">
         <div class="finder">
@@ -51,29 +55,40 @@ function familyView(icon) {
           <button id="close-kin" aria-pressed="true"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-users"/></svg>משפחה קרובה</button>
           <button id="all-kin" aria-pressed="false"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-tree"/></svg>עץ מלא</button>
         </div>
+        <div class="tree-actions">
+          <button type="button" class="tool previous" aria-label="חזרה לאדם הקודם" title="חזרה לאדם הקודם" disabled><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg></button>
+          <button type="button" class="tool next" aria-label="מעבר לאדם הבא" title="מעבר לאדם הבא" disabled><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button id="connection" aria-label="בדיקת קרבה" title="בחירת שני אנשים להצגת הקשר ביניהם">${icon('users')}<span>בדיקת קרבה</span></button>
+          <button type="button" id="reset" title="חזרה להתחלה" aria-label="חזרה להתחלה"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-reset"/></svg><span>חזרה להתחלה</span></button>
+        </div>
         <button class="expand tool" aria-label="מסך מלא" title="מסך מלא"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-full"/></svg></button>
       </div>
       <div class="diagram">
-        <div id="kin" role="group" aria-label="משפחה קרובה"></div>
+        <div id="near"><div id="kin" role="group" aria-label="משפחה קרובה"></div></div>
         <div id="overview" hidden>
           <div id="wrap"><div id="tree"></div></div>
-          <div class="zoom">
-            <button aria-label="הגדלה">+</button><button aria-label="הקטנה">−</button><button id="fit" title="הצגת כל הענף" aria-label="הצגת כל הענף"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16M21 4v16M6 12h12M9 9l-3 3 3 3m6-6 3 3-3 3"/></svg></button>
-            <button title="מיקוד באדם שנבחר בגודל מקורי" aria-label="מיקוד באדם שנבחר בגודל מקורי">100%</button>
+          <button id="locate" hidden>${icon('locate')}<span></span></button>
+          <div class="locator">
+            <button id="preview"></button>
+            <div id="navigator" role="group" aria-label="מיקום בעץ" title="גררו או לחצו כדי לעבור לאזור אחר בעץ">
+              <svg aria-hidden="true" preserveAspectRatio="none"></svg>
+              <input type="range" id="seek" min="0" step="1" value="0" dir="ltr" aria-label="ניווט בעץ באמצעות גרירה או מקשי החצים">
+            </div>
+            <div class="key"></div>
+            <div class="zoom">
+              <button aria-label="הגדלה">+</button>
+              <button aria-label="הקטנה">−</button>
+              <button id="fit" title="הצגת כל הענף" aria-label="הצגת כל הענף"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16M21 4v16M6 12h12M9 9l-3 3 3 3m6-6 3 3-3 3"/></svg></button>
+              <button title="מיקוד באדם שנבחר בגודל מקורי" aria-label="100% · מיקוד באדם שנבחר בגודל מקורי">100%</button>
+            </div>
           </div>
-          <div class="key"></div>
         </div>
       </div>
-      <div class="board-foot">
-        <button type="button" class="tool previous" aria-label="חזרה לאדם הקודם" title="חזרה לאדם הקודם" disabled><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg></button>
-        <button type="button" class="tool next" aria-label="מעבר לאדם הבא" title="מעבר לאדם הבא" disabled><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg></button>
-        <span id="hint"></span>
-        <button id="connection" title="בחירת שני אנשים להצגת הקשר ביניהם">${icon('users')}בדיקת קרבה</button>
-        <button type="button" id="reset"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tree"/></svg>חזרה להתחלה</button>
-      </div>
-      <button id="preview" hidden></button>
     </div>
-    <aside id="card" aria-label="פרטי האדם"></aside>
+    <div class="inspector" hidden>
+      <button class="close-profile tool" title="סגירת הכרטיס" aria-label="סגירת הכרטיס">${icon('x')}</button>
+      <aside id="card" aria-label="פרטי האדם"></aside>
+    </div>
   </div>
 
 <dialog class="expanded" aria-label="עץ המשפחה"></dialog>

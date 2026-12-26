@@ -39,7 +39,7 @@ const TreeUI = (() => {
     }
     input.addEventListener('input', render);
     input.addEventListener('focus', () => {
-      if (matchMedia('(max-width: 760px)').matches) input.scrollIntoView({block: 'start'});
+      if (!input.closest('dialog')) get('family').scrollIntoView({block: 'start'});
       render();
     });
     input.addEventListener('click', () => { if (hits.hidden) render(); });
