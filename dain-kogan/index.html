@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<title>עץ משפחת דאין קוגן</title>
+<meta name="description" content="אילן היוחסין של משפחת דאין קוגן מבלצי ומקישינב, וסיפורו של הכנר אוסקר דאין.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1b15);--ink:light-dark(#12231b,#e9f2ec);--soft:light-dark(#4b6156,#a9beb2);--mint:light-dark(#e3f0e7,#143026);--deep:light-dark(#12402f,#0a2a1f);--line:light-dark(#bfd3c6,#2c4a3d);--acc:light-dark(#b8430f,#ff9a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",David,serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:18px}h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}a{color:var(--acc);text-underline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.band{padding:clamp(30px,4vw,60px) max(16px,calc((100vw - 1240px)/2))}
+.deep{background:var(--deep);color:#f0f7f2;padding-top:clamp(22px,3vw,40px)}
+.deep p{color:#cfe3d7}.deep a{color:#ffb081}
+.mint{background:var(--mint)}
+#wrap{overflow-x:auto;margin-top:18px;direction:ltr}
+#tree{position:relative;margin:auto}
+#tree svg{position:absolute;inset:0;pointer-events:none}
+.n{position:absolute;width:108px;height:116px;padding:0;border:0;background:none;color:#f0f7f2;font:600 15px/1.15 Assistant,Arial,sans-serif;cursor:pointer;direction:rtl;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.n i{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 5px;flex:none;border-radius:50%;background:#dcefe3 center/cover;color:#12402f;font:700 23px "Frank Ruhl Libre",serif;border:3px solid #dcefe3}
+.n.q i{background-color:#12402f;color:#dcefe3;border-style:dashed}
+.n.new i{background-color:#ffb081;border-color:#ffb081;color:#43190a}
+.n small{display:block;font-weight:400;font-size:13px;color:#b9d5c5;margin-top:2px}
+.n:hover i,.n[aria-pressed=true] i{outline:3px solid #ff8a45;outline-offset:3px}
+.n:focus-visible,a:focus-visible{outline:3px solid #ff8a45;outline-offset:2px;border-radius:8px}
+#card{background:var(--bg);color:var(--ink);border-radius:14px;padding:clamp(18px,3vw,30px);margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:10px 34px}
+#card p{color:var(--ink)}#card a{color:var(--acc)}
+#card dl{margin:14px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+#card dt{color:var(--soft)}#card dd{margin:0;font-weight:600}
+#card .src{font-size:15px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);align-items:center}
+figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+.time{list-style:none;margin:0;padding:0}
+.time li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.time b{font:700 20px/1.35 "Frank Ruhl Libre",serif;color:var(--acc)}
+ol.q{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+ol.q li{padding:14px 0;border-top:1px solid var(--line)}
+ol.q b{display:block}
+.srcs li{margin-bottom:9px}.srcs{padding-inline-start:20px;margin:0}
+@media(max-width:760px){.two,ol.q,#card{grid-template-columns:minmax(0,1fr)}.time li{grid-template-columns:84px minmax(0,1fr)}}
+</style></head><body>
+<section class="band deep">
+<h1>עץ משפחת דאין קוגן</h1>
+<p style="margin-top:10px">דאין, קוגן וחרץ, מבלצי שבבסרביה ומקישינב. לחיצה על אדם פותחת את מה שידוע עליו. עיגול כתום הוא אדם שהתגלה במחקר. קרובי משפחה חיים מופיעים בלי שמות ובלי פרטים.</p>
+<div id="wrap"><div id="tree"></div></div>
+<div id="card" aria-live="polite"></div>
+</section>
+
+<section class="band"><div><h2>פייגה שרדה את הרכבת הבוערת</h2>
+<p>פייגה קוגן נולדה ב-1912 וסיימה גימנסיה רומנית לבנות, הישג נדיר לנערה באותם ימים. היא דיברה יידיש, רומנית, רוסית, צרפתית וגרמנית.</p>
+<p>במלחמה הופצצה רכבת הפליטים שבה נסעה. פייגה נמלטה מהאש בכותונת לילה בלבד ואיבדה בהפצצה את כל משפחתה. פועלי מפעל אספו אותה וחלקו איתה את הלחם שלהם.</p>
+<p>אחר כך גויסה כמתורגמנית מגרמנית, לפי ויקיפדיה ביחידות סמר״ש, וסיימה את המלחמה סמוך לברלין. היא קיבלה את המדליה על הניצחון, ובמשך שנים התנדבה במועדון לנוער במצוקה.</p>
+<p>את בתה קראה על שם הסבתא שנספתה.</p>
+</div></section>
+
+<section class="band mint"><div class="two" style="align-items:start">
+<div><h2>יחזקאל שהפך לאוסקר, הכנר של קישינב</h2>
+<ol class="time" id="time"></ol></div>
+<div style="display:grid;gap:26px">
+<div><h3>הקונצ׳רטו שאף אחד לא הכיר</h3>
+<p style="margin-top:8px">האיטלקי אלדו פרארזי הגיע לקישינב עם תווים של קונצ׳רטו נדיר מאת פגניני. נגני התזמורת סיפרו לו, בצחוק, שהם מנגנים אותו מזמן. אוסקר ראה את התווים לראשונה וניגן אותם מהדף בצורה מבריקה. האורח כמעט ביטל את ההופעה, ורק בקושי שכנעו אותו שזו הייתה מתיחה.</p>
+<p>לתלמידיו נהג לומר שמוטב לא לעלות כלל לבמה מאשר לעלות לא מוכן. בנו סיפר שאביו התאמן בכינור מדי יום, גם בתקופות העמוסות ביותר.</p></div>
+<div><h3>תצלומים ברשת</h3><p style="margin-top:8px"><a href="https://www.ravdori.co.il/stories/%D7%94%D7%93%D7%A8%D7%9A-%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%AA%D7%99%D7%AA/">חזרה בשנות ה-40, ותצלום משפחתי מ-1952</a><br><a href="https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Oscar_Dayn.jpg">המעטפה והבול לזכרו, 2012</a></p></div>
+</div></div></section>
+
+<section class="band"><h2>מה כדאי לשאול במשפחה</h2>
+<ol class="q" id="qs"></ol></section>
+
+<section class="band mint"><h2>מקורות, ומה בדקנו</h2>
+<ul class="srcs">
+<li><b>עץ משפחתי בכתב יד</b>: הבסיס לקשרים בעץ.</li>
+<li><a href="https://www.ravdori.co.il/stories/%D7%94%D7%93%D7%A8%D7%9A-%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%AA%D7%99%D7%AA/">״הדרך היצירתית״, הקשר הרב-דורי</a>: סיפורו של אוסקר מפי בנו, 2020.</li>
+<li><a href="https://ru.wikipedia.org/wiki/%D0%94%D0%B0%D0%B9%D0%BD,_%D0%9E%D1%81%D0%BA%D0%B0%D1%80_%D0%9C%D0%B8%D1%80%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87">אוסקר דאין בוויקיפדיה הרוסית</a>: תאריכים ושמות ההורים, בהסתמך על רישומים ב-JewishGen שלא ראינו ישירות.</li>
+<li><a href="https://revista.amtap.md/wp-content/files_mf/15134162136_reabosapca_OscarDain_Portretdecreatie.pdf">״אוסקר דאין, דיוקן יוצר״</a>: מאמר מאת לודמילה ריאבושפקה, האקדמיה למוזיקה בקישינב, 2013 (ברוסית).</li>
+<li><a href="https://www.geni.com/people/Ehezkel-Oscar-Dain/6000000002574443139">הפרופיל של אוסקר ב-Geni</a>: האח ברנרד-ברוך ״בוריה״. ראינו רק את תקציר תוצאת החיפוש.</li>
+<li><a href="https://yadvashem.org/yv/en/exhibitions/communities/balti/20century.asp">יהודי בלצי, יד ושם</a>: כ-14,000 יהודים חיו בעיר ערב מלחמת העולם הראשונה.</li>
+</ul>
+<p style="margin-top:18px">על הוריה של פייגה לא נמצא מקור נוסף.</p>
+</section>
+<script>
+{
+const S={w:'ויקיפדיה',r:'הקשר הרב-דורי',a:'מאמר האקדמיה למוזיקה',g:'Geni',p:'עץ משפחתי בכתב יד'};
+// id,name,x,row,class,years,story,facts,sources
+const P=[
+['haim','חיים חרץ',2.85,0,'new q','','אביה של חווה. שמו נגזר משם האב שלה, חיימובנה. באתר הקשר הרב-דורי מופיע שם אחר, איצקובנה, ולכן ייתכן שאביה נקרא יצחק.',{קשר:'סבו של אוסקר מצד האם'},'w r'],
+['koppel','יענקל-קופל דאין',3.85,0,'new','','אביו של מאיר. שמו נשמר בשם האב של בנו, ינקל-קופלביץ׳. ברוסית הפך השם ל״קרלוביץ׳״.',{קשר:'סבו של אוסקר מצד האב'},'w r'],
+['leahk','לאה קוגן',.6,1,'','נספתה במלחמה','אמה של פייגה. לפי סיפור המשפחה נספתה בהפצצת רכבת הפליטים, ונכדתה נקראת על שמה.',{ילדים:'פייגה'},'p r'],
+['shulk','שולים קוגן',1.6,1,'','','אביה של פייגה. שמו מאושר בשם האב שלה, שולימובנה. פייגה איבדה בהפצצת הרכבת את כל משפחתה, וככל הנראה גם אותו.',{ילדים:'פייגה'},'p w r'],
+['hava','חווה דאין',2.85,1,'','1884–1961','בדף הופיעה עם סימן שאלה, והשם אושר. בוויקיפדיה היא חובה חיימובנה (יבה), לבית חרץ. באתר הקשר הרב-דורי היא רשומה כחיה-טויבה איצקובנה, ואי אפשר לדעת כרגע איזה רישום מדויק.',{נולדה:'1884',נפטרה:'1961','שם נעורים':'חרץ'},'p w r'],
+['meir','מאיר דאין',3.85,1,'','1882–1963','פקיד בנק בבלצי. ברוסית נקרא מירון קרלוביץ׳. ביום השביעי להולדת יחזקאל רשמו אותו הוא ואשתו אצל הרבנות בעיר.',{נולד:'1882',נפטר:'1963',עיסוק:'פקיד בנק'},'p w r'],
+['feiga','פייגה קוגן-דאין',1.6,2,'','1912–?','מתורגמנית מגרמנית בצבא האדום במלחמת העולם השנייה וניצולת הפצצה שבה נספתה משפחתה. סיפורה המלא מופיע בהמשך העמוד.',{נולדה:'1912',שפות:'יידיש, רומנית, רוסית, צרפתית, גרמנית'},'p w r'],
+['oscar','יחזקאל (אוסקר) דאין',2.6,2,'','1912–1984','כנר ופדגוג, אמן מצטיין של מולדביה הסובייטית. את השם אוסקר אימץ כשם במה, כדי להגן על עצמו ועל משפחתו מאנטישמיות. שלט בשמונה שפות, ובגיל 60 למד גם אנגלית כדי להאזין לחדשות מחו״ל.',{נולד:'6 בינואר 1912, בלצי (לפי הלוח הישן)',נפטר:'1984, קישינב',קבורה:'שדרת הכבוד, בית העלמין דוינה'},'p w r a'],
+['boris','בוריס (ברוך) דאין',4.1,2,'','','בדף הופיע עם סימן שאלה. ב-Geni רשום לאוסקר אח בשם ברנרד-ברוך, המכונה ״בוריה״, כלומר בוריס. לא נמצאו תאריכים או צאצאים.',{קשר:'אחיו של אוסקר'},'p g'],
+['desc','ילדים, נכדים ונינים',2.1,3,'q','','קרובי משפחה חיים, בלי שמות ובלי פרטים.',{},'p']];
+const F=[[['haim'],['hava']],[['koppel'],['meir']],[['leahk','shulk'],['feiga']],[['hava','meir'],['oscar','boris']],[['feiga','oscar'],['desc']]];
+const T=[['1912','נולד בבלצי בשם יחזקאל, בנם של מאיר וחווה.'],['1925–1930','לומד בקונסרבטוריון ״אוניריאה״ בקישינב ומופיע לראשונה בנעוריו עם הקונצ׳רטו השני של ויניאבסקי.'],['שנות ה-30','מנגן בתזמורת הסימפונית של הצבא הרומני, ומשתלם בבריסל אצל אלפרד דיבואה, בפראג, בפריז ואצל ג׳ורג׳ה אנסקו.'],['1941–1944','מופיע בפני חיילי החזית עם תזמורת הג׳אז של שיקו ארנוב.'],['1944','מצטרף לסגל הקונסרבטוריון בקישינב.'],['1949','כנר ראשי בתזמורת הפילהרמונית. לאורך השנים עבד עם אויסטרך, רוסטרופוביץ׳, גיללס, ריכטר ושוסטקוביץ׳.'],['1960','מקבל את התואר אמן מצטיין של הרפובליקה.'],['1963','מגלם כנר יהודי בסרטו של אמיל לוטיאנו ״חכו לנו עם שחר״.'],['1968','מתמנה לדוצנט. בין חבריו הצייר מיכאיל גרקו, שצייר אותו ב״הכנר״, והפנטומימאי מרסל מרסו, שאיתו התכתב בצרפתית.'],['1984','נפטר בקישינב.'],['2012','דואר מולדובה מנפיק מעטפה ובול לזכרו.']];
+const Q=[['מה היה שמו של אבי חווה?','המקורות חלוקים: חיים או יצחק.'],['היכן חיו הורי פייגה, ובאיזו רכבת נסעו?','שם העיר יאפשר לחפש אותם ביד ושם.'],['מתי נפטרה פייגה, והיכן נקברה?','לא נמצא תאריך באף מקור.'],['מה עלה בגורל בוריס?','ב-Geni הוא מופיע כברנרד-ברוך. לא נמצאו תאריכים.']];
+const U=116,H=162,W=108,by=Object.fromEntries(P.map(p=>[p[0],p])),t=document.getElementById('tree');
+const wd=4.1*U+W,ht=3*H+120;t.style.width=wd+'px';t.style.height=ht+'px';
+const cx=i=>by[i][2]*U+W/2,ty=i=>by[i][3]*H;let d='';const yr=s=>s.replace(/\d+–[\d?]+/,m=>`<bdi dir="ltr">${m}</bdi>`);
+for(const [a,c] of F){const m=a.reduce((s,i)=>s+cx(i),0)/a.length,y=ty(a[0]);
+ if(a[1])d+=`M${cx(a[0])+30} ${y+27}H${cx(a[1])-30}`;
+ const b=y+H-22,xs=c.map(cx).concat(m);
+ d+=`M${m} ${a[1]?y+27:y+116}V${b}M${Math.min(...xs)} ${b}H${Math.max(...xs)}`;
+ for(const k of c)d+=`M${cx(k)} ${b}V${ty(k)-3}`}
+t.innerHTML=`<svg width="${wd}" height="${ht}"><path d="${d}" fill="none" stroke="#7fae95" stroke-width="2"/></svg>`+P.map(p=>`<button class="n ${p[4]}" id="p-${p[0]}" style="left:${p[2]*U}px;top:${p[3]*H}px" aria-pressed="false"><i >${p[1][0]}</i>${p[1]}<small>${yr(p[5])}</small></button>`).join('');
+const card=document.getElementById('card');
+const show=i=>{const p=by[i];for(const b of t.querySelectorAll('.n'))b.setAttribute('aria-pressed',b.id=='p-'+i);
+ card.innerHTML=`<div><h3>${p[1]}</h3><dl>${Object.entries(p[7]).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div><div><p>${p[6]}</p><p class="src">מקור: ${p[8].split(' ').map(s=>S[s]).join(', ')}</p></div>`};
+t.addEventListener('click',e=>{const b=e.target.closest('.n');if(b){show(b.id.slice(2));card.scrollIntoView({block:'nearest'})}});
+show('oscar');
+const w=document.getElementById('wrap');w.scrollLeft=Math.max(0,cx('oscar')-w.clientWidth/2+60);
+document.getElementById('time').innerHTML=T.map(x=>`<li><b>${yr(x[0])}</b><span>${x[1]}</span></li>`).join('');
+document.getElementById('qs').innerHTML=Q.map(x=>`<li><b>${x[0]}</b>${x[1]}</li>`).join('');
+}
+</script></body></html>
