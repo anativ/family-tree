@@ -414,7 +414,6 @@ function profile(p) {
   const pics = p.photos.filter(x => x.src), away = p.photos.filter(x => !x.src);
   const fam = (title, ids) => ids.length ? [el('h3', {textContent: title}), ids.map(i => row(get(i), () => go(i), lifeLine(get(i))))] : [];
   const link = x => web(x.url) ? el('a', {href: x.url, target: '_blank', rel: 'noopener', textContent: x.title}) : document.createTextNode(x.title || '');
-  const heavy = s => s.length > 60 ? s.slice(0, s.lastIndexOf(' ', 60)) + '…' : s;
   card.replaceChildren(...[
     el('h2', {textContent: p.name}),
     (p.life || p.holocaust) && el('p', {className: 'life', textContent: [p.life, fate(p)].filter(Boolean).join(' · ')}),
@@ -425,7 +424,7 @@ function profile(p) {
     facts(p),
     (p.guesses.length || p.uncertain) && el('div', {className: 'doubt'}, el('b', {textContent: 'השערה לא מבוססת'}), (p.guesses.length ? p.guesses : ['הפרטים על האדם הזה עדיין לא אומתו.']).map(t => el('p', {textContent: t}))),
     p.stories.length && el('h3', {textContent: 'סיפורים'}),
-    p.stories.map((s, i) => el('details', {open: p.stories.length < 3 || !i && !p.bio.length}, el('summary', {textContent: s.title || heavy(s.text[0])}), el('div', {}, s.text.map(t => el('p', {textContent: t}))))),
+    p.stories.map((s, i) => s.title ? el('details', {open: p.stories.length < 3 || !i && !p.bio.length}, el('summary', {textContent: s.title}), el('div', {}, s.text.map(t => el('p', {textContent: t})))) : s.text.map(t => el('p', {textContent: t}))),
     fam('הורים', p.parents), fam(p.spouses.length > 1 ? 'בני זוג' : he(p, 'בת זוג', 'בן זוג').replace('/', ' או '), p.spouses), fam('ילדים', p.children), fam('אחים ואחיות', siblings(p)),
     el('h3', {textContent: 'מקורות וקישורים'}),
     el('ul', {className: 'sources'}, [...away, ...p.links, ...p.sources].filter(x => !x.url?.startsWith('../')).map(x => el('li', {}, link(x))),
@@ -526,7 +525,7 @@ function grip() { const open = panel.classList.contains('open'); $('grip').setAt
     if (!dir || !from) return;
     e.preventDefault();
     let best, score = Infinity;
-    for (const [i, s] of spots) { const dx = s.x - from.x, dy = s.y - from.y, along = dx * dir[0] + dy * dir[1], off = Math.abs(dx * dir[1]) + Math.abs(dy * dir[0]); const cost = along + off * 2.2 + (off > along * 1.2 ? 1000 : 0); if (along > 4 && cost < score) { score = cost; best = i; } }
+    for (const [i, s] of spots) { const dx = s.x - from.x, dy = s.y - from.y, along = dx * dir[0] + dy * dir[1], off = Math.abs(dx * dir[1]) + Math.abs(dy * dir[0]); const cost = along + off * 1.5 + (off > along * 1.2 ? 1000 : 0); if (along > 4 && cost < score) { score = cost; best = i; } }
     if (!best) return;
     document.activeElement.tabIndex = -1; const n = els.get(best); n.tabIndex = 0; n.focus({preventScroll: true});
     const s = spots.get(best), f = frame(), x = s.x * cam.k + cam.x, y = s.y * cam.k + cam.y;
