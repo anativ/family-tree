@@ -22,6 +22,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;margin:22px 0 30px}
 .bar label{display:grid;gap:4px;font-weight:600;flex:0 1 300px}
 .bar input{font:inherit;min-height:46px;padding:0 14px;border:0;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+.dl{min-height:46px;padding:0 18px;border:1px solid #fff;border-radius:8px;background:none;color:#fff;font-weight:600}.dl:hover{background:#fff;color:var(--deep)}
+#panel figure{margin:18px 0}#panel img{display:block;max-width:100%;max-height:460px;border-radius:8px}#panel figcaption{font-size:15px;color:var(--soft);margin-top:6px}
 .key{display:flex;gap:9px;align-items:center;min-height:46px}
 .dot{width:11px;height:11px;border-radius:50%;background:var(--sun);flex:none}
 #scroll{overflow-x:auto;padding:4px 4px 18px}
@@ -71,7 +73,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <h1>עץ משפחת קוקר</h1>
 <p style="margin-top:12px">מאברהם צבי, חייט מדלטין שבגליציה שעלה לארץ ב־1874, ועד משפחות נתיב, נוה, רמון ורואה. לחיצה על שם פותחת את הפרטים ואת הסיפורים.</p>
 <div class="bar"><label>חיפוש אדם<input id="q" list="names" autocomplete="off" placeholder="שם פרטי או משפחה"><datalist id="names"></datalist></label>
-<span class="key"><i class="dot"></i>יש סיפור על האדם הזה</span></div>
+<span class="key"><i class="dot"></i>יש סיפור על האדם הזה</span><button class="dl" id="dl">הורדת כל הנתונים (JSON)</button></div>
 <nav id="scroll" aria-label="העץ" tabindex="-1"><div id="tree"></div></nav>
 </header>
 <main>
@@ -80,9 +82,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 <section class="band" id="sources"><h2>מקורות</h2><ul class="ss" id="ss"></ul></section>
 </main>
 <aside id="panel" aria-label="פרטי האדם" hidden></aside>
-<script src="people.js"></script>
+<script src="people.js"></script><script src="export.js"></script>
 <script>
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const DATA=toData(P,ST,OPEN,SRC);
 for(const k in P){const p=P[k];P[k]=Object.assign({id:k},p,p.priv)}
 const all=Object.values(P),kids=k=>all.filter(p=>p.p===k),mates=k=>all.filter(p=>p.w===k);
 const MON='ינואר פברואר מרץ אפריל מאי יוני יולי אוגוסט ספטמבר אוקטובר נובמבר דצמבר'.split(' ');
@@ -99,6 +102,7 @@ $('names').innerHTML=all.map(p=>`<option value="${E(p.n+(yr(p)?', '+yr(p):''))}"
 $('st').innerHTML=ST.map(s=>`<article><h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}<div class="who">${s[1].map(k=>lk(P[k])).join('')}</div><p class="sr" style="margin-top:8px">מקור: ${src(s[3])}</p></article>`).join('');
 $('op').innerHTML=OPEN.map(o=>`<li><b>${E(o[0])}</b>${G(o[1])}</li>`).join('');
 $('ss').innerHTML=Object.keys(SRC).map(k=>`<li>${src([k])}</li>`).join('');
+$('dl').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(DATA,null,2)],{type:'application/json'}));a.download='kuker-family-tree.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)});
 let from=null;
 function show(k,jump){const p=P[k];if(!p)return;
  document.querySelectorAll('.pr').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===k));
@@ -111,7 +115,7 @@ function show(k,jump){const p=P[k];if(!p)return;
  add(parT.length>1?'הורים':parT.length&&parT[0].x=='f'?'אם':'אב',parT.map(lk).join('<br>'));add(p.x=='f'?'בן זוג':m.length>1?'בנות זוג':'בת זוג',m.map(lk).join('<br>'));
  if(!wm)add('ילדים',ch.map(lk).join('<br>'));
  const ss=ST.filter(s=>s[1].includes(k));
- $('panel').innerHTML=`<button class="x">סגירה</button><h2 tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
+ $('panel').innerHTML=`<button class="x">סגירה</button><h2 tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
  $('panel').hidden=false;$('panel').scrollTop=0;$('panel').querySelector('h2').focus({preventScroll:true});
  history.replaceState(null,'','#'+k);
  if(jump){const b=document.querySelector(`.pr[data-id="${k}"]`);b.scrollIntoView({block:'center',inline:'center'})}}

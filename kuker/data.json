@@ -1,0 +1,4973 @@
+{
+  "tree": "משפחת קוקר",
+  "people": [
+    {
+      "id": "moshe",
+      "name": "משה קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "avz"
+      ],
+      "bio": "ראש העץ. שמו ידוע רק מהדוח, ושם אשתו לא ידוע.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "avz",
+      "name": "אברהם צבי קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1912-10-20",
+      "deathHebrew": "ט׳ בחשוון תרע״ג",
+      "married": null,
+      "burial": "הר הזיתים, חלקת קוסוב למטה, שורה ד׳, קבר 18",
+      "parents": [
+        "moshe"
+      ],
+      "spouses": [
+        "rachel"
+      ],
+      "children": [
+        "israel",
+        "shlomo",
+        "shimon"
+      ],
+      "bio": "במשפחה קראו לו אברם הירש. חייט מדלטין שבגליציה, ליד קוסוב. עלה לארץ עם משפחתו ב־1874. כשלא מצא די עבודה בירושלים, נסע לשנה לעבוד במצרים.",
+      "note": "דלטין נכתבת באנציקלופדיה של תדהר דלאטין. בפולנית Delatyn.",
+      "unprovenGuess": null,
+      "stories": [
+        "מדלטין לירושלים"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        },
+        {
+          "title": "KehilaLinks, ציר הזמן של דלטין",
+          "url": "https://kehilalinks.jewishgen.org/delyatin/Chrono.htm"
+        },
+        {
+          "title": "KehilaLinks, גלויות מדלטין, 1905 עד 1929",
+          "url": "https://kehilalinks.jewishgen.org/Delyatin/delatynpics.asp"
+        }
+      ]
+    },
+    {
+      "id": "rachel",
+      "name": "רחל קוקר לבית לב",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": "1917-09-26",
+      "deathHebrew": "יום הכיפורים, י׳ בתשרי תרע״ח",
+      "married": null,
+      "burial": "הר הזיתים, חלקת קוסוב, א־33",
+      "parents": [],
+      "spouses": [
+        "avz"
+      ],
+      "children": [
+        "israel",
+        "shlomo",
+        "shimon"
+      ],
+      "bio": "בתו של חיים לב.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מדלטין לירושלים"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "israel",
+      "name": "ישראל קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1866",
+      "death": "1957-12-13",
+      "deathHebrew": "כ׳ בכסלו תשי״ח",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה י״ג, קבר 11",
+      "parents": [
+        "avz",
+        "rachel"
+      ],
+      "spouses": [
+        "hanarachel"
+      ],
+      "children": [
+        "hmz",
+        "ea",
+        "ayala"
+      ],
+      "bio": "נולד בדלטין ועלה לארץ בגיל שמונה. יצרן מברשות, גבאי בשערי חסד, מוכתר, חבר משפט השלום העברי, וראש ועד בעלי המלאכה ״אגודת אחים״. סמוך לגיל שמונים עבר לפתח תקווה, לבית בתו איילה וחתנו מתתיהו.",
+      "note": "בדוח שנת לידתו היא תרכ״ז, ובאנציקלופדיה של תדהר תרכ״ו.",
+      "unprovenGuess": null,
+      "stories": [
+        "מדלטין לירושלים",
+        "עשרה נערים ומברשת אחת",
+        "המניין של ישראל קוקר"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "id": "hanarachel",
+      "name": "חנה רחל קוקר לבית חפץ",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": "1937-07-11",
+      "deathHebrew": "ג׳ באב תרצ״ז",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה, קבר 42",
+      "parents": [],
+      "spouses": [
+        "israel"
+      ],
+      "children": [
+        "hmz",
+        "ea",
+        "ayala"
+      ],
+      "bio": "בתו של זאב חפץ מסלוצק.",
+      "note": "בדוח כתוב שנולדה ב־1884, אבל בנה הבכור נולד ב־1895. לפי תדהר ישראל נישא לה בגיל 18, כלומר ב־1884 בערך.",
+      "unprovenGuess": "1884 היא שנת החתונה ולא שנת הלידה.",
+      "stories": [
+        "עשרה נערים ומברשת אחת"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        }
+      ]
+    },
+    {
+      "id": "hmz",
+      "name": "חיים מרדכי זאב קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1895-04-01",
+      "death": "1991-08-03",
+      "deathHebrew": "כ״ג באב תשנ״א",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה, חלקה ח׳, שורה קכד, קברים 29 ו־30, עם יפה",
+      "parents": [
+        "israel",
+        "hanarachel"
+      ],
+      "spouses": [
+        "yafa"
+      ],
+      "children": [],
+      "bio": "הבן הבכור. ב־1924 פתח לו אביו בית מלאכה למברשות ביפו, ואחר כך הייתה לו חנות מברשות בתל אביב. נפטר בן 96.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "עשרה נערים ומברשת אחת"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "id": "yafa",
+      "name": "יפה קוקר לבית גלוברמן",
+      "sex": "f",
+      "living": false,
+      "birth": "1896-05-05",
+      "death": "1984-11-12",
+      "deathHebrew": "י״ח בחשוון תשמ״ה, אחרי השקיעה",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה",
+      "parents": [],
+      "spouses": [
+        "hmz"
+      ],
+      "children": [],
+      "bio": "בתם של מרדכי וחיה. לפי הדוח הייתה מקורבת לוייספיש.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ea",
+      "name": "אליהו אשר קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1900",
+      "death": "1953-08-05",
+      "deathHebrew": "כ״ד באב תשי״ג",
+      "married": null,
+      "burial": "קריית שאול, תל אביב, גוש 4, אזור 4, שורה 2, קבר 14",
+      "parents": [
+        "israel",
+        "hanarachel"
+      ],
+      "spouses": [
+        "zahavag"
+      ],
+      "children": [],
+      "bio": "גם הוא יצרן מברשות. בית המלאכה שאביו פתח לו ביפו ב־1924 עמד ליד הסראיה.",
+      "note": "בגוף הדוח כתוב גם 1958. התאריך העברי מתאים ל־1953.",
+      "unprovenGuess": null,
+      "stories": [
+        "עשרה נערים ומברשת אחת"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "id": "zahavag",
+      "name": "זהבה (גניה) קוקר לבית צימינסקי",
+      "sex": "f",
+      "living": false,
+      "birth": "1893-02-22",
+      "death": "1993-01-20",
+      "deathHebrew": "כ״ז בטבת תשנ״ג",
+      "married": null,
+      "burial": "בית העלמין ירקון, גוש 5, אזור 2, שורה 13, מקום 26",
+      "parents": [],
+      "spouses": [
+        "ea"
+      ],
+      "children": [],
+      "bio": "בתם של ניסן ומרים. לפי הדוח נפטרה חודש לפני יום הולדתה המאה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ayala",
+      "name": "איילה רבינוביץ לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1909",
+      "death": "1996-05-09",
+      "deathHebrew": "כ״א באייר תשנ״ו, אחרי השקיעה",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה ידא, קבר 9",
+      "parents": [
+        "israel",
+        "hanarachel"
+      ],
+      "spouses": [
+        "matit"
+      ],
+      "children": [],
+      "bio": "אביה ישראל עבר לגור בביתה בפתח תקווה לעת זקנתו.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "id": "matit",
+      "name": "מתתיהו רבינוביץ",
+      "sex": "m",
+      "living": false,
+      "birth": "1903",
+      "death": "1988-02-07",
+      "deathHebrew": "כ׳ בשבט תשמ״ח, אחרי השקיעה",
+      "married": null,
+      "burial": "בית העלמין סגולה, פתח תקווה, ליד איילה",
+      "parents": [],
+      "spouses": [
+        "ayala"
+      ],
+      "children": [],
+      "bio": "בנם של זליג אריה וטובה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "id": "shlomo",
+      "name": "שלמה קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1944-12-30",
+      "deathHebrew": "י״ד בטבת תש״ה",
+      "married": null,
+      "burial": "הר הזיתים, חלקת קוסוב, שורה ד׳, קבר 17",
+      "parents": [
+        "avz",
+        "rachel"
+      ],
+      "spouses": [
+        "breina"
+      ],
+      "children": [
+        "hd",
+        "hdina",
+        "moshey",
+        "im",
+        "nisan",
+        "aliza"
+      ],
+      "bio": "יליד חברון. קראו לו שלמה מלמד, והייתה לו חותמת ״שלמה ברבי צבי מלמד״. ב־1914 יצא לאמריקה כשליח לאיסוף כספים, וכנראה נשאר שם 12 שנים.",
+      "note": "אם הוריו עלו ב־1874 ושלמה נולד בחברון, הוא היה בן 14 לכל היותר כשנולד בנו חיים דן ב־1888. אחד משלושת הנתונים כנראה אינו מדויק.",
+      "unprovenGuess": null,
+      "stories": [
+        "שליח באמריקה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מאגר הקברים של הר הזיתים: שלמה קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+        }
+      ]
+    },
+    {
+      "id": "breina",
+      "name": "חנה בריינה קוקר לבית דיסקין",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": "1942-03-01",
+      "deathHebrew": "י״ב באדר תש״ב",
+      "married": null,
+      "burial": "הר הזיתים",
+      "parents": [],
+      "spouses": [
+        "shlomo"
+      ],
+      "children": [
+        "hd",
+        "hdina",
+        "moshey",
+        "im",
+        "nisan",
+        "aliza"
+      ],
+      "bio": "בתם של שמחה שלמה יאנובר דיסקין וחיה דינה לבית מוהליבר. אביה היה חרש אבן בירושלים, ומופיע בספרו של מרדכי אליאב על היישוב במאה ה־19 ברשימת חלוצי המלאכה, בתור מפתח פיתוחי אבן.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שליח באמריקה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+        },
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "hd",
+      "name": "חיים דן קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1888",
+      "death": "1964-06-04",
+      "deathHebrew": "כ״ד בסיוון תשכ״ד",
+      "married": null,
+      "burial": "חיפה, כפר סמיר, חלקה ה׳, שורה 73, מספר 27",
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [
+        "hrivka",
+        "naomia"
+      ],
+      "children": [
+        "sara",
+        "yosef",
+        "azn",
+        "aharon",
+        "moshen",
+        "frida",
+        "bilha",
+        "shulamit"
+      ],
+      "bio": "יליד הארץ. גר בשערי חסד בירושלים ולימד בבית היתומים ״עץ חיים״. אב לשמונה. אחרי שהתגרש מחיה רבקה עבר לחיפה ונישא לנעמי אשכנזי. ב־1930 ביקש נתינות פלשתינאית במקום אוסטרו־הונגרית, והמסמך המקורי שמור אצל יצחק נתיב.",
+      "note": "ב־Geni שנת הלידה היא 1890.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "Geni, משפחת קוקר",
+          "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+        }
+      ]
+    },
+    {
+      "id": "hrivka",
+      "name": "חיה רבקה קוקר לבית סגל",
+      "sex": "f",
+      "living": false,
+      "birth": "1888",
+      "death": "1960-02-22",
+      "deathHebrew": "כ״ה בשבט תש״ך, אחרי השקיעה",
+      "married": null,
+      "burial": "גבעת שאול, ירושלים, גוש ז׳, חלקה ב׳, שורה ה׳, קבר א׳, ליד אחיה אליהו ונחמה סגל",
+      "parents": [],
+      "spouses": [
+        "hd"
+      ],
+      "children": [
+        "sara",
+        "yosef",
+        "azn",
+        "aharon",
+        "moshen",
+        "frida",
+        "bilha",
+        "shulamit"
+      ],
+      "bio": "בתם של אהרון חיים וויטה רחל סגל. נולדה בעיירה קטנה ליד אודסה, עלתה בגיל 12 ונישאה בגיל 20. אם לשמונה.",
+      "note": "ב־Geni שנת הלידה היא 1890.",
+      "unprovenGuess": null,
+      "stories": [
+        "הקרן של הרועה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "Geni, משפחת קוקר",
+          "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+        },
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "naomia",
+      "name": "נעמי קוקר לבית אשכנזי",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": "1963-03-28",
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "hd"
+      ],
+      "children": [],
+      "bio": "אשתו השנייה של חיים דן. לא היו להם ילדים משותפים.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "sara",
+      "name": "שרה קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1909-12-18",
+      "death": "1984-09-21",
+      "deathHebrew": "כ״ד באלול תשמ״ד",
+      "married": null,
+      "burial": "בית העלמין חולון בת ים, גוש 22, אזור 4, שורה 58, קבר 22",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "הבכורה מבין שמונת הילדים. נישאה והתגרשה כעבור זמן קצר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "yosef",
+      "name": "יוסף קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1911-07-31",
+      "death": "1990-11-20",
+      "deathHebrew": "ג׳ בכסלו תשנ״א",
+      "married": "1939-02-01",
+      "burial": "קריית שאול, תל אביב, גוש 32, אזור 2, שורה 11, קבר 8",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "hdevora"
+      ],
+      "children": [
+        "hedvar",
+        "gadi",
+        "ora"
+      ],
+      "bio": "נקרא על שם סבה של אמו, חיה רבקה סגל. הבן היחיד שנשאר בשם קוקר. שניים מילדיו, גדי ואורה, בחרו שמות חדשים.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hdevora",
+      "name": "חיה דבורה קוקר לבית שטרן",
+      "sex": "f",
+      "living": false,
+      "birth": "1916-06-27",
+      "death": "2007-03-03",
+      "deathHebrew": "י״ג באדר תשס״ז",
+      "married": "1939-02-01",
+      "burial": "קריית שאול, תל אביב, ליד יוסף",
+      "parents": [],
+      "spouses": [
+        "yosef"
+      ],
+      "children": [
+        "hedvar",
+        "gadi",
+        "ora"
+      ],
+      "bio": "בתם של יעקב קופל שטרן וחווה לבית שצ׳יחה. נולדה בדלוגושודלה שבפולין ועלתה ב־1936.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hedvar",
+      "name": "חדוה רמון לבית קוקר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yosef",
+        "hdevora"
+      ],
+      "spouses": [
+        "yoram"
+      ],
+      "children": [
+        "amit",
+        "sigal",
+        "eyalr"
+      ],
+      "bio": "את השם רמון בחרו חדוה ויורם לקראת נישואיהם.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "yoram",
+      "name": "יורם רמון (זבלוצקי)",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "hedvar"
+      ],
+      "children": [
+        "amit",
+        "sigal",
+        "eyalr"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "gadi",
+      "name": "גדי נוה (קוקר)",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yosef",
+        "hdevora"
+      ],
+      "spouses": [
+        "naomiy"
+      ],
+      "children": [
+        "rona",
+        "noa",
+        "matan"
+      ],
+      "bio": "בחר בשם נוה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "naomiy",
+      "name": "נעמי נוה לבית יוסוב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "gadi"
+      ],
+      "children": [
+        "rona",
+        "noa",
+        "matan"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ora",
+      "name": "אורה רואה (קוקר)",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yosef",
+        "hdevora"
+      ],
+      "spouses": [
+        "meir"
+      ],
+      "children": [
+        "yotam"
+      ],
+      "bio": "בדוח שמה קוקר־רואה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "meir",
+      "name": "מאיר אבהר",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "ora"
+      ],
+      "children": [
+        "yotam"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "azn",
+      "name": "אברהם צבי נתיב (קוקר)",
+      "sex": "m",
+      "living": false,
+      "birth": "1914-01-16",
+      "death": "1985-11-05",
+      "deathHebrew": "כ״א בחשוון תשמ״ו",
+      "married": "1937-09-16",
+      "burial": "באר שבע, חלקה 37, גוש 4, קבר 20 או 21, ליד פנינה",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "pnina"
+      ],
+      "children": [
+        "hedvab",
+        "hagi",
+        "itzik"
+      ],
+      "bio": "נולד בירושלים. עבד בחנות הצבעים שקולניק ברחוב לונץ, ושם הכיר את פנינה. החליף את השם קוקר לנתיב.",
+      "note": null,
+      "unprovenGuess": "נקרא על שם אבי סבו, אברהם צבי, שנפטר פחות משנתיים לפני שנולד.",
+      "stories": [
+        "חנות הצבעים ברחוב לונץ",
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "pnina",
+      "name": "פנינה טובה נתיב לבית לוי",
+      "sex": "f",
+      "living": false,
+      "birth": "1919-08-05",
+      "death": "2007-02-16",
+      "deathHebrew": "כ״ט בשבט תשס״ז, אחרי השקיעה",
+      "married": "1937-09-16",
+      "burial": "באר שבע, חלקה 37, גוש 4, ליד אברהם צבי",
+      "parents": [],
+      "spouses": [
+        "azn"
+      ],
+      "children": [
+        "hedvab",
+        "hagi",
+        "itzik"
+      ],
+      "bio": "בתם הבכורה של חיים נתן וצילה לוי, מלוקוב שבפולין. קראו לה גם פרלה. עלתה באפריל 1935 בדרכון נפרד משל אמה ואחיה, ויצאה לעבוד כדי לעזור בפרנסת הבית ברוממה. כבכורה ניהלה את אחיותיה ביד רמה, ודרשה מהן סדר וניקיון.",
+      "note": "ההפרש של יום בין המקורות בתאריך הפטירה מוסבר בכך שנפטרה בליל שבת, אחרי השקיעה.",
+      "unprovenGuess": null,
+      "stories": [
+        "חנות הצבעים ברחוב לונץ",
+        "הדרכון המשותף"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+          "url": null
+        },
+        {
+          "title": "הכיתוב על מצבת פנינה נתיב, באר שבע",
+          "url": null
+        },
+        {
+          "title": "עץ נתיב הלוי",
+          "url": "../nativ-halevi/index.html"
+        }
+      ]
+    },
+    {
+      "id": "hedvab",
+      "name": "חדוה בוגר לבית נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "azn",
+        "pnina"
+      ],
+      "spouses": [
+        "zvib"
+      ],
+      "children": [
+        "yuval",
+        "inbalb",
+        "danb",
+        "guy"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "zvib",
+      "name": "צבי בוגר",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "hedvab"
+      ],
+      "children": [
+        "yuval",
+        "inbalb",
+        "danb",
+        "guy"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hagi",
+      "name": "חגי נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "azn",
+        "pnina"
+      ],
+      "spouses": [
+        "zahava"
+      ],
+      "children": [
+        "yoav",
+        "uri",
+        "alon"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "zahava",
+      "name": "זהבה נתיב לבית ברומברג",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "hagi"
+      ],
+      "children": [
+        "yoav",
+        "uri",
+        "alon"
+      ],
+      "bio": "דרכה מתחבר העץ הזה לעץ משפחת ברומברג חלפין.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "yoav",
+      "name": "יואב נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hagi",
+        "zahava"
+      ],
+      "spouses": [
+        "yael"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "yael",
+      "name": "יעל נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "yoav"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "uri",
+      "name": "אורי נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hagi",
+        "zahava"
+      ],
+      "spouses": [
+        "tamar"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "tamar",
+      "name": "תמר נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "uri"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "alon",
+      "name": "אלון נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hagi",
+        "zahava"
+      ],
+      "spouses": [
+        "dina"
+      ],
+      "children": [
+        "shaili",
+        "lavi",
+        "nevo"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        },
+        {
+          "title": "עץ משפחת דאין קוגן",
+          "url": "../dain-kogan/index.html"
+        }
+      ]
+    },
+    {
+      "id": "dina",
+      "name": "דינה נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "alon"
+      ],
+      "children": [
+        "shaili",
+        "lavi",
+        "nevo"
+      ],
+      "bio": "דרכה מתחבר העץ הזה לעץ משפחת דאין קוגן.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת ברומברג חלפין",
+          "url": "../bromberg-halpin/index.html"
+        },
+        {
+          "title": "עץ משפחת דאין קוגן",
+          "url": "../dain-kogan/index.html"
+        }
+      ]
+    },
+    {
+      "id": "shaili",
+      "name": "שי-לי נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "alon",
+        "dina"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת דאין קוגן",
+          "url": "../dain-kogan/index.html"
+        }
+      ]
+    },
+    {
+      "id": "lavi",
+      "name": "לביא נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "alon",
+        "dina"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת דאין קוגן",
+          "url": "../dain-kogan/index.html"
+        }
+      ]
+    },
+    {
+      "id": "nevo",
+      "name": "נבו נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "alon",
+        "dina"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת דאין קוגן",
+          "url": "../dain-kogan/index.html"
+        }
+      ]
+    },
+    {
+      "id": "itzik",
+      "name": "יצחק נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "azn",
+        "pnina"
+      ],
+      "spouses": [
+        "liora"
+      ],
+      "children": [
+        "einat",
+        "dafna",
+        "yaron"
+      ],
+      "bio": "ליקט וערך את הדוח שעליו מבוסס העץ הזה, וכתב את עבודת השורשים על משפחת לוי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "liora",
+      "name": "ליאורה נתיב לבית דויטש",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "itzik"
+      ],
+      "children": [
+        "einat",
+        "dafna",
+        "yaron"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "aharon",
+      "name": "אהרון יהודה נתיב (קוקר)",
+      "sex": "m",
+      "living": false,
+      "birth": "1917-03-15",
+      "death": "2002-08-23",
+      "deathHebrew": "ט״ו באלול תשס״ב",
+      "married": "1946-11-14",
+      "burial": "בית העלמין ירקון, גוש 15, אזור 1, שורה 1",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "miriam"
+      ],
+      "children": [
+        "eliyahu",
+        "moshea",
+        "shlomon"
+      ],
+      "bio": "החליף את השם קוקר לנתיב, כמו אחיו אברהם צבי ומשה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "miriam",
+      "name": "מרים נתיב לבית אוסלנדר",
+      "sex": "f",
+      "living": false,
+      "birth": "1925-02-02",
+      "death": "2008-12-07",
+      "deathHebrew": "י׳ בכסלו תשס״ט",
+      "married": "1946-11-14",
+      "burial": "בית העלמין ירקון, ליד אהרון",
+      "parents": [],
+      "spouses": [
+        "aharon"
+      ],
+      "children": [
+        "eliyahu",
+        "moshea",
+        "shlomon"
+      ],
+      "bio": "בתם של אליהו ורחל. נולדה בצ׳כיה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "eliyahu",
+      "name": "אליהו נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "aharon",
+        "miriam"
+      ],
+      "spouses": [
+        "pninag"
+      ],
+      "children": [
+        "nira",
+        "moshee"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "pninag",
+      "name": "פנינה נתיב לבית גרינשפן",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "eliyahu"
+      ],
+      "children": [
+        "nira",
+        "moshee"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "moshea",
+      "name": "משה נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "aharon",
+        "miriam"
+      ],
+      "spouses": [
+        "tova"
+      ],
+      "children": [
+        "efrat",
+        "asaf",
+        "elad"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "tova",
+      "name": "טובה נתיב לבית בן־יוסף",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "moshea"
+      ],
+      "children": [
+        "efrat",
+        "asaf",
+        "elad"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "shlomon",
+      "name": "שלמה נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "aharon",
+        "miriam"
+      ],
+      "spouses": [
+        "dorit",
+        "sharona"
+      ],
+      "children": [
+        "israeln",
+        "haimdan",
+        "hayar",
+        "rachelin",
+        "saral",
+        "simcha",
+        "yehudit"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "dorit",
+      "name": "דורית נתיב לבית שמוש",
+      "sex": "f",
+      "living": false,
+      "birth": "1963-05-26",
+      "death": "2007-12-07",
+      "deathHebrew": "כ״ט בכסלו תשס״ח, אחרי השקיעה",
+      "married": null,
+      "burial": "בית העלמין ירקון, גוש 1, אזור 4, שורה 3, מקום 24",
+      "parents": [],
+      "spouses": [
+        "shlomon"
+      ],
+      "children": [
+        "israeln",
+        "haimdan",
+        "hayar",
+        "rachelin",
+        "saral",
+        "simcha",
+        "yehudit"
+      ],
+      "bio": "נפטרה בגיל 44.",
+      "note": "בטבלה שבדוח תאריך הפטירה הוא 8 בדצמבר, היום שאחרי.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "sharona",
+      "name": "שרונה נתיב לבית קולומבוס",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "shlomon"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "moshen",
+      "name": "משה נתיב (קוקר)",
+      "sex": "m",
+      "living": false,
+      "birth": "1919-12-15",
+      "death": "1992-09-30",
+      "deathHebrew": "ג׳ בתשרי תשנ״ג",
+      "married": null,
+      "burial": "בית העלמין רמת השרון, אזור ד׳, חלקה א/א, שורה 7, קבר 4",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "hilda",
+        "hava2"
+      ],
+      "children": [
+        "gil",
+        "shlomit",
+        "rut",
+        "shelly"
+      ],
+      "bio": "החליף את השם קוקר לנתיב. נישא להלדה ביין, ואחר כך לחוה.",
+      "note": "בטבלה שבדוח תאריך הפטירה הוא 1 באוקטובר. התאריך העברי מתאים ל־30 בספטמבר.",
+      "unprovenGuess": null,
+      "stories": [
+        "מקוקר לנתיב"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hilda",
+      "name": "הלדה ביין",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "moshen"
+      ],
+      "children": [],
+      "bio": "אשתו הראשונה של משה.",
+      "note": "בעץ משפחת סגל שמה הילדה באום, עם סימן שאלה.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hava2",
+      "name": "חוה",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "moshen"
+      ],
+      "children": [],
+      "bio": "אשתו השנייה של משה. שם משפחתה לא ידוע.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "gil",
+      "name": "גיל נתיב",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshen"
+      ],
+      "spouses": [
+        "ziva"
+      ],
+      "children": [
+        "inbaln",
+        "drorn",
+        "noga"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ziva",
+      "name": "זיוה נתיב לבית דורצ׳ין",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "gil"
+      ],
+      "children": [
+        "inbaln",
+        "drorn",
+        "noga"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "shlomit",
+      "name": "שלומית סלע לבית נתיב",
+      "sex": "f",
+      "living": false,
+      "birth": "1948-08-24",
+      "death": "2001-02-21",
+      "deathHebrew": "כ״ח בשבט תשס״א",
+      "married": null,
+      "burial": "בית העלמין רמת השרון, אזור ה׳, חלקה ה׳, שורה 2, קבר 11",
+      "parents": [
+        "moshen"
+      ],
+      "spouses": [
+        "peter"
+      ],
+      "children": [
+        "yaelse",
+        "eladse"
+      ],
+      "bio": "שירתה בלהקת פיקוד צפון, ואחרי הצבא הייתה חברה בלהקת פיקוד דיזנגוף.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שלומית על הבמה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מעריב, סיפורה של להקת פיקוד דיזנגוף",
+          "url": "https://www.maariv.co.il/culture/music/Article-1130686"
+        }
+      ]
+    },
+    {
+      "id": "peter",
+      "name": "פיטר מיכאל סלע",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "shlomit"
+      ],
+      "children": [
+        "yaelse",
+        "eladse"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "rut",
+      "name": "רות סולומון לבית נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshen"
+      ],
+      "spouses": [
+        "moshes"
+      ],
+      "children": [
+        "yair",
+        "michal",
+        "uris",
+        "yakir"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "moshes",
+      "name": "משה סולומון",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "rut"
+      ],
+      "children": [
+        "yair",
+        "michal",
+        "uris",
+        "yakir"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "frida",
+      "name": "פרידה עליזה קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1922-02-24",
+      "death": "1939-09-17",
+      "deathHebrew": "ד׳ בתשרי ת״ש",
+      "married": null,
+      "burial": "נחלת יצחק, תל אביב, קבר אחים, גוש 2, אזור 1, שורה 14, מקום 9",
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "נהרגה בגיל 17 בהתנגשות של רכבת באוטובוס שעלה באש.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "האוטובוס ליד צריפין"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "JTA, 18 בספטמבר 1939",
+          "url": "https://www.jta.org/archive/18-jews-killed-9-wounded-in-train-bus-collision-in-palestine"
+        }
+      ]
+    },
+    {
+      "id": "bilha",
+      "name": "בלהה בן־דוד לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1925",
+      "death": "2012",
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "israelbd"
+      ],
+      "children": [
+        "shai",
+        "renen",
+        "lahan"
+      ],
+      "bio": "נישאה לישראל בן־דוד.",
+      "note": "שנת הפטירה לפי Geni. בדוח מ־2017 לא רשום תאריך פטירה.",
+      "unprovenGuess": null,
+      "stories": [
+        "ארוחת צהריים בבית הכרם"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "Geni, משפחת קוקר",
+          "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+        }
+      ]
+    },
+    {
+      "id": "israelbd",
+      "name": "ד״ר ישראל בן־דוד",
+      "sex": "m",
+      "living": false,
+      "birth": "1924-12-18",
+      "death": "2019-08-20",
+      "deathHebrew": "י״ט באב תשע״ט",
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "bilha"
+      ],
+      "children": [
+        "shai",
+        "renen",
+        "lahan"
+      ],
+      "bio": "חוקר לשון, מנקד ועורך מילונים. בנם של דוד ובלהה. עלה לבדו בגיל 13, אחרי כניסת הנאצים לאוסטריה. ממחברי המילון ההיסטורי של האקדמיה ללשון העברית, שם עבד מ־1967 עד 1998. ספרו: ״צורות הקשר וצורות הפסק בעברית שבמקרא״, 1995.",
+      "note": "התאריכים לפי האקדמיה. בדוח המשפחתי תאריך הלידה הוא 19 בדצמבר.",
+      "unprovenGuess": null,
+      "stories": [
+        "ארוחת צהריים בבית הכרם"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "האקדמיה ללשון העברית, לזכרו של ישראל בן־דוד",
+          "url": "https://hebrew-academy.org.il/%D7%9C%D7%96%D7%9B%D7%A8%D7%95-%D7%A9%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%9F%D6%BE%D7%93%D7%95%D7%93"
+        },
+        {
+          "title": "האקדמיה ללשון העברית, מאמריו של ישראל בן־דוד",
+          "url": "https://hebrew-academy.org.il/authors/%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%9F-%D7%93%D7%95%D7%93/"
+        }
+      ]
+    },
+    {
+      "id": "shai",
+      "name": "שי בן־דוד",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "bilha",
+        "israelbd"
+      ],
+      "spouses": [
+        "yaels",
+        "shoham"
+      ],
+      "children": [
+        "lior",
+        "shalev",
+        "naamab"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "yaels",
+      "name": "יעל ספיר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "shai"
+      ],
+      "children": [],
+      "bio": "אשתו הראשונה של שי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "shoham",
+      "name": "שוהם צור",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "shai"
+      ],
+      "children": [],
+      "bio": "אשתו השנייה של שי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "renen",
+      "name": "רנן בן־דוד",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "bilha",
+        "israelbd"
+      ],
+      "spouses": [
+        "vered"
+      ],
+      "children": [
+        "lihi",
+        "shirbd"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "vered",
+      "name": "ורד בן־דוד לבית הלר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "renen"
+      ],
+      "children": [
+        "lihi",
+        "shirbd"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "lahan",
+      "name": "לחן הלברטל לבית בן־דוד",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "bilha",
+        "israelbd"
+      ],
+      "spouses": [
+        "rafi"
+      ],
+      "children": [
+        "meitar",
+        "dori",
+        "tom"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "rafi",
+      "name": "רפאל (רפי) הלברטל",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "lahan"
+      ],
+      "children": [
+        "meitar",
+        "dori",
+        "tom"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "shulamit",
+      "name": "שולמית שלייפר לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1929",
+      "death": "2013",
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hd",
+        "hrivka"
+      ],
+      "spouses": [
+        "berla"
+      ],
+      "children": [
+        "ditza",
+        "iris"
+      ],
+      "bio": "הצעירה מבין שמונת הילדים. נישאה לדב, שקראו לו ברלה.",
+      "note": "שנת הפטירה לפי Geni. בדוח מ־2017 לא רשום תאריך פטירה.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "Geni, משפחת קוקר",
+          "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+        }
+      ]
+    },
+    {
+      "id": "berla",
+      "name": "דב (ברלה) שלייפר",
+      "sex": "m",
+      "living": false,
+      "birth": "1923-08-13",
+      "death": "1991-05-26",
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "shulamit"
+      ],
+      "children": [
+        "ditza",
+        "iris"
+      ],
+      "bio": "בנם של משה חיים ויפה איטה.",
+      "note": "התאריך העברי של הפטירה בדוח זהה לתאריך הלידה, וכנראה הועתק בטעות. לכן הוא לא מופיע כאן.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ditza",
+      "name": "דיצה נחמדי לבית שלייפר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shulamit",
+        "berla"
+      ],
+      "spouses": [
+        "haviv"
+      ],
+      "children": [
+        "yonatan",
+        "liran",
+        "oded"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "haviv",
+      "name": "חביב נחמדי",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "ditza"
+      ],
+      "children": [
+        "yonatan",
+        "liran",
+        "oded"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "איריס גור לבית שלייפר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shulamit",
+        "berla"
+      ],
+      "spouses": [
+        "gideon"
+      ],
+      "children": [
+        "itay",
+        "gilad",
+        "dikla"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "gideon",
+      "name": "גדעון גור",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "iris"
+      ],
+      "children": [
+        "itay",
+        "gilad",
+        "dikla"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "hdina",
+      "name": "חיה דינה (אידה) זומר לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1897",
+      "death": "1974-01-01",
+      "deathHebrew": "ז׳ בטבת תשל״ד",
+      "married": "1914",
+      "burial": null,
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [
+        "asher"
+      ],
+      "children": [],
+      "bio": "נולדה בירושלים ונישאה בכ״ט בטבת תרע״ד. ב־1915 נסעה עם בעלה אל אביה באמריקה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שליח באמריקה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "asher",
+      "name": "אשר אוסקר זומר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": "1914",
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "hdina"
+      ],
+      "children": [],
+      "bio": "נסע עם חיה דינה לאמריקה ב־1915.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שליח באמריקה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "moshey",
+      "name": "משה קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "טבע ומת בגיל צעיר. ידוע שהיה עם אביו שלמה בארצות הברית, אבל לא ידוע היכן טבע ומתי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שליח באמריקה"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "im",
+      "name": "ישראל מרדכי קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1898-03-18",
+      "death": "1978",
+      "deathHebrew": "ט״ז באדר א׳ תשל״ח",
+      "married": null,
+      "burial": "בית העלמין חולון בת ים, גוש 26, אזור 3, שורה 6, מקום 20",
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [
+        "fruma",
+        "esther"
+      ],
+      "children": [],
+      "bio": "יליד העיר העתיקה. שמש השטיבלך בבית ישראל, קורא בתורה עד יומו האחרון, מתקן ספרי תורה וסדר דפוס.",
+      "note": "בטבלה שבדוח תאריך הפטירה הוא 26 במרץ 1978. ט״ז באדר א׳ חל ב־23 בפברואר.",
+      "unprovenGuess": null,
+      "stories": [
+        "הסדר ששמר על העברית",
+        "שתי אחיות"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "fruma",
+      "name": "פרומה קוקר לבית אלתר",
+      "sex": "f",
+      "living": false,
+      "birth": "1901",
+      "death": "1925-06-12",
+      "deathHebrew": "כ׳ בסיוון תרפ״ה",
+      "married": null,
+      "burial": "הר הזיתים, חלקת הפרושים, גוש חדש 1, חלקה ד׳, שורה ח׳, קבר 54",
+      "parents": [],
+      "spouses": [
+        "im"
+      ],
+      "children": [],
+      "bio": "אשתו הראשונה של ישראל מרדכי. מתה בלידת בתה. בדוח היא מופיעה בתור בת אלתר אליהו בן ציון גולדברג.",
+      "note": "הדוח כותב גם אלתר וגם גולדברג כשם משפחתה. אותו מספר קבר רשום לה ולאביה.",
+      "unprovenGuess": null,
+      "stories": [
+        "שתי אחיות"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "esther",
+      "name": "אסתר קוקר לבית אלתר",
+      "sex": "f",
+      "living": false,
+      "birth": "1910",
+      "death": "1998-05-21",
+      "deathHebrew": "כ״ה באייר תשנ״ח",
+      "married": null,
+      "burial": "בית העלמין חולון בת ים, ליד ישראל מרדכי, מקום 21",
+      "parents": [],
+      "spouses": [
+        "im"
+      ],
+      "children": [],
+      "bio": "אחותה הצעירה של פרומה, ואשתו השנייה של ישראל מרדכי. היא מסרה את פרטי עבודתו.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "שתי אחיות"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "nisan",
+      "name": "ניסן (דניאל) קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": "1907-03-16",
+      "death": "1975-12-19",
+      "deathHebrew": "ט״ו בטבת תשל״ו",
+      "married": "1934-12-05",
+      "burial": "בית העלמין חולון בת ים, גוש 26, אזור 1, שורה 12, מקום 27",
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [
+        "nehamah"
+      ],
+      "children": [],
+      "bio": "נולד בשבת, א׳ בניסן תרס״ז.",
+      "note": null,
+      "unprovenGuess": "השם ניסן ניתן לו בגלל החודש שבו נולד.",
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "nehamah",
+      "name": "חיה נחמה קוקר לבית הורוביץ",
+      "sex": "f",
+      "living": false,
+      "birth": "1918-09-22",
+      "death": "1986-01-02",
+      "deathHebrew": "כ״א בטבת תשמ״ו",
+      "married": "1934-12-05",
+      "burial": "בית העלמין חולון בת ים, ליד ניסן, מקום 26",
+      "parents": [],
+      "spouses": [
+        "nisan"
+      ],
+      "children": [],
+      "bio": "בתם של שמעון, ושל שרה לבית לוי מצפת. נולדה במצרים ועלתה ב־1932. בדוח שם נעוריה הוא (לוטפק) הורוביץ.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "aliza",
+      "name": "עליזה פרידל עזרי לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1911-09-08",
+      "death": "1981-10-16",
+      "deathHebrew": "י״ח בתשרי תשמ״ב, אחרי השקיעה",
+      "married": null,
+      "burial": "בית העלמין חולון בת ים, גוש 12, אזור 2, שורה 38, מקום 5",
+      "parents": [
+        "shlomo",
+        "breina"
+      ],
+      "spouses": [
+        "ezri"
+      ],
+      "children": [],
+      "bio": "הייתה חברה בהגנה, כמו בעלה משה.",
+      "note": "בטבלה שבדוח כתוב 17 בספטמבר 1981. התאריך העברי מתאים לאוקטובר.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "ezri",
+      "name": "משה עזרי",
+      "sex": "m",
+      "living": false,
+      "birth": "1904",
+      "death": "1967-11-08",
+      "deathHebrew": "תשכ״ח",
+      "married": null,
+      "burial": "בית העלמין חולון בת ים, גוש 12, אזור 2, שורה 38, מקום 9",
+      "parents": [],
+      "spouses": [
+        "aliza"
+      ],
+      "children": [],
+      "bio": "בנו של ניסים. רצען וחבר ההגנה.",
+      "note": "שנת הלידה משוערת.",
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "shimon",
+      "name": "שמעון חיים קוקר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1944-10-30",
+      "deathHebrew": "י״ג בחשוון תש״ה",
+      "married": null,
+      "burial": "הר הזיתים, חלקת קוסוב, שורה ד׳, קבר 11, ליד אביו ואחיו שלמה",
+      "parents": [
+        "avz",
+        "rachel"
+      ],
+      "spouses": [
+        "nechama"
+      ],
+      "children": [
+        "chava"
+      ],
+      "bio": "חייט כמו אביו, וחזן בבית הכנסת החורבה של רבי יהודה החסיד. גר ברחוב היהודים בעיר העתיקה. על מצבתו כתוב ״סבנו היקר״.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מטבע הזהב של הקיסר"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מאגר הקברים של הר הזיתים: חיים שמעון קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35981"
+        }
+      ]
+    },
+    {
+      "id": "nechama",
+      "name": "נחמה קוקר לבית בור",
+      "sex": "f",
+      "living": false,
+      "birth": "1878-04-01",
+      "death": "1949-11-25",
+      "deathHebrew": "ד׳ בכסלו תש״י",
+      "married": null,
+      "burial": "נחלת יצחק, תל אביב, גוש 4, אזור 1, שורה 38, מקום 39",
+      "parents": [],
+      "spouses": [
+        "shimon"
+      ],
+      "children": [
+        "chava"
+      ],
+      "bio": "בתו של יהודה לייב. לפי הדוח נולדה בצ׳כוסלובקיה והייתה בת דודה של הרב קוק.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [
+        "מטבע הזהב של הקיסר"
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "chava",
+      "name": "חוה גרינגלז לבית קוקר",
+      "sex": "f",
+      "living": false,
+      "birth": "1898",
+      "death": "1946-07-24",
+      "deathHebrew": "כ״ה בתמוז תש״ו",
+      "married": null,
+      "burial": "נחלת יצחק, תל אביב",
+      "parents": [
+        "shimon",
+        "nechama"
+      ],
+      "spouses": [
+        "adavid"
+      ],
+      "children": [],
+      "bio": "הבת היחידה של שמעון חיים ונחמה שמופיעה בדוח. נפטרה בגיל 48.",
+      "note": null,
+      "unprovenGuess": "רחל קופילביץ, שסיפרה על נחמה והקיסר, היא בתה.",
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "adavid",
+      "name": "אברהם דוד גרינגלז",
+      "sex": "m",
+      "living": false,
+      "birth": "1906-12-19",
+      "death": "1985-04-10",
+      "deathHebrew": "י״ט בניסן תשמ״ה",
+      "married": null,
+      "burial": "חולון",
+      "parents": [],
+      "spouses": [
+        "chava"
+      ],
+      "children": [],
+      "bio": "בנם של יוסף חיים ומינה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "amit",
+      "name": "עמית רמון",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvar",
+        "yoram"
+      ],
+      "spouses": [
+        "hadas"
+      ],
+      "children": [
+        "ido"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sigal",
+      "name": "סיגל רמון",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvar",
+        "yoram"
+      ],
+      "spouses": [
+        "george"
+      ],
+      "children": [
+        "jere",
+        "adam"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eyalr",
+      "name": "איל רמון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvar",
+        "yoram"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rona",
+      "name": "רונה נוה",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gadi",
+        "naomiy"
+      ],
+      "spouses": [
+        "erez"
+      ],
+      "children": [
+        "nir"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "noa",
+      "name": "נועה נוה",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gadi",
+        "naomiy"
+      ],
+      "spouses": [
+        "arik"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "matan",
+      "name": "מתן נוה",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gadi",
+        "naomiy"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yotam",
+      "name": "יותם אבהר (רואה)",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "ora",
+        "meir"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yuval",
+      "name": "יובל בוגר",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvab",
+        "zvib"
+      ],
+      "spouses": [
+        "ravit"
+      ],
+      "children": [
+        "shirb",
+        "ronb"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "inbalb",
+      "name": "ענבל בוגר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvab",
+        "zvib"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "danb",
+      "name": "דן בוגר",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvab",
+        "zvib"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "guy",
+      "name": "גיא בוגר",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "hedvab",
+        "zvib"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "einat",
+      "name": "עינת נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "itzik",
+        "liora"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dafna",
+      "name": "דפנה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "itzik",
+        "liora"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yaron",
+      "name": "ירון נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "itzik",
+        "liora"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nira",
+      "name": "נירה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "eliyahu",
+        "pninag"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "moshee",
+      "name": "משה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "eliyahu",
+        "pninag"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "efrat",
+      "name": "אפרת נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshea",
+        "tova"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "asaf",
+      "name": "אסף נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshea",
+        "tova"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "elad",
+      "name": "אלעד נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshea",
+        "tova"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "israeln",
+      "name": "ישראל נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "haimdan",
+      "name": "חיים דן נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "נושא את שם סבא רבא, חיים דן קוקר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hayar",
+      "name": "חיה רבקה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "נושאת את שם סבתא רבתא, חיה רבקה קוקר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "rachelin",
+      "name": "רחל נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "saral",
+      "name": "שרה לאה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "simcha",
+      "name": "שמחה בונים נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yehudit",
+      "name": "יהודית נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomon",
+        "dorit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shelly",
+      "name": "שלי נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "moshen"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "בתה של חוה, אשתו השנייה של משה.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "inbaln",
+      "name": "ענבל נתיב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gil",
+        "ziva"
+      ],
+      "spouses": [
+        "ezra"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "drorn",
+      "name": "דרור נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gil",
+        "ziva"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "noga",
+      "name": "נגה נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "gil",
+        "ziva"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yaelse",
+      "name": "יעל סלע",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomit",
+        "peter"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "eladse",
+      "name": "אלעד סלע",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shlomit",
+        "peter"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yair",
+      "name": "יאיר סולומון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "rut",
+        "moshes"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "michal",
+      "name": "מיכל סולומון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "rut",
+        "moshes"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "uris",
+      "name": "אורי סולומון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "rut",
+        "moshes"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yakir",
+      "name": "יקיר סולומון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "rut",
+        "moshes"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lior",
+      "name": "ליאור בן־דוד",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shai"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "בתו של שי מאשתו הראשונה, יעל.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shalev",
+      "name": "שלו בן־דוד",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shai"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "naamab",
+      "name": "נעמה בן־דוד",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "shai"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lihi",
+      "name": "ליהי בן־דוד",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "renen",
+        "vered"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shirbd",
+      "name": "שיר בן־דוד",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "renen",
+        "vered"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "meitar",
+      "name": "מיתר הלברטל",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "lahan",
+        "rafi"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dori",
+      "name": "דורי הלברטל",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "lahan",
+        "rafi"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tom",
+      "name": "תום הלברטל",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "lahan",
+        "rafi"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "yonatan",
+      "name": "יונתן נחמדי",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "ditza",
+        "haviv"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "liran",
+      "name": "לירן נחמדי",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "ditza",
+        "haviv"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "oded",
+      "name": "עודד נחמדי",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "ditza",
+        "haviv"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "itay",
+      "name": "איתי גור",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "iris",
+        "gideon"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gilad",
+      "name": "גלעד גור",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "iris",
+        "gideon"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "dikla",
+      "name": "דיקלה גור",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "iris",
+        "gideon"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ido",
+      "name": "עידו רמון",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "amit",
+        "hadas"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "jere",
+      "name": "ג׳רה יוסף רמוניין",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "sigal",
+        "george"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "adam",
+      "name": "אדם רמוניין",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "sigal",
+        "george"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nir",
+      "name": "ניר בהט",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "rona",
+        "erez"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "shirb",
+      "name": "שיר בוגר",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yuval",
+        "ravit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ronb",
+      "name": "רון בוגר",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yuval",
+        "ravit"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hadas",
+      "name": "הדס ליבריידר",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "amit"
+      ],
+      "children": [
+        "ido"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "george",
+      "name": "ג׳ורג׳ רמוניין",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "sigal"
+      ],
+      "children": [
+        "jere",
+        "adam"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "erez",
+      "name": "ארז בהט",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "rona"
+      ],
+      "children": [
+        "nir"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "arik",
+      "name": "אריק שפטל",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "noa"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ravit",
+      "name": "רוית ערב",
+      "sex": "f",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "yuval"
+      ],
+      "children": [
+        "shirb",
+        "ronb"
+      ],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ezra",
+      "name": "עזרא שאול",
+      "sex": "m",
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "inbaln"
+      ],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "title": "מדלטין לירושלים",
+      "people": [
+        "avz",
+        "rachel",
+        "israel"
+      ],
+      "text": [
+        "אברהם צבי קוקר, אברם הירש בפי המשפחה, היה חייט בדלטין שבמזרח גליציה. ב־1874 עלה לארץ עם אשתו רחל. בנם ישראל היה בן שמונה.",
+        "הפרנסה בירושלים הייתה דחוקה. כשלא נמצאה די עבודה נסע אברהם צבי למצרים, עבד שם כשנה וחזר במצב טוב יותר. הוא ואשתו קבורים בהר הזיתים, בחלקה של אנשי קוסוב, העיר הסמוכה לדלטין."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        }
+      ]
+    },
+    {
+      "title": "עשרה נערים ומברשת אחת",
+      "people": [
+        "israel",
+        "hanarachel",
+        "hmz",
+        "ea"
+      ],
+      "text": [
+        "אחרי בר המצווה חזר ישראל לדלטין ולימד חמש שנים ילדי יהודים בכפרים. בגיל 18 שב לירושלים ונישא לחנה רחל. הוא ניסה למכור גבינה מצפת ודגים מטבריה, ובגיל 20 נסע למצרים ולמד לייצר מברשות.",
+        "מברשות נעליים לא נמכרו: רוב הירושלמים נעלו סנדלים. ישראל עבר למברשות סיוד, והעסק גדל יחד עם הבנייה בארץ. ב־1897 שכר חנות ובית מלאכה מחוץ לשער יפו והעסיק עד עשרה נערים. כמעט הכול נעשה ביד.",
+        "ב־1924 פתח שני בתי מלאכה ביפו לבניו: לחיים בחנויות מוסטקים, ולאליהו ליד הסראיה."
+      ],
+      "sources": [
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "title": "המניין של ישראל קוקר",
+      "people": [
+        "israel"
+      ],
+      "text": [
+        "ב־1910 נוסדה בירושלים אגודת בעלי המלאכה ״אגודת אחים״, וישראל נבחר לעמוד בראש הוועד. ביוזמתו הוקמה לה קופת הלוואות, בהסכם עם בנק אנגלו־פלשתינה.",
+        "בימי הטורקים היה מוכתר, והוטל עליו גם לגייס אנשים למלחמה בארבה. שמונה שנים היה חבר במשפט השלום העברי בירושלים. הוא היה גבאי ובעל תפילה בשערי חסד, וייסד בית תפילה שנקרא ״המניין של ישראל קוקר״."
+      ],
+      "sources": [
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        },
+        {
+          "title": "תדהר, עמ׳ 668",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        }
+      ]
+    },
+    {
+      "title": "שליח באמריקה",
+      "people": [
+        "shlomo",
+        "hdina",
+        "asher",
+        "moshey",
+        "breina"
+      ],
+      "text": [
+        "שלמה קוקר, המלמד מירושלים, יצא לאמריקה ב־1914 לאסוף כספים, וכנראה נשאר שם 12 שנים. בתו חיה דינה ובעלה אשר נסעו אליו ב־1915, אחרי חתונתם. גם בנו משה היה איתו. משה טבע ומת צעיר, ואין פרטים על המקום.",
+        "שלמה וחנה בריינה גרו בקומת קרקע בשערי חסד. מול החלונות, מעבר לרחוב, עמד בקומה השנייה בית המדרש של החסידים."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "הקרן של הרועה",
+      "people": [
+        "hrivka"
+      ],
+      "text": [
+        "חיה רבקה נולדה בעיירה קטנה ליד אודסה. הסבא פרנס את המשפחה, שגידלה תפוחי אדמה, סלק וירקות והחזיקה כמה פרות. אביה למד תורה. לנשים היה אסור ללמוד, והיא למדה קרוא וכתוב בסתר.",
+        "כל ימיה התגעגעה לשם. היא סיפרה איך הלכה לאיבוד בשדה חיטה, איך קטפו הילדים יגדס, מין פטל, ואיך עבר הרועה מבית לבית עם קרן יער ואסף את הפרות לאחו. בבוקר רחצה את פניה בחלב, ומתחת לחתך בגזע העץ העמידו דלי ואספו את הנוזל המתוק שטפטף ממנו.",
+        "בגיל 12 עלתה לארץ. אביה המשיך ללמוד, והיא ואמה פרנסו את הבית מתיקון לבנים. אחיה נשלחו לעבוד, אחד אצל קצב ואחד בבית דפוס. במלחמת העולם הראשונה מת אביה מרעב."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "האוטובוס ליד צריפין",
+      "people": [
+        "frida"
+      ],
+      "text": [
+        "ביום ראשון, 17 בספטמבר 1939, ד׳ בתשרי ת״ש, נהרגה פרידה עליזה קוקר בת ה־17 בתאונה של רכבת ואוטובוס שעלה באש. היא נקברה בקבר אחים בנחלת יצחק.",
+        "סוכנות JTA דיווחה למחרת על רכבת שהתנגשה באוטובוס של אגד ליד סרפנד, היא צריפין: 18 נוסעים נהרגו ותשעה נפצעו קשה. השערה לא מבוססת: זו אותה תאונה. התאריך והתיאור מתאימים, אבל שמות ההרוגים אינם בידיעה."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "JTA, 18 בספטמבר 1939",
+          "url": "https://www.jta.org/archive/18-jews-killed-9-wounded-in-train-bus-collision-in-palestine"
+        }
+      ]
+    },
+    {
+      "title": "חנות הצבעים ברחוב לונץ",
+      "people": [
+        "azn",
+        "pnina"
+      ],
+      "text": [
+        "פנינה לוי נכנסה לקנות בחנות הצבעים שקולניק ברחוב לונץ בירושלים. מאחורי הדלפק עבד אברהם צבי. כשיצאו לבלות לפני החתונה, נשלחו שתיים מאחיותיה בעקבותיהם, לשמור שלא ייגעו זה בזה.",
+        "הם נישאו ב־16 בספטמבר 1937 בבית הקטן של אביה, הטייח חיים נתן לוי, ברחוב יפו ליד רוממה. פנינה הבכורה שלטה באחיות ביד רמה, ואחרי החתונה הן חגגו פעם נוספת: סוף סוף עזבה את הבית.",
+        "אחר כך התהפכו היוצרות, ואחותה חוה נישאה לשמואל בביתם של פנינה ואברהם, ברחוב אדלר (חגיז) 2."
+      ],
+      "sources": [
+        {
+          "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+          "url": null
+        },
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "הדרכון המשותף",
+      "people": [
+        "pnina"
+      ],
+      "text": [
+        "ב־1932 קיבל חיים נתן לוי אישור עלייה, ורצה לקחת איתו את בתו הבכורה. המשפחה ניסתה לשנות את תאריך הלידה של פנינה ולצלם אותה כך שתיראה מבוגרת, כדי שתעבור כאשתו. הדרכון המשותף נשמר, אבל התוכנית לא הצליחה, והוא עלה לבדו.",
+        "פנינה, אמה וששת אחיה ואחיותיה הגיעו לנמל חיפה באפריל 1935, באונייה ״פולוניה״."
+      ],
+      "sources": [
+        {
+          "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "מקוקר לנתיב",
+      "people": [
+        "azn",
+        "aharon",
+        "moshen",
+        "yosef",
+        "gadi",
+        "ora",
+        "hedvar"
+      ],
+      "text": [
+        "שלושה מבניהם של חיים דן וחיה רבקה, אברהם צבי, אהרון יהודה ומשה, החליפו את השם קוקר לנתיב. האח יוסף נשאר קוקר, אבל ילדיו בחרו שמות משלהם: גדי לקח את השם נוה, אורה את השם רואה, וחדוה ובעלה יורם בחרו יחד ברמון, לקראת החתונה."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "ארוחת צהריים בבית הכרם",
+      "people": [
+        "israelbd",
+        "bilha"
+      ],
+      "text": [
+        "ישראל בן־דוד עלה לארץ לבדו בגיל 13, אחרי כניסת הנאצים לאוסטריה ב־1938, והגיע למוסד ״אהבה״ בקריית ביאליק. בגיל 18 התגייס לצבא הבריטי. במלחמת העצמאות נפצע בירושלים, והיה קצין במבצע חורב.",
+        "אחרי המלחמה לימד, ניקד והגיה. הוא עזר לפרופ׳ טור־סיני להשלים את מילון בן־יהודה, ועבד עם אברהם אבן־שושן על ניקוד מילונו. מ־1967 ועד 1998 עבד במילון ההיסטורי של האקדמיה ללשון העברית.",
+        "בתו לחן סיפרה על אמה בסמינר בבית הכרם: היא אמרה שאין לה כסף לארוחת הצהריים, והוא שילם במקומה. כך תואר בדברי ההספד: נדיב לאחרים וחסכן לעצמו."
+      ],
+      "sources": [
+        {
+          "title": "האקדמיה ללשון העברית, לזכרו של ישראל בן־דוד",
+          "url": "https://hebrew-academy.org.il/%D7%9C%D7%96%D7%9B%D7%A8%D7%95-%D7%A9%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%9F%D6%BE%D7%93%D7%95%D7%93"
+        }
+      ]
+    },
+    {
+      "title": "שלומית על הבמה",
+      "people": [
+        "shlomit"
+      ],
+      "text": [
+        "שלומית נתיב, בתו של משה, שירתה בלהקת פיקוד צפון. אחרי הצבא הצטרפה ללהקת פיקוד דיזנגוף, שהוקמה ב־1969, ושמה מופיע ברשימת חברי הלהקה בכתבה של מעריב. היא נפטרה בגיל 52."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מעריב, סיפורה של להקת פיקוד דיזנגוף",
+          "url": "https://www.maariv.co.il/culture/music/Article-1130686"
+        }
+      ]
+    },
+    {
+      "title": "הסדר ששמר על העברית",
+      "people": [
+        "im"
+      ],
+      "text": [
+        "ישראל מרדכי קוקר היה שמש השטיבלך בבית ישראל בירושלים, קרא בתורה בשכר ותיקן ספרי תורה. ובחול היה סדר בבית הדפוס לויא בתל אביב, שבו נדפסו ספרי לימוד. הוא בדק את הניקוד ודאג לעברית תקינה.",
+        "במלחמת העצמאות עבר עם משפחתו ליפו, לאזור חסן בק, ומשם לרמת אביב, שם היה חזן בבית הכנסת ברודצקי."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "שתי אחיות",
+      "people": [
+        "im",
+        "fruma",
+        "esther"
+      ],
+      "text": [
+        "פרומה, אשתו הראשונה של ישראל מרדכי, מתה ביוני 1925 בלידת בתה. אחותה אסתר הייתה אז נערה שובבה, בת 15 בערך. אמן רצתה מאוד בשידוך, כי ישראל מרדכי היה אדם נעים, ולחצה על אסתר להתקרב אליו. כעבור שנה נישאו.",
+        "את הסיפור מסרה חסידה. השערה לא מבוססת: חסידה היא הבת שנולדה באותו יום. אביהן של האחיות, אליהו, היה זגג, ויצר את הוויטרז׳ במנזר הגרמני בירושלים."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "title": "מטבע הזהב של הקיסר",
+      "people": [
+        "nechama",
+        "shimon"
+      ],
+      "text": [
+        "נחמה קוקר נסעה לאוסטריה לטיפול רפואי. באותם ימים ביקר הקיסר פרנץ יוזף בבית החולים, וראה אישה שוכבת במיטתה במטפחת ראש. הוא שאל מהיכן היא, ונחמה ענתה: מפלשתינה. הקיסר הוציא מטבע זהב ונתן לה.",
+        "כך סיפרה נכדתה, רחל קופילביץ, ליצחק נתיב."
+      ],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    }
+  ],
+  "openQuestions": [
+    {
+      "question": "מה היה בעמוד 11 של הדוח?",
+      "details": "העמוד חסר, והוא בא מיד אחרי שמעון חיים קוקר. מספרי הענפים לפניו ואחריו רצופים, ולכן כנראה לא חסר בו ענף שלם, אבל ייתכן שאבד מידע על שמעון חיים ונחמה."
+    },
+    {
+      "question": "מי הוריה של רחל קופילביץ?",
+      "details": "היא נכדתה של נחמה, ואינה מופיעה בדוח. השערה לא מבוססת: היא בתה של חוה גרינגלז, הבת היחידה של נחמה בדוח. השערה לא מבוססת: רחל קופילוביץ בת אברהם, שהובאה לקבורה בבית העלמין ירקון ב־13 בינואר 2013, היא אותה רחל. בעלה של חוה היה אברהם דוד, אבל הכתיב שונה מעט ואין הוכחה."
+    },
+    {
+      "question": "מי ילדיהם של חיים מרדכי, אליהו, איילה, חיה דינה, ישראל מרדכי, ניסן ועליזה?",
+      "details": "הדוח מפרט את הדורות הצעירים רק אצל חיים דן. על ילדי האחרים הוא לא אומר כלום, מלבד בתה של פרומה, שנולדה ב־1925. השערה לא מבוססת: שמה חסידה."
+    },
+    {
+      "question": "מתי נולד שלמה קוקר?",
+      "details": "לפי הדוח הוא יליד חברון. העלייה ב־1874 ולידת בנו חיים דן ב־1888 לא מתיישבות עם זה."
+    },
+    {
+      "question": "היכן טבע משה, בנו של שלמה?",
+      "details": "ידוע רק שהיה עם אביו בארצות הברית, אחרי 1914."
+    },
+    {
+      "question": "מה הקשר של נחמה לבית בור לרב קוק?",
+      "details": "הדוח מציין שהייתה בת דודתו. הקשר לא נבדק במקור אחר."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+      "url": null
+    },
+    {
+      "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+      "url": null
+    },
+    {
+      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+    },
+    {
+      "title": "תדהר, עמ׳ 668",
+      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+    },
+    {
+      "title": "מאגר הקברים של הר הזיתים: שלמה קוקר",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+    },
+    {
+      "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+    },
+    {
+      "title": "מאגר הקברים של הר הזיתים: חיים שמעון קוקר",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35981"
+    },
+    {
+      "title": "JTA, 18 בספטמבר 1939",
+      "url": "https://www.jta.org/archive/18-jews-killed-9-wounded-in-train-bus-collision-in-palestine"
+    },
+    {
+      "title": "מעריב, סיפורה של להקת פיקוד דיזנגוף",
+      "url": "https://www.maariv.co.il/culture/music/Article-1130686"
+    },
+    {
+      "title": "KehilaLinks, ציר הזמן של דלטין",
+      "url": "https://kehilalinks.jewishgen.org/delyatin/Chrono.htm"
+    },
+    {
+      "title": "Geni, משפחת קוקר",
+      "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    },
+    {
+      "title": "עץ משפחת ברומברג חלפין",
+      "url": "../bromberg-halpin/index.html"
+    },
+    {
+      "title": "עץ משפחת דאין קוגן",
+      "url": "../dain-kogan/index.html"
+    },
+    {
+      "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+      "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+      "title": "האקדמיה ללשון העברית, לזכרו של ישראל בן־דוד",
+      "url": "https://hebrew-academy.org.il/%D7%9C%D7%96%D7%9B%D7%A8%D7%95-%D7%A9%D7%9C-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%9F%D6%BE%D7%93%D7%95%D7%93"
+    },
+    {
+      "title": "האקדמיה ללשון העברית, מאמריו של ישראל בן־דוד",
+      "url": "https://hebrew-academy.org.il/authors/%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%9F-%D7%93%D7%95%D7%93/"
+    },
+    {
+      "title": "הודעת אבל, רחל קופילוביץ, ינואר 2013",
+      "url": "https://www.avelim.co.il/%D7%A8%D7%97%D7%9C-%D7%A7%D7%95%D7%A4%D7%99%D7%9C%D7%95%D7%91%D7%99%D7%A5-%D7%96%D7%9C/"
+    },
+    {
+      "title": "KehilaLinks, גלויות מדלטין, 1905 עד 1929",
+      "url": "https://kehilalinks.jewishgen.org/Delyatin/delatynpics.asp"
+    },
+    {
+      "title": "עץ נתיב הלוי",
+      "url": "../nativ-halevi/index.html"
+    },
+    {
+      "title": "הכיתוב על מצבת פנינה נתיב, באר שבע",
+      "url": null
+    }
+  ]
+}
