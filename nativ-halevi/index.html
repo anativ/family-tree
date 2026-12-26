@@ -105,10 +105,10 @@ const src=s=>s.split(' ').map(k=>R[k][1]?`<a href="${R[k][1]}">${R[k][0]}</a>`:R
 const lk=i=>`<button class="lk" data-p="${i}">${P[i].n}</button>`;
 
 // העץ
-const U=114,H=170,W=108,X=Math.max(...Object.values(P).map(p=>p.x)),wd=X*U+W,ht=5*H+136,cx=i=>(X-P[i].x)*U+W/2,ty=i=>P[i].r*H;
+const U=114,H=170,W=108,xs=Object.values(P).map(p=>p.x),X=Math.max(...xs),wd=(X-Math.min(...xs))*U+W,ht=5*H+136,cx=i=>(X-P[i].x)*U+W/2,ty=i=>P[i].r*H;
 let d='',hot='';
-for(const [a,c] of F){
- const m=a.reduce((s,i)=>s+cx(i),0)/a.length,y=ty(a[0])+28,b=ty(a[0])+H-14,dir=a.every(i=>P[i].d);
+for(const [a,c,up=0] of F){
+ const m=a.reduce((s,i)=>s+cx(i),0)/a.length,y=ty(a[0])+28,b=ty(a[0])+H-14+up,dir=a.every(i=>P[i].d);
  if(a[1]){const s=`M${Math.min(...a.map(cx))+28} ${y}H${Math.max(...a.map(cx))-28}`;d+=s;if(dir)hot+=s}
  if(!c.length)continue;
  const xs=c.map(cx).concat(m),top=a[1]?y:ty(a[0])+86;
