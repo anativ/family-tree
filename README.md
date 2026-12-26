@@ -26,6 +26,7 @@
 - `dain-kogan/*.jpg`: תצלומי המשפחה, מאתר הקשר הרב-דורי
 - `kuker/index.html`: העמוד, העיצוב והלוגיקה
 - `kuker/people.js`: האנשים, הסיפורים, השאלות הפתוחות והמקורות
+- `kuker/data.json`: כל הנתונים של העץ בקובץ אחד. `kuker/export.js` בונה אותו
 - `nativ-halevi/index.html`: העמוד, העיצוב והמפה
 - `nativ-halevi/data.js`: האנשים, הקשרים, הסיפורים והשאלות הפתוחות
 

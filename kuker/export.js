@@ -1,0 +1,11 @@
+// נתוני העץ במבנה אחיד להורדה. משמש גם את הכפתור בעמוד וגם את make-public.js, שכותב את data.json
+function toData(P,ST,OPEN,SRC){
+ const ids=Object.keys(P),src=a=>a.map(k=>({title:SRC[k][0],url:SRC[k][1]||null})),clean=t=>t.replace(/\{\{(.+?)\}\}/g,'השערה לא מבוססת: $1');
+ const people=ids.map(k=>{const p=Object.assign({},P[k],P[k].priv),mates=x=>ids.filter(i=>P[i].w===x),par=p.p?[p.p,...(P[p.p].mom?[P[p.p].mom]:mates(p.p).length===1?mates(p.p):[])]:[];
+  const ch=p.w?(mates(p.w).length===1||P[p.w].mom===k?ids.filter(i=>P[i].p===p.w):[]):ids.filter(i=>P[i].p===k);
+  const o={id:k,name:p.n,sex:p.x||null,living:!!p.live,birth:p.b||null,death:p.d||null,deathHebrew:p.dh||null,married:p.m||(p.w&&mates(p.w).length===1&&Object.assign({},P[p.w],P[p.w].priv).m)||null,burial:p.g||null,parents:par,spouses:p.w?[p.w]:mates(k),children:ch,bio:p.t||null,note:p.note||null,unprovenGuess:p.guess||null,stories:ST.filter(s=>s[1].includes(k)).map(s=>s[0]),sources:src(p.src)};
+  if(p.img)o.images=p.img.map(i=>({file:i[0],caption:i[1]}));
+  return o});
+ return {tree:'משפחת קוקר',people,stories:ST.map(s=>({title:s[0],people:s[1],text:s[2].map(clean),sources:src(s[3])})),openQuestions:OPEN.map(o=>({question:o[0],details:clean(o[1])})),sources:src(Object.keys(SRC))}
+}
+if(typeof module!=='undefined')module.exports=toData;
