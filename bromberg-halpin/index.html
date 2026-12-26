@@ -104,6 +104,7 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 <li><b class="t">אברהם יצחק ורבקה לאה ברומברג</b><p>ב־Geni מופיע אברהם יצחק ברומברג, יליד 2 ביולי 1832 באוסטרוב מזובייצקה, עם אישה בשם רבקה לאה ובן בשם אליהו אליעזר הלוי. שלושת השמות זהים לעץ שלכם. <a href="https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558">Geni</a></p><div class="lv l2"><i><u></u></i>סביר מאוד, דורש אימות</div></li>
 <li><b class="t">וולף הרשק ובלומה לבית בוינוס</b><p>הוריו של אברהם יצחק. וולף נולד ב־1788 לפי Geni, וב־1800 לפי אילן ב־MyHeritage, שמוסיף כי נפטר לפני 1861. <a href="https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840">Geni</a>, <a href="https://www.myheritage.de/names/wolf_bromberg">MyHeritage</a></p><div class="lv l2"><i><u></u></i>סביר, התאריכים חלוקים</div></li>
 <li><b class="t">הרשק ברומברג וחיים בוינוס</b><p>הרשק, יליד 1770 באוסטרוב, מופיע כאביו של וולף באילן אחד ב־MyHeritage. חיים נגזר משם האב הרשום אצל בלומה, Chaimowna, כלומר ״בת חיים״.</p><div class="lv l1"><i><u></u></i>מקור יחיד</div></li>
+<li><b class="t">קוקר, נתיב ודיסקין־ינובר</b><p>מצבות בהר הזיתים מאשרות שני קשרים: שלמה קוקר היה בנו של אברהם צבי, ואשתו בריינה הייתה בתו של שמחה שלמה, בנו של ר׳ אברהם יאניווער שעלה לירושלים ב־1853. הקשר בין חיים דן קוקר לשלמה מופיע רק ב־Geni. <a href="https://cityofdavid.org.il/locating-graves-mount-of-olives/">מאגר הקברים</a></p><div class="lv l2"><i><u></u></i>מבוסס ברובו, חוליה אחת דורשת אימות</div></li>
 </ol>
 <div class="warn"><h3>החוליה שכדאי לאמת קודם</h3><p>מי היו הוריו של אליהו אליעזר? המסמכים לא מציינים אותם. ספר הזיכרון של אוסטרוב מונה לאברהם יצחק שמונה ילדים מאשתו פייגה זיסל, בלי להזכיר את אליהו אליעזר או את רבקה לאה. ההסבר הסביר הוא נישואים ראשונים לרבקה לאה: הוא נולד בסביבות 1851, והבת הבכורה של פייגה ב־1858. שם האב על המצבה בוורשה יכריע. עד אז כל הענף מאוסטרוב הוא השערה מבוססת.</p></div>
 </div></section>
@@ -268,7 +269,7 @@ const build=(id,g,stop)=>{
  return{N,E,px,w:Math.max(w,s+row.length)}};
 for(const k in CH)if(k!='main')lay[k]=build(CH[k][1],0,CH[k][2]);
 
-const UX=114,RY=106,W=102,H=56,PAD=26,col={B:'#ffffff',S:'#7fe3bd',H:'#ffb0a3',R:'#bcd9ff',L:'#eec4ff'};
+const UX=114,RY=106,W=102,H=56,PAD=26,col={B:'#ffffff',S:'#7fe3bd',H:'#ffb0a3',R:'#bcd9ff',L:'#eec4ff',K:'#ffd98a',D:'#a8e6f0',G:'#d6e89a'};
 // תפריט לנייד
 const M=$('menu'),mq=matchMedia('(max-width:900px)');
 const menu=(on,top)=>{const o=!!on&&mq.matches;M.classList.toggle('open',o);document.documentElement.classList.toggle('lock',o);M.inert=mq.matches&&!o;$('mopen').setAttribute('aria-expanded',o);if(top&&mq.matches)scrollTo(0,0)};
@@ -321,8 +322,8 @@ const age=(i,ev)=>{const n=P[i],b=exact(n.b),e=exact(ev),by=+y(n.b),ey=+y(ev);if
 
 // מצבה או נר
 const SUR=/ ?(לבית .*|ברומברג( הלוי)?|רובינשטיין|בלומנקופף|פינקלשטיין|אורזל|קנטור|חרו|חרי|אלמן|חלפין|באומן|שיין|פיזיץ|זילברייך|זיברט|דודסון|קופרמן|שוורצאואר|גולדברג|בוינוס|רטינג)\b|\s*\(.*?\)/g;
-const LEV=new Set(['hersh']);{let c=1;while(c){c=0;for(const [a,b,ch] of FAM){const f=[a,b].find(k=>k&&P[k].g=='m');if(LEV.has(f))for(const k of ch)if(P[k].g=='m'&&!LEV.has(k)){LEV.add(k);c=1}}}}
-const given=i=>nm(i).replace(/ ?לבית .*/,'').replace(/ ?\(.*?\)/g,'').split(' ').filter(w=>!/^(ברומברג|הלוי|רובינשטיין|בלומנקופף|פינקלשטיין|אורזל|קנטור|חרו|חרי|אלמן|חלפין|באומן|שיין|פיזיץ|זילברייך|זיברט|דודסון|קופרמן|שוורצאואר|גולדברג|בוינוס|רטינג|גרוסמן)$/.test(w)).join(' ');
+const LEV=new Set(['hersh','kcnl']);{let c=1;while(c){c=0;for(const [a,b,ch] of FAM){const f=[a,b].find(k=>k&&P[k].g=='m');if(LEV.has(f))for(const k of ch)if(P[k].g=='m'&&!LEV.has(k)){LEV.add(k);c=1}}}}
+const given=i=>nm(i).replace(/ ?לבית .*/,'').replace(/ ?\(.*?\)/g,'').split(' ').filter(w=>!/^(ברומברג|הלוי|רובינשטיין|בלומנקופף|פינקלשטיין|אורזל|קנטור|חרו|חרי|אלמן|חלפין|באומן|שיין|פיזיץ|זילברייך|זיברט|דודסון|קופרמן|שוורצאואר|גולדברג|בוינוס|רטינג|גרוסמן|קוקר|נתיב|דיסקין|דיסקין־ינובר|סגל|לוי|ש״ץ|ר׳)$/.test(w)).join(' ');
 const ICO={jug:'<path d="M18 18h24l-4 9c7 6 9 12 9 19 0 9-8 14-17 14s-17-5-17-14c0-7 2-13 9-19z"/><path d="M41 27c14-3 15 16 5 22M20 18l-9-7" fill="none" stroke="#23282a" stroke-width="4"/>',candles:'<path d="M12 30h8v26h-8zM40 30h8v26h-8zM6 56h20v5H6zM34 56h20v5H34z"/><path d="M16 10c5 7 5 12 0 16-5-4-5-9 0-16zM44 10c5 7 5 12 0 16-5-4-5-9 0-16z"/>',star:'<path d="M30 8l19 33H11zM30 52L11 19h38z" fill="none" stroke="#23282a" stroke-width="4"/>'};
 const memo=(n,r)=>{const e=exact(n.d);if(!n.d||n.Q||/לפני/.test(n.d))return '';
  const f=r.par.find(k=>P[k].g=='m'),par=f&&!r.guess&&!n.n?`<div>${G(n,'בן','בת')} ר׳ ${given(f)}</div>`:'';
@@ -418,7 +419,7 @@ const H1=ids.filter(i=>P[i].H);$('nH').textContent=cnt(H1);$('nQ').textContent=c
 $('mem').innerHTML=[['B','צאצאי אליהו אליעזר ורבקה ראדל ברומברג ובני זוגם'],['R','רובינשטיין ואורזל'],['L','בלומנקופף']].map(([f,t])=>`<div><h3>${t}</h3><p>${H1.filter(i=>P[i].f==f).map(i=>`<span>${nm(i)}${y(P[i].b)?` <small>${y(P[i].b)}</small>`:''}</span>`).join(' · ')}</p></div>`).join('');
 
 const line=i=>{const vis=a=>a.filter(k=>!P[k].priv),r=rel(i);r.par=vis(r.par);r.sp=vis(r.sp);r.ch=vis(r.ch);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
-const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר']].map(([f,t])=>{const a=ids.filter(i=>!P[i].priv&&P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר'],['K','קוקר ונתיב'],['D','דיסקין־ינובר'],['G','סגל ולוי']].map(([f,t])=>{const a=ids.filter(i=>!P[i].priv&&P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
 $('find').oninput=()=>{const q=$('find').value.trim();$('hits').innerHTML=q.length<2?'':ids.filter(i=>!P[i].priv&&nm(i).includes(q)).slice(0,12).map(i=>`<button data-p="${i}">${nm(i)}<small>${line(i)||'&nbsp;'}</small></button>`).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
 $('q').oninput=()=>list($('q').value.trim());list($('q').value.trim());
 }
