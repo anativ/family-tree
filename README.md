@@ -7,7 +7,7 @@
 - [`bromberg-halpin/`](bromberg-halpin/): משפחת ברומברג חלפין, https://anativ.github.io/family-tree/bromberg-halpin/
 - [`dain-kogan/`](dain-kogan/): משפחת דאין קוגן, https://anativ.github.io/family-tree/dain-kogan/
 
-בעץ ברומברג חלפין קרובי משפחה חיים מופיעים בלי שמות ובלי פרטים. בעץ דאין קוגן הם מופיעים בשמם, בלי תאריכים ובלי עיסוק.
+קרובי משפחה חיים מופיעים בשני העצים בשמם, בלי תאריכים ובלי עיסוק. מסמכי המקור לא נמצאים כאן.
 
 ## הקבצים
 

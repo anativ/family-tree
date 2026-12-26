@@ -43,7 +43,6 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 #tree svg{position:absolute;inset:0;overflow:visible}
 #tree button{position:absolute;direction:rtl;width:102px;height:56px;padding:3px 6px;border:0;border-radius:15px 4px;background:#fff;color:#14241d;font-weight:700;font-size:14.5px;line-height:1.15;text-align:center;box-shadow:0 3px 0 #0005}
 #tree button.new{background:var(--red);color:#fff}#tree button:hover{filter:brightness(.93)}#tree button.on{outline:4px solid #ffb3c0}
-#tree button.priv{background:color-mix(in srgb,var(--field),#fff 15%);color:#e3f2ea;box-shadow:none;font-weight:600;cursor:default;filter:none}
 #tree small{display:block;font-weight:600;font-size:13px;margin-top:2px}
 @media(max-width:900px){
 html{scroll-padding-top:76px}html.lock{overflow:hidden}
@@ -76,7 +75,7 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 <div class="bar tabs" id="tabs" role="toolbar" aria-label="בחירת עץ"></div>
 <h2 class="g2">קפיצה בעץ המרכזי</h2>
 <div class="bar jump" role="toolbar" aria-label="ניווט בעץ">
-<button data-go="ay0">השורשים</button><button data-go="ee">אליהו אליעזר</button><button data-go="al">אהרון לייב ושרה</button><button data-go="shm">חלפין ובאומן</button><button data-go="eli">שיין</button><button data-go="p12">הדור הצעיר</button>
+<button data-go="ay0">השורשים</button><button data-go="ee">אליהו אליעזר</button><button data-go="al">אהרון לייב ושרה</button><button data-go="shm">חלפין ובאומן</button><button data-go="eli">שיין</button><button data-go="uri">הדור הצעיר</button>
 </div>
 <h2 class="g3">חלקי העמוד</h2>
 <nav aria-label="חלקי העמוד"><a href="#stories">סיפורים</a><a href="#people">כל האנשים</a><a href="#calendar">לוח אזכרות</a><a href="#memorial">לזכרם</a><a href="#evidence">מה מבוסס</a><a href="#names">השמות</a><a href="#towns">העיירות</a><a href="#missing">מה חסר</a></nav>
@@ -189,7 +188,7 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 </style>
 <section id="people" class="band"><div class="in">
 <h2>כל האנשים</h2>
-<p class="lead">קרובי משפחה חיים מופיעים בעץ בלי שמות ובלי פרטים.</p>
+<p class="lead">קרובי משפחה חיים מופיעים בעץ בשמם בלבד, בלי תאריכים ובלי פרטים נוספים.</p>
 <label for="q" class="small" style="display:block;margin-top:18px">חיפוש לפי שם</label><input id="q" type="search" autocomplete="off" style="margin-top:4px">
 <div class="dir" id="dir"></div>
 </div></section>
@@ -216,7 +215,7 @@ figure{margin:40px 0 0}img{display:block;max-width:100%;height:auto;border-radiu
 <li><a href="https://www.jewishgen.org/yizkor/ostrow/ost069.html">משה ברומברג מאוסטרוב</a>: נולד ב־1918, הגיע לארץ ב־1946 ונפל בינואר 1948 בהגנה על תל אביב. ייתכן שהוא מענף אוסטרוב. לא נמצא קשר מוכח.</li>
 </ul></div>
 </div>
-<figure><img src="original.jpg" width="2576" height="1330" alt="צילום העץ המקורי המודפס"><figcaption class="small">העץ המקורי. שמות של קרובים חיים הוסתרו. האיות בעמוד הולך אחריו. שמות שנוספו מהרשת תועתקו מפולנית ומאנגלית.</figcaption></figure>
+<figure><img src="original.jpg" width="2576" height="1330" alt="צילום העץ המקורי המודפס"><figcaption class="small">העץ המקורי. בצילום הזה הוסתרו התיבות של קרובים חיים. האיות בעמוד הולך אחריו. שמות שנוספו מהרשת תועתקו מפולנית ומאנגלית.</figcaption></figure>
 </div></section>
 
 <style>
@@ -284,7 +283,7 @@ const draw=k=>{cur=k;const {N,E}=lay[k],xs=N.map(n=>n.x),mx=Math.max(...xs),mn=M
   if(!e.ks.length){if(e.stub)ln(`M${sx} ${sy}V${ty(e.g)+H+22}`,c,1);continue}
   const by=ty(e.g+1)-24+(e.off||0),q=[...e.ks.map(cx),sx],a=Math.min(...q),b=Math.max(...q);
   ln(`M${sx} ${sy}V${by}`,c,e.guess);if(b-a>1)ln(`M${a} ${by}H${b}`,c,e.guess);e.ks.forEach(v=>ln(`M${cx(v)} ${by}V${ty(e.g+1)}`,c,e.guess))}
- $('tree').innerHTML=`<svg width="${FW}" height="${FH}">${s}</svg>`+N.map(n=>`<button data-p="${n.id}" class="${P[n.id].priv?'priv':P[n.id].o?'':'new'}" style="left:${cx(n.x)-W/2}px;top:${ty(n.g)}px">${SHORT[n.id]||nm(n.id)}${yr(P[n.id])}</button>`).join('');
+ $('tree').innerHTML=`<svg width="${FW}" height="${FH}">${s}</svg>`+N.map(n=>`<button data-p="${n.id}" class="${P[n.id].o?'':'new'}" style="left:${cx(n.x)-W/2}px;top:${ty(n.g)}px">${SHORT[n.id]||nm(n.id)}${yr(P[n.id])}</button>`).join('');
  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==k));$('now').textContent=CH[k][0];zoom(z)};
 const zoom=(n,ax=V.clientWidth/2,ay=V.clientHeight/2)=>{n=Math.min(1.6,Math.max(.05,n));const px=(V.scrollLeft+ax)/z,py=(V.scrollTop+ay)/z;z=n;$('tree').style.transform=`scale(${z})`;$('size').style.width=FW*z+'px';$('size').style.height=FH*z+'px';V.scrollLeft=px*z-ax;V.scrollTop=py*z-ay};
 const go=(i,k=cur)=>{if(!lay[k].N.some(n=>n.id==i))k=Object.keys(CH).find(c=>lay[c].N.some(n=>n.id==i));if(k!=cur)draw(k);if(z<.7)zoom(innerWidth<700?.86:1);const n=lay[k].N.find(n=>n.id==i);V.scrollLeft=cx(n.x)*z-V.clientWidth/2;V.scrollTop=(ty(n.g)+H/2)*z-V.clientHeight/2;document.querySelectorAll('#tree .on').forEach(e=>e.classList.remove('on'));document.querySelector(`#tree [data-p="${i}"]`).classList.add('on')};
@@ -363,9 +362,8 @@ const spOf=i=>FAM.filter(f=>f[0]==i||f[1]==i).map(f=>f[0]==i?f[1]:f[0]).filter(B
 const kin=(me,i)=>{let r=blood(me,i);if(r)return r;for(const s of spOf(i)){const q=blood(me,s);if(q)return{t:s==me?G(P[i],'בעלך','אשתך'):`${G(P[i],'בעלה','אשתו')} של ${nm(s)}`,via:s==me?'':'',sub:s==me?'':`${nm(s)}: ${q.t}`}}
  for(const s of spOf(me)){const q=blood(s,i);if(q)return{t:'קרבת נישואים, דרך '+nm(s),sub:`ל${nm(s)}: ${q.t}`}}return{t:'אין קרבת דם ישירה, קשר דרך נישואים במשפחה'}};
 let me='';try{me=localStorage.getItem('me')||''}catch(e){}if(!P[me])me='';
-{const o=a=>a.map(i=>`<option value="${i}">${nm(i)}</option>`).join(''),seen={},pub=a=>(a||[]).filter(k=>!P[k].priv);
- for(const i of ids)if(P[i].priv&&PAR[i]){let p=pub(PAR[i]),w='ילדי';if(!p.length){p=pub(PAR[i].flatMap(k=>PAR[k]||[]));w='נכדי'}if(p.length)seen[w+' '+p.map(nm).join(' ו')]??=i}
- $('me').innerHTML=`<option value="">בחירה</option><optgroup label="הדור הצעיר">${Object.entries(seen).map(([t,i])=>`<option value="${i}">${t}</option>`).join('')}</optgroup><optgroup label="כל השאר">${o(ids.filter(i=>!P[i].priv).sort((a,b)=>nm(a).localeCompare(nm(b),'he')))}</optgroup>`;$('me').value=me;
+{const o=a=>a.map(i=>`<option value="${i}">${nm(i)}</option>`).join(''),g=n=>ids.filter(i=>(A[i]||[0])[0]==n);
+ $('me').innerHTML=`<option value="">בחירת שם</option><optgroup label="הדור הצעיר">${o(g(7))}</optgroup><optgroup label="דור ההורים">${o(g(6))}</optgroup><optgroup label="כל השאר">${o(ids.filter(i=>(A[i]||[0])[0]<6).sort((a,b)=>nm(a).localeCompare(nm(b),'he')))}</optgroup>`;$('me').value=me;
  $('me').onchange=()=>{me=$('me').value;try{localStorage.setItem('me',me)}catch(e){}if(me){go(me);menu(0,1)}}}
 
 // תמונות וסיפורים שהמשפחה מוסיפה
@@ -392,7 +390,7 @@ const stats=(i,r)=>{if(P[i].n||NOST.has(i))return '';const t=[],lost=(a)=>{const
  if(r.ch.length)t.push(`ילדים ידועים: ${cnt(r.ch)}${lost(r.ch)}.`);
  const u=[...new Set(r.ch.flatMap(c=>rel(c).ch))];if(u.length)t.push(`נכדים ידועים: ${cnt(u)}${lost(u)}.`);
  return t.length?`<p class="small">${t.join('<br>')}</p>`:''};
-const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>{const u=[...new Set(a)],v=u.filter(k=>P[k].priv).length;return[...u.filter(k=>!P[k].priv).map(k=>`<button data-p="${k}">${nm(k)}</button>`),v&&(v==1?'קרוב משפחה חי, בלי שם':v+' קרובי משפחה חיים, בלי שמות')].filter(Boolean).join(', ')},row=(t,v)=>v?`<dt>${t}</dt><dd>${v}</dd>`:'',sec=(t,v)=>v?`<section><h3>${t}</h3>${v}</section>`:'';
+const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>[...new Set(a)].map(k=>`<button data-p="${k}">${nm(k)}</button>`).join(', '),row=(t,v)=>v?`<dt>${t}</dt><dd>${v}</dd>`:'',sec=(t,v)=>v?`<section><h3>${t}</h3>${v}</section>`:'';
  const at=Object.keys(CH).filter(k=>lay[k].N.some(m=>m.id==i)),e=exact(n.d),a=n.d&&n.d!='H'&&!n.Q?age(i,n.d):null,ny=e&&nextY(e),K=me?kin(me,i):null;
  const miss=[!n.b&&'תאריך לידה',!n.bp&&'מקום לידה',!n.d&&!young(i)&&'תאריך פטירה',!n.d&&!young(i)&&'מקום קבורה'].filter(Boolean);
  $('dlg').innerHTML=`<div class="hd ${n.o?'':'new'}"><div><h2 id="dn">${n.name}</h2><p>${n.o?'מהעץ המקורי':'נוסף לעץ'}${n.when?' · '+n.when:''}</p></div><button id="x" aria-label="סגירה">×</button></div><div class="cd">
@@ -408,7 +406,7 @@ const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>{const u=[...new Set(a)],v=u.fi
  <section><h3>להציג בעץ</h3>${at.map(k=>`<button class="lnk" data-at="${k}">${CH[k][0]}</button>`).join('<br>')}</section></div>`;
  paint();form();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;$('x').onclick=()=>$('dlg').close();
  $('dlg').querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{$('dlg').close();go(i,b.dataset.at);V.scrollIntoView({block:'center'})})};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;if(P[i].priv)return;if(b.closest('#hits')){go(i);menu(0,1)}open(i)}else if(e.target==$('dlg'))$('dlg').close()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;if(b.closest('#hits')){go(i);menu(0,1)}open(i)}else if(e.target==$('dlg'))$('dlg').close()});
 
 $('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay','chan','nuch','ep','ay0','jak','zew'].map(i=>{const n=P[i];return `<article><h3>${n.name}</h3><p class="when">${n.when||[y(n.b),n.d=='H'?fate(n):y(n.d)].filter(Boolean).join(' – ')}</p><p>${STORY[i][{nach:1,fz:3,tova:1,al:1,mich:1,ee:2,chan:1,zew:1,sor:1}[i]||0]}</p><button class="more" data-p="${i}">לכרטיס המלא</button></article>`}).join('');
 
@@ -418,9 +416,9 @@ $('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay
 const H1=ids.filter(i=>P[i].H);$('nH').textContent=cnt(H1);$('nQ').textContent=cnt(ids.filter(i=>P[i].Q));
 $('mem').innerHTML=[['B','צאצאי אליהו אליעזר ורבקה ראדל ברומברג ובני זוגם'],['R','רובינשטיין ואורזל'],['L','בלומנקופף']].map(([f,t])=>`<div><h3>${t}</h3><p>${H1.filter(i=>P[i].f==f).map(i=>`<span>${nm(i)}${y(P[i].b)?` <small>${y(P[i].b)}</small>`:''}</span>`).join(' · ')}</p></div>`).join('');
 
-const line=i=>{const vis=a=>a.filter(k=>!P[k].priv),r=rel(i);r.par=vis(r.par);r.sp=vis(r.sp);r.ch=vis(r.ch);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
-const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר'],['K','קוקר ונתיב'],['D','דיסקין־ינובר'],['G','סגל ולוי']].map(([f,t])=>{const a=ids.filter(i=>!P[i].priv&&P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
-$('find').oninput=()=>{const q=$('find').value.trim();$('hits').innerHTML=q.length<2?'':ids.filter(i=>!P[i].priv&&nm(i).includes(q)).slice(0,12).map(i=>`<button data-p="${i}">${nm(i)}<small>${line(i)||'&nbsp;'}</small></button>`).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+const line=i=>{const r=rel(i);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
+const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר'],['K','קוקר ונתיב'],['D','דיסקין־ינובר'],['G','סגל ולוי']].map(([f,t])=>{const a=ids.filter(i=>P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+$('find').oninput=()=>{const q=$('find').value.trim();$('hits').innerHTML=q.length<2?'':ids.filter(i=>nm(i).includes(q)).slice(0,12).map(i=>`<button data-p="${i}">${nm(i)}<small>${line(i)||'&nbsp;'}</small></button>`).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
 $('q').oninput=()=>list($('q').value.trim());list($('q').value.trim());
 }
 </script>
