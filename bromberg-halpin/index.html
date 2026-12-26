@@ -54,6 +54,7 @@
 <li><b class="t">מקס, פלה ורבקה חלפין</b><p>דפי העד ביד ושם, כרטיס האסיר ותעודת הפטירה בארכיון ארולסן מאשרים את מה שאברהם ברומברג כתב בזיכרונותיו.</p><div class="lv l3"><i><u></u></i>מבוסס, כמה מקורות</div></li>
 <li><b class="t">חנוך ורחל רובינשטיין</b><p>המסמכים מוסיפים את שם נעוריה של רחל, ביילקין, את שנות חייהם ואת חמשת אחיה ואחיותיה של רבקה ראדל, על צאצאיהם.</p><div class="lv l3"><i><u></u></i>מבוסס על המסמכים</div></li>
 <li><b class="t">אברהם יצחק ורבקה לאה ברומברג</b><p>ב־Geni מופיע אברהם יצחק ברומברג, יליד 2 ביולי 1832 באוסטרוב מזובייצקה, עם אישה בשם רבקה לאה ובן בשם אליהו אליעזר הלוי. שלושת השמות זהים לעץ שלכם. <a href="https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558">Geni</a></p><div class="lv l2"><i><u></u></i>סביר מאוד, דורש אימות</div></li>
+<li><b class="t">משפחת נתן ורויזע ברומברג</b><p>הרב אברהם יצחק ברומברג כתב על סבתו פייגה זיסל בספר אוסטרוב. <a href="https://www.tidhar.tourolib.org/tidhar/view/17/5152">תדהר, עמ׳ 5152</a> מזהה את הוריו כנתן ורויזע בת חיים שידלובסקי. <a href="https://www.tidhar.tourolib.org/tidhar/view/17/5153">בעמוד הבא</a> מופיעים שמות ילדיו יעקב קופל ופייגה זיסל, שנספו עם אמם ליבע מושע בגטו ורשה. המידע מתייחס לענף אוסטרוב. הקשר לטרספול עדיין דורש אימות.</p></li>
 <li><b class="t">וולף הרשק ובלומה לבית בוינוס</b><p>הוריו של אברהם יצחק. וולף נולד ב־1788 לפי Geni, וב־1800 לפי אילן ב־MyHeritage, שמוסיף כי נפטר לפני 1861. <a href="https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840">Geni</a>, <a href="https://www.myheritage.de/names/wolf_bromberg">MyHeritage</a></p><div class="lv l2"><i><u></u></i>סביר, התאריכים חלוקים</div></li>
 <li><b class="t">הרשק ברומברג וחיים בוינוס</b><p>הרשק, יליד 1770 באוסטרוב, מופיע כאביו של וולף באילן אחד ב־MyHeritage. חיים נגזר משם האב הרשום אצל בלומה, Chaimowna, כלומר ״בת חיים״.</p><div class="lv l1"><i><u></u></i>מקור יחיד</div></li>
 <li><b class="t">קוקר, נתיב ודיסקין־ינובר</b><p>מצבות בהר הזיתים מאשרות שני קשרים: שלמה קוקר היה בנו של אברהם צבי, ואשתו בריינה הייתה בתו של שמחה שלמה, בנו של ר׳ אברהם יאניווער שעלה לירושלים ב־1853. הקשר בין חיים דן קוקר לשלמה מופיע רק ב־Geni. <a href="https://cityofdavid.org.il/locating-graves-mount-of-olives/">מאגר הקברים</a></p><div class="lv l2"><i><u></u></i>מבוסס ברובו, חוליה אחת דורשת אימות</div></li>
@@ -199,7 +200,7 @@ dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decor
 </main>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
-<script src="people.js"></script><script src="stories.js"></script><script src="docs.js"></script><script src="export.js"></script>
+<script src="people.js?v=nat1"></script><script src="stories.js?v=nat1"></script><script src="docs.js"></script><script src="export.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),P={};
@@ -356,7 +357,7 @@ const explorer=FamilyTree({people,families:FAM.map(([a,b,kids,off])=>[[a,b].filt
  first:'al',total:cnt(ids),generations:new Set(Object.values(A).map(([g])=>g)).size,
  charts:lay,more:open,identity:me,kin:(from,to)=>kin(from,to).t,
  remember:id=>{me=id;try{localStorage.setItem('me',id)}catch{}},
- branches:[...Object.entries(CH).map(([key,[name]])=>[key,name]),['ee','אליהו אליעזר'],['al','אהרון לייב ושרה'],['shm','חלפין ובאומן'],['eli','שיין'],['uri','הדור הצעיר']],
+ branches:[...Object.entries(CH).map(([key,[name]])=>[key,name]),['nat','נתן ורויזע ברומברג'],['ee','אליהו אליעזר'],['al','אהרון לייב ושרה'],['shm','חלפין ובאומן'],['eli','שיין'],['uri','הדור הצעיר']],
  links:[['evidence','מחקר','layers'],['stories','סיפורים','book'],['people','לפי ענף','users']],
  key:'',searchHint:id=>y(P[id].b)||P[id].bp||''
 });
@@ -367,7 +368,7 @@ $('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay
  $('cal').innerHTML=Y.slice(0,8).map(li).join('');$('cal2').innerHTML=Y.slice(8).map(li).join('')}
 
 const H1=ids.filter(i=>P[i].H);$('nH').textContent=cnt(H1);$('nQ').textContent=cnt(ids.filter(i=>P[i].Q));
-$('mem').innerHTML=[['B','צאצאי אליהו אליעזר ורבקה ראדל ברומברג ובני זוגם'],['R','רובינשטיין ואורזל'],['L','בלומנקופף']].map(([f,t])=>`<div><h3>${t}</h3><p>${H1.filter(i=>P[i].f==f).map(i=>`<span>${nm(i)}${y(P[i].b)?` <small>${y(P[i].b)}</small>`:''}</span>`).join(' · ')}</p></div>`).join('');
+$('mem').innerHTML=[['B','ברומברג ומשפחותיהם באוסטרוב ובטרספול'],['R','רובינשטיין ואורזל'],['L','בלומנקופף']].map(([f,t])=>`<div><h3>${t}</h3><p>${H1.filter(i=>P[i].f==f).map(i=>`<span>${nm(i)}${y(P[i].b)?` <small>${y(P[i].b)}</small>`:''}</span>`).join(' · ')}</p></div>`).join('');
 
 const line=i=>{const r=rel(i);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
 const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר'],['K','קוקר ונתיב'],['D','דיסקין־ינובר'],['G','סגל ולוי']].map(([f,t])=>{const a=ids.filter(i=>P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};

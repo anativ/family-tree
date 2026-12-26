@@ -4,6 +4,160 @@
  "unverifiedLabel": "השערה לא מבוססת",
  "people": [
   {
+   "id": "melaMother",
+   "name": "רחל, אמה של מלה",
+   "gender": "f",
+   "generation": 0,
+   "about": "בדף העד שמסרה רחל רוזן על אמה מלה נרשם שם האם רחל. כך ידוע שמה של הסבתא. שם משפחתה לא צוין.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "mela"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "יד ושם, עדות רחל גולדבלום רוזן על אמה מלה, פריט 3969908",
+     "url": "https://collections.yadvashem.org/he/names/3969908"
+    }
+   ]
+  },
+  {
+   "id": "fatherCnd",
+   "name": "שלמה קוקר",
+   "gender": "m",
+   "generation": 1,
+   "about": "אביו של חיים דן. על מצבתו בהר הזיתים מופיע שם אביו, אברהם צבי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "motherCnd"
+   ],
+   "children": [
+    "cnd"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "המשך הענף בעץ קוקר",
+     "url": "../kuker/index.html#shlomo"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת שלמה קוקר, הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+    }
+   ]
+  },
+  {
+   "id": "motherCnd",
+   "name": "חנה בריינה קוקר לבית דיסקין",
+   "gender": "f",
+   "generation": 1,
+   "about": "אמו של חיים דן. במצבתה בהר הזיתים נזכרים אביה שמחה שלמה ובעלה שלמה קוקר.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "fatherCnd"
+   ],
+   "children": [
+    "cnd"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "משפחת דיסקין בעץ קוקר",
+     "url": "../kuker/index.html#breina"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת חנה בריינה קוקר, הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+    }
+   ]
+  },
+  {
+   "id": "fatherCrv",
+   "name": "אהרון חיים סגל",
+   "gender": "m",
+   "generation": 1,
+   "about": "אביה של חיה רבקה ואחד מסביו של אברהם צבי נתיב.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "motherCrv"
+   ],
+   "children": [
+    "crv"
+   ],
+   "stories": [],
+   "links": [],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת סגל וקוקר, שיר סגל, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "motherCrv",
+   "name": "ויטא רחל סגל",
+   "gender": "f",
+   "generation": 1,
+   "about": "אמה של חיה רבקה. במצבתה בהר הזיתים צוין שאביה נקרא יוסף.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "fatherCrv"
+   ],
+   "children": [
+    "crv"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "משפחת סגל בעץ קוקר",
+     "url": "../kuker/index.html#vitaseg"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "עץ משפחת סגל וקוקר, שיר סגל, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "name": "מצבת ויטא רחל סגל, הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+    }
+   ]
+  },
+  {
    "id": "yakir",
    "name": "יקיר לוי",
    "gender": "m",
@@ -434,7 +588,9 @@
     "נכדתה מלי אולי נקראה על שמה."
    ],
    "photos": [],
-   "parents": [],
+   "parents": [
+    "melaMother"
+   ],
    "spouses": [
     "izik"
    ],
@@ -453,7 +609,7 @@
    ],
    "links": [
     {
-     "name": "דף העד שמסרה בתו רוחל",
+     "name": "דף העד שמסרה בתה רוחל",
      "url": "https://collections.yadvashem.org/he/names/3969908"
     }
    ],
@@ -472,10 +628,15 @@
    "name": "יצחק פישמן",
    "gender": "m",
    "generation": 2,
-   "about": "מסר ליד ושם דפי עד על משפחתו מדובנו. אביו פנחס, רוקח יליד סלבוטה, ואחיו שמואל נרצחו ב-1941.",
-   "facts": [],
+   "about": "יצחק פישמן מסר עדויות על אביו פנחס, רוקח יליד סלבוטה ובן שמואל, ועל אחיו שמואל שנולד בדובנו ב־1919. בעדות על פנחס נזכרת אשתו סוניה בורמן. בעדות על שמואל הצעיר מוזכרים הוריו פנחס וסוניה.",
+   "facts": [
+    {
+     "name": "עדויות נוספות",
+     "value": "בשתי עדויות נוספות על ויציה ופרל ברונמן, בנות זנבל ואלקה מדובנו, יצחק פישמן מופיע כאחיין. לא ידוע מאיזה צד. הכתיב ברונמן שונה מבורמן."
+    }
+   ],
    "unverified": [
-    "הוא בעלה של שרה. דפי העד שלו ושל שרה רשומים במאגר במספרים עוקבים, ולשניהם אותו שם משפחה."
+    "ייתכן שהיה בעלה של שרה קליין. שם המשפחה המשותף והמספרים העוקבים של דפי העד אינם מוכיחים נישואים."
    ],
    "photos": [],
    "parents": [],
@@ -486,8 +647,20 @@
    "stories": [],
    "links": [
     {
-     "name": "דפי העד שמסר, הראשון מתוך ארבעה",
+     "name": "פנחס פישמן, עדות הבן",
      "url": "https://collections.yadvashem.org/he/names/3975683"
+    },
+    {
+     "name": "שמואל פישמן, עדות האח",
+     "url": "https://collections.yadvashem.org/he/names/3975684"
+    },
+    {
+     "name": "ויציה ברונמן, עדות האחיין",
+     "url": "https://collections.yadvashem.org/he/names/3975685"
+    },
+    {
+     "name": "פרל ברונמן, עדות האחיין",
+     "url": "https://collections.yadvashem.org/he/names/3975686"
     }
    ],
    "sources": [
@@ -509,7 +682,9 @@
      "value": "קליין"
     }
    ],
-   "unverified": [],
+   "unverified": [
+    "ייתכן שיצחק פישמן מדובנו היה בעלה. השם המשותף והמספרים העוקבים של דפי העד הם רמז בלבד."
+   ],
    "photos": [],
    "parents": [
     "klein",
@@ -717,9 +892,14 @@
      "value": "כפר סמיר, חיפה, חלקה ה׳ שורה 73 קבר 27"
     }
    ],
-   "unverified": [],
+   "unverified": [
+    "ברשומה של הספרייה הלאומית מתרפ״ג נזכר חיים דן קוקר כאחד מנציגי צפת בוועד העזרה לבני גליציה המזרחית ובוקובינה. שם האב אינו מצוין בתיאור, ולכן הזיהוי עם חיים דן מהעץ דורש אימות."
+   ],
    "photos": [],
-   "parents": [],
+   "parents": [
+    "fatherCnd",
+    "motherCnd"
+   ],
    "spouses": [
     "crv"
    ],
@@ -741,6 +921,10 @@
     {
      "name": "עץ משפחת קוקר",
      "url": "../kuker/"
+    },
+    {
+     "name": "הספרייה הלאומית, אוסף צפת, ועד העזרה לבני גליציה המזרחית ובוקובינה, תרפ״ג, ARC. 4* 1262 5 229",
+     "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990034628410205171/NLI"
     }
    ]
   },
@@ -771,7 +955,10 @@
    ],
    "unverified": [],
    "photos": [],
-   "parents": [],
+   "parents": [
+    "fatherCrv",
+    "motherCrv"
+   ],
    "spouses": [
     "cnd"
    ],
@@ -1036,6 +1223,10 @@
     {
      "name": "על המצבה",
      "value": "אמנו מורתנו סבתנו האהובה, רודפת צדקה וחסד, אוהבת שלום ובריות"
+    },
+    {
+     "name": "כיוון לבדיקה",
+     "value": "בארכיון בשדלצה, חטיבה 62/602/0, תיק 55 כולל לידות בלוקוב בשנים 1890–1893. בתיאור נזכר גם ספר לשנים 1901–1903, אך בהערות כתוב ששנת 1902 חסרה. בתיק 62 נרשמו נישואים בשנים 1918–1919. טרם אותרה רשומה של צילה עצמה."
     }
    ],
    "unverified": [
@@ -1076,6 +1267,10 @@
     {
      "name": "כרטיס הקבר",
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    },
+    {
+     "name": "קטלוג רישומי הלידות והנישואים בלוקוב",
+     "url": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/56774"
     }
    ],
    "sources": [
@@ -1096,6 +1291,10 @@
     {
      "name": "דפי העד, מאגר השמות של יד ושם",
      "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "הארכיון הממלכתי בשדלצה, רישומי הקהילה היהודית בלוקוב, חטיבה 62/602/0",
+     "url": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/56774"
     }
    ]
   },
@@ -1199,10 +1398,15 @@
    "name": "יונה נטרמן",
    "gender": "m",
    "generation": 2,
-   "about": "איש לוקוב, בעלה של פייגה גולדבלום, שנרצח בשואה. רוחל, גיסתו, מסרה את שמו לספר לוקוב. בעבודה של איציק מופיע יונה כאח נוסף של צילה, בהערה שיש לאמת.",
-   "facts": [],
+   "about": "בדף העד של פייגה גולדבלום נרשם שבעלה היה יונה. בעבודת המשפחה הוזכר יונה כאח אפשרי של צילה, בצירוף הערה שהקשר טעון בדיקה.",
+   "facts": [
+    {
+     "name": "הבדלים בין המקורות",
+     "value": "ברשומת ספר לוקוב ביד ושם השם נכתב יונה נאטעראן והמצהירה מסומנת כאחות. בדף העד של פייגה נטרמן מופיע יונה כבעלה. תעתיקי השם והרישום המשפחתי אינם מספיקים להוכחת הקשר לצילה."
+    }
+   ],
    "unverified": [
-    "הוא יונה, אחיה של צילה, ולכן שם נעוריה של צילה הוא נטרמן."
+    "ייתכן שיונה נטרמן היה אחיה של צילה. שם נעוריה של צילה עדיין דורש אימות."
    ],
    "photos": [],
    "parents": [
@@ -1221,6 +1425,10 @@
     {
      "name": "הרשומה ביד ושם",
      "url": "https://collections.yadvashem.org/he/names/10908232"
+    },
+    {
+     "name": "פייגה נטרמן ובעלה יונה, דף עד",
+     "url": "https://collections.yadvashem.org/he/names/3969910"
     }
    ],
    "sources": [
@@ -1443,6 +1651,10 @@
     {
      "name": "דפי העד שמסרה רוחל",
      "url": "https://collections.yadvashem.org/he/names/13752566"
+    },
+    {
+     "name": "הרישום שבו נזכר יונה כבעלה",
+     "url": "https://collections.yadvashem.org/he/names/3969910"
     }
    ],
    "sources": [
@@ -2152,6 +2364,10 @@
     {
      "name": "תצלום וקורות חיים, עמותת חיל הים",
      "url": "https://amutayam.org.il/memorial/%D7%91%D7%95%D7%A6%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%A6%D7%99%D7%98%D7%94-%D7%96%D7%9C/"
+    },
+    {
+     "name": "ראיון עם אברהם בוצר על הפיקוד בחיל הים",
+     "url": "https://herzl.haifa.ac.il/images/Ichita.pdf"
     }
    ],
    "sources": [
@@ -2173,6 +2389,10 @@
     {
      "name": "אברהם בוצר, אתר הפלמ״ח",
      "url": "https://www.palmach.org.il/memorial/fighterpage/?itemId=74258"
+    },
+    {
+     "name": "ראיון עם אברהם בוצר, אוניברסיטת חיפה, מוסד הרצל",
+     "url": "https://herzl.haifa.ac.il/images/Ichita.pdf"
     }
    ]
   },
@@ -2524,6 +2744,32 @@
    ],
    "children": [
     "shifra"
+   ]
+  },
+  {
+   "parents": [
+    "melaMother"
+   ],
+   "children": [
+    "mela"
+   ]
+  },
+  {
+   "parents": [
+    "fatherCnd",
+    "motherCnd"
+   ],
+   "children": [
+    "cnd"
+   ]
+  },
+  {
+   "parents": [
+    "fatherCrv",
+    "motherCrv"
+   ],
+   "children": [
+    "crv"
    ]
   },
   {
@@ -3416,6 +3662,46 @@
   }
  ],
  "sources": [
+  {
+   "id": "lukArchive",
+   "name": "הארכיון הממלכתי בשדלצה, רישומי הקהילה היהודית בלוקוב, חטיבה 62/602/0",
+   "url": "https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/56774"
+  },
+  {
+   "id": "yvm",
+   "name": "יד ושם, עדות רחל גולדבלום רוזן על אמה מלה, פריט 3969908",
+   "url": "https://collections.yadvashem.org/he/names/3969908"
+  },
+  {
+   "id": "sg",
+   "name": "עץ משפחת סגל וקוקר, שיר סגל, 2019",
+   "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+  },
+  {
+   "id": "stoneS",
+   "name": "מצבת שלמה קוקר, הר הזיתים",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+  },
+  {
+   "id": "stoneB",
+   "name": "מצבת חנה בריינה קוקר, הר הזיתים",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+  },
+  {
+   "id": "stoneV",
+   "name": "מצבת ויטא רחל סגל, הר הזיתים",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+  },
+  {
+   "id": "haifa",
+   "name": "ראיון עם אברהם בוצר, אוניברסיטת חיפה, מוסד הרצל",
+   "url": "https://herzl.haifa.ac.il/images/Ichita.pdf"
+  },
+  {
+   "id": "safed",
+   "name": "הספרייה הלאומית, אוסף צפת, ועד העזרה לבני גליציה המזרחית ובוקובינה, תרפ״ג, ARC. 4* 1262 5 229",
+   "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990034628410205171/NLI"
+  },
   {
    "id": "r",
    "name": "עבודת שורשים משפחת לוי, איציק נתיב"
