@@ -1,4 +1,4 @@
-// This file runs before the first paint on all five pages.
+// This file runs before the first paint on every page.
 const archiveHomeLink = `<a class="home-button" href="../index.html">
   <svg class="symbol" aria-hidden="true" viewBox="0 0 24 24">
     <path d="M3 10 12 2.5 21 10v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/>
@@ -31,7 +31,17 @@ const archiveHomeLink = `<a class="home-button" href="../index.html">
     down: '<path d="m6 9 6 6 6-6"/>'
   };
   const icon = name => `<svg class="symbol ${name}" aria-hidden="true" viewBox="0 0 24 24">${icons[name]}</svg>`;
+  function bindTheme() {
+    setTheme();
+    document.getElementById('theme').onclick = () => {
+      preference = root.dataset.theme === 'light' ? 'dark' : 'light';
+      try { localStorage.setItem(themeKey, preference); } catch {}
+      setTheme();
+    };
+  }
   document.addEventListener('DOMContentLoaded', () => {
+    // The unified tree has its own toolbar.
+    if (document.body.classList.contains('explore')) return bindTheme();
     const home = document.body.classList.contains('home');
     const base = home ? '' : '../';
     const contents = home ? '' : `
@@ -56,12 +66,7 @@ const archiveHomeLink = `<a class="home-button" href="../index.html">
           </div>
         </div>
       </div>`);
-    setTheme();
-    document.getElementById('theme').onclick = () => {
-      preference = root.dataset.theme === 'light' ? 'dark' : 'light';
-      try { localStorage.setItem(themeKey, preference); } catch {}
-      setTheme();
-    };
+    bindTheme();
     const download = document.getElementById('download');
     if (home) {
       const about = document.getElementById('information');
