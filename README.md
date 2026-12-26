@@ -6,8 +6,11 @@
 
 - [`bromberg-halpin/`](bromberg-halpin/): משפחת ברומברג חלפין, https://anativ.github.io/family-tree/bromberg-halpin/
 - [`dain-kogan/`](dain-kogan/): משפחת דאין קוגן, https://anativ.github.io/family-tree/dain-kogan/
+- [`nativ-halevi/`](nativ-halevi/): נתיב הלוי, https://anativ.github.io/family-tree/nativ-halevi/
 
 קרובי משפחה חיים מופיעים בשני העצים בשמם, בלי תאריכים ובלי עיסוק. מסמכי המקור לא נמצאים כאן.
+
+בעץ נתיב הלוי קרובים חיים מופיעים בשמם, בלי תאריכי לידה. מידע לא מאומת מסומן שם ״השערה לא מבוססת״.
 
 ## הקבצים
 
@@ -19,5 +22,7 @@
 - `bromberg-halpin/original.jpg`: צילום העץ המקורי
 - `dain-kogan/index.html`: העמוד כולו, כולל הנתונים
 - `dain-kogan/*.jpg`: תצלומי המשפחה, מאתר הקשר הרב-דורי
+- `nativ-halevi/index.html`: העמוד, העיצוב והמפה
+- `nativ-halevi/data.js`: האנשים, הקשרים, הסיפורים והשאלות הפתוחות
 
 אין שלב בנייה. כדי לראות עץ במחשב, פותחים את `index.html` שלו בדפדפן.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<title>עץ נתיב הלוי</title>
+<meta name="description" content="אילן היוחסין של משפחת לוי מקאלושין ומלוקוב ושל משפחת נתיב, עם הסיפורים שאסף איציק נתיב.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1826);--ink:light-dark(#14263d,#e8eff7);--soft:light-dark(#4d6077,#a5b7cb);--sea:light-dark(#e1ebf4,#14263a);--land:light-dark(#fff,#0d1826);--line:light-dark(#8fa6bd,#4a6480);--hair:light-dark(#c5d3e0,#2b4058);--red:light-dark(#b3263a,#ff8593);--blue:light-dark(#1f5fa8,#86bdf5);--disc:light-dark(#fff,#1d3450);--gold:light-dark(#fff1c9,#3d3413)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",David,serif;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,60px)}h2{font-size:clamp(30px,3.4vw,42px)}h3{font-size:23px}
+p{margin:0 0 10px;max-width:64ch}a{color:var(--blue);text-underline-offset:3px}
+button,select{font:inherit;color:inherit}
+.in{max-width:1320px;margin:auto;padding:0 clamp(16px,3vw,36px)}
+section{padding:clamp(36px,5vw,72px) 0}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+
+.top{background:var(--sea);padding:clamp(20px,3vw,36px) 0 clamp(28px,4vw,48px)}
+.head{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between}
+.head p{margin:8px 0 0;color:var(--soft)}
+.find{display:grid;gap:4px;font-size:16px;font-weight:600}
+select{height:46px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);width:min(280px,100%)}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;align-items:center}
+.jump button{min-height:44px;padding:6px 16px;border:1px solid var(--line);border-radius:8px;background:none;cursor:pointer}
+.jump button:hover{background:var(--bg)}
+.key{font-size:15px;color:var(--soft);display:flex;gap:18px;flex-wrap:wrap;margin-inline-start:auto}
+.key i{display:inline-block;width:26px;border-top:4px solid var(--red);vertical-align:middle;margin-inline-end:6px}
+.key b{display:inline-block;width:16px;height:16px;border:2px dashed var(--line);border-radius:50%;vertical-align:-3px;margin-inline-end:6px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:28px;margin-top:18px;align-items:start}
+#wrap{position:sticky;top:0;overflow-x:auto;overflow-y:hidden;padding:10px 0}
+#tree{position:relative;direction:ltr}
+#tree svg{position:absolute;inset:0;pointer-events:none}
+.n{position:absolute;width:108px;height:128px;padding:0;border:0;background:none;font-weight:600;font-size:15px;line-height:1.15;cursor:pointer;direction:rtl;display:flex;flex-direction:column;align-items:center}
+.n i{display:grid;place-items:center;width:56px;height:56px;margin-bottom:5px;flex:none;border-radius:50%;background:var(--disc) center/cover;border:2px solid var(--line);font:700 23px "Frank Ruhl Libre",serif}
+.n.d i{border:4px solid var(--red)}.n.q i{border-style:dashed}
+.n small{font-weight:400;font-size:13px;color:var(--soft);margin-top:2px}
+.n:hover i{background-color:var(--gold)}
+.n[aria-pressed=true] i{background-color:var(--ink);color:var(--bg)}
+#card{background:var(--bg);border-radius:14px;padding:24px;scroll-margin-top:12px}
+#card h3{font-size:30px}
+#card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:14px 0;font-size:17px}
+dt{color:var(--soft)}dd{margin:0;font-weight:600}
+.pic{width:100%;max-height:340px;object-fit:cover;object-position:top;border-radius:10px;margin:0 0 4px;display:block}
+.cap{font-size:14px;color:var(--soft);margin-bottom:14px}
+.guess{background:var(--gold);border-radius:8px;padding:10px 14px;margin:12px 0;font-size:17px}
+.guess b{display:block;font-size:15px}.guess p{margin:2px 0}
+.lk{border:0;background:none;padding:0;color:var(--blue);cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;text-align:start}
+#card details{border-top:1px solid var(--hair);padding:10px 0}
+summary{cursor:pointer;font:700 19px/1.3 "Frank Ruhl Libre",David,serif;padding:4px 0}
+#card details p{margin-top:8px}
+.src{font-size:15px;color:var(--soft);border-top:1px solid var(--hair);padding-top:12px;margin:4px 0 0}
+
+.way{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:26px;align-items:start}
+#map{width:100%;height:auto;display:block;background:var(--sea);border:1px solid var(--hair);border-radius:14px}
+#map text{font:600 19px Assistant,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:5px;stroke-linejoin:round}
+.trip+.trip{margin-top:30px}
+.trip h3{display:flex;gap:10px;align-items:center}.trip h3 i{width:30px;border-top:5px solid var(--c)}
+.trip ol{list-style:none;margin:10px 0 0;padding:0}
+.trip li{display:grid;grid-template-columns:148px minmax(0,1fr);gap:14px;padding:7px 0;border-top:1px solid var(--hair)}
+.trip b{color:var(--c);font-variant-numeric:tabular-nums}
+
+.tales{background:var(--sea)}
+.ch{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 40px;margin-top:40px}
+.ch>h3{font-size:28px;color:var(--red)}
+.ch>div{columns:2;column-gap:48px}
+.ch article{break-inside:avoid;padding:0 0 28px}
+.ch article h3{margin-bottom:8px}
+.who{font-size:16px;color:var(--soft)}
+.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;list-style:none;margin:20px 0 0;padding:0}
+.open li{border-top:1px solid var(--hair);padding:16px 0}.open b{display:block}
+.srcs{padding-inline-start:20px;margin:18px 0 0}
+@media(max-width:1000px){#wrap{position:static}.work,.way{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr);margin-top:28px}}
+@media(max-width:760px){.ch>div{columns:1}.open{grid-template-columns:minmax(0,1fr)}.key{margin-inline-start:0}.trip li{grid-template-columns:116px minmax(0,1fr)}.find,select{width:100%}}
+</style></head><body>
+<main>
+<section class="top"><div class="in">
+<div class="head"><div><h1>עץ נתיב הלוי</h1><p>משפחת לוי מקאלושין ומלוקוב, משפחת נתיב, והסיפורים שאסף איציק נתיב.</p></div>
+<label class="find">חיפוש אדם<select id="find"></select></label></div>
+<div class="jump" id="jump"><div class="key"><span><i></i>הקו הישיר</span><span><b></b>זהות או קרבה לא סגורה</span></div></div>
+<div class="work"><div id="wrap"><div id="tree"></div></div><aside id="card" aria-live="polite"></aside></div>
+</div></section>
+
+<section><div class="in"><h2>שתי דרכים לארץ ישראל</h2>
+<p style="margin-top:10px">האב נסע לבדו ב-1932. האם והילדים באו אחריו ב-1935, בדרך אחרת. התאריכים לקוחים מהחותמות בדרכונים.</p>
+<div class="way"><svg id="map" viewBox="60 20 600 700" role="img" aria-label="מפת שני המסלולים: חיים נתן מלוקוב דרך טרייסטה ליפו, וצירל והילדים מלוקוב דרך קונסטנצה לחיפה"></svg><div id="trips"></div></div></div></section>
+
+<section class="tales"><div class="in"><h2>הסיפורים</h2><div id="tales"></div></div></section>
+
+<section><div class="in"><h2>מה עדיין לא סגור</h2><ol class="open" id="open"></ol></div></section>
+<section style="padding-top:0"><div class="in"><h2>מקורות</h2><ul class="srcs" id="srcs"></ul></div></section>
+</main>
+<script src="data.js"></script>
+<script>
+{
+const {people:P,families:F,stories:S,sources:R,open:O}=DATA,$=i=>document.getElementById(i);
+// ממזג את השדות הפרטיים, אם הם קיימים בגרסה הזאת
+for(const p of Object.values(P)){const v=p.priv||{};if(v.bio)p.bio=v.bio;p.facts=[...(p.facts||[]),...(v.facts||[])]}
+for(const s of S)s.h=s.h.map(x=>x.priv||x);
+const bd=t=>t.replace(/\d+–\d+/g,m=>`<bdi dir="ltr">${m}</bdi>`);
+const src=s=>s.split(' ').map(k=>R[k][1]?`<a href="${R[k][1]}">${R[k][0]}</a>`:R[k][0]).join(', ');
+const lk=i=>`<button class="lk" data-p="${i}">${P[i].n}</button>`;
+
+// העץ
+const U=114,H=170,W=108,X=Math.max(...Object.values(P).map(p=>p.x)),wd=X*U+W,ht=5*H+136,cx=i=>(X-P[i].x)*U+W/2,ty=i=>P[i].r*H;
+let d='',hot='';
+for(const [a,c] of F){
+ const m=a.reduce((s,i)=>s+cx(i),0)/a.length,y=ty(a[0])+28,b=ty(a[0])+H-14,dir=a.every(i=>P[i].d);
+ if(a[1]){const s=`M${Math.min(...a.map(cx))+28} ${y}H${Math.max(...a.map(cx))-28}`;d+=s;if(dir)hot+=s}
+ if(!c.length)continue;
+ const xs=c.map(cx).concat(m),top=a[1]?y:ty(a[0])+86;
+ d+=`M${m} ${top}V${b}M${Math.min(...xs)} ${b}H${Math.max(...xs)}`;
+ for(const k of c){d+=`M${cx(k)} ${b}V${ty(k)}`;if(P[k].d&&a.some(i=>P[i].d))hot+=`M${m} ${top}V${b}H${cx(k)}V${ty(k)}`}}
+const T=$('tree');T.style.width=wd+'px';T.style.height=ht+'px';
+T.innerHTML=`<svg width="${wd}" height="${ht}" fill="none"><path d="${d}" stroke="var(--line)" stroke-width="2"/><path d="${hot}" stroke="var(--red)" stroke-width="4" stroke-linejoin="round"/></svg>`+Object.entries(P).sort((a,b)=>a[1].r-b[1].r||a[1].x-b[1].x).map(([i,p])=>`<button class="n${p.d?' d':''}${p.q?' q':''}" data-p="${i}" aria-pressed="false" style="left:${cx(i)-W/2}px;top:${ty(i)}px"><i${p.img?` style="background-image:url(${p.img[0]})"`:''}>${p.img?'':p.n[0]}</i>${p.n}${p.y?`<small>${bd(p.y)}</small>`:''}</button>`).join('');
+
+// כרטיס אדם
+const wrap=$('wrap'),card=$('card');
+const go=(i,b='smooth')=>{const r=wrap.getBoundingClientRect(),n=T.querySelector(`[data-p=${i}]`).getBoundingClientRect();wrap.scrollBy({left:n.left+n.width/2-r.left-r.width/2,behavior:b})};
+const show=i=>{
+ const p=P[i],up=F.find(f=>f[1].includes(i)),mine=F.filter(f=>f[0].includes(i)),row=[...p.facts];
+ const add=(k,a)=>a.length&&row.push([k,a.map(lk).join(', ')]);
+ if(up){add('הורים',up[0]);add('אחים ואחיות',up[1].filter(x=>x!=i))}
+ add(p.f?'בן זוג':'בת זוג',mine.flatMap(f=>f[0]).filter(x=>x!=i));add('ילדים',mine.flatMap(f=>f[1]));
+ const st=S.filter(s=>s.p.includes(i));
+ card.innerHTML=(p.img?`<img class="pic" src="${p.img[0]}" alt="${p.n}"><p class="cap">${p.img[1]}</p>`:'')+`<h3>${p.n}</h3>${p.y?`<p style="color:var(--soft)">${bd(p.y)}</p>`:''}<p style="margin-top:8px">${p.bio}</p>`
+ +(p.guess?`<div class="guess"><b>השערה לא מבוססת</b>${p.guess.map(g=>`<p>${g}</p>`).join('')}</div>`:'')
+ +`<dl>${row.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`
+ +st.map((s,j)=>`<details${j?'':' open'}><summary>${s.t}</summary>${s.h.map(x=>`<p>${x}</p>`).join('')}</details>`).join('')
+ +`<p class="src">מקור: ${src(p.s)}</p>`;
+ for(const b of T.querySelectorAll('.n'))b.setAttribute('aria-pressed',b.dataset.p==i);
+ $('find').value=i};
+$('find').innerHTML=Object.entries(P).filter(([,p])=>p.n!='בן שנפטר').sort((a,b)=>a[1].n.localeCompare(b[1].n,'he')).map(([i,p])=>`<option value="${i}">${p.n}${i=='hava'?' (בת חיים נתן)':i=='havaz'?' (אחות צילה)':''}</option>`).join('');
+$('find').onchange=e=>{show(e.target.value);go(e.target.value)};
+$('jump').insertAdjacentHTML('afterbegin',[['לוי','edov'],['משפחת צילה','ymeir'],['ילדי חיים נתן וצילה','hava'],['נתיב','hagai'],['גולדבלום ורוזן','ruchel'],['קליין','gitel'],['בוצר','botzer']].map(([t,i])=>`<button data-j="${i}">${t}</button>`).join(''));
+document.addEventListener('click',e=>{
+ const j=e.target.closest('[data-j]');if(j){show(j.dataset.j);go(j.dataset.j);return}
+ const b=e.target.closest('[data-p]');if(!b)return;show(b.dataset.p);
+ if(!b.classList.contains('n'))go(b.dataset.p);
+ const r=card.getBoundingClientRect();if(r.top>innerHeight*.75||r.top<0)card.scrollIntoView({behavior:'smooth'})});
+show('hn');go('hn','instant');
+
+// סיפורים, שאלות ומקורות
+$('tales').innerHTML=[...new Set(S.map(s=>s.g))].map(g=>`<div class="ch"><h3>${g}</h3><div>${S.filter(s=>s.g==g).map(s=>`<article><h3>${s.t}</h3>${s.h.map(x=>`<p>${x}</p>`).join('')}<div class="who">${s.p.map(lk).join(', ')}</div></article>`).join('')}</div></div>`).join('');
+$('open').innerHTML=O.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join('');
+$('srcs').innerHTML=Object.keys(R).map(k=>`<li>${src(k)}</li>`).join('');
+
+// המפה. הקואורדינטות בהיטל מרקטור
+const LAND='M60.1,624.6 64.3,623.7 66.8,626.5 62.8,629.1 59.9,627.8 60.1,624.6ZM-81.6,459.9 -88,457.3 -88,453.3 -83.1,454.4 -80.9,458.3 -81.6,459.9ZM36.1,447.6 37.6,454.9 34.4,479.2 23.2,477.1 21.2,484.9 19.4,486.3 14.3,486 9.2,478 8.8,470.2 9.9,463.3 11.9,463.1 12.1,460 9,457.8 10.4,446.9 4.1,436.6 4.5,430.2 4.9,429 10.3,431.3 15.4,429.5 27,418.9 32,422 35.7,426.3 34.2,428.4 37,431.8 39.5,439.4 39.2,442.7 36.1,447.6ZM30.8,399.2 30.7,405 26.1,415.2 19.7,411.4 17.8,409.2 19.5,405.9 15.8,404.1 16.3,399.3 13.6,399.1 15.4,394.3 12.9,392.3 12.5,390.6 14.8,388.6 12.5,386.5 17.9,379 25.1,375.3 28.9,375.8 29.2,368.9 31.1,366.6 34.2,392.3 30.8,399.2ZM114.2,-12.2 113.9,-20.5 115.3,-24.1 119.3,-26.4 124.4,-21.1 122.8,-17.5 126.2,-11.8 120.6,-12.7 118,-9.2 114.2,-12.2ZM82.9,-25.6 76.1,-23.7 66.8,-29.2 67.3,-35.6 71.7,-36.1 82.2,-30.5 82.9,-25.6ZM64.3,-44 64.3,-40.2 59.2,-28.2 57.7,-32.2 64.3,-44ZM57.8,-39.9 43.7,-44.2 40.9,-51.6 41,-57.8 50.3,-61.5 55.1,-59.4 58.2,-61.5 62,-50.3 61.2,-43 57.8,-39.9ZM92.8,-55.9 96.5,-52.8 97.1,-48.9 90,-45.1 89.1,-30.8 85,-29.2 82.3,-34.7 80.4,-45.1 72.3,-45.7 69.7,-50.6 70.2,-55.9 68.7,-61.1 66.2,-62.8 65.5,-65.8 73.1,-67 76.5,-74.5 79.8,-75 81.3,-73.1 81.2,-66.1 84.1,-64.9 86.6,-72.7 85.1,-75.5 86.5,-76.7 100.8,-76.7 99.6,-73.5 100.5,-64.4 93.3,-58.6 92.8,-55.9ZM135.9,-53.2 127.8,-54.4 117.1,-51.2 107.5,-53.8 109.4,-66.9 103.9,-76.7 141.8,-76.7 136.7,-70.1 136.5,-66.1 139.5,-58.3 135.9,-53.2ZM159.1,518 156.3,529.4 159.1,533 157.8,534 160.5,539.4 157.2,542.7 156.4,548.3 149.1,547.7 143.1,545.3 140.1,540.5 135.1,536.9 129.9,537 113.8,526.5 102.1,523.3 97.6,517 100.1,510.5 104.2,506.9 107.9,511 113.5,506.7 117.7,507 127.4,512.5 143.1,510.7 149.4,507.3 156.6,507.7 165,503.8 167.9,504.5 159.1,518ZM279.2,514 282.5,516.5 285.9,520.1 284,519.5 282,521.3 277.6,516.1 279.2,514ZM275.5,509 274,505.5 271.8,507 271.8,505.8 273.6,502 275.4,502.7 276.4,498.7 277.8,504.5 281.3,508 280.7,510 275.5,509ZM354.8,493.8 358.1,505.8 365,508.6 363.8,512.6 356.7,508.7 352.9,501.1 344.3,499.6 343.6,496.5 335.5,489.5 327.1,487.6 336.9,482.9 341.5,489.1 354.8,493.8ZM257.6,461.2 262.3,461.9 260.6,464.9 263,470.5 266.2,473.2 261.5,470.8 256.2,463.2 257.6,461.2ZM552.6,749.9 543.9,736.8 540.4,725.3 538.4,726.5 538.7,728.4 535.9,734 541.2,741.8 541.9,749.9 -88,749.9 -88,542.6 -71.3,542.6 -59.5,549.4 -42.6,543.5 -33.3,537.4 -31.3,539.6 -23.6,541.9 -16.8,540.6 -17.5,537.2 -12.5,538.1 -2,543.7 18.1,539.8 25.1,534.4 37.2,530.3 40.4,531.2 39.2,533.9 40.3,536 41.7,534.7 41.3,532.7 48.3,534 48.2,538.8 51.3,543.5 50.5,545.8 53.1,547.1 56.6,543 65,538.1 67.2,537.7 68.8,543.2 61.6,553.7 54.8,560.1 55.1,566.2 57,570.2 66.1,577 66.9,585.1 68.6,587.7 59.2,602.7 45.4,615.2 45.1,619.3 47.5,624.8 50.7,628 54,629.8 59.7,629 59.9,633.7 63.8,633.2 65,630.7 67.9,632.4 69.3,637.5 71.7,639.1 70.4,640.7 83.9,644.7 94.2,650.9 104.6,652.4 116.2,649.4 135.5,654.8 143.3,660 157.9,663.1 161.9,669.1 162,674 164.9,682.2 169.5,688.1 178.7,692.3 193.2,693.6 216.2,701 224.2,704.8 234.8,714.1 240.6,717.2 248.4,717.3 255,714.1 264.3,704.2 267.3,697.1 263.1,684.8 262.4,678 266.7,667.6 277.7,658.2 287.4,653.1 295.4,652.5 301.9,648.7 312.2,649.3 332,657.2 332.4,664.7 336.3,667.7 347.6,669.2 354.8,673.1 371.3,673.7 374.6,676.3 379,685.4 382.4,685.9 393.7,683.1 412.9,687 423.4,689.4 429.8,693.6 436.3,694.1 439.3,696.6 451.3,697.8 463.6,703.4 471.4,701 482.4,693.2 488.9,692.4 492.7,687.3 504.3,684.5 496.4,688.4 506,687.2 507.9,683.6 517.5,687.3 525.5,685.1 531,690.3 525.6,686.7 523,691.6 528.2,693.4 530.3,696.7 534.2,694 532.7,691.5 541.3,697.3 552.8,694.8 554.3,696.9 569.9,694.4 575.9,691.3 580.5,686.7 586.9,676 596.4,645 607.5,620 608.3,614.2 615.5,606.3 613.5,595.5 614.8,588.1 613.8,582.8 610.8,578.7 612.5,571.2 615,567.1 611.8,558.7 620.2,549.1 619.9,545 617.1,542.2 608.5,547.3 605.8,550.8 602.7,551.4 587.5,544.8 578.6,550.6 571,559.1 565.3,562.1 545.5,566.1 536.3,562.1 528.5,552.5 511.3,544.7 498.2,543.4 493.8,559.8 489.1,558.7 477.1,562.8 466.9,558.3 462.9,548.2 461.4,547.6 458,548.7 446.7,544.9 442.4,549.5 440.5,549.8 441.9,546.6 429.9,548.4 428.3,546.7 440.1,544.4 445.4,538.9 423.7,540.4 424.6,536.2 429.8,535.2 429.5,532.9 422.8,529 421.3,523 419.5,521.5 423,519.6 423.1,512.6 415.4,510.5 411,506.5 408.8,507.8 402.4,504.2 403.6,501.7 405.1,501.7 404.2,496.2 405.7,494 408.9,496.4 409.1,500.3 410.8,502.6 412,500.3 415,501.6 421.1,499.4 416,498.5 412.8,492.1 418.3,487.1 413.9,485 414.8,480.6 411,475.6 415.7,468.3 398.5,470.6 400,455.7 402.9,454.7 412.3,443.8 424.2,442.2 428.5,446.2 434,445.9 436.7,444.4 434.1,441.5 437.2,440.6 439.7,441.3 439.2,444.7 462.2,444.1 463.2,443.2 457.3,440 463.2,436.6 480.6,434.1 470,432 464.5,428.3 463,426.3 465.2,420 482.2,422 491.6,420.7 501.8,424 511.6,423.3 516.1,417.1 534.7,405.1 558.4,396.6 588.5,398.4 594.1,395.2 597.4,396.3 596.7,400.3 600.5,405.1 606.3,407.9 614.2,405.5 617.2,406.5 619.9,414 624.9,418.4 633.1,415.8 639.5,421.1 668.4,428.6 691.4,423.4 699.8,427 709.8,427.6 735.1,414.1 741.4,405.8 742.8,400.5 735.2,375.1 728.8,372.4 722.4,365.3 714.2,362.8 701.2,352.9 675.8,328.1 664,324 656.8,315.4 648.9,315.5 642.5,306.9 629.8,301.4 636.7,297 631.9,294.5 635.1,292.7 642.7,297.6 652.2,294.3 652.8,290.8 651.5,290.4 651.5,288.4 656.5,281 658.5,274.6 660.3,273.1 661.7,276.7 664,271.7 670.9,271.8 661.7,262.2 658.1,261.8 654.9,254.4 659.3,255 665.1,252.3 671,253.5 669.7,248.7 688,241.3 686.3,234 682.5,233.9 680.4,237 674.7,238.1 672.1,237.8 676.8,234.2 672.7,235 663.9,240.1 649.9,240.3 645.5,245.4 639,246.7 633.5,251.9 628.3,250.3 622.1,253.7 612.2,254.8 602.8,262.5 598.5,269.3 594.3,271.3 600.1,265.8 599.1,260.7 595.4,266.2 590.7,268.6 590.9,275.1 594.5,284.1 604.1,296.2 612.3,293.5 616.3,294.5 619.8,291.9 628.6,293.8 624.7,304 613.1,305.9 608.9,302.9 604.4,303 595.9,312.2 587.8,312.1 582.3,314.7 578.2,320.4 570,325 564.4,323.6 559.9,319.9 563.5,308.9 562.2,303 558.6,300.2 554.1,300 548.2,295.2 541.4,295.8 539.1,293.4 553.2,282.6 564.6,276.3 563.1,271.6 559.4,272.9 554.4,269.1 538.5,272 528.8,266.4 524.3,265.7 523.1,264.4 527.8,263.1 528.2,261 518.2,257 536,259.6 540.7,255.1 535.8,256.7 529,254.2 526.8,249.7 526.7,243.3 522.7,235.8 526.1,245.1 525.2,253.9 517.7,253.5 518.4,249.9 514.8,254.7 501.5,257.1 498.4,266.2 488.9,278.9 475.9,283.5 475.2,287.3 478,295.3 474.3,310.9 463,313.6 464.1,306.8 460.5,307.1 457.7,319.5 459.5,319.3 454.2,327.8 454.5,337.4 452.3,352.1 450.2,355.5 442.9,355.3 438.4,361.6 437.5,374.7 434.6,376 428.7,383.2 433.6,386.7 439.6,395.7 439.7,401.3 444.3,410.2 463.3,419.8 461.1,426.2 457.2,427.2 443.8,424.1 438.3,426.7 429,427.2 423.7,435.5 413,441 400.5,453.2 401.6,446.3 413.5,437.3 398.3,437.8 396.3,433.2 392.9,431 376.3,426.6 369.4,430.6 362.5,428 353.8,434.5 346.8,433.8 346.4,435.8 349.3,439.7 348.3,441.5 349.1,443.3 356.7,445.9 359.5,451.1 350.1,445 346.1,445.9 351.3,452.1 352,454.7 350.8,456.4 344.6,448.9 339.4,447.8 338.5,449 339.6,452 344.9,456.6 343.8,457.6 338.7,455.7 336.9,449.1 327.8,443.9 326.7,441.2 328.3,438.4 321.8,441.1 321,454.3 326.4,461.1 329.5,467.9 335.1,473.7 337.2,478.9 333.4,481 333.5,476.6 328.2,475.2 326.5,476.6 327.5,479.1 329.3,483 331.5,482.8 325.7,486.7 320.5,487.6 335.6,493.5 338.1,497.3 342.6,498.3 345,502.1 351.3,504.3 353.3,518.3 351.4,521 341.9,511.1 331.1,514.7 334.3,522.6 338.7,523.7 340.8,526.9 333.5,530.5 332.1,527.6 328.7,525.4 325.1,523.6 324,524.8 331.3,543.7 330.9,549.5 333.5,554.9 329.7,552.7 323.8,545.4 321.4,545.8 318.7,551.6 318.8,554.9 316.3,553.1 316.3,547.9 309.8,538.9 307,540 305.7,546.9 302.3,543.5 298.8,537.5 300.9,529 298.5,524.8 293.2,521.2 292.4,518.3 288.7,515 292.7,511.2 294.9,506.5 300.5,507.1 304.2,502.8 320.2,508.9 326.6,512.9 328.2,513.2 327.7,510.6 332.7,510 334,508.3 317.3,499.7 315,502 307.2,500.4 296.4,503 293.3,498.3 292.7,501.6 288.5,501.2 285.9,493.6 281.1,489.3 280.9,487.4 281.1,486 283.6,485.6 288.5,486.8 288.6,483.1 281.2,483.6 270.7,474.6 268.2,468.4 264,463.7 260.8,454.1 252.7,449.3 249.1,443.6 252.1,443.7 249.4,436.2 252.1,428.4 251.7,414 254.7,407.7 254.7,403.3 246.1,398.6 239.7,389.7 233.9,385.8 234.2,383.9 231.4,384.2 216.2,373.3 199,366.8 202.9,366.5 213.9,371.7 195.9,355.4 184.6,350.8 175.7,351.5 174.7,347.4 165,339.7 158.1,331.6 156.7,329 164.4,328.6 153.6,318.3 151.7,315.2 150.8,303.5 144.1,296.8 138.9,295.5 137.2,301.1 131.3,311.1 129.8,311.4 123.8,302.7 121.4,291 127.2,286.4 123.8,281.9 120.3,283.8 114.5,281.9 110.7,286.1 104.7,289 98.9,291.6 97.5,291.4 99.8,289 95.8,290.7 94,292.1 92.9,298.5 99.5,307 96.5,312.3 94.1,311.2 93.5,314.7 96.7,330.1 103.2,337.1 122.4,350 132.2,376.6 136,382 151.1,395.5 157.7,399 179.7,400.2 179.3,404.2 174.1,408.2 173.8,411.5 200.2,424.6 208.4,431.1 219,436.5 230.1,449 230.7,452.4 227.6,460.5 221.7,457.2 217,447.3 208.5,446.3 203.6,443.9 202,440.9 196.4,442.2 190.7,451.4 187.5,462.6 189.2,465.7 194.1,467.5 200.5,473.1 201.8,483.9 200.2,486.2 196.9,485.6 189.6,489.5 188.3,491.9 188,500.5 182.2,505 177.3,513.7 169.9,513.7 168.2,511 168.2,507.1 172.1,503.5 174.4,493.2 180.4,490.7 180.6,485.6 178.4,483.2 176.5,473.8 169.3,455.7 166.9,453.8 160.5,453.4 152.9,448.5 152.9,441.9 148.8,436.1 139.5,438.1 142.1,434.3 138.8,431.9 133,431.9 126.1,419.6 110.9,418.7 106.7,414.5 101.9,412.7 89.7,398.8 83.7,394.7 80,388.5 72.5,384.5 69.1,385.5 68.3,384.7 70,383.5 69.7,381.2 59.6,369.2 55.3,368.2 55.5,361.1 51,351.7 49.4,341.4 45,336.3 38,333.8 28.4,327.1 16.8,324 12.1,326.3 0.1,340.7 -16.2,346.2 -28.3,356 -31.4,361.2 -41.5,365 -48.2,364.3 -57.1,360.3 -59,356.8 -64.4,356.2 -64.7,353.8 -72.4,356 -88,349.6 -88,94.7 -83.1,94.9 -88,92.9 -88,90.1 -81.9,91.9 -87.9,87.5 -84,87 -88,81.3 -88,77.3 -77.4,62 -71.1,39.1 -68.5,40.3 -64.7,38.4 -58.1,33.5 -54.3,27.2 -42.7,22 -26,20.8 -22.7,25 -17.6,26.6 -20.8,23.2 -20.3,19.4 -15.7,11.9 0.2,11.6 3.7,17 2.4,19.8 5.4,20.6 7.3,14.7 10.9,18.1 10.9,22.5 11.6,8.2 13.6,4.6 26.6,5.4 34.9,14.9 39.2,16.6 35.9,14.9 28.9,5.3 21.5,2.8 19.9,-0 20,-9.8 14.2,-11 14.3,-15 20.9,-17.6 21.1,-20.3 15,-29.9 12.6,-43 14.8,-43.9 13.6,-54 2.9,-61.1 4.2,-76.7 48.9,-76.7 48,-71.4 41.9,-70.6 44.5,-67.4 35,-56.9 36.8,-48.1 32,-39.4 37.2,-37.9 38.4,-30.5 44.5,-25.4 44.6,-21.9 41.1,-17.8 47.1,-18.4 48.7,-15.4 51.9,-16.5 60.1,-11.9 66.3,-14.3 67.4,-10.5 66.2,-6.8 61.8,-2.8 62.8,-0.4 74.8,2 83.5,-5.4 90.5,-6.3 100.7,-17.6 110.7,-15.4 113.3,-10.6 119.9,-5.3 126,-5.8 129,5.5 130.9,7.4 144.8,13.4 144.2,6.6 130.4,4.5 130.3,0.1 128.2,-2.2 128.2,-4.8 140.4,2.8 180.1,-10.9 188.3,-20.9 203.7,-27.6 221.9,-31.6 227.1,-31.7 236.7,-25.8 237.6,-23.9 229.6,-28.2 234.7,-16.2 238.4,-13.9 250.9,-14.5 260.9,-23.9 263.4,-34.9 272.7,-36.1 279,-41.8 286.3,-53.4 288.6,-61.7 286.7,-51.4 277.1,-37.2 283.6,-34.4 290.1,-35.4 291.2,-55.5 287.4,-69.4 287.2,-76.7 748,-76.7 748,749.9 591.1,749.9 593.4,735.9 588.2,743.1 586.8,749.9 552.6,749.9ZM139.5,305.4 138.3,301.5 139.9,300.8 142.3,307 142.6,317.8 138.9,309.1 139.5,305.4ZM144.6,299 148.3,304 149.8,306.8 147.1,307.4 141.9,303.6 144.6,299ZM155.9,-38.7 147,-41.8 147.7,-47.1 148.8,-49.3 156.9,-43.5 155.9,-38.7ZM573.1,594.4 565.4,594.9 559.1,600.8 551.3,602.8 550.2,605.7 547.1,603.2 537.9,601.4 534.6,591.9 536.6,592.8 542.4,589.2 547.4,589.3 548.7,583.6 563.4,584.6 584.2,576.3 570.7,586.3 570,588.7 573.1,594.4ZM354.4,580.8 357.6,581.5 358.9,584.4 367.8,582.7 384.5,585.9 390.1,584.7 390.4,590.3 391.4,590.8 399.7,588.3 403.1,585.7 401.4,592.9 399.7,593.6 369.6,595.9 367.6,591.7 349.5,587.5 344.1,587.8 342.3,586.2 342.6,579.7 344.8,580.3 346.2,576.5 348.7,579.7 355.6,578.1 356.3,579.7 354.4,580.8ZM433.7,562.4 438.1,557.7 445.1,555.3 441.5,563.6 442,565.3 434.9,569.6 433.7,568.3 434.7,565.2 433.7,562.4ZM386,540.6 384.1,541.7 381.9,537.8 385.6,534.3 386.9,535.5 386,540.6ZM414.6,521.9 408.8,519.7 414.2,517.3 418.8,518.4 419.2,520.1 414.6,521.9ZM367.4,513.1 373.1,514.7 373.1,520.6 367.8,514.8 367.4,513.1ZM392.6,495.9 396.3,495.1 399.5,496.9 399.4,503.6 395.9,507.5 393.3,504.5 395.8,502.1 392.6,495.9ZM406.7,481.8 408.1,484 404.6,484.6 398.4,481.6 402,478.3 399.9,478.4 397.6,481.2 392.5,478.2 394,475.7 403.6,473 409.1,482.5 406.7,481.8ZM378.9,458.5 378,460.3 375.4,459.6 375.3,455.4 380.3,456.6 383.9,454.4 381.9,460.9 378.9,458.5ZM369.3,435 369,437.7 366.2,438.7 363.3,436.7 365.7,432.5 369.3,435Z';
+const V=[['לוקוב',316,76,14,-10],['ורשה',286,65,-12,-10,1],['זבז׳ידוביצה',233,147,-12,2,1],['ברז׳צלב',195,185,-12,6,1],['ארנולדשטיין',126,257,14,-6],['טרייסטה',127,286,14,18],['יפו',588,672,-12,16,1],['חיפה',594,652,-12,-8,1],['שניאטין',386,195,14,4],['קונסטנצה',454,332,14,2]];
+$('map').innerHTML=`<path d="${LAND}" fill="var(--land)" stroke="var(--hair)"/><g fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path stroke="var(--blue)" d="M316 76L286 65L233 147L195 185L126 257L127 286"/><path stroke="var(--blue)" stroke-dasharray="2 11" d="M127 286C170 350 235 400 268 480C300 580 450 630 588 672"/><path stroke="var(--red)" d="M316 76L386 195L454 332"/><path stroke="var(--red)" stroke-dasharray="2 11" d="M454 332C485 370 475 405 459 427C430 440 415 455 405 480C385 560 480 620 594 652"/></g>`+V.map(([t,x,y,a,b,r])=>`<circle cx="${x}" cy="${y}" r="6" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><text x="${x+a}" y="${y+b}" direction="ltr" text-anchor="${r?'end':'start'}">${t}</text>`).join('');
+$('trips').innerHTML=[['חיים נתן, 1932','--blue',[['18 באוגוסט','דרכון ואישור עלייה בלוקוב. הדרכון תקף לפלסטינה בלבד'],['22 בספטמבר','ויזה בריטית מספר 17342'],['24 בנובמבר','אישור מפקח ההגירה בוורשה'],['28 בנובמבר','ברכבת מפולין לצ׳כיה'],['29 בנובמבר','ברז׳צלב, ארנולדשטיין, טרוויזיו'],['30 בנובמבר','הפלגה מטרייסטה'],['5 בדצמבר','נמל יפו']]],['צירל ושבעת הילדים, 1935','--red',[['7 בינואר','דרכון לצירל ולשישה ילדים'],['14 בפברואר','אישור עלייה מהבריטים'],['8 במרץ','אישור מפקח ההגירה בוורשה'],['9 באפריל','שניאטין, מעבר הגבול לרומניה'],['אין תאריך','קונסטנצה, עלייה ל״פולוניה״'],['13 או 14 באפריל','נמל חיפה']]]].map(([t,c,l])=>`<div class="trip" style="--c:var(${c})"><h3><i></i>${t}</h3><ol>${l.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ol></div>`).join('')+'<p class="src" style="margin-top:20px">הקו המנוקד הוא הדרך בים, והוא משורטט בקירוב.</p>';
+}
+</script>
+</body></html>
