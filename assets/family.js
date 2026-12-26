@@ -106,7 +106,7 @@ function FamilyTree(DATA,options) {
   function portrait(id) {
     const p = people[id];
     if (p.neutral && !p.pics.length) return `<span class="avatar neutral" aria-hidden="true">${icon('person')}</span>`;
-    const image = p.pics.length && !p.groupPhoto ? `<img src="${p.pics[0][0]}" alt="">`
+    const image = p.pics.length && !p.groupPhoto ? `<img src="${p.pics[0][0]}" data-face="${id}" alt="">`
       : `<svg aria-hidden="true" viewBox="0 0 64 64"><use href="#cameo-${p.f?'f':'m'}"/></svg>`;
     return `<span class="avatar ${p.f?'female':'male'}">${image}</span>`;
   }
@@ -472,10 +472,11 @@ function FamilyTree(DATA,options) {
     }
     card.innerHTML = `<div class="profile-top">
         <button class="tool share" title="העתקת קישור לכרטיס" aria-label="העתקת קישור לכרטיס">${icon('link')}</button>
-        ${p.pics.length?`<button class="photo" aria-label="הצגת התצלום המלא">${portrait(current)}${icon('photo')}</button>`:portrait(current)}
+        ${p.pics.length?`<button class="photo" aria-haspopup="dialog" aria-label="${p.pics.length > 1 ? 'פתיחת אלבום עם '+p.pics.length+' תמונות' : 'הצגת התמונה המלאה'}">${portrait(current)}${icon('photo')}${p.pics.length > 1 ? `<span class="photo-count">${p.pics.length}</span>` : ''}</button>`:portrait(current)}
         <h3 tabindex="-1">${p.n}</h3>
         ${p.y?`<div class="years">${dates(p.y)}</div>`:''}
       </div>
+      ${p.pics.length && (p.pics.length > 1 || p.groupPhoto) ? `<button type="button" class="view-album" aria-haspopup="dialog">${p.pics.length > 1 ? 'לכל התמונות ('+p.pics.length+')' : 'לצפייה ב'+(p.document ? 'מסמך' : 'תצלום')}${icon('left')}</button>` : ''}
       <div class="profile-tabs" role="group" aria-label="מידע על ${p.n}">
         ${tabs.map(([id,label],index)=>`<button data-tab="${id}" aria-controls="${id}" aria-pressed="${!index}">${label}</button>`).join('')}
       </div>
@@ -496,9 +497,9 @@ function FamilyTree(DATA,options) {
       }
     }
     if (event.target.closest('.all-details')) options.more(current);
-    if (event.target.closest('.photo')) {
-      one('#album figure').innerHTML = people[current].pics.map(([url,caption])=>`<img src="${url}" alt="${caption}"><figcaption>${caption}</figcaption>`).join('');
-      $('album').showModal();
+    if (event.target.closest('.photo, .view-album')) {
+      const p = people[current];
+      openPhotoAlbum(p.n, p.pics.map(([src,caption,credit,source,license])=>({src,caption,credit,source,license})));
     }
     if (event.target.closest('.share')) {
       const href = new URL(location.href);
@@ -554,7 +555,7 @@ function FamilyTree(DATA,options) {
   $('preview').onclick = details;
   small.addEventListener('change',dock);
 
-  for (const dialog of [sheet,$('album'),$('path')]) dialog.addEventListener('click', e => {
+  for (const dialog of [sheet,$('path')]) dialog.addEventListener('click', e => {
     if (e.target === dialog) dialog.close();
   });
   expanded.insertAdjacentHTML('afterbegin',archiveHomeLink);

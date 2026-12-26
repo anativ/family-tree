@@ -130,13 +130,21 @@ const MORE={
 "mich":[["מאמר על צקופ, הערה 44 (פולנית)","https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-fe676213-031c-496a-8e94-93a523226052/c/398-429_Zglobica.pdf"]]
 };
 const PHOTO={
+"rabai":[["הרב אברהם יצחק ברומברג במדי הצבא הפולני, מוזיאון הלוחם היהודי","https://www.jwmww2.org/soldierUploads/10815/10815_dnovfv1v_rhh6jthg.jpg"]],
 "fz":[["פייגה זיסל ובנה יעקב","https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"]],
 "jak":[["יעקב עם אמו פייגה זיסל","https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"]],
-"nach":[["נחמן גולדברג ואסתר פרל, תצלום ראשון","https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"],["תצלום שני","https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"]],
-"ep":[["נחמן גולדברג ואסתר פרל, תצלום ראשון","https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"],["תצלום שני","https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"]],
+"nach":[["אסתר פרל גולדברג, ספר אוסטרוב","https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"],["נחמן גולדברג, ספר אוסטרוב","https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"]],
+"ep":[["אסתר פרל גולדברג, ספר אוסטרוב","https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"],["נחמן גולדברג, ספר אוסטרוב","https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"]],
 "ee":[["רישום המצבה בוורשה","https://www.findagrave.com/memorial/281429431/eliyahu_eliezer_halevi-bromberg"]]
 };
-const PIC={ // תצלומים מהאוסף המשפחתי, רק של קרובים שנפטרו: [קובץ, כיתוב, קרדיט]
+const PIC={ // תצלומים ומסמכים. כל רשומה מכילה קובץ, כיתוב, קרדיט וקישור אופציונלי למקור.
+"rabai":[["img/rabbi-bromberg-tidhar-5152.png","הרב אברהם יצחק ברומברג ליד שולחן הכתיבה","דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5152. סריקה באדיבות המשפחה.","https://www.tidhar.tourolib.org/tidhar/view/17/5152"]],
+"fz":[["img/feiga-yakov.jpg","פייגה זיסל ברומברג משמאל ובנה יעקב מימין","ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 40. סריקה מאוסף ספריות טורו.","https://www.zikaron.tourolib.org/ostrowmazowiecka1960"]],
+"jak":[["img/feiga-yakov.jpg","פייגה זיסל ברומברג משמאל ובנה יעקב מימין","ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 40. סריקה מאוסף ספריות טורו.","https://www.zikaron.tourolib.org/ostrowmazowiecka1960"]],
+"ep":[["img/esther-perel.jpg","אסתר פרל גולדברג לבית ברומברג","ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 42. סריקה מאוסף ספריות טורו.","https://www.zikaron.tourolib.org/ostrowmazowiecka1960"]],
+"nach":[["img/nachman.jpg","נחמן גולדברג","ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 42. סריקה מאוסף ספריות טורו.","https://www.zikaron.tourolib.org/ostrowmazowiecka1960"]],
+"yisco":[["img/cohen-notice-1948.jpg","מודעת האבל על הרב ישראל דב כהן, רבה של שכונת הדר הכרמל","ועד עובדי הקהילה, חיפה. מועד הלוויה במודעה הוא 16 במרץ 1948. המודעה פורסמה באתר חב״ד און ליין.","https://col.org.il/news/138067"]],
+"kysr":[["../kuker/israel-kuker.png","ישראל קוקר, יצרן המברשות מירושלים","דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667. סריקה מאוסף ספריות טורו.","https://www.tidhar.tourolib.org/tidhar/view/2/667"]],
 "ay":[["img/m04.jpg","אברהם יצחק ברומברג, עד 1936","בכיתוב של אברהם ״סבא אברהם יצחק״. מתוך ״שנים ראשונות״ מאת אברהם ברומברג, עמ׳ 4."]],
 "zl":[["img/m03.jpg","זלאטא ברומברג לבית שיין, לפני 1938","בכיתוב של אברהם ״סבתה זלאטא״. מתוך ״שנים ראשונות״ מאת אברהם ברומברג, עמ׳ 4."]],
 "al":[["img/m06.jpg","אהרון לייב בתמונת הדרכון, 1936","תצלום מדרכונו של אהרון. מתוך ״שנים ראשונות״ מאת אברהם ברומברג, עמ׳ 6."],["img/m11.jpg","אהרון ושרה בז׳לכוב, 1946–1949","ז׳לכוב, שצ׳צ׳ין, פולין. מתוך ״שנים ראשונות״ מאת אברהם ברומברג, עמ׳ 15."]],

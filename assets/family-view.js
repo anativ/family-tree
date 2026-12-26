@@ -93,7 +93,6 @@ function familyView(icon) {
 
 <dialog class="expanded" aria-label="עץ המשפחה"></dialog>
 <dialog class="sheet" aria-label="פרטי האדם"><form method="dialog" class="profile-actions"><button autofocus>סגירה</button></form></dialog>
-<dialog id="album" aria-label="תצלום מהאלבום המשפחתי"><form method="dialog" class="profile-actions"><button autofocus>סגירה</button></form><figure></figure></dialog>
 <dialog id="path" aria-labelledby="path-title">
   <form method="dialog" class="profile-actions"><button autofocus>סגירה</button></form>
   <div class="path-body">

@@ -1,0 +1,47 @@
+#album {
+  width: min(94vw, 820px);
+  max-width: 100%;
+  max-height: 94dvh;
+  padding: 0;
+  margin: auto;
+  border: 0;
+  border-radius: 20px;
+  background: var(--card);
+  color: var(--body);
+  font-family: var(--sans);
+  overscroll-behavior: contain;
+  box-shadow: 0 15px 65px #001b2240;
+}
+#album::backdrop { background: #071d20c9 }
+#album .profile-actions, #album nav, #album .album-links {
+  display: flex; align-items: center; gap: 16px; justify-content: center;
+}
+#album .profile-actions {
+  justify-content: space-between; margin: 0; padding: 8px 16px; background: var(--card);
+  position: sticky; top: 0; z-index: 1;
+}
+#album button {
+  font: inherit; font-weight: 650; border: 1px solid var(--edge);
+  background: var(--card); color: var(--accent); border-radius: 24px;
+  cursor: pointer; min-width: 44px; min-height: 44px; padding: 0 14px;
+}
+#album figure { margin: 0; padding: 0 0 7px; text-align: center }
+#album .album-image {
+  display: grid; place-items: center; background: #102728;
+  cursor: zoom-in; color: white; min-height: 80px;
+}
+#album img { border-radius: 0; display: block; max-width: 100%; max-height: 64dvh; object-fit: contain }
+#album:has(nav:not([hidden])) .album-image { height: min(56dvh, 570px) }
+#album:has(nav:not([hidden])) img { max-height: min(56dvh, 570px) }
+#album nav { margin-top: 10px }
+#album nav[hidden] { display: none }
+#album nav button { font: 22px Arial, sans-serif; padding: 0 }
+#album nav span { font-weight: 650; min-width: 6em }
+#album figcaption { font: inherit; font-size: 18px; font-weight: 700; line-height: 1.35; padding: 10px 18px 0; color: inherit }
+#album small { display: block; font-size: 15px; font-weight: 500; margin-top: 3px }
+#album .album-links { flex-wrap: wrap; gap: 0 20px; padding: 0 10px }
+#album .album-links a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; line-height: 44px; font-size: 15px; font-weight: 650 }
+#album :focus-visible { outline: 3px solid var(--accent); outline-offset: 1px }
+@media (max-height: 540px) {
+  #album .profile-actions { position: static }
+}

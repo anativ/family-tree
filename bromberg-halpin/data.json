@@ -259,6 +259,10 @@
    ],
    "sources": [
     {
+     "title": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, סריקת המקור בספריות טורו",
+     "url": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
+    },
+    {
      "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
@@ -287,6 +291,12 @@
     {
      "title": "פייגה זיסל ובנה יעקב",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    },
+    {
+     "file": "img/feiga-yakov.jpg",
+     "caption": "פייגה זיסל ברומברג משמאל ובנה יעקב מימין",
+     "credit": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 40. סריקה מאוסף ספריות טורו.",
+     "source": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
     }
    ]
   },
@@ -471,6 +481,10 @@
    ],
    "sources": [
     {
+     "title": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, סריקת המקור בספריות טורו",
+     "url": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
+    },
+    {
      "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
@@ -483,6 +497,12 @@
     {
      "title": "יעקב עם אמו פייגה זיסל",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    },
+    {
+     "file": "img/feiga-yakov.jpg",
+     "caption": "פייגה זיסל ברומברג משמאל ובנה יעקב מימין",
+     "credit": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 40. סריקה מאוסף ספריות טורו.",
+     "source": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
     }
    ]
   },
@@ -682,6 +702,18 @@
      "title": "הספרייה הלאומית, מגדולי החסידות מאת אברהם יצחק בן נתן ברומברג",
      "url": "https://www.nli.org.il/he/books/NNL_ALEPH990018858130205171/NLI"
     }
+   ],
+   "photos": [
+    {
+     "title": "הרב אברהם יצחק ברומברג במדי הצבא הפולני, מוזיאון הלוחם היהודי",
+     "url": "https://www.jwmww2.org/soldierUploads/10815/10815_dnovfv1v_rhh6jthg.jpg"
+    },
+    {
+     "file": "img/rabbi-bromberg-tidhar-5152.png",
+     "caption": "הרב אברהם יצחק ברומברג ליד שולחן הכתיבה",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5152. סריקה באדיבות המשפחה.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    }
    ]
   },
   {
@@ -840,6 +872,14 @@
      "title": "הרב ישראל דב הכהן בהר הכרמל, ובכלל זה עדות דוד זכאי על שם אביו",
      "url": "https://col.org.il/news/138067"
     }
+   ],
+   "photos": [
+    {
+     "file": "img/cohen-notice-1948.jpg",
+     "caption": "מודעת האבל על הרב ישראל דב כהן, רבה של שכונת הדר הכרמל",
+     "credit": "ועד עובדי הקהילה, חיפה. מועד הלוויה במודעה הוא 16 במרץ 1948. המודעה פורסמה באתר חב״ד און ליין.",
+     "source": "https://col.org.il/news/138067"
+    }
    ]
   },
   {
@@ -896,6 +936,10 @@
    ],
    "sources": [
     {
+     "title": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, סריקת המקור בספריות טורו",
+     "url": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
+    },
+    {
      "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
@@ -914,12 +958,18 @@
    ],
    "photos": [
     {
-     "title": "נחמן גולדברג ואסתר פרל, תצלום ראשון",
+     "title": "אסתר פרל גולדברג, ספר אוסטרוב",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
     },
     {
-     "title": "תצלום שני",
+     "title": "נחמן גולדברג, ספר אוסטרוב",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"
+    },
+    {
+     "file": "img/esther-perel.jpg",
+     "caption": "אסתר פרל גולדברג לבית ברומברג",
+     "credit": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 42. סריקה מאוסף ספריות טורו.",
+     "source": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
     }
    ]
   },
@@ -949,6 +999,10 @@
    ],
    "sources": [
     {
+     "title": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, סריקת המקור בספריות טורו",
+     "url": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
+    },
+    {
      "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
@@ -971,12 +1025,18 @@
    ],
    "photos": [
     {
-     "title": "נחמן גולדברג ואסתר פרל, תצלום ראשון",
+     "title": "אסתר פרל גולדברג, ספר אוסטרוב",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
     },
     {
-     "title": "תצלום שני",
+     "title": "נחמן גולדברג, ספר אוסטרוב",
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"
+    },
+    {
+     "file": "img/nachman.jpg",
+     "caption": "נחמן גולדברג",
+     "credit": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 42. סריקה מאוסף ספריות טורו.",
+     "source": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
     }
    ]
   },
@@ -6575,12 +6635,24 @@
     "krck"
    ],
    "stories": [
-    "הפרטים לפי Geni בלבד."
+    "יצרן מברשות בירושלים. תדהר מתאר כיצד למד את המלאכה וכיצד הכשיר פועלים בבית החרושת."
    ],
    "sources": [
     {
      "title": "Geni, משפחת קוקר",
      "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    },
+    {
+     "title": "תדהר, כרך ב׳, עמ׳ 667, ישראל קוקר",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+    }
+   ],
+   "photos": [
+    {
+     "file": "../kuker/israel-kuker.png",
+     "caption": "ישראל קוקר, יצרן המברשות מירושלים",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667. סריקה מאוסף ספריות טורו.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
     }
    ]
   },

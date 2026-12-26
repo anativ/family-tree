@@ -48,7 +48,7 @@ const Family = (() => {
    guesses: [...list(raw.unverified), ...list(raw.unprovenGuess), ...list(raw.unverifiedGuesses)],
    uncertain: !!raw.uncertain,
    photos: [...list(raw.photos), ...list(raw.images), ...list(data.images).filter(i => i.people?.includes(raw.id))]
-    .map(x => x.file ? {src: `../${tree}/${x.file}`, caption: x.caption, credit: x.credit} : link(x)),
+    .map(x => x.file ? {src: x.file.startsWith('../') ? x.file : `../${tree}/${x.file}`, caption: x.caption, credit: x.credit, source: x.source, license: x.license} : link(x)),
    links: list(raw.links).map(link), sources: list(raw.sources).map(link),
   };
  }

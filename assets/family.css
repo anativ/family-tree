@@ -269,7 +269,7 @@ h3[tabindex]:focus { outline: none }
 .avatar { --avatar-bg: #dae9e5; position: relative; flex: none; display: block; width: 44px; aspect-ratio: 1; overflow: hidden; border-radius: 50%; color: #527c74; background: var(--avatar-bg) }
 .avatar.female { --avatar-bg: #f6e5d8; color: #b57455 }
 .avatar :is(svg,img) { display: block; width: 100%; height: 100%; object-fit: cover }
-.nativ-halevi .avatar img { object-position: center 23%; transform: scale(1.68); transform-origin: 31% 23% }
+.nativ-halevi .avatar img[data-face="pnina"] { object-position: center 23%; transform: scale(1.68); transform-origin: 31% 23% }
 .person .avatar { margin-bottom: 4px }
 .center .avatar { width: 52px }
 .person[aria-pressed=true] .avatar { box-shadow: 0 0 0 2px #fffc }
@@ -417,9 +417,6 @@ dialog::backdrop { background: #061f1bb8 }
 .sheet { max-width: 100%; width: min(100%,580px); max-height: 85dvh; margin: auto auto 0; border-radius: 24px 24px 0 0 }
 .profile-actions { padding: 12px 18px; background: var(--card); position: sticky; top: 0; justify-content: space-between; z-index: 4 }
 .profile-actions button { border: 1px solid var(--edge); border-radius: 24px; min-height: 44px; color: var(--accent); padding: 0 16px; font-weight: 640 }
-#album { width: min(94vw,540px); max-width: 100% }
-#album figure { padding: 12px 18px 20px; text-align: center }
-#album img { max-width: 100%; max-height: 64svh }
 .expanded { max-width: none; max-height: none; width: 100vw; height: 100dvh; border-radius: 0 }
 .expanded .board { height: 100% }
 .expanded > .home-button { position: absolute; z-index: 2; right: 14px; top: 10px }
@@ -689,3 +686,26 @@ mark { background: light-dark(#fff0cb,#563e19); color: inherit; padding-inline: 
 .all-stories { margin-top: 22px }
 .all-stories summary { font-size: 18px; font-weight: 680; color: var(--accent); min-height: 44px; padding-block: 6px }
 #story-index { max-height: min(50svh,460px); overflow-y: auto; padding: 10px; margin-block: 8px }
+
+/* Focus on the selected person. The album shows the complete scan. */
+.photo-count {
+  position: absolute; bottom: 3px; right: 0; min-width: 26px; padding: 2px 6px;
+  border: 2px solid var(--card); border-radius: 22px; font: 700 15px/1.25 var(--sans);
+  background: var(--forest); color: var(--card);
+}
+.avatar [data-face="rabai"] { --zoom: 234%; --offset: -52%, -55% }
+.avatar [data-face="fz"] { --zoom: 332%; --offset: -23%, -32% }
+.avatar [data-face="jak"] { --zoom: 323%; --offset: -66%, -22% }
+.avatar [data-face="botzer"] { --zoom: 120%; --offset: -55%, -43% }
+.avatar [data-face="nach"] { --zoom: 128%; --offset: -45%, -41% }
+.avatar img:is([data-face="rabai"],[data-face="fz"],[data-face="jak"],[data-face="botzer"],[data-face="nach"]) {
+  position: absolute; left: 50%; top: 50%; max-width: none;
+  width: var(--zoom); height: auto; transform: translate(var(--offset));
+}
+.view-album {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 44px; margin: -10px auto 4px; padding: 0 16px; color: var(--accent);
+  font-weight: 700; font-size: 16px; border-radius: 22px;
+}
+.view-album:hover { background: var(--wash) }
+.view-album .symbol { width: 17px; height: 17px }

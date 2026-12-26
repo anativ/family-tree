@@ -20,7 +20,7 @@
     const y = b&&d ? b+'–'+d : d ? (f?'נפטרה ':'נפטר ')+d : b ? (f?'נולדה ':'נולד ')+b : '';
     const s = [...new Set([...P[p.id].src,...stories.filter(st=>st.p.includes(p.id)).flatMap(st=>st.s)])];
     people[p.id] = {n:text(p.name),short:text(P[p.id].y),neutral:!p.sex,f,y,bio:text(p.bio),note:text(p.note),
-      guess:p.unprovenGuess?[text(p.unprovenGuess)]:null,facts,s,pics:p.images?.map(i=>[i.file,text(i.caption)])};
+      guess:p.unprovenGuess?[text(p.unprovenGuess)]:null,facts,s,pics:p.images?.map(i=>[i.file,text(i.caption),i.credit,i.source])};
   }
 
   // Reserve one horizontal interval for each branch. The report lists a child under

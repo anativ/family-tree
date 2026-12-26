@@ -2350,7 +2350,78 @@
     }
    ],
    "unverified": [],
-   "photos": [],
+   "photos": [
+    {
+     "file": "img/Avraham_Bozer.jpg",
+     "caption": "אברהם (צ׳יטה) בוצר, מפקד חיל הים",
+     "credit": "Oded Agur · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:Avraham_Bozer.jpg",
+     "license": "Attribution"
+    },
+    {
+     "file": "img/Botser1958.jpg",
+     "caption": "אברהם בוצר לקראת קורס פיקוד ומטה, 1958",
+     "credit": "תא״ל ניר מאור מוזיאון ההעפלה וחיל הים · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:Botser1958.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/Botser.jpg",
+     "caption": "אברהם בוצר בתקופת הפיקוד על משחתת",
+     "credit": "אוסף צבי קינן ז״ל · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:Botser.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/CHITA_BOZER_ON_THE_AMALIA.jpg",
+     "caption": "בוצר מפקח על הכנת האונייה עמליה בנמל אילת, יוני 1967",
+     "credit": "רב חובל רמי זולברג תל אביב · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:CHITA_BOZER_ON_THE_AMALIA.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/BotserGreetsFighters1969.jpg",
+     "caption": "בוצר מברך חיילי מילואים באגם תמסח, 1969",
+     "credit": "אוסף מוזיאון ההעפלה וחיל הים · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:BotserGreetsFighters1969.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/ABotserChovlim1970.jpg",
+     "caption": "עם בוגרי קורס חובלים, 1970",
+     "credit": "סא״ל יצחק שמיר עתלית · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:ABotserChovlim1970.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/BozerTamnunSign_to_Officer.png",
+     "caption": "הענקת אות כנפי התמנון לקצין מיחידה 707",
+     "credit": "נדב סלע ושמואל שרון · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:BozerTamnunSign_to_Officer.png",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/ChitaClilaHBE.jpg",
+     "caption": "אברהם בוצר בטקס הענקת דרגה לחנוך בן אליהו",
+     "credit": "תא״ל חנוך בן אליהו חיפה · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:ChitaClilaHBE.jpg",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/BozerSaluteDaburim.png",
+     "caption": "מצדיע במשט של ספינות הדבור הראשונות, 1971",
+     "credit": "תא״ל ניר מאור מוזיאון ההעפלה וחיל הים · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:BozerSaluteDaburim.png",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "img/BotserFarewellRasSudar81972.jpg",
+     "caption": "שיחת פרידה עם אנשי יחידה 838, אוגוסט 1972",
+     "credit": "ניר מאור מאוסף מוזיאון ההעפלה וחיל הים · ויקישיתוף",
+     "source": "https://commons.wikimedia.org/wiki/File:BotserFarewellRasSudar81972.jpg",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
    "parents": [
     "frida",
     "ybotz"
@@ -2368,6 +2439,10 @@
     {
      "name": "ראיון עם אברהם בוצר על הפיקוד בחיל הים",
      "url": "https://herzl.haifa.ac.il/images/Ichita.pdf"
+    },
+    {
+     "name": "תצלומים נוספים של אברהם בוצר בוויקישיתוף",
+     "url": "https://commons.wikimedia.org/wiki/Category:Avraham_Bozer"
     }
    ],
    "sources": [

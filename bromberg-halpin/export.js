@@ -10,7 +10,7 @@ function exportTree(){
    parents:up&&up[4]?[]:parents,unverifiedParents:up&&up[4]?parents:[],spouses:own.map(f=>f[0]==id?f[1]:f[0]).filter(Boolean),children:own.flatMap(f=>f[2]),
    stories:STORY[id]||(x.bio?[x.bio]:[]),unverified:x.guess||[],
    sources:[...(x.src||[]).map(k=>link(SRC[k])),...(MORE[id]||[]).map(link)],
-   photos:[...(PHOTO[id]||[]).map(link),...(PIC[id]||[]).map(([file,caption,credit])=>({file,caption,credit}))]};
+   photos:[...(PHOTO[id]||[]).map(link),...(PIC[id]||[]).map(([file,caption,credit,source])=>({file,caption,credit,source}))]};
   for(const k in p)if(p[k]===undefined||p[k]===''||Array.isArray(p[k])&&!p[k].length)delete p[k];
   return p};
  return{tree:'עץ משפחת ברומברג חלפין',language:'he',note:'השדות unverified ו־unverifiedParents הם השערה לא מבוססת.',people:R.map(person),

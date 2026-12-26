@@ -53,6 +53,13 @@ const JOINT = 'kuker/hagi';
 
 // הפנים בתוך התצלומים: קובץ, מרכז הפנים באחוזים, והגדלה ביחס לרוחב התצלום.
 const FACES = {
+ 'bromberg-halpin/rabai': ['bromberg-halpin/img/rabbi-bromberg-tidhar-5152.png', 52, 55, 2.34],
+ 'bromberg-halpin/fz': ['bromberg-halpin/img/feiga-yakov.jpg', 23, 32, 3.32],
+ 'bromberg-halpin/jak': ['bromberg-halpin/img/feiga-yakov.jpg', 66, 22, 3.23],
+ 'bromberg-halpin/ep': ['bromberg-halpin/img/esther-perel.jpg', 50, 49, 1],
+ 'bromberg-halpin/nach': ['bromberg-halpin/img/nachman.jpg', 45, 41, 1.28],
+ 'kuker/israel': ['kuker/israel-kuker.png', 50, 52, 1],
+ 'nativ-halevi/botzer': ['nativ-halevi/img/Avraham_Bozer.jpg', 55, 43, 1.2],
  'bromberg-halpin/ay': ['bromberg-halpin/img/m04.jpg', 47, 25, 1.7],
  'bromberg-halpin/zl': ['bromberg-halpin/img/m03.jpg', 53, 27, 1.7],
  'bromberg-halpin/al': ['bromberg-halpin/img/m06.jpg', 49, 38, 1.4],

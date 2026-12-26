@@ -449,6 +449,13 @@ function profile(p) {
   acts.append(p.id === me ? button('close', 'זה לא אני', () => setMe(null)) : button('me', 'זה אני', () => setMe(p.id)));
 
   const pics = p.photos.filter(x => x.src), away = p.photos.filter(x => !x.src);
+  function photo(x, index) {
+    const caption = x.caption || p.name;
+    const preview = el('button', {type: 'button', ariaHasPopup: 'dialog', ariaLabel: 'הגדלת התמונה '+caption},
+      el('img', {src: x.src, alt: caption, loading: 'lazy'}));
+    preview.onclick = () => openPhotoAlbum(p.name, pics, index);
+    return el('figure', {}, preview, el('figcaption', {textContent: caption, title: x.credit || ''}));
+  }
   const fam = (title, ids) => ids.length ? [el('h3', {textContent: title}), ids.map(i => row(get(i), () => go(i), lifeLine(get(i))))] : [];
   const link = x => web(x.url) ? el('a', {href: x.url, target: '_blank', rel: 'noopener', textContent: x.title}) : document.createTextNode(x.title || '');
   card.replaceChildren(...[
@@ -457,7 +464,7 @@ function profile(p) {
     p.spouses.length && el('p', {className: 'wed'}, icon('heart'), el('span', {}, `${he(p, 'בן הזוג', 'בת הזוג')} של `, p.spouses.flatMap((i, n) => { const b = el('button', {type: 'button', textContent: get(i).short}); b.onclick = () => go(i); return [n ? ' ושל ' : '', b]; }))),
     toMe(p) && el('p', {className: 'tie'}, el('em', {textContent: toMe(p) + far(tie)})),
     acts, slot,
-    pics.length && el('div', {className: 'photos', tabIndex: 0, ariaLabel: 'תצלומים'}, pics.map(x => el('figure', {}, el('img', {src: x.src, alt: x.caption || p.name}), el('figcaption', {textContent: x.caption || '', title: x.credit || ''})))),
+    pics.length && el('div', {className: 'photos', tabIndex: 0, ariaLabel: 'תצלומים'}, pics.map(photo)),
     p.bio.length && el('div', {className: 'text'}, p.bio.map(t => el('p', {textContent: t}))),
     facts(p),
     (p.guesses.length || p.uncertain) && el('div', {className: 'doubt'}, el('b', {textContent: 'השערה לא מבוססת'}), (p.guesses.length ? p.guesses : ['הפרטים על האדם הזה עדיין לא אומתו.']).map(t => el('p', {textContent: t}))),
