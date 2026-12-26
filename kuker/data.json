@@ -2,6 +2,297 @@
   "tree": "משפחת קוקר",
   "people": [
     {
+      "id": "levhaim",
+      "name": "חיים לב",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "rachel"
+      ],
+      "bio": "אביה של רחל לב, אשת אברהם צבי קוקר. שמו נזכר בדוח המשפחתי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "heifetz",
+      "name": "זאב חפץ",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "hanarachel"
+      ],
+      "bio": "אביה של חנה רחל, אשת ישראל קוקר. תדהר מציין שמוצאו מסלוצק.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 667",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/2/667"
+        },
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "abdisk",
+      "name": "אברהם יאניווער דיסקין",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "simdisk",
+        "mosdisk"
+      ],
+      "bio": "אביהם של שמחה שלמה ומשה יהושע. שניהם מוזכרים כבני אברהם בכתובות המצבות בהר הזיתים. גריבסקי מספר שהאחים נקראו על שם עירם.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מצבת שמחה שלמה יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+        },
+        {
+          "title": "מצבת משה יהושע יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
+          "url": "https://benyehuda.org/read/33076"
+        }
+      ]
+    },
+    {
+      "id": "simdisk",
+      "name": "שמחה שלמה יאניווער דיסקין",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1909-04-24",
+      "deathHebrew": "ג׳ באייר תרס״ט",
+      "married": null,
+      "burial": "הר הזיתים, ירושלים",
+      "parents": [
+        "abdisk"
+      ],
+      "spouses": [
+        "dinadisk"
+      ],
+      "children": [
+        "breina"
+      ],
+      "bio": "אביה של חנה בריינה. עסק בעבודות אבן ובמתכת בירושלים. במצבה נכתב שעלה לארץ בשנת תרי״ג. שנת הפטירה כאן לפי המצבה, ויש הבדל בינה לבין השנה שהדפיס גריבסקי.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+        },
+        {
+          "title": "מצבת שמחה שלמה יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+        },
+        {
+          "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
+          "url": "https://benyehuda.org/read/33076"
+        }
+      ]
+    },
+    {
+      "id": "mosdisk",
+      "name": "משה יהושע יאניווער דיסקין",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1902-11-17",
+      "deathHebrew": "י״ז בחשוון תרס״ג",
+      "married": null,
+      "burial": "הר הזיתים, ירושלים",
+      "parents": [
+        "abdisk"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": "אחיו של שמחה שלמה. לפי גריבסקי, היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה. במצבתו מופיעות שנת העלייה תרי״ג ושנת הפטירה תרס״ג.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מצבת משה יהושע יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
+          "url": "https://benyehuda.org/read/33076"
+        }
+      ]
+    },
+    {
+      "id": "dinadisk",
+      "name": "חיה דינה דיסקין לבית מוהליבר",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "simdisk"
+      ],
+      "children": [
+        "breina"
+      ],
+      "bio": "אמה של חנה בריינה לפי הדוח המשפחתי. מצבת הבת מציינת את שם אביה בלבד.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+        }
+      ]
+    },
+    {
+      "id": "yosefseg",
+      "name": "יוסף, אבי ויטא רחל",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "vitaseg"
+      ],
+      "bio": "שמו הפרטי מופיע במצבת בתו ויטא רחל סגל. שם משפחתו אינו ידוע.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מצבת ויטא רחל סגל, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+        }
+      ]
+    },
+    {
+      "id": "ahseg",
+      "name": "אהרון חיים סגל",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "vitaseg"
+      ],
+      "children": [
+        "hrivka"
+      ],
+      "bio": "אביה של חיה רבקה, אשת חיים דן קוקר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vitaseg",
+      "name": "ויטא רחל סגל",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": "1939-12-04",
+      "deathHebrew": "כ״ב בכסלו ת״ש",
+      "married": null,
+      "burial": "הר הזיתים, ירושלים",
+      "parents": [
+        "yosefseg"
+      ],
+      "spouses": [
+        "ahseg"
+      ],
+      "children": [
+        "hrivka"
+      ],
+      "bio": "אמה של חיה רבקה. בדוח שמה ויטה רחל. על המצבה בהר הזיתים נכתב ויטא רחל בת יוסף.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+          "url": null
+        },
+        {
+          "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+          "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+        },
+        {
+          "title": "מצבת ויטא רחל סגל, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+        }
+      ]
+    },
+    {
       "id": "moshe",
       "name": "משה קוקר",
       "sex": "m",
@@ -83,7 +374,9 @@
       "deathHebrew": "יום הכיפורים, י׳ בתשרי תרע״ח",
       "married": null,
       "burial": "הר הזיתים, חלקת קוסוב, א־33",
-      "parents": [],
+      "parents": [
+        "levhaim"
+      ],
       "spouses": [
         "avz"
       ],
@@ -127,7 +420,7 @@
         "ea",
         "ayala"
       ],
-      "bio": "נולד בדלטין ועלה לארץ בגיל שמונה. יצרן מברשות, גבאי בשערי חסד, מוכתר, חבר משפט השלום העברי, וראש ועד בעלי המלאכה ״אגודת אחים״. סמוך לגיל שמונים עבר לפתח תקווה, לבית בתו איילה וחתנו מתתיהו.",
+      "bio": "נולד בדלטין ועלה לארץ בגיל שמונה. יצרן מברשות, גבאי בשערי חסד, מוכתר, חבר משפט השלום העברי, וראש ועד בעלי המלאכה ״אגודת אחים״. סמוך לגיל שמונים עבר לפתח תקווה, לבית בתו איילה וחתנו מתתיהו. בספרייה הלאומית שמורה כרזה של בית החרושת למברשות הנושא את שמו.",
       "note": "בדוח שנת לידתו היא תרכ״ז, ובאנציקלופדיה של תדהר תרכ״ו.",
       "unprovenGuess": null,
       "stories": [
@@ -147,6 +440,10 @@
         {
           "title": "תדהר, עמ׳ 668",
           "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+        },
+        {
+          "title": "כרזה של בית החרושת למברשות של ישראל קוקר, הספרייה הלאומית",
+          "url": "https://www.nli.org.il/he/sheets/NNL_EPHEMERA997001189520405171/NLI"
         }
       ]
     },
@@ -160,7 +457,9 @@
       "deathHebrew": "ג׳ באב תרצ״ז",
       "married": null,
       "burial": "בית העלמין סגולה, פתח תקווה, קבר 42",
-      "parents": [],
+      "parents": [
+        "heifetz"
+      ],
       "spouses": [
         "israel"
       ],
@@ -423,7 +722,10 @@
       "deathHebrew": "י״ב באדר תש״ב",
       "married": null,
       "burial": "הר הזיתים",
-      "parents": [],
+      "parents": [
+        "simdisk",
+        "dinadisk"
+      ],
       "spouses": [
         "shlomo"
       ],
@@ -486,7 +788,7 @@
       ],
       "bio": "יליד הארץ. גר בשערי חסד בירושלים ולימד בבית היתומים ״עץ חיים״. אב לשמונה. אחרי שהתגרש מחיה רבקה עבר לחיפה ונישא לנעמי אשכנזי. ב־1930 ביקש נתינות פלשתינאית במקום אוסטרו־הונגרית, והמסמך המקורי שמור אצל יצחק נתיב.",
       "note": "ב־Geni שנת הלידה היא 1890.",
-      "unprovenGuess": null,
+      "unprovenGuess": "ברשומה של הספרייה הלאומית מתרפ״ג נזכר חיים דן קוקר כאחד מנציגי צפת בוועד העזרה לבני גליציה המזרחית ובוקובינה. שם האב אינו מצוין בתיאור, ולכן הזיהוי עם חיים דן מהעץ דורש אימות.",
       "stories": [],
       "sources": [
         {
@@ -496,6 +798,10 @@
         {
           "title": "Geni, משפחת קוקר",
           "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+        },
+        {
+          "title": "הספרייה הלאומית, אוסף צפת, ועד העזרה לבני גליציה המזרחית ובוקובינה, תרפ״ג, ARC. 4* 1262 5 229",
+          "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990034628410205171/NLI"
         }
       ]
     },
@@ -509,7 +815,10 @@
       "deathHebrew": "כ״ה בשבט תש״ך, אחרי השקיעה",
       "married": null,
       "burial": "גבעת שאול, ירושלים, גוש ז׳, חלקה ב׳, שורה ה׳, קבר א׳, ליד אחיה אליהו ונחמה סגל",
-      "parents": [],
+      "parents": [
+        "ahseg",
+        "vitaseg"
+      ],
       "spouses": [
         "hd"
       ],
@@ -4889,6 +5198,30 @@
     }
   ],
   "sources": [
+    {
+      "title": "כרזה של בית החרושת למברשות של ישראל קוקר, הספרייה הלאומית",
+      "url": "https://www.nli.org.il/he/sheets/NNL_EPHEMERA997001189520405171/NLI"
+    },
+    {
+      "title": "מצבת שמחה שלמה יאניווער, הר הזיתים",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+    },
+    {
+      "title": "מצבת משה יהושע יאניווער, הר הזיתים",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+    },
+    {
+      "title": "מצבת ויטא רחל סגל, הר הזיתים",
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+    },
+    {
+      "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
+      "url": "https://benyehuda.org/read/33076"
+    },
+    {
+      "title": "הספרייה הלאומית, אוסף צפת, ועד העזרה לבני גליציה המזרחית ובוקובינה, תרפ״ג, ARC. 4* 1262 5 229",
+      "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990034628410205171/NLI"
+    },
     {
       "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
       "url": null

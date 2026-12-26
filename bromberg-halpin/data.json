@@ -554,8 +554,14 @@
     "ay0",
     "fz"
    ],
+   "spouses": [
+    "rozs"
+   ],
+   "children": [
+    "rabai"
+   ],
    "stories": [
-    "למדן וחסיד אמיד. נשא את בתו של ר׳ חיים שידלובסקי מפיוטרקוב. גר כמה שנים באוסטרוב ואז עבר לוורשה, שם חילק את זמנו בין עסקים לתורה. שנים רבות נציג אגודת ישראל בהנהלת הקהילה.",
+    "למדן וחסיד אמיד. נשא את רויזע, בתו של חיים שידלובסקי מפיוטרקוב. גר כמה שנים באוסטרוב ואז עבר לוורשה, שם חילק את זמנו בין עסקים לתורה. שנים רבות נציג אגודת ישראל בהנהלת הקהילה.",
     "לפי ספר הזיכרון, שתי בנות שלו שרדו בפולין ושני בניו הצעירים חיו בישראל."
    ],
    "sources": [
@@ -564,8 +570,301 @@
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
     {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "הספרייה הלאומית, מגדולי החסידות מאת אברהם יצחק בן נתן ברומברג",
+     "url": "https://www.nli.org.il/he/books/NNL_ALEPH990018858130205171/NLI"
+    },
+    {
      "title": "Geni",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "chaims",
+   "name": "חיים שידלובסקי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "lived": "פיוטרקוב, פולין",
+   "inOriginalTree": false,
+   "children": [
+    "rozs"
+   ],
+   "stories": [
+    "אביה של רויזע וסבו של הרב אברהם יצחק ברומברג. ספר אוסטרוב מזהה אותו כחותנו של נתן, ותדהר מציין את שם בתו."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    }
+   ]
+  },
+  {
+   "id": "rozs",
+   "name": "רויזע ברומברג לבית שידלובסקי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "chaims"
+   ],
+   "spouses": [
+    "nat"
+   ],
+   "children": [
+    "rabai"
+   ],
+   "stories": [
+    "בת חיים שידלובסקי. היא ונתן התגוררו באוסטרוב ועברו לוורשה כשבנם אברהם יצחק היה כבן שנה."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    }
+   ]
+  },
+  {
+   "id": "rabai",
+   "name": "הרב אברהם יצחק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "14 באפריל 1898",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "death": "13 בפברואר 1975",
+   "inOriginalTree": false,
+   "parents": [
+    "nat",
+    "rozs"
+   ],
+   "spouses": [
+    "lmosha",
+    "batis"
+   ],
+   "children": [
+    "jkbra",
+    "fzbra"
+   ],
+   "stories": [
+    "בספר הזיכרון של אוסטרוב כתב הרב אברהם יצחק ברומברג על סבתו פייגה זיסל. הוא תיאר איך הכינה את ביתה לפני פסח לאירוח חיילים יהודים מהמחנה הקרוב. ברשימת בניה כתב גם על נתן, אביו.",
+    "תדהר מציין את שמות הוריו, נתן ורויזע, ואת שמות אשתו הראשונה ליבע מושע וילדיהם יעקב קופל ופייגה זיסל. שלושתם נספו בגטו ורשה. לימים נשא בירושלים את בתיה בת הרב ישראל דב הכהן."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    },
+    {
+     "title": "מוזיאון הלוחם היהודי במלחמת העולם השנייה, הרב ברומברג",
+     "url": "https://www.jwmww2.org/soldier.aspx?id=10815"
+    },
+    {
+     "title": "הספרייה הלאומית, מגדולי החסידות מאת אברהם יצחק בן נתן ברומברג",
+     "url": "https://www.nli.org.il/he/books/NNL_ALEPH990018858130205171/NLI"
+    }
+   ]
+  },
+  {
+   "id": "dnach",
+   "name": "דב נחום גורביץ׳",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "lmosha"
+   ],
+   "stories": [
+    "אבי ליבע מושע. תדהר כותב את שם המשפחה ״גורעוויטש״."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    }
+   ]
+  },
+  {
+   "id": "lmosha",
+   "name": "ליבע מושע ברומברג לבית גורביץ׳",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "deathPlace": "גטו ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "dnach"
+   ],
+   "spouses": [
+    "rabai"
+   ],
+   "children": [
+    "jkbra",
+    "fzbra"
+   ],
+   "stories": [
+    "בת דב נחום. נישאה לרב אברהם יצחק ברומברג בשנת 1926. במוזיאון הלוחם היהודי שמה נכתב ליבא מושא. נספתה עם שני ילדיה."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    },
+    {
+     "title": "מוזיאון הלוחם היהודי במלחמת העולם השנייה, הרב ברומברג",
+     "url": "https://www.jwmww2.org/soldier.aspx?id=10815"
+    }
+   ]
+  },
+  {
+   "id": "jkbra",
+   "name": "יעקב קופל ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "deathPlace": "גטו ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rabai",
+    "lmosha"
+   ],
+   "stories": [
+    "בן ליבע מושע והרב אברהם יצחק ברומברג. תדהר מזכיר אותו לצד אחותו פייגה זיסל. נספה עם אמו ואחותו."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    }
+   ]
+  },
+  {
+   "id": "fzbra",
+   "name": "פייגה זיסל ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "deathPlace": "גטו ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rabai",
+    "lmosha"
+   ],
+   "stories": [
+    "בת ליבע מושע והרב אברהם יצחק ברומברג. שמה זהה לשם סבתו של אביה. נספתה עם אמה ואחיה יעקב קופל."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5152, ההורים והנישואים הראשונים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+    },
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    }
+   ]
+  },
+  {
+   "id": "yehl",
+   "name": "יהודה ליב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "yisco"
+   ],
+   "stories": [
+    "אביו של הרב ישראל דב הכהן. דוד זכאי הזכיר את שם האב ברשימה על רב שכונת הר הכרמל בביטאון המועצה הדתית בחיפה."
+   ],
+   "sources": [
+    {
+     "title": "הרב ישראל דב הכהן בהר הכרמל, ובכלל זה עדות דוד זכאי על שם אביו",
+     "url": "https://col.org.il/news/138067"
+    }
+   ]
+  },
+  {
+   "id": "yisco",
+   "name": "הרב ישראל דב הכהן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "death": "ד׳ באדר תש״ח",
+   "deathPlace": "חיפה",
+   "inOriginalTree": false,
+   "parents": [
+    "yehl"
+   ],
+   "children": [
+    "batis"
+   ],
+   "stories": [
+    "בנו של יהודה ליב ואביה של בתיה. כיהן יותר מעשרים שנה כרב המושבה סהיידק. עלה לארץ בתרצ״ב, גר בירושלים ואחר כך היה לרב הראשון של הר הכרמל בחיפה."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    },
+    {
+     "title": "מוזיאון הלוחם היהודי במלחמת העולם השנייה, הרב ברומברג",
+     "url": "https://www.jwmww2.org/soldier.aspx?id=10815"
+    },
+    {
+     "title": "הרב ישראל דב הכהן בהר הכרמל, ובכלל זה עדות דוד זכאי על שם אביו",
+     "url": "https://col.org.il/news/138067"
+    }
+   ]
+  },
+  {
+   "id": "batis",
+   "name": "בתיה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "yisco"
+   ],
+   "spouses": [
+    "rabai"
+   ],
+   "stories": [
+    "בת הרב ישראל דב הכהן. נישאה בירושלים לרב אברהם יצחק ברומברג בנישואיו השניים. אחרי מותו פעלה עם חבריו להוצאת כתביו לאור."
+   ],
+   "sources": [
+    {
+     "title": "תדהר, כרך י״ז, עמ׳ 5153, שמות הילדים והנישואים השניים",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5153"
+    },
+    {
+     "title": "מוזיאון הלוחם היהודי במלחמת העולם השנייה, הרב ברומברג",
+     "url": "https://www.jwmww2.org/soldier.aspx?id=10815"
     }
    ]
   },
@@ -6959,6 +7258,64 @@
    "children": [
     "ee"
    ]
+  },
+  {
+   "parents": [
+    "chaims"
+   ],
+   "children": [
+    "rozs"
+   ]
+  },
+  {
+   "parents": [
+    "nat",
+    "rozs"
+   ],
+   "children": [
+    "rabai"
+   ]
+  },
+  {
+   "parents": [
+    "dnach"
+   ],
+   "children": [
+    "lmosha"
+   ]
+  },
+  {
+   "parents": [
+    "yehl"
+   ],
+   "children": [
+    "yisco"
+   ]
+  },
+  {
+   "parents": [
+    "yisco"
+   ],
+   "children": [
+    "batis"
+   ]
+  },
+  {
+   "parents": [
+    "rabai",
+    "lmosha"
+   ],
+   "children": [
+    "jkbra",
+    "fzbra"
+   ]
+  },
+  {
+   "parents": [
+    "rabai",
+    "batis"
+   ],
+   "children": []
   },
   {
    "parents": [

@@ -43,10 +43,25 @@
     return start+width;
   }
   branch('moshe',0,0);
+  // The main branch already contains the spouses. Add their parents above them.
+  function ancestors(id, offset = 0) {
+    const parents = data[id].parents;
+    const kids = data[parents[0]].children;
+    const {x,r} = people[id];
+    parents.forEach((key,i)=>Object.assign(people[key],{x:x+offset+i,r:r-1}));
+    kids.filter(key=>key!==id).forEach((key,i)=>Object.assign(people[key],{x:x+2+i,r}));
+    families.push([parents,kids]);
+  }
+  ancestors('rachel',.5);
+  ancestors('hanarachel');
+  ancestors('breina');
+  ancestors('simdisk',1);
+  ancestors('hrivka',-1);
+  ancestors('vitaseg');
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],
-      ['hd','חיים דן קוקר'],['azn','נתיב'],['hedvar','רמון'],['gadi','נוה'],['ora','רואה'],['bilha','בן־דוד'],['shulamit','שלייפר']],
+      ['hd','חיים דן קוקר'],['simdisk','דיסקין ויאניווער'],['vitaseg','משפחת סגל'],['azn','נתיב'],['hedvar','רמון'],['gadi','נוה'],['ora','רואה'],['bilha','בן־דוד'],['shulamit','שלייפר']],
     links:[['stories','סיפורים','book'],['open-questions','שאלות פתוחות','layers'],['sources','מקורות','link']],
     key:'<div><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg>סיפור משפחתי</div>',
     searchHint:id=>people[id].y || (data[id].parents.length?'הורה: '+people[data[id].parents[0]].n:'')
