@@ -114,7 +114,7 @@ function home(glide = true) {
   const box = {l: Math.min(...xs), r: Math.max(...xs), t: Math.min(...ys), b: Math.max(...ys)}, w = box.r - box.l, h = box.b - box.t;
   if (view.mode === 'person') {
     const s = spots.get(view.id);
-    if (small.matches) return lookAt(s.x, s.y, Math.min(1, f.w / 520), glide, .53);
+    if (small.matches) return lookAt(s.x, s.y, Math.min(1, f.w / 546), glide, .53);
     const k = Math.min(1, Math.max(.72, f.h / (h + 60)));
     if (h * k < f.h) return lookAt(s.x, (box.t + box.b) / 2, k, glide);
     const above = (s.y - box.t) * k + 26;     // גבוה מהמסך: מתחילים מהדור העליון, כל עוד האדם במרכז נשאר לעין
@@ -138,6 +138,7 @@ function node(id) {
   nodes.append(e); els.set(id, e);
   return e;
 }
+const mateNames = p => p.spouses.length > 1 ? p.spouses.map(i => given(get(i))).join(', ') : p.spouses.length ? get(p.spouses[0]).short : '';
 function place(next, from) {
   for (const id of next.keys()) if (!els.has(id) && from) {      // צומת חדש יוצא מהאדם שנבחר
     const e = node(id); e.style.cssText = `--w:40px;--h:40px;transform:translate(${from.x}px,${from.y}px)`;
@@ -153,7 +154,8 @@ function place(next, from) {
     e.style.transform = `translate(${s.x}px,${s.y}px)`;
     e.classList.remove('off');
     e.classList.toggle('me', id === me);
-    e.querySelector('.with').textContent = s.mates ? s.mates : '';
+    const mates = s.mates || (s.kind === 'pill' && !lifeLine(p) ? mateNames(p) : '');
+    e.querySelector('.with').replaceChildren(...mates ? [icon('rings'), mates] : []);
     e.querySelector('.kin').textContent = s.kind === 'focus' ? toMe(p) : '';
     const more = e.querySelector('.more'); more.replaceChildren(); more.classList.toggle('top', s.more === 'up');
     if (s.more === 'up') more.append(icon('up')); else if (s.more) more.append('+' + s.more);
@@ -169,24 +171,23 @@ function place(next, from) {
 let settle;
 function draw(paths, words) {
   world.classList.add('lines-off');
-  lines.replaceChildren(...paths.map(([d, tone, cls]) => {
+  lines.replaceChildren(...paths.map(([d, tone, cls, , width]) => {
     const e = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-    e.setAttribute('d', d); e.dataset.tone = tone; if (cls) e.setAttribute('class', cls);
+    e.setAttribute('d', d); e.dataset.tone = tone; if (cls) e.setAttribute('class', cls); if (width) e.style.strokeWidth = width;
     return e;
   }));
-  labels.replaceChildren(...words.map(([x, y, text, cls, tone]) => { const e = el('div', {className: 'label ' + cls, textContent: text, data: tone ? {tone} : {}}); e.style.left = x + 'px'; e.style.top = y + 'px'; return e; }));
+  labels.replaceChildren(...words.map(([x, y, text, cls, tone]) => { const e = el('div', {className: 'label ' + cls, data: tone ? {tone} : {}}, /ring|mates/.test(cls) && icon('rings'), text); e.style.left = x + 'px'; e.style.top = y + 'px'; return e; }));
   clearTimeout(settle);
   settle = setTimeout(() => world.classList.remove('lines-off'), calm.matches ? 0 : 520);
 }
 const branch = (x1, y1, x2, y2) => { const m = (y1 + y2) / 2; return `M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`; };
-const across = (x1, y1, x2, y2) => { const m = (x1 + x2) / 2; return `M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`; };
 
 // ——— אדם אחד והקרובים סביבו ———
 function around(id, o) {
   const p = get(id), n = small.matches, S = new Map(), L = [], W = [];
   const put = (i, kind, x, y, extra = {}) => {
     if (S.has(i)) return false;
-    const [w, h] = {focus: n ? [184, 226] : [236, 232], card: n ? [142, 134] : [160, 134], wide: [226, 78], pill: n ? [146, 48] : [160, 48]}[kind];
+    const [w, h] = {focus: n ? [184, 226] : [236, 232], card: n ? [142, 134] : [160, 134], wide: [226, 86], pill: n ? [146, 48] : [160, 48]}[kind];
     S.set(i, {x: o.x + x, y: o.y + y, w, h, kind, ...extra}); return true;
   };
   const line = (d, i, cls) => L.push([d, get(i).tone, cls]);
@@ -197,29 +198,46 @@ function around(id, o) {
   const H = n ? 113 : 116;
 
   // הורים, סבים, ודור אחד מעליהם
-  const pw = n ? 238 : 176, py = -H - (n ? 72 : 60) - (n ? 39 : 67);
+  const pw = n ? 250 : 176, py = -H - (n ? 72 : 60) - (n ? 43 : 67);
   const width = i => Math.max(1, get(i).parents.length), total = p.parents.reduce((s, i) => s + (n ? 1 : width(i)), 0);
   let x = total * pw / 2;
+  // זוג: קו בין שני הכרטיסים, טבעות באמצע, וממנו יורד הענף אל הילדים
+  const ring = (x, y, cls = '') => W.push([X(x), Y(y), '', 'ring ' + cls]);
+  const couple = (a, b, xa, xb, y, tx, ty, child) => {
+    const mid = (xa + xb) / 2;
+    L.push([`M${X(xa)} ${Y(y)}H${X(mid)}`, get(a).tone], [`M${X(xb)} ${Y(y)}H${X(mid)}`, get(b).tone]);
+    line(mid === tx ? `M${X(mid)} ${Y(y)}V${Y(ty)}` : `M${X(mid)} ${Y(y)}V${Y(y + 62)}` + branch(X(mid), Y(y + 62), X(tx), Y(ty)).replace(/^M\S+ \S+?C/, 'C'), child, get(child).guessParents ? 'guess' : '');
+    ring(mid, y);
+  };
+  const spotsOf = [];
   for (const a of p.parents) {
     const w = (n ? 1 : width(a)) * pw, cx = x - w / 2, gs = get(a).parents;
-    if (put(a, n ? 'wide' : 'card', cx, py, {more: gs.length ? 0 : up(a)})) line(branch(X(cx), Y(py), X(0), Y(-H)), a, guess);
+    if (put(a, n ? 'wide' : 'card', cx, py, {more: gs.length ? 0 : up(a)})) spotsOf.push([a, cx]);
     if (n) {
-      const gy = py - 39 - 50;
+      const gy = py - 43 - 50;
       gs.forEach((g, i) => { if (put(g, 'pill', cx, gy - i * 56, {more: up(g)})) line(branch(X(cx), Y(gy), X(cx), Y(py - 30)), g, get(a).guessParents ? 'guess' : ''); });
+      if (gs.length > 1) ring(cx - 42, gy - 28, 'tiny');
     } else gs.forEach((g, i) => {
       const gx = gs.length === 1 ? cx : cx + (i ? -1 : 1) * pw / 2, gy = py - 182, over = get(g).parents;
       if (!put(g, 'card', gx, gy)) return;
-      line(branch(X(gx), Y(gy + 60), X(cx), Y(py - 60)), g, get(a).guessParents ? 'guess' : '');
+      if (gs.length === 1) line(branch(X(gx), Y(gy + 60), X(cx), Y(py - 60)), g, get(a).guessParents ? 'guess' : '');
+      else if (i) couple(gs[0], g, cx + pw / 2, gx, gy, cx, py - 60, a);
       over.forEach((q, j) => { const qy = gy - 67 - 44 - j * 56; if (put(q, 'pill', gx, qy, {more: up(q)})) line(branch(X(gx), Y(gy - 111), X(gx), Y(gy - 60)), q, get(g).guessParents ? 'guess' : ''); });
+      if (over.length > 1) ring(gx - 48, gy - 139, 'tiny');
     });
     x -= w;
   }
+  if (spotsOf.length === 2) couple(spotsOf[0][0], spotsOf[1][0], spotsOf[0][1], spotsOf[1][1], py, 0, -H, id);
+  else for (const [a, cx] of spotsOf) line(branch(X(cx), Y(py), X(0), Y(-H)), a, guess);
 
   // בני זוג משמאל, אחים ואחיות מימין
-  const half = n ? 92 : 118, mx = -(half + (n ? 14 : 34) + (n ? 71 : 80)), mates = p.spouses, tall = mates.length <= 2;
+  const half = n ? 92 : 118, gapX = n ? 26 : 48, mx = -(half + gapX + (n ? 71 : 80)), mates = p.spouses, tall = mates.length <= 2, from = new Map([['', [0, H]]]);
   mates.forEach((m, i) => {
     const y = (i - (mates.length - 1) / 2) * (tall ? 146 : 56);
-    if (put(m, tall ? 'card' : 'pill', mx, y, {more: up(m)})) L.unshift([across(X(-half), Y(0), X(mx + 70), Y(y)), get(m).tone]);
+    if (put(m, tall ? 'card' : 'pill', mx, y, {more: up(m)})) {
+      const rx = -half - gapX / 2 + (mates.length > 1 ? (i ? 7 : -7) : 0), ry = y * .75;
+      L.unshift([`M${X(-half)} ${Y(ry)}H${X(mx + 60)}`, get(m).tone]); ring(rx, ry); from.set(m, [rx, ry]);
+    }
   });
   const sibs = siblings(p), sw = n ? 146 : 160, sx = half + (n ? 14 : 40) + sw / 2;
   sibs.forEach((s, i) => {
@@ -234,17 +252,18 @@ function around(id, o) {
   // ילדים לפי בני הזוג, ונכדים מתחתיהם
   const groups = new Map();
   for (const c of p.children) { const other = get(c).parents.find(i => i !== id) || ''; groups.set(other, [...groups.get(other) || [], c]); }
-  const mateNames = c => get(c).spouses.length ? 'עם ' + get(c).spouses.map(i => given(get(i))).join(', ') : '';
   const named = groups.size > 1, order = [...groups];
-  let top = H + (named ? 84 : 58);
+  let top = H + (named ? 92 : 62) + (mates.length > 1 ? 22 : 0);
+  const low = mates.length > 1 ? 146 : H;     // הענף יורד מהטבעות, בין שני הכרטיסים
+  const stem = other => { const [x, y] = from.get(other) || from.get(''); return x ? `M${X(x)} ${Y(y)}V${Y(low)}` : `M${X(0)} ${Y(H)}`; };
   if (n) for (const [other, cs] of order) {
     if (named) { W.push([X(0), Y(top - 22), other ? 'עם ' + get(other).short : 'ילדים נוספים', 'row-name']); top += 6; }
     cs.forEach((c, i) => {
-      const last = cs.length % 2 && i === cs.length - 1, cx = last ? 0 : i % 2 ? -119 : 119, cy = top + 39 + Math.floor(i / 2) * 104;
-      if (!put(c, 'wide', cx, cy, {more: kids(c)})) return;
-      L.unshift([last ? `M${X(0)} ${Y(H)}V${Y(cy - 30)}` : `M${X(0)} ${Y(H)}V${Y(cy - 26)}Q${X(0)} ${Y(cy)} ${X(Math.sign(cx) * 20)} ${Y(cy)}`, get(c).tone]);
+      const last = cs.length % 2 && i === cs.length - 1, cx = last ? 0 : i % 2 ? -119 : 119, cy = top + 43 + Math.floor(i / 2) * 112, [fx] = from.get(other) || [0], down = stem(other) + (fx ? `C${X(fx)} ${Y(low + 24)} ${X(0)} ${Y(low + 4)} ${X(0)} ${Y(low + 34)}` : '');
+      if (!put(c, 'wide', cx, cy, {more: kids(c), mates: mateNames(get(c))})) return;
+      L.unshift([last ? `${down}V${Y(cy - 30)}` : `${down}V${Y(cy - 26)}Q${X(0)} ${Y(cy)} ${X(Math.sign(cx) * 20)} ${Y(cy)}`, get(c).tone]);
     });
-    top += Math.ceil(cs.length / 2) * 104 + 40;
+    top += Math.ceil(cs.length / 2) * 112 + 40;
   } else {
     const gap = 48, all = p.children.length * pw + (order.length - 1) * gap;
     let cx = all / 2;
@@ -252,8 +271,9 @@ function around(id, o) {
       if (named) W.push([X(cx - cs.length * pw / 2), Y(top - 20), other ? 'עם ' + get(other).short : 'ילדים נוספים', 'row-name']);
       for (const c of cs) {
         const at = cx - pw / 2, cy = top + 67;
-        if (put(c, 'card', at, cy, {mates: mateNames(c)})) {
-          line(branch(X(0), Y(H), X(at), Y(cy - 60)), c, get(c).guessParents ? 'guess' : '');
+        if (put(c, 'card', at, cy, {mates: mateNames(get(c))})) {
+          const [fx] = from.get(other) || [0];
+          line(stem(other) + branch(X(fx), Y(fx ? low : H), X(at), Y(cy - 60)).replace(/^M[^C]*/, ''), c, get(c).guessParents ? 'guess' : '');
           get(c).children.forEach((g, i) => { const gy = cy + 67 + 44 + i * 56; if (put(g, 'pill', at, gy, {more: kids(g)}) && !i) L.unshift([`M${X(at)} ${Y(cy + 60)}V${Y(gy)}`, get(g).tone]); });
         }
         cx -= pw;
@@ -274,7 +294,7 @@ function route(path, o) {
       const [px, py] = [x, y], dy = a.parents.includes(id) ? -1 : a.children.includes(id) ? 1 : 0;
       x -= mate ? 236 : n ? 92 : 98; y += dy * 206;
       L.push([mate ? `M${o.x + px} ${o.y + y}H${o.x + x}` : branch(o.x + px, o.y + py + dy * 60, o.x + x, o.y + y - dy * 60), get(id).tone, 'kinline']);
-      W.push([o.x + (px + x) / 2, o.y + (py + y) / 2, step(prev, id), 'step']);
+      W.push([o.x + (px + x) / 2, o.y + (py + y) / 2, step(prev, id), mate ? 'step mates' : 'step']);
     }
     S.set(id, {x: o.x + x, y: o.y + y, w: 160, h: 134, kind: 'card'});
   });
@@ -294,22 +314,33 @@ async function chart() {
   const union = ids => { const k = ids.slice().sort().join('|'); if (!unions.has(k)) { const a = N[at.get(ids[0])]; unions.set(k, N.length); N.push({x: a.x + rnd() * 9, y: a.y + rnd() * 9, vx: 0, vy: 0, r: 2}); for (const i of ids) E.push([at.get(i), unions.get(k), 20]); } return unions.get(k); };
   for (const p of people.values()) { if (p.parents.length) E.push([union(p.parents), at.get(p.id), 34]); for (const s of p.spouses) union([p.id, s]); }
   const deg = N.map(() => 0); for (const [a, b] of E) { deg[a]++; deg[b]++; }
+  const pairs = [...unions].filter(([k]) => k.includes('|')).map(([k, u]) => [...k.split('|').map(i => at.get(i)), u]);
+  const wedded = new Set(pairs.flatMap(([i, j]) => [i * 1e4 + j, j * 1e4 + i]));
+  const wed = pull => { for (const [i, j, u] of pairs) {       // בני זוג נשארים צמודים
+    const a = N[i], b = N[j], sx = N[u].x - (a.x + b.x) / 2, sy = N[u].y - (a.y + b.y) / 2;   // הילדים מושכים את שניהם יחד
+    a.x += sx * .6; b.x += sx * .6; a.y += sy * .6; b.y += sy * .6;
+    const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, m = (d - a.r - b.r - 5) / d / 2 * pull;
+    a.x += dx * m; a.y += dy * m; b.x -= dx * m; b.y -= dy * m; N[u].x = (a.x + b.x) / 2; N[u].y = (a.y + b.y) / 2;
+  } };
   const STEPS = 340; let t = performance.now();
   for (let s = 0; s < STEPS; s++) {
     const heat = Math.pow(1 - s / STEPS, 1.4);
     for (let i = 0; i < N.length; i++) { const a = N[i];
       for (let j = i + 1; j < N.length; j++) { const b = N[j], dx = a.x - b.x || .1, dy = a.y - b.y || .1, d2 = dx * dx + dy * dy;
         if (d2 > 160000) continue;
-        const near = a.r + b.r + 11, f = Math.min(900 / (d2 + 60), 6) * heat + (d2 < near * near ? (near / Math.sqrt(d2) - 1) * .3 : 0);
+        const near = a.r + b.r + 11, f = Math.min(900 / (d2 + 60), 6) * heat + (a.p && b.p && d2 < near * near && !wedded.has(i * 1e4 + j) ? Math.min(3, (near / Math.sqrt(d2) - 1) * 1.6) : 0);
         a.vx += dx * f * .16; a.vy += dy * f * .16; b.vx -= dx * f * .16; b.vy -= dy * f * .16; } }
     for (const [i, j, len] of E) { const a = N[i], b = N[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, f = (d - len - a.r - b.r * .5) / d * .5, wa = deg[j] / (deg[i] + deg[j]);
       a.vx += dx * f * wa; a.vy += dy * f * wa; b.vx -= dx * f * (1 - wa); b.vy -= dy * f * (1 - wa); }
     for (const a of N) { a.vx -= a.x * .0016; a.vy -= a.y * .0022; a.x += a.vx *= .62; a.y += a.vy *= .62; }
+    wed(.75);
     if (performance.now() - t > 14) { await new Promise(r => setTimeout(r)); t = performance.now(); }
   }
-  const S = new Map(), L = [], W = [], line = me ? new Set(lineage(me)) : new Set();
-  for (const a of N) if (a.p) S.set(a.p.id, {x: a.x, y: a.y, w: a.r * 2, h: a.r * 2, kind: 'dot'});
+  for (let i = 0; i < 12; i++) wed(1);
+  const S = new Map(), L = [], W = [];
+  for (const a of N) if (a.p) S.set(a.p.id, {x: a.x, y: a.y, w: a.r * 2, h: a.r * 2, kind: 'dot', mates: mateNames(a.p)});
   for (const [i, j] of E) { const a = N[i], b = N[j], p = a.p || b.p; L.push([`M${a.x.toFixed(1)} ${a.y.toFixed(1)}L${b.x.toFixed(1)} ${b.y.toFixed(1)}`, p.tone, 'thin', p.id]); }
+  for (const edge of ['pair', 'pair in']) for (const [i, j] of pairs) { const a = N[i], b = N[j]; L.push([`M${a.x.toFixed(1)} ${a.y.toFixed(1)}L${b.x.toFixed(1)} ${b.y.toFixed(1)}`, '', edge, '', Math.max(a.r, b.r) * 2 + (edge === 'pair' ? 10 : 7)]); }
   for (const t of Object.keys(TREES)) {
     const c = [...people.values()].filter(p => p.tone === t).map(p => S.get(p.id)), mid = k => c.map(s => s[k]).sort((a, b) => a - b)[c.length >> 1];
     W.push([mid('x'), mid('y'), TREES[t], 'family', t]);
@@ -354,7 +385,7 @@ async function show(next, push = true) {
   if (view.mode === 'all') {
     stage.removeAttribute('data-tone');
     const direct = new Set(me ? lineage(me) : []);
-    place(sky.spots); home(!first); draw(sky.paths.map(([d, t, c, id]) => [d, t, direct.has(id) ? 'kinline thin' : c]), titles());
+    place(sky.spots); home(!first); draw(sky.paths.map(([d, t, c, id, w]) => [d, t, direct.has(id) ? 'kinline thin' : c, id, w]), titles());
     say('כל המשפחה');
   } else {
     const o = {x: origin.x, y: origin.y}, scene = view.mode === 'person' ? around(view.id, o) : route(view.path, o);
@@ -417,6 +448,7 @@ function profile(p) {
   card.replaceChildren(...[
     el('h2', {textContent: p.name}),
     (p.life || p.holocaust) && el('p', {className: 'life', textContent: [p.life, fate(p)].filter(Boolean).join(' · ')}),
+    p.spouses.length && el('p', {className: 'wed'}, icon('rings'), el('span', {}, `${he(p, 'בן הזוג', 'בת הזוג')} של `, p.spouses.flatMap((i, n) => { const b = el('button', {type: 'button', textContent: get(i).short}); b.onclick = () => go(i); return [n ? ' ושל ' : '', b]; }))),
     toMe(p) && el('p', {className: 'tie'}, el('em', {textContent: toMe(p) + far(tie)})),
     acts, slot,
     pics.length && el('div', {className: 'photos', tabIndex: 0, ariaLabel: 'תצלומים'}, pics.map(x => el('figure', {}, el('img', {src: x.src, alt: x.caption || p.name}), el('figcaption', {textContent: x.caption || '', title: x.credit || ''})))),
