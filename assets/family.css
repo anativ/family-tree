@@ -49,8 +49,9 @@ h3[tabindex]:focus { outline: none }
 .masthead .brand img { width: 42px; height: 42px }
 .masthead .tools { gap: 12px }
 .masthead .home-button, .masthead #download { font-size: 16px }
-.masthead .chapters { display: none }
-.masthead summary { white-space: nowrap; gap: 4px }
+.masthead .chapters { position: static }
+.masthead .chapters nav { left: var(--gutter) }
+.masthead summary { white-space: nowrap; gap: 4px; padding-inline: 4px }
 .masthead summary .symbol { width: 16px }
 .masthead .sections { align-self: stretch; display: flex; gap: clamp(15px,2vw,32px); margin-inline-start: 20px }
 .sections a { border-radius: 0; font-size: 17px; font-weight: 620; color: var(--muted); position: relative }
@@ -64,7 +65,7 @@ h3[tabindex]:focus { outline: none }
   inset: 0 auto 0 0;
   width: min(72%,1320px);
   z-index: -1;
-  background: url(img/jerusalem.webp) left 50% / cover no-repeat;
+  background: url(../nativ-halevi/img/jerusalem.webp) left 50% / cover no-repeat;
   mask-image: linear-gradient(to right, #000 55%, transparent 99%);
 }
 .hero .shell { padding-block: clamp(23px,2.25vw,40px) }
@@ -232,7 +233,7 @@ h3[tabindex]:focus { outline: none }
 .avatar { --avatar-bg: #dae9e5; position: relative; flex: none; display: block; width: 44px; aspect-ratio: 1; overflow: hidden; border-radius: 50%; color: #527c74; background: var(--avatar-bg) }
 .avatar.female { --avatar-bg: #f6e5d8; color: #b57455 }
 .avatar :is(svg,img) { display: block; width: 100%; height: 100%; object-fit: cover }
-.avatar img { object-position: center 23%; transform: scale(1.68); transform-origin: 31% 23% }
+.nativ-halevi .avatar img { object-position: center 23%; transform: scale(1.68); transform-origin: 31% 23% }
 .person .avatar { margin-bottom: 4px }
 .center .avatar { width: 52px }
 .person[aria-pressed=true] .avatar { box-shadow: 0 0 0 2px #fffc }
@@ -248,7 +249,7 @@ h3[tabindex]:focus { outline: none }
 #wrap:active { cursor: grabbing }
 #wrap:focus-visible { outline-offset: -3px }
 #tree { position: relative; margin: auto }
-#tree .person { position: absolute; width: 184px; height: 86px; display: grid; grid-template-columns: 40px 1fr; align-content: center; justify-items: start; direction: rtl; gap: 2px 8px; padding-inline: 9px; text-align: start; font-size: 16px }
+#tree .person { position: absolute; width: var(--full-width); height: var(--full-height); display: grid; grid-template-columns: 40px 1fr; align-content: center; justify-items: start; direction: rtl; gap: 2px 8px; padding: 6px 9px; text-align: start; font-size: 16px }
 #tree .avatar { grid-row: 1/3; width: 40px; margin: 0 }
 #tree small { font-size: 13px }
 .zoom { grid-column: 2; grid-row: 2; margin: 6px 12px; border: 1px solid var(--edge); border-radius: 11px; background: var(--card); color: var(--forest) }
@@ -357,7 +358,6 @@ dialog::backdrop { background: #061f1bb8 }
 }
 @media (max-width:1080px) {
   .masthead .sections { display: none }
-  .masthead .chapters { display: block }
   .branches select { width: 110px; padding-inline-start: 10px }
   .branches .symbol:first-child { display: none }
 }
@@ -508,3 +508,112 @@ dialog::backdrop { background: #061f1bb8 }
   #kin { gap: 26px; padding-block: 12px }
   .center .person { padding-block: 7px }
 }
+
+/* Tree controls shared by the four archives. */
+.tree-heading { display: flex; gap: 12px; align-items: center; width: fit-content; max-width: 100%; position: relative }
+.switcher { display: grid; place-items: center; flex: none; width: 35px; height: 35px; border: 1px solid #e8dcc477; color: #fff4d6; border-radius: 50% }
+.switcher select { appearance: none; position:absolute; inset:0; width: 100%; height: 100%; opacity: 0; font-size: 16px }
+.switcher:hover, .switcher:focus-within { color: var(--paper); background: var(--forest); outline: 2px solid #ebc586 }
+.switcher .symbol { width: 18px; height: 18px }
+
+:is(.bromberg-halpin,.dain-kogan) .hero::before {
+  background: url(landscapes.webp) var(--scene) / 201% auto;
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  aspect-ratio: 2;
+  filter: sepia(.6) contrast(1.12) brightness(.86);
+  mix-blend-mode: luminosity;
+  mask-image: linear-gradient(90deg,#000 16%,transparent 98%);
+}
+:is(.bromberg-halpin,.dain-kogan) .hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to right, #ecbb75, #ebb36a 18%,transparent 65%);
+  mix-blend-mode: color;
+}
+.dain-kogan { --scene: right top }
+.bromberg-halpin { --scene: left top }
+#tree .name { line-height: 1.14 }
+.person.added:not([aria-pressed=true]) { background: var(--wash); border-color: var(--rail) }
+.avatar.neutral { background: var(--wash); color: var(--muted) }
+.avatar.neutral svg { padding: 18% }
+
+.story-mark { position: absolute; top: 8px; left: 8px; color: var(--gold); line-height: 1 }
+.story-mark .symbol { width: 15px; height: 15px }
+.person[aria-pressed=true] .story-mark { color: #f5cb7c }
+#tree .story-mark, .group .story-mark { top: 0; left: -3px; padding: 2px; background: var(--card); border-radius: 50%; color: var(--gold) }
+#tree .person:has(.story-mark),.group .person:has(.story-mark) { padding-inline-end: 16px }
+.key .symbol { vertical-align: middle; width: 18px; margin-inline-end: 4px; color: var(--gold) }
+.key .new-card::before { height: 12px; width: 14px; border: 1px solid var(--rail); background: var(--wash); border-radius: 4px }
+.households { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; font-size: 16px; z-index: 1 }
+.households button { padding: 5px 12px; min-height: 44px; background: var(--card); color: var(--accent); border: 1px solid var(--rail); border-radius: 12px; font-weight: 650 }
+.households button[aria-pressed=true] { color: var(--paper); background: var(--forest) }
+mark { background: light-dark(#fff0cb,#563e19); color: inherit; padding-inline: 3px }
+#connection,.all-details { display: flex; align-items: center; color: var(--accent); gap: 6px; padding: 0 8px; font-weight: 650; min-height: 44px }
+.all-details { margin-bottom: 15px; border-radius: 10px; background: var(--wash); width: 100%; padding-inline: 14px; justify-content: space-between }
+#connection:hover,.all-details:hover { text-decoration: underline }
+#connection .symbol { width: 18px }
+#connection { margin-inline-start: auto }
+#reset { margin-inline-start: 6px }
+#path { width: min(94vw,510px); max-width: 100%; max-height: 90dvh }
+.path-body { padding: 12px 24px 32px }
+.path-body h2 { font-size: 30px; margin-bottom: 18px }
+.path-body label { position: relative; display: grid; gap: 5px; margin-top: 12px; font-weight: 650; color: var(--forest) }
+.path-body select { appearance: none; padding: 8px 10px 8px 36px; border-radius: 10px; background: var(--card); color: var(--body); border: 1px solid var(--rail); min-height: 46px; font-weight: 540 }
+.path-body label::after { content: ""; position: absolute; left: 15px; bottom: 20px; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none }
+#steps { display: grid; justify-items: center; gap: 4px; border-top: 1px solid var(--edge); margin-top: 20px; padding-top: 16px; text-align: center }
+#steps strong { margin-bottom: 8px }
+#steps > span { color: var(--muted); font-size: 15px }
+#steps > span::before, #steps > span::after { content:''; width: 1px; height: 8px; background: var(--rail); display: block; margin: 0 auto }
+@media (min-width:1081px) and (max-width:1310px) {
+  .masthead .sections { margin-inline-start: 0; gap: 15px }
+  .masthead #download span,.masthead .sections .symbol { display: none }
+  .masthead #download { padding: 0 }
+}
+@media (max-width:1230px) {
+  #hint { display: none }
+}
+@media (max-width:760px) {
+  .switcher { width: 28px; height: 28px }
+  .tree-heading { gap: 7px }
+  .bromberg-halpin .hero h1 { font-size: clamp(26px,7.85vw,37px) }
+  #connection { padding-inline: 4px; font-size: 15px }
+  .story-mark { top: 6px; left: 5px }
+  .story-mark .symbol { width: 13px; height: 13px }
+  .households { font-size: 15px }
+}
+@media (max-width:380px) {
+  #reset .symbol, #connection .symbol { display: none }
+  .board-foot .tool { width: 37px }
+  #connection, #reset { padding-inline: 3px }
+}
+
+
+#fit .symbol { display: block; margin: auto; width: 19px }
+.bromberg-halpin .avatar img { object-position: 50% 12% }
+.bromberg-halpin .avatar img:is([src$="m03.jpg"],[src$="m04.jpg"]) { object-position: 50% 0; transform: scale(1.38); transform-origin: 50% 26% }
+:is(.warn,.mem) :is(h2,h3) { color: inherit }
+@media (max-width:760px) {
+  :is(.bromberg-halpin,.dain-kogan) .hero::before {
+    opacity: .58;
+    mask-image: linear-gradient(90deg,#000 0%,transparent 74%);
+  }
+  :is(.bromberg-halpin,.dain-kogan) .hero::after { opacity: .6 }
+  .tree-heading, .stats { text-shadow: 0 1px 6px #002e2b }
+  .switcher { background: #053a3580 }
+}
+@container (max-width:380px) {
+  .zoom button { width: 36px }
+  .key { font-size: 13px }
+  .key span::before { width: 9px; margin-inline-end: 3px }
+}
+
+.person .role { font-size: 14px; font-weight: 650; color: var(--gold); overflow-wrap: anywhere }
+.person[aria-pressed=true] .role { color: #ffe4b8 }
+#tree .role { grid-column: 1/-1; line-height: 1.15 }
+.all-stories { margin-top: 22px }
+.all-stories summary { font-size: 18px; font-weight: 680; color: var(--accent); min-height: 44px; padding-block: 6px }
+#story-index { max-height: min(50svh,460px); overflow-y: auto; padding: 10px; margin-block: 8px }

@@ -5,124 +5,39 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="../assets/tree.svg">
 <script src="../assets/archive.js?v=2"></script>
-<script src="../assets/tree.js?v=2"></script>
-<style>
-*{box-sizing:border-box;min-width:0}
-h1,h2,h3{font-family:"Frank Ruhl Libre",David,serif;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:22px}h3{font-size:25px}
-p{margin:0 0 12px;max-width:64ch}a{color:var(--link);text-underline-offset:3px}
-button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.band{padding:clamp(34px,5vw,64px) max(18px,calc((100vw - 1180px)/2))}
-#panel figure{margin:18px 0}#panel img{display:block;max-width:100%;max-height:460px;border-radius:8px}#panel figcaption{font-size:15px;color:var(--soft);margin-top:6px}
-.key{display:flex;gap:9px;align-items:center;min-height:46px}
-.dot{width:11px;height:11px;border-radius:50%;background:var(--sun);flex:none}
-.nd{display:flex;align-items:flex-start;width:max-content}
-.cp{width:146px;flex:none;background:#fff;color:var(--ink);border-radius:8px;overflow:hidden;margin-bottom:12px}
-.pr{display:flex;gap:6px;align-items:flex-start;justify-content:space-between;width:100%;text-align:start;border:0;background:none;padding:7px 10px;line-height:1.25;font-size:15px}
-.pr b{display:block;font-weight:700}.pr small{display:block;font-size:13px;color:var(--soft)}
-.pr .dot{margin-top:5px;background:#e0a100}
-.pr.sp{border-top:1px solid var(--line);background:var(--pale)}
-.pr.sp b{font-weight:600}
-.pr:hover{background:#fff2cc}.pr:focus-visible{outline-offset:-3px;outline-color:#c98f00}
-.pr[aria-pressed=true]{background:var(--sun)}.pr[aria-pressed=true] small{color:var(--ink)}
-.kd{list-style:none;margin:0;padding:0 15px 0 0;position:relative}
-.kd::before{content:"";position:absolute;top:22px;right:0;width:15px;height:2px;background:var(--rail)}
-.kd>li{position:relative;padding-right:15px}
-.kd>li::before{content:"";position:absolute;top:22px;right:0;width:15px;height:2px;background:var(--rail)}
-.kd>li:not(:only-child)::after{content:"";position:absolute;right:0;top:0;bottom:0;width:2px;background:var(--rail)}
-.kd>li:first-child::after{top:22px}.kd>li:last-child:not(:only-child)::after{bottom:auto;height:24px}
-#panel{position:fixed;z-index:5;inset-block:0;left:0;width:min(430px,100vw);background:#fff;color:var(--ink);overflow-y:auto;padding:22px 26px 40px;box-shadow:0 0 0 1px var(--line),0 0 40px #0005}
-#panel h2{font-size:30px;margin:6px 0 4px;outline:0}
-#panel .x{display:block;margin-inline-start:auto;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 16px;min-height:42px}
-#panel dl{margin:18px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px}
-#panel dt{color:var(--soft)}#panel dd{margin:0;font-weight:600}
-#panel h3{margin:28px 0 8px;font-size:23px}
-.nt,.sr{font-size:15px;color:var(--soft)}
-.gs{background:#fff2cc;padding:1px 5px;border-radius:4px}.gs b{font-weight:700}
-.lk{border:0;background:none;padding:0;color:var(--link);font-weight:600;text-decoration:underline;text-underline-offset:3px;text-align:start}
-.st{columns:2;column-gap:clamp(32px,6vw,76px)}
-.st article{break-inside:avoid;padding-bottom:42px}
-.st h3{margin-bottom:8px}
-.who{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px}
-.pale{background:var(--pale)}
-.op{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:26px clamp(32px,6vw,76px)}
-.op b{display:block;font:700 21px/1.3 "Frank Ruhl Libre",serif;margin-bottom:4px}
-.ss{margin:0;padding-inline-start:20px}.ss li{margin-bottom:8px}
-@media(max-width:760px){
-.st{columns:1}.op{grid-template-columns:1fr}
-#scroll{overflow:visible;padding:0}.nd{display:block;width:auto}.cp{width:auto;max-width:300px;margin-bottom:8px}
-.kd{padding-right:8px}.kd::before{display:none}.kd>li{padding-right:9px}.kd>li::before{width:9px}
-.kd>li:not(:only-child)::after,.kd>li:only-child::after{content:"";position:absolute;right:0;top:-8px;bottom:0;width:2px;background:var(--rail);height:auto}
-.kd>li:last-child:not(:only-child)::after,.kd>li:only-child::after{bottom:auto;height:32px}
-#panel{inset:auto 0 0;width:auto;max-height:82vh;border-radius:14px 14px 0 0}}
-</style><link rel="stylesheet" href="../assets/archive.css?v=2">
-<link rel="stylesheet" href="../assets/trees.css?v=2">
-</head><body class="tree-page kuker">
-<header class="tree-title"><div class="shell">
-<h1>עץ משפחת קוקר</h1>
-<p>מאברהם צבי, חייט מדלטין שבגליציה שעלה לארץ ב־1874, ועד משפחות נתיב, נוה, רמון ורואה.</p>
-</div></header>
-<div class="explorer shell">
-<div class="controls"><div class="finder">
-  <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-  <input id="find" type="search" autocomplete="off" aria-label="חיפוש אדם בעץ" placeholder="חיפוש אדם בעץ…" aria-controls="hits" enterkeyhint="search">
-  <div id="hits" hidden></div>
-</div>
-<span class="key"><i class="dot"></i>יש סיפור על האדם הזה</span>
-<button hidden id="dl">הורדת כל הנתונים (JSON)</button>
-</div>
-<nav id="scroll" aria-label="העץ" tabindex="-1"><div id="tree"></div></nav>
-</div>
+<script src="../assets/tree.js?v=3"></script>
+<link rel="stylesheet" href="../assets/archive.css?v=2">
+<link rel="stylesheet" href="../assets/family.css?v=3">
+<script src="../assets/family-view.js?v=3"></script>
+<script src="../assets/family.js?v=3"></script>
+</head>
+<body class="tree-page kuker">
 <main>
-<section class="band" id="stories"><h2>סיפורי המשפחה</h2><div class="st" id="st"></div></section>
-<section class="band pale" id="open"><h2>מה עוד לא יודעים</h2><ul class="op" id="op"></ul></section>
-<section class="band" id="sources"><h2>מקורות</h2><ul class="ss" id="ss"></ul></section>
+  <header id="family" class="hero">
+    <div class="shell">
+      <div class="tree-heading"><h1>משפחת קוקר</h1></div>
+      <div class="stats">
+        <button id="browse"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-users"/></svg><span id="total"></span></button>
+        <span><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-layers"/></svg><span id="generations"></span></span>
+        <a href="#stories"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg><span id="story-total"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <section id="stories" class="reading">
+    <div class="shell">
+      <h2>סיפורי המשפחה</h2>
+      <p>מאברהם צבי, חייט מדלטין שבגליציה שעלה לארץ ב־1874, ועד משפחות נתיב, נוה, רמון ורואה.</p>
+      <div id="topics" role="group" aria-label="סיפורים לפי נושא"></div>
+      <div id="tales"></div>
+    </div>
+  </section>
+
+  <section id="open-questions" class="reading"><div class="shell"><h2>שאלות פתוחות</h2><div id="open"></div></div></section>
+  <section id="sources" class="reading"><div class="shell"><h2>מקורות</h2><ul id="srcs"></ul><button id="save">הורדת כל הנתונים (JSON)</button></div></section>
 </main>
-<dialog id="panel" aria-labelledby="person-title"></dialog>
-<script src="people.js"></script><script src="export.js"></script>
-<script>
-const $=i=>document.getElementById(i),E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const DATA=toData(P,ST,OPEN,SRC);
-for(const k in P){const p=P[k];P[k]=Object.assign({id:k},p,p.priv)}
-const all=Object.values(P),kids=k=>all.filter(p=>p.p===k),mates=k=>all.filter(p=>p.w===k);
-const MON='ינואר פברואר מרץ אפריל מאי יוני יולי אוגוסט ספטמבר אוקטובר נובמבר דצמבר'.split(' ');
-const dt=s=>{const a=s.split('-');return a[1]?`${+a[2]} ב${MON[a[1]-1]} ${a[0]}`:s};
-const yr=p=>{const b=p.b&&p.b.slice(0,4),d=p.d&&p.d.slice(0,4);return b&&d?`${b}–${d}`:d?`${p.x=='f'?'נפטרה':'נפטר'} ${d}`:b?`${p.x=='f'?'נולדה':'נולד'} ${b}`:''};
-const G=s=>E(s).replace(/\{\{(.+?)\}\}/g,'<span class="gs"><b>השערה לא מבוססת:</b> $1</span>');
-const src=a=>a.map(k=>SRC[k][1]?`<a href="${E(SRC[k][1])}">${E(SRC[k][0])}</a>`:E(SRC[k][0])).join(', ');
-const lk=p=>`<button class="lk" data-id="${p.id}">${E(p.n)}</button>`;
-const has=k=>ST.some(s=>s[1].includes(k));
-const pr=(p,sp)=>`<button class="pr${sp?' sp':''}" data-id="${p.id}" aria-pressed="false"><span><b>${E(p.y||p.n)}</b>${yr(p)?`<small><bdi>${yr(p)}</bdi></small>`:''}</span>${has(p.id)?'<i class="dot" title="יש סיפור"></i>':''}</button>`;
-const nd=p=>{const c=kids(p.id);return `<div class="nd"><div class="cp">${pr(p)}${mates(p.id).map(m=>pr(m,1)).join('')}</div>${c.length?`<ul class="kd">${c.map(x=>`<li>${nd(x)}</li>`).join('')}</ul>`:''}</div>`};
-$('tree').innerHTML=nd(P.moshe);
-TreeUI.search(all.map(p=>({id:p.id,name:p.n,detail:yr(p)||(p.p?"הורה: "+P[p.p].n:"")})),id=>{from=$('find');show(id,1)});
-$('st').innerHTML=ST.map(s=>`<article><h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}<div class="who">${s[1].map(k=>lk(P[k])).join('')}</div><p class="sr" style="margin-top:8px">מקור: ${src(s[3])}</p></article>`).join('');
-$('op').innerHTML=OPEN.map(o=>`<li><b>${E(o[0])}</b>${G(o[1])}</li>`).join('');
-$('ss').innerHTML=Object.keys(SRC).map(k=>`<li>${src([k])}</li>`).join('');
-$('dl').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(DATA,null,2)],{type:'application/json'}));a.download='kuker-family-tree.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000)});
-let from=null;
-function show(k,jump){const p=P[k];if(!p)return;
- document.querySelectorAll('.pr').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===k));
- const m=p.w?[P[p.w]]:mates(k),par=p.p?[P[p.p],...mates(p.p)]:[],ch=kids(p.w||k);
- // לאב עם כמה נשים הדוח לא תמיד אומר מי האם. כשהיא ידועה, היא רשומה ב־mom
- const mom=p.p&&P[p.p].mom,parT=mom?[par[0],P[mom]]:par.length>2?[par[0]]:par,wm=p.w&&mates(p.w).length>1&&P[p.w].mom!==k;
- const f=[];const add=(a,b)=>b&&f.push(`<dt>${a}</dt><dd>${b}</dd>`);
- add('לידה',p.b&&dt(p.b));add('פטירה',p.d&&dt(p.d)+(p.dh?`<br>${E(p.dh)}`:''));
- const mm=p.m||(p.w&&mates(p.w).length<2&&P[p.w].m);add('נישואין',mm&&dt(mm));add('קבורה',p.g&&E(p.g));
- add(parT.length>1?'הורים':parT.length&&parT[0].x=='f'?'אם':'אב',parT.map(lk).join('<br>'));add(p.x=='f'?'בן זוג':m.length>1?'בנות זוג':'בת זוג',m.map(lk).join('<br>'));
- if(!wm)add('ילדים',ch.map(lk).join('<br>'));
- const ss=ST.filter(s=>s[1].includes(k));
- $('panel').innerHTML=`<div class="profile-actions">${archiveHomeLink}<button class="x">סגירה</button></div><h2 id="person-title" tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
- if(!$('panel').open)$('panel').showModal();$('panel').scrollTop=0;$('panel').querySelector('h2').focus({preventScroll:true});
- history.replaceState(null,'','#'+k);
- if(jump){const b=document.querySelector(`.pr[data-id="${k}"]`);b.scrollIntoView({block:'center',inline:'center'})}}
-function hide(){$('panel').close();document.querySelectorAll('.pr[aria-pressed=true]').forEach(b=>b.setAttribute('aria-pressed',false));history.replaceState(null,'',location.pathname);if(from&&from.isConnected&&from!==$('find'))from.focus({preventScroll:true})}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b){if(!b.closest('#panel'))from=b;show(b.dataset.id,!!b.closest('#panel'))}else if(e.target.closest('.x'))hide()});
-$('panel').addEventListener('cancel',e=>{e.preventDefault();hide()});
-$('panel').addEventListener('click',e=>{
- const r=$('panel').getBoundingClientRect();
- if(e.target===$('panel')&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))hide()
-});
-if(Object.hasOwn(P,location.hash.slice(1)))show(location.hash.slice(1),1);
-</script></body></html>
+<script src="people.js"></script>
+<script src="export.js"></script>
+<script src="family.js?v=3"></script>
+</body>
+</html>

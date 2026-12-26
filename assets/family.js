@@ -1,6 +1,5 @@
-(() => {
-  const file = JSON.stringify(exportData(DATA), null, 1);
-  const {people, families, stories, sources, open} = DATA;
+function FamilyTree(DATA,options) {
+  const {people,families,stories=[],sources={},open=[]} = DATA;
   const ids = Object.keys(people);
   const $ = id => document.getElementById(id);
   const one = selector => document.querySelector(selector);
@@ -8,8 +7,9 @@
   const small = matchMedia('(max-width: 960px)');
   const motion = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
   const icon = key => `<svg aria-hidden="true" viewBox="0 0 24 24" class="symbol"><use href="#i-${key}"/></svg>`;
-  const dates = text => text.replace(/\d+–\d+/g, m => `<bdi dir="ltr">${m}</bdi>`);
-  const src = keys => keys.split(' ').map(key => {
+  familyView(icon);
+  const dates = text => text.replace(/\d+–[\d?]+/g, m => `<bdi dir="ltr">${m}</bdi>`);
+  const src = keys => (Array.isArray(keys) ? keys : keys.split(' ')).map(key => {
     const [label,url] = sources[key];
     return url ? `<a href="${url}">${label}</a>` : label;
   }).join(', ');
@@ -26,7 +26,27 @@
   const households = id => families.filter(([couple]) => couple.includes(id));
   const others = (list,id) => list.filter(other => other !== id);
   const storiesOf = id => stories.filter(story => story.p.includes(id));
-  const first = 'pnina';
+  const first = options.first;
+  const treeNames = {'bromberg-halpin':'ברומברג חלפין','dain-kogan':'דאין קוגן','kuker':'קוקר','nativ-halevi':'נתיב הלוי'};
+  const slug = Object.keys(treeNames).find(k=>document.body.classList.contains(k));
+  const switcher = document.createElement('label');
+  switcher.className = 'switcher';
+  switcher.innerHTML = icon('down') + '<select aria-label="מעבר לעץ אחר"></select>';
+  switcher.title = 'מעבר לעץ אחר';
+  const menu = switcher.querySelector('select');
+  for (const [key,name] of Object.entries(treeNames)) menu.add(new Option(name,key,key===slug,key===slug));
+  menu.onchange = () => {
+    const target = menu.value;
+    menu.value = slug;
+    if (target !== slug) location.assign(`../${target}/index.html`);
+  };
+  one('.tree-heading').append(switcher);
+  for (const [id,name] of options.branches) $('jump').add(new Option(name,id));
+  one('.key').innerHTML = options.key;
+  let household = 0;
+  const dialog = $('path');
+  const me = $('me');
+  const other = $('other');
   const initial = location.hash.slice(1);
   const linked = Object.hasOwn(people,initial);
   let current = linked ? initial : first;
@@ -41,18 +61,20 @@
   const wrap = $('wrap');
   const tree = $('tree');
 
-  $('total').textContent = ids.length + ' בני משפחה';
-  $('generations').textContent = new Set(ids.map(id => people[id].r)).size + ' דורות';
+  $('total').textContent = (options.total || ids.length) + ' בני משפחה';
+  $('generations').textContent = (options.generations || new Set(ids.map(id => people[id].r)).size) + ' דורות';
   $('story-total').textContent = stories.length + ' סיפורים';
   for (const bar of all('.profile-actions')) bar.insertAdjacentHTML('afterbegin',archiveHomeLink);
   document.addEventListener('DOMContentLoaded', () => {
-    const links = [['family','עץ המשפחה','tree'],['stories','סיפורים','book'],['journey','מסע המשפחה','pin'],['questions','מחקר ומקורות','layers']];
+    const links = [['family','עץ המשפחה','tree'],...options.links];
     const nav = document.createElement('nav');
     nav.className = 'sections';
     nav.setAttribute('aria-label','ניווט בעמוד');
     nav.innerHTML = links.map(([id,label,key]) => `<a href="#${id}">${icon(key)}${label}</a>`).join('');
     one('.brand').after(nav);
     one('.chapters summary').innerHTML = 'תפריט' + icon('down');
+    const storyLink = one('.chapters [href="#stories"]');
+    if (storyLink) storyLink.textContent = 'סיפורי המשפחה';
     one('.chapters nav').insertAdjacentHTML('afterbegin', '<a href="#family">עץ המשפחה</a>');
     const track = () => {
       const active = links.filter(([id]) => $(id).getBoundingClientRect().top <= 120).at(-1) || links[0];
@@ -67,16 +89,20 @@
 
   function portrait(id) {
     const p = people[id];
-    const image = p.pics.length ? `<img src="${p.pics[0][0]}" alt="">`
+    if (p.neutral && !p.pics.length) return `<span class="avatar neutral" aria-hidden="true">${icon('person')}</span>`;
+    const image = p.pics.length && !p.groupPhoto ? `<img src="${p.pics[0][0]}" alt="">`
       : `<svg aria-hidden="true" viewBox="0 0 64 64"><use href="#cameo-${p.f?'f':'m'}"/></svg>`;
     return `<span class="avatar ${p.f?'female':'male'}">${image}</span>`;
   }
 
   function person(id, pos = '') {
     const p = people[id];
-    return `<button type="button" class="person${p.q?' uncertain':''}" data-p="${id}" aria-pressed="${id === current}" ${pos}>
-      ${portrait(id)}<span class="name">${p.n}</span>${p.y?`<small>${dates(p.y)}</small>`:''}
+    const role = options.showRoles && me.value && options.kin(me.value,id);
+    return `<button type="button" class="person${p.added?' added':''}${p.q?' uncertain':''}" data-p="${id}" aria-pressed="${id === current}" ${pos}>
+      ${portrait(id)}<span class="name">${p.short||p.n}</span>${p.y?`<small>${dates(p.y)}</small>`:''}
+      ${role?`<small class="role">${role}</small>`:''}
       ${id===current && !pos?`<span class="details-cta">לפרטים ${icon('left')}</span>`:''}
+      ${options.storyMarks && storiesOf(id).length?'<span class="story-mark" title="יש סיפור" aria-label="יש סיפור">'+icon('book')+'</span>':''}
       ${p.q?'<span class="question" title="זהות או קרבה לא ודאית" aria-label="זהות או קרבה לא ודאית">?</span>':''}
     </button>`;
   }
@@ -120,12 +146,20 @@
   document.fonts.ready.then(connect);
 
   function drawFamily() {
-    const [pair, kids] = households(current)[0] || [[current],[]];
+    const groups = households(current);
+    const [pair,kids] = groups[household] || [[current],[]];
+    const choices = groups.length>1 ? `<div class="households" role="group" aria-label="בחירת משפחה">
+      ${groups.map(([pair],index)=>{
+        const partner = others(pair,current)[0];
+        const label = partner ? 'עם '+ (people[partner].short || people[partner].n) : 'ילדים';
+        return `<button data-house="${index}" aria-pressed="${index===household}">${label}</button>`;
+      }).join('')}</div>` : '';
     const parents = pair.map(id => parentsOf(id)?.[0] || []);
     const siblings = others(parentsOf(current)?.[1] || [], current);
     const above = parents.filter(list => list.length).length;
     const children = kids.map(id=>person(id)).join('');
     kin.innerHTML = `<svg class="links" aria-hidden="true"><path/></svg>
+      ${choices}
       ${above?`<div class="parents" style="--columns:${above}">${parents.map((list,index) =>
         list.length ? `<div data-for="${pair[index]}">${couple(list)}</div>` : '').join('')}</div>`:''}
       <div class="center">${couple(pair)}</div>
@@ -135,36 +169,57 @@
     connect();
   }
 
-  // Preserve the archive's full layout and its highlighted line of descent.
-  const unit = 204, step = 152, width = 184, height = 86, inset = 32;
-  const xs = ids.map(id=>people[id].x);
-  const max = Math.max(...xs);
-  const cx = id => inset + (max-people[id].x)*unit + width/2;
-  const top = id => inset + people[id].r*step;
-  function drawAll() {
-    const w = (max-Math.min(...xs))*unit + width + 2*inset;
-    const h = Math.max(...ids.map(top)) + height + inset;
-    tree.style.width = w+'px';
-    tree.style.height = h+'px';
-    const edges = [], direct = [];
-    for (const [pair,kids,offset=0] of families) {
-      const mid = pair.reduce((total,id)=>total+cx(id),0)/pair.length;
-      const y = top(pair[0]) + height/2;
-      const fork = top(pair[0]) + (height+step)/2 + offset;
-      if (pair.length === 2) {
-        const line = `M${cx(pair[0])} ${y}H${cx(pair[1])}`;
-        edges.push(line);
-        if (pair.every(id=>people[id].d)) direct.push(line);
-      }
-      for (const kid of kids) {
-        const line = `M${mid} ${y}V${fork}H${cx(kid)}V${top(kid)}`;
-        edges.push(line);
-        if (people[kid].d && pair.some(id=>people[id].d)) direct.push(line);
-      }
+  kin.addEventListener('click', event => {
+    const choice = event.target.closest('[data-house]');
+    if (!choice) return;
+    household = Number(choice.dataset.house);
+    drawFamily();
+    kin.querySelector('[data-house][aria-pressed=true]').focus({preventScroll:true});
+  });
+
+  // Keep the original branch coordinates. Each family also supplies its child positions.
+  const unit = 210, step = 162, width = 188, inset = 32;
+  tree.style.setProperty('--full-width',width+'px');
+
+  let chartKey = 'main', displayed;
+  const charts = options.charts || {main:{
+    N:ids.map(id=>({id,g:people[id].r,x:people[id].x})),
+    E:families.map(([pair,kids,off=0])=>({
+      g:people[pair[0]].r, xs:pair.map(id=>people[id].x), ks:kids.map(id=>people[id].x), off,
+      direct:pair.length===2 && pair.every(id=>people[id].d),
+      line:kids.map(id=>people[id].d && pair.some(k=>people[k].d))
+    }))
+  }};
+  function ensureLayout() {
+    const contains = key => charts[key].N.some(n=>n.id===current);
+    if (!contains(chartKey)) chartKey = Object.keys(charts).find(contains) || 'main';
+    if (displayed===chartKey) return;
+    const {N,E} = charts[chartKey];
+    const height = options.showRoles && me.value ? 124 : 96;
+    tree.style.setProperty('--full-height',height+'px');
+    displayed = chartKey;
+    const xs = N.map(n=>n.x);
+    const max = Math.max(...xs);
+    const cx = x => inset + (max-x)*unit + width/2;
+    const top = g => inset + g*step;
+    tree.style.width = ((max-Math.min(...xs))*unit + width + 2*inset)+'px';
+    tree.style.height = (Math.max(...N.map(n=>top(n.g))) + height + inset)+'px';
+    const paths = [];
+    function edge(d,highlight,guess) {
+      paths.push(`<path d="${d}" ${highlight?'class="direct"':''} ${guess?'stroke-dasharray="5 5"':''}/>`);
     }
-    tree.innerHTML = `<svg class="links" aria-hidden="true"><path d="${edges.join(' ')}"/><path class="direct" d="${direct.join(' ')}"/></svg>` +
-      [...ids].sort((a,b)=>people[a].r-people[b].r || people[a].x-people[b].x)
-        .map(id=>person(id,`style="left:${cx(id)-width/2}px;top:${top(id)}px"`)).join('');
+    for (const e of E) {
+      const x = e.xs.reduce((total,v)=>total+cx(v),0)/e.xs.length;
+      const y = top(e.g) + height/2;
+      const fork = top(e.g) + (height+step)/2 + (e.off || 0);
+      if (e.xs.length===2) edge(`M${cx(e.xs[0])} ${y}H${cx(e.xs[1])}`,e.direct);
+      if (!e.ks.length && e.stub) edge(`M${x} ${y}V${fork}`,false,true);
+      e.ks.forEach((v,index)=>edge(`M${x} ${y}V${fork}H${cx(v)}V${top(e.g+1)}`,e.line?.[index],e.guess));
+    }
+    tree.innerHTML = `<svg class="links" aria-hidden="true">${paths.join('')}</svg>` +
+      [...N].sort((a,b)=>a.g-b.g || a.x-b.x)
+        .map(n=>person(n.id,`style="left:${cx(n.x)-width/2}px;top:${top(n.g)}px"`)).join('');
+    if (options.charts) one('.key').textContent = options.charts[chartKey].title;
   }
   function centerAll(behavior = 'instant') {
     if (!whole) return;
@@ -181,29 +236,41 @@
     $('close-kin').setAttribute('aria-pressed',!whole);
     $('all-kin').setAttribute('aria-pressed',whole);
     $('hint').textContent = whole ? 'גררו את העץ כדי לראות ענפים נוספים' : 'בחרו אדם כדי לראות את משפחתו הקרובה';
-    if (whole) centerAll();
+    if (whole) { ensureLayout(); centerAll(); }
     else connect();
   }
   $('close-kin').onclick = () => switchMode(false);
   $('all-kin').onclick = () => switchMode(true);
-  const [plus,minus,original] = one('.zoom').children;
+  const [plus,minus,fit,original] = one('.zoom').children;
   let scale = 1;
   function resize(value) {
-    scale = Math.max(.4,Math.min(1.6,Math.round(value*10)/10));
+    scale = Math.min(1.6,Math.max(.01,value));
     tree.style.zoom = scale;
     original.textContent = Math.round(scale*100)+'%';
     plus.disabled = scale >= 1.6;
     minus.disabled = scale <= .4;
     centerAll();
   }
-  plus.onclick = () => resize(scale+.2);
-  minus.onclick = () => resize(scale-.2);
+  plus.onclick = () => resize(Math.max(.4,scale+.2));
+  minus.onclick = () => resize(Math.max(.4,scale-.2));
   original.onclick = () => resize(1);
+  fit.onclick = () => resize(Math.min(1,wrap.clientWidth/tree.offsetWidth,wrap.clientHeight/tree.offsetHeight));
+  let pinch = null;
+  const distance = ([a,b])=>Math.hypot(b.clientX-a.clientX,b.clientY-a.clientY);
+  wrap.addEventListener('touchstart',event=>{
+    if (event.touches.length===2) pinch = {initial:scale,gap:distance(event.touches)};
+  },{passive:true});
+  wrap.addEventListener('touchmove',event=>{
+    if (!pinch || event.touches.length!==2 || !pinch.gap) return;
+    event.preventDefault();
+    resize(Math.max(.2,pinch.initial*distance(event.touches)/pinch.gap));
+  },{passive:false});
+  wrap.addEventListener('touchend',()=>{pinch=null});
 
   function storyRow(story, includePeople) {
     return `<details class="story"><summary>${story.t}${icon('down')}</summary>
       ${story.h.map(paragraph=>`<p>${paragraph}</p>`).join('')}
-      <p class="source">מקור: ${src(story.s)}</p>
+      ${story.s?`<p class="source">מקור: ${src(story.s)}</p>`:''}
       ${includePeople?`<div class="who">${story.p.map(relative).join('')}</div>`:''}</details>`;
   }
 
@@ -218,20 +285,33 @@
     const up = parentsOf(current);
     const mine = households(current);
     if (up) add('הורים',up[0]);
-    add(p.f?'בן זוג':'בת זוג',mine.flatMap(([pair])=>others(pair,current)));
+    const partners = mine.flatMap(([pair])=>others(pair,current));
+    add(partners.length>1?(p.f?'בני זוג':'בנות זוג'):(p.f?'בן זוג':'בת זוג'),partners);
     add('ילדים',mine.flatMap(([,kids])=>kids));
-    if (up) add('אחים ואחיות',others(up[1],current));
+    if (up) {
+      add('אחים ואחיות',others(up[1],current));
+      const half = families.filter(f=>f!==up && f[0].some(id=>up[0].includes(id))).flatMap(f=>f[1]);
+      add('אחים ואחיות למחצה',half);
+    }
     const personal = storiesOf(current);
-    const facts = p.facts.map(([name,value])=>`<div><dt>${icon(factIcon(name))}${name}</dt><dd>${value}</dd></div>`).join('');
+    const relation = me.value && options.kin?.(me.value,current);
+    const fields = relation ? [['ביחס אליכם',relation],...p.facts] : p.facts;
+    const facts = fields.map(([name,value])=>`<div><dt>${icon(factIcon(name))}${name}</dt><dd>${value}</dd></div>`).join('');
     const tabs = [
-      ['bio','פרטים',`<p class="bio">${p.bio}</p>
+      ['bio','פרטים',`${p.bio?`<p class="bio">${p.bio}</p>`:''}
+        ${options.more?'<button class="all-details">לכרטיס המלא ולמסמכים '+icon('left')+'</button>':''}
         ${p.guess?`<div class="guess"><b>השערה לא מבוססת</b>${p.guess.map(t=>`<p>${t}</p>`).join('')}</div>`:''}
         ${facts?`<dl>${facts}</dl>`:''}
         ${(p.links||[]).map(([text,href])=>`<p><a href="${href}">${text}</a></p>`).join('')}
-        <p class="source">מקור: ${src(p.s)}</p>`],
+        ${p.note?`<p class="source">${p.note}</p>`:''}
+        ${p.s || p.source ? `<p class="source">מקור: ${p.source || src(p.s)}</p>` : ''}`],
       ['relatives','משפחה',rows.join('')],
       ['memories',`סיפורים (${personal.length})`,personal.map(s=>storyRow(s,false)).join('')]
     ].filter(([, , html])=>html);
+    // Open the family tab when a record contains only a name and its source.
+    if (!p.bio && !p.note && !facts && !p.guess && !p.links?.length && rows.length) {
+      tabs.unshift(tabs.splice(1,1)[0]);
+    }
     card.innerHTML = `<div class="profile-top">
         <button class="tool share" title="העתקת קישור לכרטיס" aria-label="העתקת קישור לכרטיס">${icon('link')}</button>
         ${p.pics.length?`<button class="photo" aria-label="הצגת התצלום המלא">${portrait(current)}${icon('photo')}</button>`:portrait(current)}
@@ -256,6 +336,7 @@
         $(b.dataset.tab).hidden = b !== tab;
       }
     }
+    if (event.target.closest('.all-details')) options.more(current);
     if (event.target.closest('.photo')) {
       one('#album figure').innerHTML = people[current].pics.map(([url,caption])=>`<img src="${url}" alt="${caption}"><figcaption>${caption}</figcaption>`).join('');
       $('album').showModal();
@@ -299,7 +380,7 @@
   $('preview').onclick = details;
   small.addEventListener('change',dock);
   addEventListener('resize',()=>{centerAll();connect()});
-  for (const dialog of [sheet,$('album')]) dialog.addEventListener('click', e => {
+  for (const dialog of [sheet,$('album'),$('path')]) dialog.addEventListener('click', e => {
     if (e.target === dialog) dialog.close();
   });
   expanded.insertAdjacentHTML('afterbegin',archiveHomeLink);
@@ -333,13 +414,20 @@
       clearTimeout(linkTimer);
       linkTimer = setTimeout(() => history.replaceState(null,'','#'+id), 150);
     }
+    if (id !== current) {
+      // Stay with the partner or child from the previous selection.
+      household = Math.max(0,households(id).findIndex(([pair,kids])=>pair.includes(current)||kids.includes(current)));
+    }
     current = id;
     one('.previous').disabled = !cursor;
     one('.next').disabled = cursor === visited.length-1;
     drawFamily();
     drawProfile();
-    for (const node of tree.querySelectorAll('.person')) node.setAttribute('aria-pressed',node.dataset.p === id);
-    centerAll(motion());
+    if (whole) ensureLayout();
+    tree.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed',false);
+    tree.querySelector(`[data-p="${id}"]`)?.setAttribute('aria-pressed',true);
+    if (whole && scale<.4) resize(1);
+    else centerAll(motion());
   }
   addEventListener('hashchange', () => {
     clearTimeout(linkTimer);
@@ -356,15 +444,21 @@
   document.addEventListener('click',event=>{
     const button = event.target.closest('[data-p]');
     if (!button) return;
+    if (button.closest('#dlg')) { options.more(button.dataset.p); return; }
+    if (button.closest('#path')) dialog.close();
     const wasSelected = button.dataset.p === current;
     const inChart = !!button.closest('.diagram');
     const fromProfile = card.contains(button);
     select(button.dataset.p);
+    if (button.hasAttribute('data-story')) {
+      card.querySelector('[data-tab=memories]').click();
+      card.querySelector('#memories details').open = true;
+    }
     if (!inChart || wasSelected) {
       if (!inChart && !fromProfile && !expanded.open) board.scrollIntoView({block:'start'});
       details();
     } else {
-      const active = one('.diagram > :not([hidden]) [aria-pressed=true]');
+      const active = one('.diagram > :not([hidden]) .person[aria-pressed=true]');
       if (event.detail === 0) active.focus({preventScroll:true});
       if (!compact()) showProfileHeading();
       else if (!whole && active.getBoundingClientRect().top < one('.masthead').offsetHeight) {
@@ -373,34 +467,115 @@
     }
   });
   $('jump').onchange = () => {
-    if ($('jump').value) select($('jump').value);
+    const target = $('jump').value;
+    if (target) {
+      if (options.charts?.[target]) visitChart(options.charts[target].root,target);
+      else select(target);
+    }
     $('jump').value = '';
   };
   TreeUI.search(ids.map(id=>({
-    id,name:people[id].n,detail:people[id].y||(id==='hava'?'בת חיים נתן':id==='havaz'?'אחות צילה':'')
+    id,name:people[id].n,detail:options.searchHint?.(id)||people[id].y||''
   })), id=>{select(id); details()});
   $('browse').onclick = () => $('find').focus();
 
-  const topics = [...new Set(stories.map(s=>s.g))];
-  $('topics').innerHTML = topics.map((topic,index)=>`<button aria-pressed="${!index}">${topic}</button>`).join('');
-  function chooseTopic(topic) {
-    for (const b of $('topics').children) b.setAttribute('aria-pressed',b.textContent===topic);
-    $('tales').innerHTML = stories.filter(story=>story.g===topic).map(story=>storyRow(story,true)).join('');
+  // Build paths from recorded parent and partner links only.
+  const edges = new Map(ids.map(id=>[id,[]]));
+  for (const [pair,kids] of families) {
+    for (const a of pair) {
+      for (const b of others(pair,a)) edges.get(a).push([b,'בזוגיות עם']);
+      for (const kid of kids) {
+        edges.get(a).push([kid,people[a].f?'אמא של':'אבא של']);
+        edges.get(kid).push([a,people[kid].neutral?'ילד/ה של':people[kid].f?'בת של':'בן של']);
+      }
+    }
   }
-  $('topics').onclick = e=>{if (e.target.matches('button')) chooseTopic(e.target.textContent)};
-  chooseTopic(topics[0]);
-  $('open').innerHTML = open.map(([title,text])=>`<details class="story"><summary>${title}${icon('down')}</summary><p>${text}</p></details>`).join('');
-  $('srcs').innerHTML = Object.keys(sources).map(key=>`<li>${src(key)}</li>`).join('');
-  $('save').onclick = () => {
+  function showPath() {
+    const start = me.value, end = other.value;
+    const steps = $('steps');
+    if (!start) {
+      steps.textContent = 'בחרו שם כדי לראות את הקשר המשפחתי.';
+      return;
+    }
+    const prev = new Map([[start,null]]);
+    const queue = [start];
+    for (const id of queue) {
+      if (id===end) break;
+      for (const [next,role] of edges.get(id)) {
+        if (prev.has(next)) continue;
+        prev.set(next,{id,role});
+        queue.push(next);
+      }
+    }
+    if (!prev.has(end)) {
+      steps.textContent = 'לא נמצא קשר מתועד בעץ הזה.';
+      return;
+    }
+    const route = [relative(end)];
+    for (let p=prev.get(end);p;p=prev.get(p.id)) {
+      route.unshift(relative(p.id),`<span>${p.role}</span>`);
+    }
+    const label = options.kin?.(start,end);
+    steps.innerHTML = (label ? `<strong>${label}</strong>` : '') + route.join('');
+  }
+  me.add(new Option('בחירת שם',''));
+  for (const id of [...ids].sort((a,b)=>people[a].n.localeCompare(people[b].n,'he'))) {
+    const detail = options.searchHint?.(id) || people[id].y;
+    const name = people[id].n+(detail?' · '+detail.replace(/\d+–[\d?]+/g,m=>'\u2066'+m+'\u2069'):'');
+    if (id!=='unk' && !people[id].group) me.add(new Option(name,id));
+    other.add(new Option(name,id));
+  }
+  me.value = options.identity || '';
+  me.onchange = () => {
+    options.remember?.(me.value);
+    showPath();
+    if (options.showRoles) {
+      displayed=null;
+      ensureLayout();
+      drawFamily();
+      centerAll();
+    }
+    drawProfile();
+  };
+  other.onchange = showPath;
+  $('connection').onclick = () => {
+    dialog.scrollTop = 0;
+    other.value = current;
+    showPath();
+    dialog.showModal();
+  };
+
+  if ($('topics')) {
+    const topics = [...new Set(stories.map(s=>s.g).filter(Boolean))];
+    const render = topic => {
+      for (const button of $('topics').children) button.setAttribute('aria-pressed',button.textContent===topic);
+      $('tales').innerHTML = stories.filter(story=>!topic || story.g===topic).map(story=>storyRow(story,true)).join('');
+    };
+    $('topics').hidden = topics.length<2;
+    $('topics').innerHTML = topics.map(topic=>`<button>${topic}</button>`).join('');
+    $('topics').onclick = e=>{if (e.target.matches('button')) render(e.target.textContent)};
+    render(topics[0]);
+  }
+  if ($('open')) $('open').innerHTML = open.map(([title,text])=>`<details class="story"><summary>${title}${icon('down')}</summary><p>${text}</p></details>`).join('');
+  if ($('srcs')) $('srcs').innerHTML = Object.keys(sources).map(key=>`<li>${src(key)}</li>`).join('');
+  if ($('save')) $('save').onclick = () => {
     const a=document.createElement('a');
-    a.href=URL.createObjectURL(new Blob([file],{type:'application/json'}));
-    a.download='nativ-halevi.json';
+    a.href=URL.createObjectURL(new Blob([JSON.stringify(options.file,null,1)],{type:'application/json'}));
+    a.download=options.filename || slug+'.json';
     a.click();
     setTimeout(()=>URL.revokeObjectURL(a.href),5000);
   };
-  drawAll();
+  ensureLayout();
   select(current,false);
   dock();
   switchMode(false);
   if (linked && compact()) details();
-})();
+  function visitChart(id,key) {
+    if (sheet.open) sheet.close();
+    chartKey = key;
+    select(id);
+    switchMode(true);
+    board.scrollIntoView({block:'start'});
+  }
+  return {visitChart};
+}

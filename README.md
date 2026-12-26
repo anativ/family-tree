@@ -17,7 +17,8 @@
 
 - `index.html`: עמוד הבית, עם חיפוש בכל העצים וכפתור להורדת כל קובצי `data.json` בקובץ אחד
 - `assets/`: העיצוב, החיפוש והניווט המשותפים, גופנים מקומיים עם רישיונות השימוש ואיורי נוף להמחשה
-- `bromberg-halpin/index.html`: העמוד, העיצוב והלוגיקה
+- `assets/family-view.js`, `assets/family.js` ו-`assets/family.css`: המבנה, הפעולות והעיצוב של ארבעת העצים. בדיקת הקרבה משתמשת בקשרי הורות וזוגיות מאותו עץ בלבד.
+- `bromberg-halpin/index.html`: ענפי העץ, הסיפורים, המחקר והכרטיסים המורחבים
 - `bromberg-halpin/people.js`: האנשים, הקשרים והמיקום בעץ
 - `bromberg-halpin/stories.js`: הסיפורים, המקורות והקישורים לתצלומים
 - `bromberg-halpin/docs.js`: מיקום כל אדם בצילום העץ המקורי
@@ -27,11 +28,10 @@
 - `dain-kogan/index.html`: העמוד כולו, כולל הנתונים
 - `dain-kogan/data.json`: כל הנתונים של העץ, אותו קובץ שכפתור ההורדה בעמוד שומר
 - `dain-kogan/*.jpg`: תצלומי המשפחה, מאתר הקשר הרב-דורי
-- `kuker/index.html`: העמוד, העיצוב והלוגיקה
+- `kuker/index.html` ו-`kuker/family.js`: עמוד המשפחה, סידור הדורות והקשרים בין בני המשפחה
 - `kuker/people.js`: האנשים, הסיפורים, השאלות הפתוחות והמקורות
 - `kuker/data.json`: כל הנתונים של העץ בקובץ אחד. `kuker/export.js` בונה אותו
 - `nativ-halevi/index.html`: העמוד ומפת המסעות
-- `nativ-halevi/family.css` ו-`nativ-halevi/family.js`: העיצוב, תצוגת המשפחה הקרובה, העץ המלא וכרטיסי המשפחה
 - `nativ-halevi/img/`: התצלום של פנינה ואיור של ירושלים שנוצר בבינה מלאכותית
 - `nativ-halevi/data.js`: האנשים, הקשרים, הסיפורים והשאלות הפתוחות
 
