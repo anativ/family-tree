@@ -1,4 +1,10 @@
 // This file runs before the first paint on all five pages.
+const archiveHomeLink = `<a class="home-button" href="../index.html">
+  <svg class="symbol" aria-hidden="true" viewBox="0 0 24 24">
+    <path d="M3 10 12 2.5 21 10v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/>
+  </svg>עמוד הבית
+</a>`;
+
 (() => {
   const root = document.documentElement;
   const themeKey = 'family-tree-theme';
@@ -22,7 +28,6 @@
     moon: '<path d="M20.7 14.3A9 9 0 0 1 9.7 3.1 9.1 9.1 0 1 0 20.7 14.3Z"/>',
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
     up: '<path d="M12 21V3m-7 7 7-7 7 7"/>',
-    back: '<path d="M3 12h18m-7-7 7 7-7 7"/>',
     down: '<path d="m6 9 6 6 6-6"/>'
   };
   const icon = name => `<svg class="symbol ${name}" aria-hidden="true" viewBox="0 0 24 24">${icons[name]}</svg>`;
@@ -30,7 +35,7 @@
     const home = document.body.classList.contains('home');
     const base = home ? '' : '../';
     const contents = home ? '' : `
-      <a class="return" href="../index.html">${icon('back')}כל המשפחות</a>
+      ${archiveHomeLink}
       <details class="chapters">
         <summary>${icon('book')}תוכן העמוד${icon('down')}</summary>
         <nav aria-label="תוכן העמוד"></nav>
@@ -95,7 +100,7 @@
     top.setAttribute('aria-label', top.title);
     top.innerHTML = icon('up');
     top.onclick = () => {
-      document.querySelector('.return').focus({preventScroll: true});
+      document.querySelector('.masthead .home-button').focus({preventScroll: true});
       scrollTo(0, 0);
     };
     document.body.append(top);

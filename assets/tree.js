@@ -91,6 +91,7 @@ const TreeUI = (() => {
     const modal = document.createElement('dialog');
     modal.className = 'expanded';
     modal.setAttribute('aria-label', document.querySelector('h1').textContent);
+    modal.innerHTML = archiveHomeLink;
     diagram.before(modal);
     const button = document.createElement('button');
     button.className = 'expand';
@@ -131,7 +132,7 @@ const TreeUI = (() => {
     const panel = document.createElement('dialog');
     panel.className = 'sheet';
     panel.setAttribute('aria-label', 'פרטי האדם');
-    panel.innerHTML = '<form method="dialog"><button>סגירה</button></form>';
+    panel.innerHTML = `<form method="dialog" class="profile-actions">${archiveHomeLink}<button autofocus>סגירה</button></form>`;
     const work = wrap.closest('.work');
     work.append(panel);
     const compact = matchMedia('(max-width: 960px)');

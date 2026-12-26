@@ -4,8 +4,8 @@
 <meta name="description" content="אילן היוחסין של משפחת קוקר ונתיב, מדלטין שבגליציה לירושלים, עם סיפורי המשפחה.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="../assets/tree.svg">
-<script src="../assets/archive.js"></script>
-<script src="../assets/tree.js"></script>
+<script src="../assets/archive.js?v=2"></script>
+<script src="../assets/tree.js?v=2"></script>
 <style>
 *{box-sizing:border-box;min-width:0}
 h1,h2,h3{font-family:"Frank Ruhl Libre",David,serif;line-height:1.15;margin:0;text-wrap:balance}
@@ -56,8 +56,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kd>li:not(:only-child)::after,.kd>li:only-child::after{content:"";position:absolute;right:0;top:-8px;bottom:0;width:2px;background:var(--rail);height:auto}
 .kd>li:last-child:not(:only-child)::after,.kd>li:only-child::after{bottom:auto;height:32px}
 #panel{inset:auto 0 0;width:auto;max-height:82vh;border-radius:14px 14px 0 0}}
-</style><link rel="stylesheet" href="../assets/archive.css">
-<link rel="stylesheet" href="../assets/trees.css">
+</style><link rel="stylesheet" href="../assets/archive.css?v=2">
+<link rel="stylesheet" href="../assets/trees.css?v=2">
 </head><body class="tree-page kuker">
 <header class="tree-title"><div class="shell">
 <h1>עץ משפחת קוקר</h1>
@@ -113,7 +113,7 @@ function show(k,jump){const p=P[k];if(!p)return;
  add(parT.length>1?'הורים':parT.length&&parT[0].x=='f'?'אם':'אב',parT.map(lk).join('<br>'));add(p.x=='f'?'בן זוג':m.length>1?'בנות זוג':'בת זוג',m.map(lk).join('<br>'));
  if(!wm)add('ילדים',ch.map(lk).join('<br>'));
  const ss=ST.filter(s=>s[1].includes(k));
- $('panel').innerHTML=`<button class="x">סגירה</button><h2 id="person-title" tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
+ $('panel').innerHTML=`<div class="profile-actions">${archiveHomeLink}<button class="x">סגירה</button></div><h2 id="person-title" tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
  if(!$('panel').open)$('panel').showModal();$('panel').scrollTop=0;$('panel').querySelector('h2').focus({preventScroll:true});
  history.replaceState(null,'','#'+k);
  if(jump){const b=document.querySelector(`.pr[data-id="${k}"]`);b.scrollIntoView({block:'center',inline:'center'})}}
