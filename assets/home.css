@@ -57,6 +57,25 @@ kbd { font: 16px/24px var(--sans); min-width: 25px; text-align: center; border-r
 #results .symbol { margin-inline-start: auto; color: var(--accent) }
 .portrait { display: grid; place-items: center; width: 42px; height: 42px; flex: none; background: var(--wash); color: var(--accent); border-radius: 50%; font: 700 21px var(--serif) }
 
+.unified {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.15fr);
+  align-items: center;
+  margin-top: clamp(24px, 3vw, 44px);
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--card);
+  color: var(--body);
+  text-decoration: none;
+  box-shadow: var(--shade), 0 0 0 1px var(--edge);
+  transition: box-shadow .25s;
+}
+.unified img { order: 2; display: block; width: 100%; height: clamp(210px, 24vw, 320px); object-fit: contain; padding: 14px; background: var(--wash) }
+.unified > div { padding: clamp(20px, 3vw, 48px) }
+.unified h2 { font-size: clamp(30px, 3.3vw, 46px); font-weight: 780; text-wrap: balance }
+.unified p { margin: 10px 0 20px; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.45; text-wrap: pretty }
+.start { display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 22px; border-radius: 26px; background: var(--forest); color: var(--paper); font-weight: 680 }
+.unified:hover { box-shadow: 0 12px 26px #263c261a, 0 0 0 2px var(--accent) }
 .collection { margin-block: clamp(28px, 3vw, 48px) 60px }
 .collection-heading, .switch, .stats, .family p, .stats > span { display: flex; align-items: center }
 .collection-heading { gap: 25px; margin-bottom: 22px }
@@ -166,6 +185,10 @@ h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
   .query { padding: 0 16px; gap: 10px }
   #search { height: 50px; font-size: 17px }
   .query .symbol { width: 21px }
+  .unified { grid-template-columns: 1fr; border-radius: 18px; margin-top: 20px }
+  .unified img { height: 190px; padding: 8px }
+  .unified > div { order: 3; padding: 18px 18px 20px }
+  .unified p { margin: 6px 0 14px }
   .collection { margin-block: 22px 36px }
   .collection-heading { gap: 16px; margin-bottom: 16px }
   h2 { font-size: 30px }
