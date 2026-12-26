@@ -21,6 +21,7 @@
 - `bromberg-halpin/stories.js`: הסיפורים, המקורות והקישורים לתצלומים
 - `bromberg-halpin/docs.js`: מיקום כל אדם בצילום העץ המקורי
 - `bromberg-halpin/data.json`: כל הנתונים בקובץ אחד, כפי שהם מופיעים בעמוד. אחרי שינוי מריצים `node bromberg-halpin/export.js`
+- `bromberg-halpin/img/`: תצלומים מהאוסף המשפחתי, רק של קרובים שנפטרו
 - `bromberg-halpin/original.jpg`: צילום העץ המקורי
 - `dain-kogan/index.html`: העמוד כולו, כולל הנתונים
 - `dain-kogan/data.json`: כל הנתונים של העץ, אותו קובץ שכפתור ההורדה בעמוד שומר
