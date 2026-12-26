@@ -30,7 +30,9 @@
 - `kuker/index.html`: העמוד, העיצוב והלוגיקה
 - `kuker/people.js`: האנשים, הסיפורים, השאלות הפתוחות והמקורות
 - `kuker/data.json`: כל הנתונים של העץ בקובץ אחד. `kuker/export.js` בונה אותו
-- `nativ-halevi/index.html`: העמוד, העיצוב והמפה
+- `nativ-halevi/index.html`: העמוד ומפת המסעות
+- `nativ-halevi/family.css` ו-`nativ-halevi/family.js`: העיצוב, תצוגת המשפחה הקרובה, העץ המלא וכרטיסי המשפחה
+- `nativ-halevi/img/`: התצלום של פנינה ואיור של ירושלים שנוצר בבינה מלאכותית
 - `nativ-halevi/data.js`: האנשים, הקשרים, הסיפורים והשאלות הפתוחות
 
 אין שלב בנייה. כדי לראות עץ במחשב, פותחים את `index.html` שלו בדפדפן. צריך לשמור גם את התיקייה `assets/` במקומה.
