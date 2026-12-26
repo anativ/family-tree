@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>עץ משפחת ברומברג חלפין</title>
+<meta name="description" content="אילן היוחסין של משפחת ברומברג חלפין: רובינשטיין, קנטור, פינקלשטיין, חרי, אורזל ובלומנקופף, מאוסטרוב מזובייצקה ומטרספול.">
+<meta property="og:title" content="עץ משפחת ברומברג חלפין"><meta property="og:type" content="website"><meta property="og:url" content="https://anativ.github.io/family-tree/"><meta property="og:image" content="https://anativ.github.io/family-tree/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4231'/%3E%3Cpath d='M16 26V12M16 18l-7-5M16 18l7-5' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a14);--ink:light-dark(#14241d,#eaf3ee);--soft:light-dark(#4b5f56,#a9bdb3);--line:light-dark(#cfdbd4,#2b4438);--field:light-dark(#0f4231,#0c3527);--tint:light-dark(#e8f1ec,#12281f);--red:#c9203f;--redtxt:light-dark(#b5173a,#ff8d9c);--link:light-dark(#0d5c43,#8fe0bf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Open Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre","Times New Roman",serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}h2{font-size:clamp(28px,4vw,40px);font-weight:800}h3{font-size:22px;font-weight:800}
+p{margin:0;max-width:68ch}a{color:var(--link);text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #ffb3c0;outline-offset:2px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.lead{margin-top:12px;font-size:18px}.small{font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mbar{background:var(--field);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 0}.mbar button,.mbar small,.menu h2,.menu nav,.menu .x,#shade{display:none}
+.top{background:var(--field);color:#fff}
+.menu{display:flow-root}.menu .in{padding-inline:max(5vw,16px);max-width:none}.menu p{color:#e3f2ea}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:15px}
+.key span{display:flex;align-items:center;gap:8px}.key i{width:26px;height:16px;border-radius:7px 2px;background:#fff;flex:none}.key .n i{background:var(--red)}
+.who{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:16px}.who label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600}
+.who select,.who input{min-height:44px;max-width:100%;padding:0 12px;font:inherit;font-size:16px;font-weight:400;color:#14241d;background:#fff;border:0;border-radius:12px 4px}
+#hits:empty{display:none}#hits{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#hits button{min-height:44px;padding:4px 14px;border:0;border-radius:12px 4px;background:#ffffff1f;color:#fff;font-weight:600;text-align:start}#hits small{display:block;font-weight:400;font-size:14px;color:#d5eadf}
+.bar{display:flex;gap:8px;overflow-x:auto;padding:16px max(5vw,16px) 12px}
+.bar button{flex:none;min-height:44px;padding:0 14px;border:1px solid #ffffff66;background:transparent;color:#fff;border-radius:12px 4px;font-weight:600;font-size:16px}
+.bar button:hover{background:#ffffff22}.bar.tabs{padding-bottom:0}.bar [aria-pressed=true],.bar [aria-pressed=true]:hover{background:#fff;color:#14241d}
+.stage{position:relative}.zs{position:absolute;left:16px;bottom:20px;display:grid;gap:8px}.zs button{width:48px;height:48px;border:0;border-radius:15px 4px;background:#fff;color:#14241d;font-size:24px;font-weight:700;line-height:1;box-shadow:0 3px 10px #0006}.zs svg{display:block;margin:auto}
+#view{direction:ltr;overflow:auto;height:min(74vh,740px);background:linear-gradient(#0000,#0003);overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+#size{position:relative;margin:auto}#tree{position:absolute;inset:0 auto auto 0;transform-origin:0 0}
+#tree svg{position:absolute;inset:0;overflow:visible}
+#tree button{position:absolute;direction:rtl;width:102px;height:56px;padding:3px 6px;border:0;border-radius:15px 4px;background:#fff;color:#14241d;font-weight:700;font-size:14.5px;line-height:1.15;text-align:center;box-shadow:0 3px 0 #0005}
+#tree button.new{background:var(--red);color:#fff}#tree button:hover{filter:brightness(.93)}#tree button.on{outline:4px solid #ffb3c0}
+#tree button.priv{background:#ffffff26;color:#e3f2ea;box-shadow:none;font-weight:600;cursor:default;filter:none}
+#tree small{display:block;font-weight:600;font-size:13px;margin-top:2px}
+@media(max-width:900px){
+html{scroll-padding-top:76px}html.lock{overflow:hidden}
+.mbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;height:60px;padding:0 8px;box-shadow:0 1px 0 #ffffff2e}
+.mbar div{flex:1}.mbar h1{font-size:20px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mbar small{display:block;font-size:14px;line-height:1.2;color:#cfe6da}
+.mbar button{display:grid;place-items:center;width:48px;height:48px;flex:none;border:0;background:none;color:#fff;border-radius:12px 4px}
+.menu{position:fixed;z-index:40;inset:0 0 0 auto;width:min(370px,90vw);display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:var(--field);padding:0 16px max(24px,env(safe-area-inset-bottom));transform:translateX(102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
+.menu.open{transform:none;visibility:visible;transition:transform .22s ease}
+#shade{position:fixed;inset:0;z-index:30;background:#04140dbb;border:0}.open+#shade{display:block}
+.menu .x{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1;height:60px;flex:none;background:var(--field);font:800 22px "Frank Ruhl Libre",serif}.menu .x button{width:48px;height:48px;border:0;background:#ffffff1f;color:#fff;border-radius:12px 4px;font-size:22px}
+.menu .in{display:contents}.menu h2{display:block;font:700 15px/1.3 Assistant,sans-serif;color:#bfe3d2;margin:22px 0 8px}
+.who{display:contents}.who label{display:grid;gap:6px}.who label+label{order:1;margin-top:14px}.who select,.who input{width:100%;min-height:48px}
+#hits{order:0;display:grid}
+.menu .g1{order:2}.menu .tabs{order:3}.menu .g2{order:4}.menu .jump{order:5}.menu .g3{order:6}.menu nav{order:7;display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu .g4{order:8}.menu .key{order:9;margin:0;display:grid}.menu .lead{order:10;font-size:16px;margin-top:12px}
+.menu .bar{overflow:visible;padding:0;display:grid;gap:8px}.menu .jump{grid-template-columns:1fr 1fr}.menu .bar button{white-space:normal;text-align:start;min-height:48px;line-height:1.2}
+.menu nav a{display:flex;align-items:center;min-height:48px;padding:4px 14px;border-radius:12px 4px;background:#ffffff1f;color:#fff;font-weight:600;text-decoration:none;line-height:1.2}
+#view{height:calc(100vh - 116px);height:calc(100svh - 116px);min-height:360px}
+}
+</style>
+<div class="mbar"><button id="mopen" aria-label="תפריט" aria-controls="menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg></button><div><h1>עץ משפחת ברומברג חלפין</h1><small id="now"></small></div><button id="msearch" aria-label="חיפוש אדם"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11.5" cy="11.5" r="7"/><path d="M17 17l5 5"/></svg></button></div>
+<header class="top">
+<div class="menu" id="menu"><div class="x">תפריט<button id="mclose" aria-label="סגירת התפריט">×</button></div>
+<div class="in">
+<p class="lead">העץ גדל לגובה ולרוחב: שני דורות נוספו מעל אברהם יצחק ורבקה לאה, עד הרשק ברומברג, יליד 1770 בערך, וענפים שלמים נוספו לצד רובינשטיין, קנטור, פינקלשטיין, חרי, אורזל ובלומנקופף.</p>
+<div class="key"><span><i></i><b id="nOld"></b> אנשים מהעץ המקורי</span><span class="n"><i></i><b id="nNew"></b> אנשים שנוספו</span><span>לחיצה על שם פותחת את הכרטיס שלו</span></div>
+<div class="who"><label for="find">חיפוש אדם <input id="find" type="search" autocomplete="off" placeholder="שם פרטי או משפחה"></label><label for="me">מי אתם בעץ? <select id="me"></select></label></div>
+<div id="hits" aria-live="polite"></div>
+</div>
+<h2 class="g1">איזה עץ להציג</h2>
+<div class="bar tabs" id="tabs" role="toolbar" aria-label="בחירת עץ"></div>
+<h2 class="g2">קפיצה בעץ המרכזי</h2>
+<div class="bar jump" role="toolbar" aria-label="ניווט בעץ">
+<button data-go="ay0">השורשים</button><button data-go="ee">אליהו אליעזר</button><button data-go="al">אהרון לייב ושרה</button><button data-go="shm">חלפין ובאומן</button><button data-go="eli">שיין</button><button data-go="p12">הדור הצעיר</button>
+</div>
+<h2 class="g3">חלקי העמוד</h2>
+<nav aria-label="חלקי העמוד"><a href="#stories">סיפורים</a><a href="#people">כל האנשים</a><a href="#calendar">לוח אזכרות</a><a href="#memorial">לזכרם</a><a href="#evidence">מה מבוסס</a><a href="#names">השמות</a><a href="#towns">העיירות</a><a href="#missing">מה חסר</a></nav>
+<h2 class="g4">על העץ</h2>
+</div><button id="shade" aria-label="סגירת התפריט" tabindex="-1"></button>
+<div class="stage"><div id="view" tabindex="0" aria-label="עץ המשפחה, ניתן לגלילה"><div id="size"><div id="tree"></div></div></div>
+<div class="zs"><button id="zin" aria-label="הגדלה">+</button><button id="zout" aria-label="הקטנה">−</button><button id="fit" aria-label="כל העץ"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8V2h6M14 2h6v6M20 14v6h-6M8 20H2v-6"/></svg></button></div></div>
+</header>
+
+<style>
+.steps{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink)}
+.steps li{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,20fr) minmax(0,7fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.steps b.t{font:800 22px/1.2 "Frank Ruhl Libre",serif}.lv{font-weight:700}
+.lv i{display:flex;gap:4px;margin-bottom:4px}.lv i::before,.lv i::after,.lv i u{content:"";height:10px;flex:1;max-width:44px;background:var(--line);border-radius:5px 2px}
+.l3 i::before,.l3 i::after,.l3 i u,.l2 i::before,.l2 i u,.l1 i::before{background:var(--red)}
+@media(max-width:760px){.steps li{grid-template-columns:minmax(0,1fr)}}
+.warn{margin-top:28px;background:var(--red);color:#fff;padding:22px 24px;border-radius:26px 6px}.warn p{max-width:80ch}.warn h3{margin-bottom:6px}
+</style>
+<section id="evidence" class="band"><div class="in">
+<h2>מה כבר מבוסס ומה עדיין השערה</h2>
+<p class="lead">מהעץ שלכם כלפי מעלה, כל שלב נשען על מקורות אחרים.</p>
+<ol class="steps">
+<li><b class="t">אהרון לייב, אברהם יצחק וזלאטא, אליהו אליעזר ורבקה ראדל</b><p>מסמכי המשפחה מוסיפים שנות לידה ותאריכי פטירה. מצבה בוורשה מאשרת אותם: אליהו אליעזר הלוי ברומברג, ״מטרספול, חי 79 שנה״, נפטר ב־10 באוגוסט 1930, בדיוק התאריך שבמסמכים. <a href="https://www.findagrave.com/memorial/281429431/eliyahu_eliezer_halevi-bromberg">Find a Grave</a></p><div class="lv l3"><i><u></u></i>מבוסס, שני מקורות</div></li>
+<li><b class="t">חנוך ורחל רובינשטיין</b><p>המסמכים מוסיפים את שם נעוריה של רחל, ביילקין, את שנות חייהם ואת חמשת אחיה ואחיותיה של רבקה ראדל, על צאצאיהם.</p><div class="lv l3"><i><u></u></i>מבוסס על המסמכים</div></li>
+<li><b class="t">אברהם יצחק ורבקה לאה ברומברג</b><p>ב־Geni מופיע אברהם יצחק ברומברג, יליד 2 ביולי 1832 באוסטרוב מזובייצקה, עם אישה בשם רבקה לאה ובן בשם אליהו אליעזר הלוי. שלושת השמות זהים לעץ שלכם. <a href="https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558">Geni</a></p><div class="lv l2"><i><u></u></i>סביר מאוד, דורש אימות</div></li>
+<li><b class="t">וולף הרשק ובלומה לבית בוינוס</b><p>הוריו של אברהם יצחק. וולף נולד ב־1788 לפי Geni, וב־1800 לפי אילן ב־MyHeritage, שמוסיף כי נפטר לפני 1861. <a href="https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840">Geni</a>, <a href="https://www.myheritage.de/names/wolf_bromberg">MyHeritage</a></p><div class="lv l2"><i><u></u></i>סביר, התאריכים חלוקים</div></li>
+<li><b class="t">הרשק ברומברג וחיים בוינוס</b><p>הרשק, יליד 1770 באוסטרוב, מופיע כאביו של וולף באילן אחד ב־MyHeritage. חיים נגזר משם האב הרשום אצל בלומה, Chaimowna, כלומר ״בת חיים״.</p><div class="lv l1"><i><u></u></i>מקור יחיד</div></li>
+</ol>
+<div class="warn"><h3>החוליה שכדאי לאמת קודם</h3><p>מי היו הוריו של אליהו אליעזר? המסמכים לא מציינים אותם. ספר הזיכרון של אוסטרוב מונה לאברהם יצחק שמונה ילדים מאשתו פייגה זיסל, בלי להזכיר את אליהו אליעזר או את רבקה לאה. ההסבר הסביר הוא נישואים ראשונים לרבקה לאה: הוא נולד בסביבות 1851, והבת הבכורה של פייגה ב־1858. שם האב על המצבה בוורשה יכריע. עד אז כל הענף מאוסטרוב הוא השערה מבוססת.</p></div>
+</div></section>
+
+<style>
+.dos{background:var(--tint)}
+.cards{columns:2 420px;column-gap:28px;margin-top:28px}
+.cards article{break-inside:avoid;background:var(--bg);border-radius:26px 6px;padding:22px 24px;margin-bottom:28px}
+.cards h3{font-size:25px}.when{color:var(--redtxt);font-weight:700;margin:4px 0 10px}
+.src{margin-top:10px;font-size:15px}
+</style>
+<section id="stories" class="band dos"><div class="in">
+<h2>הסיפורים שנמצאו</h2>
+<p class="lead">התאריכים של ענף טרספול באים מהמסמכים. הסיפורים על בני אוסטרוב נכתבו בספר הזיכרון של אוסטרוב בידי נכדם, הרב אברהם יצחק ברומברג מירושלים.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+.names{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 40px}
+.names div{padding:16px 0;border-top:1px solid var(--line)}.names b{font:800 21px/1.2 "Frank Ruhl Libre",serif;display:block}
+</style>
+<section id="names" class="band"><div class="in">
+<h2>השמות חוזרים, וזה מחזק את החיבור</h2>
+<p class="lead">במשפחות אשכנזיות נהוג לקרוא לילד על שם קרוב שנפטר. בעץ שלכם זה קורה שוב ושוב, וגם בענף החדש. זו ראיה תומכת ולא הוכחה.</p>
+<div class="names">
+<div><b>אברהם יצחק</b>בנם של אליהו אליעזר ורבקה ראדל, יליד 1879, נקרא כמו סבו. הוא נפטר ב־1936, ונכדו אברהם, יליד 1941, נושא את שמו.</div>
+<div><b>אהרון לייב</b>בנה של זלאטא נושא את שמו של אהרון לייב פיזיץ, אבי סבתו חסיה.</div>
+<div><b>חנוך</b>לטובה קנטור נולד נכד בשם חנוך ב־1916, שנת פטירתו של אבי סבתו, חנוך רובינשטיין.</div>
+<div><b>זאב וולף</b>בענף אוסטרוב, זאב נולד בסביבות 1863, אחרי מות סבו וולף (לפני 1861).</div>
+<div><b>הרשל צבי</b>אחיו של זאב נושא את שם אבי סבו, הרשק. הרשק והרשל הם צורות חיבה של הירש, צבי.</div>
+<div><b>חיים מרדכי</b>אח נוסף, ששמו מתאים לחיים בוינוס, אבי סבתו בלומה.</div>
+</div></div></section>
+
+<style>
+.mem{background:var(--field);color:#fff}.mem .lead{color:#e3f2ea}.mg{margin-top:28px;display:grid;gap:24px}.mg h3{margin-bottom:6px}.mg p{max-width:none;font-size:18px;line-height:1.9}.mg span{white-space:nowrap}.mg small{font-size:15px;color:#bfe3d2}
+</style>
+<section id="memorial" class="band mem"><div class="in">
+<h2>לזכרם</h2>
+<p class="lead">במסמכים רשומים <b id="nH"></b> בני משפחה שנספו בשואה. גורלם של <b id="nQ"></b> נוספים לא ידוע.</p>
+<div class="mg" id="mem"></div>
+</div></section>
+
+<style>
+.cal{list-style:none;margin:24px 0 0;padding:0;columns:2 380px;column-gap:40px}.cal li{break-inside:avoid;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}.cal b{color:var(--redtxt)}.cal button{background:none;border:0;padding:0;font-weight:700;text-align:start;text-decoration:underline;text-underline-offset:3px}.cal small{display:block;font-size:15px;color:var(--soft)}
+.all summary{cursor:pointer;min-height:44px;margin-top:16px;font-weight:700;color:var(--link)}
+</style>
+<section id="calendar" class="band"><div class="in">
+<h2>לוח אזכרות</h2>
+<p class="lead">תאריכי הפטירה תורגמו ללוח העברי, והנה האזכרות הקרובות. שעת הפטירה לא ידועה, ולכן אם היא הייתה אחרי השקיעה התאריך העברי מאוחר ביום.</p>
+<ol class="cal" id="cal"></ol>
+<details class="all"><summary>כל התאריכים בשנה הקרובה</summary><ol class="cal" id="cal2"></ol></details>
+</div></section>
+
+<style>
+
+.tw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:36px 56px;margin-top:28px}
+.tw p+p{margin-top:10px}.pc{margin:18px 0 0;padding:0;list-style:none}.pc li{margin-top:12px}
+.pc span{display:block;height:22px;border-radius:9px 3px;background:var(--line);margin-top:4px}.pc span i{display:block;height:100%;border-radius:9px 3px;background:var(--red)}
+</style>
+<section id="towns" class="band towns"><div class="in">
+<h2>שתי העיירות של המשפחה</h2>
+<div class="tw">
+<div><h3>אוסטרוב מזובייצקה</h3><ul class="pc"><li>יהודים ב־1897: 5,960 מתוך 10,471 תושבים (57%)<span><i style="width:57%"></i></span></li></ul>
+<p style="margin-top:16px">כאן נולדו אברהם יצחק ואחיו. ב־11 בנובמבר 1939 ירו שוטרים גרמנים במאות מיהודי העיר.</p>
+<p>בניין הישיבה ותלמוד התורה שמימנה פייגה זיסל ברומברג שרד את המלחמה, כשרוב הבתים היהודיים נהרסו.</p>
+<p>ב־6 בספטמבר 1939, בהפצצה הגרמנית הראשונה על העיר, פגעה הפצצה השנייה בביתו של ברומברג, לפי <a href="https://www.jewishgen.org/yizkor/ostrow/ost409.html">יומנו של יעקב וידלץ</a>.</p>
+<p><a href="https://www.jewishgen.org/yizkor/ostrow/ost120.html">ספר הזיכרון</a>, <a href="https://en.wikipedia.org/wiki/Ostr%C3%B3w_Mazowiecka_massacre">הטבח ב־1939</a></p></div>
+<div><h3>טרספול</h3><ul class="pc"><li>יהודים ב־1907: 2,884 מתוך 3,385 תושבים (85%)<span><i style="width:85%"></i></span></li><li>יהודים ב־1938: 1,333 נפש (51%)<span><i style="width:51%"></i></span></li></ul>
+<p style="margin-top:16px">עיירה על נהר בוג, מול בריסק, כ־140 ק״מ מאוסטרוב בקו אווירי. לפי המצבה כאן חי אליהו אליעזר, ולכן ייתכן שכאן נולדו גם ילדיו. במסמכים כתוב רק ״פולין״.</p>
+<p>ב־1942 חוסל הגטו. היהודים גורשו למיינדזיז׳ץ ולמחנות עבודה, ומשם למיידנק ולטרבלינקה. מבית הקברות הישן לא נותר דבר.</p>
+<p><a href="https://www.esjf-cemeteries.org/survey/terespol-old-jewish-cemetery/">ESJF</a>, <a href="https://en.wikipedia.org/wiki/Terespol">ויקיפדיה</a></p></div>
+</div>
+<p style="margin-top:32px"><b>ומאין השם?</b> ברומברג הוא השם הגרמני והיידי של העיר בידגושץ׳ שבפולין. זהו שם נפוץ, ולכן הוא לבדו אינו מעיד על קרבה.</p>
+</div></section>
+
+<style>
+.dir{margin-top:20px}.dir details{border-top:2px solid var(--ink);padding-block:4px}.dir summary{cursor:pointer;min-height:52px;display:flex;align-items:center;gap:10px;font:800 22px/1.2 "Frank Ruhl Libre",serif}.dir summary::before{content:"+";width:20px;color:var(--redtxt)}.dir [open] summary::before{content:"−"}
+.dir details>div{columns:3 270px;column-gap:36px;padding-bottom:20px}
+.dir button{display:block;width:100%;min-height:44px;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 0;line-height:1.35;break-inside:avoid}
+.dir button:hover b{text-decoration:underline}.dir em{font-style:normal;color:var(--redtxt);font-weight:700;font-size:14px}.dir span{display:block;font-size:15px;color:var(--soft)}
+#q{width:min(420px,100%);min-height:48px;margin-top:18px;padding:0 14px;font:inherit;color:inherit;background:var(--tint);border:2px solid var(--link);border-radius:12px 4px}
+</style>
+<section id="people" class="band"><div class="in">
+<h2>כל האנשים</h2>
+<p class="lead">קרובי משפחה חיים מופיעים בעץ בלי שמות ובלי פרטים.</p>
+<label for="q" class="small" style="display:block;margin-top:18px">חיפוש לפי שם</label><input id="q" type="search" autocomplete="off" style="margin-top:4px">
+<div class="dir" id="dir"></div>
+</div></section>
+
+<style>
+.ask{background:var(--tint)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 56px;margin-top:24px}
+.two ul{margin:10px 0 0;padding-inline-start:20px}.two li{margin-bottom:10px}
+figure{margin:40px 0 0}img{display:block;max-width:100%;height:auto;border-radius:26px 6px}figcaption{margin-top:8px}
+</style>
+<section id="missing" class="band ask"><div class="in">
+<h2>מה עדיין חסר</h2>
+<div class="two">
+<div><h3>לברר במשפחה</h3><ul>
+<li><b>חנה ברומברג, ילידת 1887.</b> אחות שלא הופיעה בעץ המקורי וגורלה לא ידוע. גם גורל בנם של בערל ולאה, יליד 1938, לא ידוע.</li>
+<li><b>חלפין, באומן, שיין ופיזיץ.</b> המסמכים כמעט לא נוגעים בהם, וחיפוש לפי שמות לא העלה התאמה. שם עיירה ושנת לידה יאפשרו חיפוש ממוקד.</li>
+<li><b>״לחיים יפה״.</b> כך מודפס בעץ, אולי טעות הקלדה של ״חיים״.</li>
+</ul>
+</div>
+<div><h3>היכן לחפש</h3><ul>
+<li><a href="https://cemetery.jewish.org.pl">מאגר בתי הקברות היהודיים בפולין</a>: צילום המצבה של אליהו אליעזר, חלקה 4, שורה 18, קבר 11, ובו שם אביו.</li>
+<li><a href="https://www.jri-poland.org">JRI-Poland</a>: לידה בסביבות 1851 באוסטרוב או בטרספול, ונישואי ברומברג ורובינשטיין לפני 1871.</li>
+<li><a href="https://collections.yadvashem.org/en/names">מאגר השמות של יד ושם</a>: דפי עד על טובה קנטור, אתל פינקלשטיין, שכנא, בערל ודוד ברומברג, ועל מיכאל ברומברג.</li>
+<li><a href="https://infocenters.co.il/gfh/notebook_ext.asp?book=157668&amp;lang=heb&amp;site=gfh">אוסף משפחת פיז׳יץ בבית לוחמי הגטאות</a>: משפחה אמידה בעלת שם נדיר ודומה לפיזיץ, שגורשה לגטו ורשה ב־1940. לא נמצא קשר מוכח.</li>
+<li><a href="https://www.jewishgen.org/yizkor/ostrow/ost069.html">משה ברומברג מאוסטרוב</a>: נולד ב־1918, הגיע לארץ ב־1946 ונפל בינואר 1948 בהגנה על תל אביב. ייתכן שהוא מענף אוסטרוב. לא נמצא קשר מוכח.</li>
+</ul></div>
+</div>
+<figure><img src="original.jpg" width="2576" height="1330" alt="צילום העץ המקורי המודפס"><figcaption class="small">העץ המקורי. שמות של קרובים חיים הוסתרו. האיות בעמוד הולך אחריו. שמות שנוספו מהרשת תועתקו מפולנית ומאנגלית.</figcaption></figure>
+</div></section>
+
+<style>
+dialog{border:0;padding:0;width:min(720px,100%);max-width:100%;max-height:92vh;margin:auto;background:var(--bg);color:var(--ink);border-radius:26px 6px;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#04140dbb}
+.hd{position:sticky;top:0;z-index:2;background:var(--field);color:#fff;padding:18px 24px;display:flex;justify-content:space-between;gap:16px;align-items:start}.hd.new{background:var(--red)}.hd h2{font-size:clamp(26px,5vw,36px)}.hd p{margin-top:4px}
+.hd button{flex:none;min-width:44px;min-height:44px;background:#ffffff22;border:0;border-radius:12px 4px;color:#fff;font-size:22px}
+.cd{padding:20px 24px 28px;display:grid;gap:26px}.cd h3{padding-bottom:6px;border-bottom:2px solid var(--ink);margin-bottom:12px}.cd p+p{margin-top:10px}
+.cd dl{margin:0;display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px 14px}dt{font-weight:700}dd{margin:0}
+dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decoration:underline;text-underline-offset:3px;color:var(--link);text-align:start}
+.kin{background:var(--tint);border-radius:18px 4px;padding:12px 16px;font-weight:600}.kin small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.mz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px;align-items:end}
+.mz figure{margin:0}.mz figcaption{margin-top:8px;font-size:14px;color:var(--soft)}
+.stone{width:min(250px,100%);margin:auto;padding:30px 20px 22px;text-align:center;color:#23282a;background:linear-gradient(105deg,#e4e2dc,#c3c2bc 70%,#a5a6a2);border-radius:125px 125px 4px 4px;box-shadow:inset 0 0 0 7px #ffffff55,inset 0 0 0 8px #0002,0 10px 0 -2px #4f7d5c;font-family:"Frank Ruhl Libre",serif;line-height:1.4;font-size:17px}
+.stone svg{width:58px;height:50px;display:block;margin:0 auto 4px}.stone b{display:block;font-weight:800;font-size:22px;line-height:1.15;margin:4px 0}
+.stone.fire{background:linear-gradient(180deg,#0c1d17,#17392c);color:#f3efe4;border-radius:26px 6px;box-shadow:none;padding-top:22px}.stone.fire svg{width:64px;height:92px}
+.clip{background:#fff;border-radius:14px 4px;overflow:hidden;border:1px solid var(--line)}.clip svg{display:block;width:100%;height:auto}
+.tl{list-style:none;margin:0;padding:0}.tl li{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.tl b{color:var(--redtxt)}.tl li.w{color:var(--soft)}.tl li.w b{color:inherit}.tl i{font-style:normal;font-size:15px;color:var(--soft);white-space:nowrap}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}.pics:empty,.says:empty{display:none}.pics figure{margin:0}.pics img{width:100%;border-radius:18px 4px}.pics figcaption,.says small{font-size:14px;color:var(--soft)}
+.says div{background:var(--tint);border-radius:18px 4px;padding:12px 16px;margin-bottom:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.add{display:grid;gap:12px;margin-top:14px}.add textarea{width:100%;min-height:96px;padding:12px;font:inherit;font-size:16px;color:inherit;background:var(--tint);border:2px solid var(--link);border-radius:12px 4px}
+.add input{font:inherit;font-size:16px;max-width:100%}.add input::file-selector-button{min-height:44px;margin-inline-end:10px;padding:0 14px;border:1px solid var(--link);border-radius:12px 4px;background:transparent;color:inherit;font:inherit;font-weight:600}.add button{justify-self:start;min-height:46px;padding:0 20px;border:0;border-radius:14px 4px;background:var(--red);color:#fff;font-weight:700}.add button:disabled{opacity:.6}
+.more{margin-top:12px;min-height:44px;padding:0 16px;border:0;border-radius:12px 4px;background:var(--field);color:#fff;font-weight:600}
+@media(max-width:600px){dialog{margin:auto 0 0;border-radius:26px 26px 0 0}.hd{padding:16px}.cd{padding:16px 16px 28px}}
+</style>
+<dialog id="dlg" aria-labelledby="dn"></dialog>
+
+<script src="people.js"></script><script src="stories.js"></script><script src="docs.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),P={};
+for(const [id,name,f,g,b,d,x] of R)P[id]={id,name,f,g,b,d,...x,H:d=='H'||x.h,Q:d=='?'};
+const ids=Object.keys(P),nm=i=>P[i].name,cnt=a=>a.reduce((t,i)=>t+(P[i].n||1),0);
+const fate=n=>n.d=='H'?(n.n?'נספו בשואה':n.g=='f'?'נספתה בשואה':'נספה בשואה'):n.Q?(n.g=='f'?'גורלה לא ידוע':'גורלו לא ידוע'):n.d;
+const y=s=>(s&&s.match(/\d{4}/)||[''])[0];
+const yr=n=>{const b=y(n.b),d=/לפני/.test(n.d)?'':y(n.d);if(n.d=='H')return `<small>${b?b+' · ':''}${n.n?'נספו':n.g=='f'?'נספתה':'נספה'}</small>`;return b||d?`<small dir="ltr">${b||'?'}${d?'–'+d:''}</small>`:''};
+
+// פריסה: צמתים {id,x,g} וקווים {g,xs:[הורים],ks:[ילדים],c,off,guess}
+const lay={};
+{const N=Object.entries(A).map(([id,[g,x]])=>({id,g,x})),E=[];
+ for(const [a,b,ch,off=0,guess] of FAM){if(!A[a])continue;const k=ch.filter(i=>A[i]),two=b&&A[b];if(two||k.length)E.push({g:A[a][0],xs:two?[A[a][1],A[b][1]]:[A[a][1]],ks:k.map(i=>A[i][1]),c:P[a].f,off,guess,stub:A[a][0]==7})}
+ lay.main={N,E}}
+const build=(id,g,stop)=>{
+ const fs=FAM.filter(f=>f[0]==id||f[1]==id),st=stop.includes(id),sp=fs.map(f=>f[0]==id?f[1]:f[0]).filter(Boolean),N=[],E=[],kx=[];let w=0;
+ for(const f of fs)kx.push(st?[]:f[2].map(k=>{const t=build(k,g+1,stop);t.N.forEach(n=>N.push({...n,x:n.x+w}));t.E.forEach(e=>E.push({...e,xs:e.xs.map(v=>v+w),ks:e.ks.map(v=>v+w)}));const x=t.px+w;w+=t.w+.12;return x}));
+ const row=sp.length==2?[sp[0],id,sp[1]]:[id,...sp],all=kx.flat(),mid=all.length?(Math.min(...all)+Math.max(...all))/2:(row.length-1)/2;
+ let s=mid-(row.length-1)/2;if(s<0){N.forEach(n=>n.x-=s);E.forEach(e=>{e.xs=e.xs.map(v=>v-s);e.ks=e.ks.map(v=>v-s)});kx.forEach((k,i)=>kx[i]=k.map(v=>v-s));w-=s;s=0}
+ row.forEach((r,i)=>N.push({id:r,g,x:s+i}));const px=s+row.indexOf(id);
+ fs.forEach((f,i)=>{const o=f[0]==id?f[1]:f[0];if(o||kx[i].length)E.push({g,xs:o?[px,s+row.indexOf(o)]:[px],ks:kx[i],c:P[id].f})});
+ return{N,E,px,w:Math.max(w,s+row.length)}};
+for(const k in CH)if(k!='main')lay[k]=build(CH[k][1],0,CH[k][2]);
+
+const UX=114,RY=106,W=102,H=56,PAD=26,col={B:'#ffffff',S:'#7fe3bd',H:'#ffb0a3',R:'#bcd9ff',L:'#eec4ff'};
+// תפריט לנייד
+const M=$('menu'),mq=matchMedia('(max-width:900px)');
+const menu=(on,top)=>{const o=!!on&&mq.matches;M.classList.toggle('open',o);document.documentElement.classList.toggle('lock',o);M.inert=mq.matches&&!o;$('mopen').setAttribute('aria-expanded',o);if(top&&mq.matches)scrollTo(0,0)};
+$('mopen').onclick=()=>{menu(1);M.scrollTop=0;$('mclose').focus()};$('msearch').onclick=()=>{menu(1);M.scrollTop=0;$('find').focus()};$('mclose').onclick=$('shade').onclick=()=>{menu(0);$('mopen').focus()};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&M.classList.contains('open')){menu(0);$('mopen').focus()}});mq.addEventListener('change',()=>menu(0));document.querySelectorAll('.menu nav a').forEach(a=>a.addEventListener('click',()=>menu(0)));menu(0);
+let cur='main',z=1,FW,FH,cx,ty;const V=$('view');
+const draw=k=>{cur=k;const {N,E}=lay[k],xs=N.map(n=>n.x),mx=Math.max(...xs),mn=Math.min(...xs),mg=Math.max(...N.map(n=>n.g));
+ cx=x=>PAD+(mx-x)*UX+W/2;ty=g=>PAD+g*RY;FW=(mx-mn)*UX+W+PAD*2;FH=mg*RY+H+PAD*2+22;let s='';
+ const ln=(d,c,dash)=>s+=`<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" ${dash?'stroke-dasharray="6 6"':''}/>`;
+ for(const e of E){const c=col[e.c],my=ty(e.g)+H/2;let sx=cx(e.xs[0]),sy=ty(e.g)+H;
+  if(e.xs[1]!=null){ln(`M${cx(e.xs[0])} ${my}H${cx(e.xs[1])}`,c);sx=(cx(e.xs[0])+cx(e.xs[1]))/2;sy=my}
+  if(!e.ks.length){if(e.stub)ln(`M${sx} ${sy}V${ty(e.g)+H+22}`,c,1);continue}
+  const by=ty(e.g+1)-24+(e.off||0),q=[...e.ks.map(cx),sx],a=Math.min(...q),b=Math.max(...q);
+  ln(`M${sx} ${sy}V${by}`,c,e.guess);if(b-a>1)ln(`M${a} ${by}H${b}`,c,e.guess);e.ks.forEach(v=>ln(`M${cx(v)} ${by}V${ty(e.g+1)}`,c,e.guess))}
+ $('tree').innerHTML=`<svg width="${FW}" height="${FH}">${s}</svg>`+N.map(n=>`<button data-p="${n.id}" class="${P[n.id].priv?'priv':P[n.id].o?'':'new'}" style="left:${cx(n.x)-W/2}px;top:${ty(n.g)}px">${SHORT[n.id]||nm(n.id)}${yr(P[n.id])}</button>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==k));$('now').textContent=CH[k][0];zoom(z)};
+const zoom=(n,ax=V.clientWidth/2,ay=V.clientHeight/2)=>{n=Math.min(1.6,Math.max(.05,n));const px=(V.scrollLeft+ax)/z,py=(V.scrollTop+ay)/z;z=n;$('tree').style.transform=`scale(${z})`;$('size').style.width=FW*z+'px';$('size').style.height=FH*z+'px';V.scrollLeft=px*z-ax;V.scrollTop=py*z-ay};
+const go=(i,k=cur)=>{if(!lay[k].N.some(n=>n.id==i))k=Object.keys(CH).find(c=>lay[c].N.some(n=>n.id==i));if(k!=cur)draw(k);if(z<.7)zoom(innerWidth<700?.86:1);const n=lay[k].N.find(n=>n.id==i);V.scrollLeft=cx(n.x)*z-V.clientWidth/2;V.scrollTop=(ty(n.g)+H/2)*z-V.clientHeight/2;document.querySelectorAll('#tree .on').forEach(e=>e.classList.remove('on'));document.querySelector(`#tree [data-p="${i}"]`).classList.add('on')};
+$('tabs').innerHTML=Object.entries(CH).map(([k,c])=>`<button data-t="${k}">${c[0]}</button>`).join('');
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{const k=b.dataset.t;draw(k);go(k=='main'?'ay0':CH[k][1],k);V.scrollTop=0;menu(0,1)});
+{let p=null;const at=t=>{const r=V.getBoundingClientRect(),[a,b]=t;return{d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),x:(a.clientX+b.clientX)/2-r.left,y:(a.clientY+b.clientY)/2-r.top}};
+ V.addEventListener('touchstart',e=>{if(e.touches.length==2)p={...at(e.touches),z}},{passive:true});
+ V.addEventListener('touchmove',e=>{if(p&&e.touches.length==2){e.preventDefault();const q=at(e.touches);V.scrollLeft-=q.x-p.x;V.scrollTop-=q.y-p.y;p.x=q.x;p.y=q.y;zoom(p.z*q.d/p.d,q.x,q.y)}},{passive:false});
+ V.addEventListener('touchend',e=>{if(e.touches.length<2)p=null})}
+$('zin').onclick=()=>zoom(z*1.25);$('zout').onclick=()=>zoom(z/1.25);$('fit').onclick=()=>zoom((V.clientWidth-4)/FW);
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{go(b.dataset.go,'main');menu(0,1)});
+z=innerWidth<700?.86:1;draw('main');go('ay0');V.scrollTop=0;
+$('nOld').textContent=cnt(ids.filter(i=>P[i].o));$('nNew').textContent=cnt(ids.filter(i=>!P[i].o));
+
+const rel=i=>{const r={par:[],sp:[],ch:[],sib:[],half:[]};for(const [a,b,ch,,g] of FAM){if(ch.includes(i)){r.par=[a,b].filter(Boolean);r.guess=g;r.sib=ch.filter(k=>k!=i)}if(a==i||b==i){const o=a==i?b:a;if(o)r.sp.push(o);r.ch.push(...ch)}}
+ for(const [a,b,ch] of FAM)if(!ch.includes(i)&&r.par.some(p=>p==a||p==b))r.half.push(...ch);return r};
+const srcs=n=>[...(n.src||[]).filter(k=>k!='pf'&&k!='pn'&&k!='pn2').map(k=>SRC[k][1]?`<a href="${SRC[k][1]}">${SRC[k][0]}</a>`:SRC[k][0]),...(MORE[n.id]||[]).map(m=>`<a href="${m[1]}">${m[0]}</a>`)].join('<br>');
+const young=i=>(A[i]||[0])[0]>=6||['kiki','syd','pepe','reiz'].includes(i),tried=new Set('pizi im chas elh rah zvi sho shm riv gut man est max fela'.split(' '));
+const G=(n,m,f)=>n.g=='f'?f:m;
+
+// לוח עברי
+const MON='ינואר פברואר מרץ אפריל מאי יוני יולי אוגוסט ספטמבר אוקטובר נובמבר דצמבר'.split(' ');
+const HM={Tishri:'תשרי',Heshvan:'חשוון',Kislev:'כסלו',Tevet:'טבת',Shevat:'שבט',Adar:'אדר','Adar I':'אדר א׳','Adar II':'אדר ב׳',Nisan:'ניסן',Iyar:'אייר',Sivan:'סיוון',Tamuz:'תמוז',Av:'אב',Elul:'אלול'};
+const exact=s=>{const m=(s||'').match(/(\d{1,2}) ב([א-ת]+) (\d{4})/);return m&&MON.includes(m[2])?new Date(+m[3],MON.indexOf(m[2]),+m[1],12):null};
+const fmtH=new Intl.DateTimeFormat('en-u-ca-hebrew-nu-latn',{day:'numeric',month:'long',year:'numeric'});
+const heb=d=>{const o={};fmtH.formatToParts(d).forEach(p=>o[p.type]=p.value);return{d:+o.day,m:o.month,y:parseInt(o.year)}};
+const gem=n=>{n%=1000;let s='';for(const [v,c] of [[400,'ת'],[300,'ש'],[200,'ר'],[100,'ק'],[90,'צ'],[80,'פ'],[70,'ע'],[60,'ס'],[50,'נ'],[40,'מ'],[30,'ל'],[20,'כ'],[10,'י'],[9,'ט'],[8,'ח'],[7,'ז'],[6,'ו'],[5,'ה'],[4,'ד'],[3,'ג'],[2,'ב'],[1,'א']])while(n>=v){if(n==15||n==16){s+=n==15?'טו':'טז';n=0;break}s+=c;n-=v}return s.length>1?s.slice(0,-1)+'״'+s.slice(-1):s+'׳'};
+const hebS=(d,noY)=>{const h=heb(d);return `${gem(h.d)} ב${HM[h.m]}${noY?'':' '+gem(h.y)}`};
+const nextY=d=>{const h=heb(d),t=new Date();t.setHours(12,0,0,0);for(let i=0;i<400;i++){const x=new Date(t);x.setDate(t.getDate()+i);const k=heb(x);if(k.d==h.d&&(k.m==h.m||h.m=='Adar'&&k.m=='Adar I'||h.m.startsWith('Adar ')&&k.m=='Adar'))return x}return null};
+const gd=d=>`${d.getDate()} ב${MON[d.getMonth()]} ${d.getFullYear()}`;
+const withH=s=>{const d=exact(s);return d?`${s}, ${hebS(d)}`:s};
+
+// גיל
+const age=(i,ev)=>{const n=P[i],b=exact(n.b),e=exact(ev),by=+y(n.b),ey=+y(ev);if(!by||!ey)return null;if(b&&e){let a=e.getFullYear()-b.getFullYear();if(e.getMonth()<b.getMonth()||e.getMonth()==b.getMonth()&&e.getDate()<b.getDate())a--;return{a,x:1}}return{a:ey-by}};
+
+// מצבה או נר
+const SUR=/ ?(לבית .*|ברומברג( הלוי)?|רובינשטיין|בלומנקופף|פינקלשטיין|אורזל|קנטור|חרו|חרי|אלמן|חלפין|באומן|שיין|פיזיץ|זילברייך|זיברט|דודסון|קופרמן|שוורצאואר|גולדברג|בוינוס|רטינג)\b|\s*\(.*?\)/g;
+const LEV=new Set(['hersh']);{let c=1;while(c){c=0;for(const [a,b,ch] of FAM){const f=[a,b].find(k=>k&&P[k].g=='m');if(LEV.has(f))for(const k of ch)if(P[k].g=='m'&&!LEV.has(k)){LEV.add(k);c=1}}}}
+const given=i=>nm(i).replace(/ ?לבית .*/,'').replace(/ ?\(.*?\)/g,'').split(' ').filter(w=>!/^(ברומברג|הלוי|רובינשטיין|בלומנקופף|פינקלשטיין|אורזל|קנטור|חרו|חרי|אלמן|חלפין|באומן|שיין|פיזיץ|זילברייך|זיברט|דודסון|קופרמן|שוורצאואר|גולדברג|בוינוס|רטינג|גרוסמן)$/.test(w)).join(' ');
+const ICO={jug:'<path d="M18 18h24l-4 9c7 6 9 12 9 19 0 9-8 14-17 14s-17-5-17-14c0-7 2-13 9-19z"/><path d="M41 27c14-3 15 16 5 22M20 18l-9-7" fill="none" stroke="#23282a" stroke-width="4"/>',candles:'<path d="M12 30h8v26h-8zM40 30h8v26h-8zM6 56h20v5H6zM34 56h20v5H34z"/><path d="M16 10c5 7 5 12 0 16-5-4-5-9 0-16zM44 10c5 7 5 12 0 16-5-4-5-9 0-16z"/>',star:'<path d="M30 8l19 33H11zM30 52L11 19h38z" fill="none" stroke="#23282a" stroke-width="4"/>'};
+const memo=(n,r)=>{const e=exact(n.d);if(!n.d||n.Q||/לפני/.test(n.d))return '';
+ const f=r.par.find(k=>P[k].g=='m'),par=f&&!r.guess&&!n.n?`<div>${G(n,'בן','בת')} ר׳ ${given(f)}</div>`:'';
+ if(n.H)return `<figure><div class="stone fire"><svg viewBox="0 0 64 92" aria-hidden="true"><path d="M32 4c11 15 11 25 0 33-11-8-11-18 0-33z" fill="#ffcf6b"/><path d="M32 18c5 7 5 13 0 18-5-5-5-11 0-18z" fill="#fff6d8"/><path d="M31 36h2v8h-2z" fill="#777"/><path d="M12 44h40l-4 44H16z" fill="#e9f1ee" opacity=".92"/><path d="M14 58h36l-3 30H17z" fill="#fff"/></svg><b>${nm(n.id)}</b>${par}<div>${e?hebS(e):n.n?'נספו בשואה':G(n,'נספה בשואה','נספתה בשואה')}</div><div>הי״ד</div></div><figcaption>נר זיכרון. מקום קבורה לא מופיע במסמכים.</figcaption></figure>`;
+ const ic=LEV.has(n.id)?'jug':n.g=='f'?'candles':'star',yy=y(n.d);
+ return `<figure><div class="stone"><svg viewBox="0 0 60 64" fill="#23282a" aria-hidden="true">${ICO[ic]}</svg>פ״נ<b>${nm(n.id)}</b>${par}<div>${G(n,'נפטר','נפטרה')} ${e?hebS(e):(n.d.match(/\((.+?)\)/)||[])[1]||'ב־'+yy}</div><div>ת.נ.צ.ב.ה</div></div><figcaption>איור לזיכרון, לא צילום של המצבה.${ic=='jug'?' הכד הוא הסמל המסורתי על מצבות של לויים.':ic=='candles'?' הנרות הם סמל מסורתי על מצבות של נשים.':''}${n.id=='ee'?' המצבה עצמה עומדת בוורשה, חלקה 4, שורה 18, קבר 11.':''}</figcaption></figure>`};
+const clips=n=>{let s='';const c=SCAN[n.id],k=ILAN[n.id];
+ if(c){const [x,yy,w,h]=c,W=Math.max(w*1.9,330),H=W*.5,vx=Math.max(0,Math.min(2576-W,x+w/2-W/2)),vy=Math.max(0,Math.min(1330-H,yy+h/2-H/2));s+=`<figure><div class="clip"><svg viewBox="${vx} ${vy} ${W} ${H}" role="img" aria-label="התיבה בעץ המקורי"><image href="original.jpg" width="2576" height="1330"/><rect x="${x}" y="${yy}" width="${w}" height="${h}" fill="none" stroke="#c9203f" stroke-width="4" rx="3"/></svg></div><figcaption>מתוך העץ המקורי של המשפחה</figcaption></figure>`}
+ return s};
+
+// ציר חיים
+const time=(i,r)=>{const n=P[i],by=+y(n.b);if(!by||n.n)return '';const dy=n.d=='H'?1945:/לפני/.test(n.d)?0:+y(n.d),ev=[[by,G(n,'נולד','נולדה')+(n.bp?' ב'+n.bp.replace(', פולין',''):''),0,n.b]];
+ const end=dy||(young(i)?0:by+1);
+ for(const k of r.par)if(y(P[k].d)&&!P[k].H&&!/לפני/.test(P[k].d)&&!r.guess)ev.push([+y(P[k].d),`${P[k].g=='f'?'אמו':'אביו'} ${given(k)} ${G(P[k],'נפטר','נפטרה')}`.replace(/^(אמו|אביו)/,m=>n.g=='f'?{אמו:'אמה',אביו:'אביה'}[m]:m),0,P[k].d]);
+ for(const k of r.ch){if(y(P[k].b))ev.push([+y(P[k].b),`${G(P[k],'נולד','נולדה')} ${G(n,'לו','לה')} ${G(P[k],'בן','בת')}, ${given(k)}`,0,P[k].b]);if(y(P[k].d)&&!P[k].H&&!P[k].Q)ev.push([+y(P[k].d),`${G(P[k],'בנו','בתו').replace(/ו$/,n.g=='f'?'ה':'ו')} ${given(k)} ${G(P[k],'נפטר','נפטרה')}`,0,P[k].d])}
+ for(const k of r.sp)if(y(P[k].d)&&!P[k].H&&!P[k].Q)ev.push([+y(P[k].d),`${n.g=='f'?'בעלה':'אשתו'} ${given(k)} ${G(P[k],'נפטר','נפטרה')}`,0,P[k].d]);
+ if(dy)for(const [yy,t] of [[1914,'פורצת מלחמת העולם הראשונה'],[1918,'פולין חוזרת להיות עצמאית'],[1939,'פורצת מלחמת העולם השנייה'],[1948,'קמה מדינת ישראל']])if(yy>by)ev.push([yy,t,1,''+yy]);
+ let L=ev.filter(e=>e[0]>=by&&(!dy&&e[2]==0||dy&&(e[0]<dy||e[0]==dy&&!e[2])));if(!dy&&young(i))return '';
+ L.sort((a,b)=>{const p=exact(a[3]),q=exact(b[3]);return a[0]-b[0]||(p&&q?p-q:0)});
+ if(dy)L.push(n.d=='H'?['השואה',G(n,'נספה','נספתה'),0,'']:[dy,n.H?G(n,'נספה בשואה','נספתה בשואה'):G(n,'נפטר','נפטרה')+(n.dp&&!/קבור|תאריך/.test(n.dp)?' ב'+n.dp.replace('ארצות','ארצות'):''),0,n.d]);
+ if(n.Q)L.push(['?',fate(n),1,'']);
+ if(L.length<3)return '';
+ return `<section><h3>ציר חיים</h3><ol class="tl">${L.map((e,k)=>{const a=k&&e[3]?age(i,e[3]):null;return `<li class="${e[2]?'w':''}"><b>${e[0]}</b><span>${e[1]}</span><i>${a&&a.a>0?'גיל '+a.a:''}</i></li>`}).join('')}</ol><p class="small" style="margin-top:8px">כשהתאריך המלא לא ידוע, הגיל מחושב לפי שנים ועשוי לסטות בשנה.</p></section>`};
+
+// קרבה
+const PAR={};for(const [a,b,ch] of FAM)for(const k of ch)PAR[k]=[a,b].filter(Boolean);
+const anc=i=>{const m=new Map([[i,0]]),q=[i];while(q.length){const k=q.shift();for(const p of PAR[k]||[])if(!m.has(p)){m.set(p,m.get(k)+1);q.push(p)}}return m};
+const blood=(me,i)=>{const a=anc(me),b=anc(i);let s=99,c=[];for(const [k,u] of a)if(b.has(k)){const t=u+b.get(k);if(t<s){s=t;c=[k]}else if(t==s)c.push(k)}if(s==99)return null;const u=a.get(c[0]),d=b.get(c[0]),n=P[i],g=(m,f)=>G(n,m,f),ORD=['','ראשון','שני','שלישי','רביעי','חמישי'],ORF=['','ראשונה','שנייה','שלישית','רביעית','חמישית'],half=u&&d&&c.length==1&&(PAR[[...a].find(([k,v])=>v==u-1&&(PAR[k]||[]).includes(c[0]))?.[0]]||[]).length==2;
+ let t;if(!u&&!d)t='זה הכרטיס שלך';
+ else if(!d)t=['',g('אבא','אמא'),g('סבא','סבתא'),g('סבא רבא','סבתא רבתא')][u]||g('אב קדמון','אם קדמונית')+`, ${u} דורות מעליך`;
+ else if(!u)t=['',g('בן','בת'),g('נכד','נכדה'),g('נין','נינה')][d]||`צאצא, ${d} דורות אחריך`;
+ else if(u==1)t=['',g('אח','אחות'),g('אחיין','אחיינית')][d]||g('צאצא','צאצאית')+' של אח או אחות';
+ else if(d==1)t=u==2?g('דוד','דודה'):g('אח','אחות')+' של '+(u==3?'סבא או סבתא':u==4?'סבא רבא או סבתא רבתא':`הורה קדמון, ${u-1} דורות מעליך`);
+ else{const k=Math.min(u,d)-1,x=Math.abs(u-d);t=g('בן דוד '+(ORD[k]||''),'בת דודה '+(ORF[k]||''))+(x?`, בהפרש של ${x==1?'דור אחד':x==2?'שני דורות':x+' דורות'}`:'')}
+ return{t:t+(half&&t!='זה הכרטיס שלך'?' (קרבה למחצה, דרך הורה אחד)':''),via:u&&d&&u+d>2?c.map(nm).join(' ו'):''}};
+const spOf=i=>FAM.filter(f=>f[0]==i||f[1]==i).map(f=>f[0]==i?f[1]:f[0]).filter(Boolean);
+const kin=(me,i)=>{let r=blood(me,i);if(r)return r;for(const s of spOf(i)){const q=blood(me,s);if(q)return{t:s==me?G(P[i],'בעלך','אשתך'):`${G(P[i],'בעלה','אשתו')} של ${nm(s)}`,via:s==me?'':'',sub:s==me?'':`${nm(s)}: ${q.t}`}}
+ for(const s of spOf(me)){const q=blood(s,i);if(q)return{t:'קרבת נישואים, דרך '+nm(s),sub:`ל${nm(s)}: ${q.t}`}}return{t:'אין קרבת דם ישירה, קשר דרך נישואים במשפחה'}};
+let me='';try{me=localStorage.getItem('me')||''}catch(e){}if(!P[me])me='';
+{const o=a=>a.map(i=>`<option value="${i}">${nm(i)}</option>`).join(''),seen={},pub=a=>(a||[]).filter(k=>!P[k].priv);
+ for(const i of ids)if(P[i].priv&&PAR[i]){let p=pub(PAR[i]),w='ילדי';if(!p.length){p=pub(PAR[i].flatMap(k=>PAR[k]||[]));w='נכדי'}if(p.length)seen[w+' '+p.map(nm).join(' ו')]??=i}
+ $('me').innerHTML=`<option value="">בחירה</option><optgroup label="הדור הצעיר">${Object.entries(seen).map(([t,i])=>`<option value="${i}">${t}</option>`).join('')}</optgroup><optgroup label="כל השאר">${o(ids.filter(i=>!P[i].priv).sort((a,b)=>nm(a).localeCompare(nm(b),'he')))}</optgroup>`;$('me').value=me;
+ $('me').onchange=()=>{me=$('me').value;try{localStorage.setItem('me',me)}catch(e){}if(me){go(me);menu(0,1)}}}
+
+// תמונות וסיפורים שהמשפחה מוסיפה
+let db=null,assets=null,notes=[],cur1=null,ready=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const paint=()=>{const pics=$('pics'),says=$('says');if(!pics||!cur1)return;pics.replaceChildren();says.replaceChildren();
+ for(const n of notes.filter(n=>n.p===cur1)){const when=el('small','',typeof n.at=='string'?'נוסף ב־'+n.at.slice(0,10).split('-').reverse().join('.')+' ':''),del=el('button','lnk','מחיקה');
+  del.onclick=async()=>{if(!del.dataset.s){del.dataset.s=1;del.textContent='למחוק לתמיד?';return}del.disabled=true;try{await db.doc('notes/'+n.id).delete();if(n.img&&assets)await assets.delete(n.img).catch(()=>{})}catch(e){del.disabled=false;del.textContent='המחיקה נכשלה, לנסות שוב?'}};
+  if(typeof n.img=='string'&&/^[\w.-]+$/.test(n.img)){const f=el('figure'),im=el('img');im.src='/_blob/'+n.img;im.alt='תמונה של '+nm(cur1);im.loading='lazy';const c=el('figcaption','',n.text?String(n.text)+' ':'');c.append(when,del);f.append(im,c);pics.append(f)}
+  else{const d=el('div','',String(n.text||''));d.append(document.createElement('br'),when,del);says.append(d)}}};
+const form=()=>{const f=$('addbox');if(!f)return;if(!db){f.innerHTML=ready?'<p class="small">כדי להוסיף תמונה או סיפור צריך לפתוח את העמוד ב־Claude עם הרשאת עריכה.</p>':'<p class="small">טוען את אפשרות ההוספה…</p>';return}
+ if(f.dataset.on==cur1)return;f.dataset.on=cur1;const key='d:'+cur1,id=cur1;
+ f.innerHTML=`<form class="add"><label for="tx">סיפור, זיכרון או כיתוב לתמונה</label><textarea id="tx" maxlength="4000"></textarea>${assets?'<label>תמונה, למשל תצלום ישן או צילום המצבה<br><input type="file" id="fl" accept="image/*"></label>':''}<button>הוספה לכרטיס</button><p class="small" id="msg" role="status"></p></form>`;
+ const tx=$('tx'),fm=f.firstChild,bt=fm.querySelector('button');try{tx.value=localStorage.getItem(key)||''}catch(e){}tx.oninput=()=>{try{localStorage.setItem(key,tx.value)}catch(e){}};
+ fm.onsubmit=async e=>{e.preventDefault();const file=$('fl')?.files[0],text=tx.value.trim(),msg=$('msg');if(!file&&!text){msg.textContent='כתבו משהו או בחרו תמונה.';return}bt.disabled=true;msg.textContent='שומר…';
+  try{const doc={p:id,at:new Date().toISOString()};if(text)doc.text=text;if(file)doc.img=(await assets.upload(await shrink(file))).id;await db.collection('notes').add(doc);try{localStorage.removeItem(key)}catch(e){}fm.reset();tx.value='';msg.textContent='נוסף לכרטיס.'}
+  catch(err){msg.textContent='השמירה נכשלה. '+(err&&err.message||'נסו שוב.')}bt.disabled=false}};
+const shrink=async f=>{try{const b=await createImageBitmap(f),k=Math.min(1,1800/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',.86))||f}catch(e){return f}};
+(async()=>{try{if(window.claude?.use){[db,assets]=await Promise.all([window.claude.use('db'),window.claude.use('assets')]);if(db)db.collection('notes').onSnapshot(s=>{notes=s.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>String(a.at).localeCompare(String(b.at)));paint()},()=>{})}}catch(e){}ready=1;form()})();
+
+const NOST=new Set('ee rrad etel tova mw chr2 moszb chan nuch chava'.split(' '));
+const stats=(i,r)=>{if(P[i].n||NOST.has(i))return '';const t=[],lost=(a)=>{const k=cnt(a.filter(x=>P[x].H)),z=cnt(a);return k?(k==z&&z>1?', כולם נספו בשואה':`, מתוכם ${k} נספו בשואה`):''},all=[i,...r.sib];
+ if(r.sib.length&&!r.guess)t.push(`אחים ואחיות במשפחה, יחד ${G(P[i],'איתו','איתה')}: ${cnt(all)}${lost(all)}.`);
+ if(r.ch.length)t.push(`ילדים ידועים: ${cnt(r.ch)}${lost(r.ch)}.`);
+ const u=[...new Set(r.ch.flatMap(c=>rel(c).ch))];if(u.length)t.push(`נכדים ידועים: ${cnt(u)}${lost(u)}.`);
+ return t.length?`<p class="small">${t.join('<br>')}</p>`:''};
+const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>{const u=[...new Set(a)],v=u.filter(k=>P[k].priv).length;return[...u.filter(k=>!P[k].priv).map(k=>`<button data-p="${k}">${nm(k)}</button>`),v&&(v==1?'קרוב משפחה חי, בלי שם':v+' קרובי משפחה חיים, בלי שמות')].filter(Boolean).join(', ')},row=(t,v)=>v?`<dt>${t}</dt><dd>${v}</dd>`:'',sec=(t,v)=>v?`<section><h3>${t}</h3>${v}</section>`:'';
+ const at=Object.keys(CH).filter(k=>lay[k].N.some(m=>m.id==i)),e=exact(n.d),a=n.d&&n.d!='H'&&!n.Q?age(i,n.d):null,ny=e&&nextY(e),K=me?kin(me,i):null;
+ const miss=[!n.b&&'תאריך לידה',!n.bp&&'מקום לידה',!n.d&&!young(i)&&'תאריך פטירה',!n.d&&!young(i)&&'מקום קבורה'].filter(Boolean);
+ $('dlg').innerHTML=`<div class="hd ${n.o?'':'new'}"><div><h2 id="dn">${n.name}</h2><p>${n.o?'מהעץ המקורי':'נוסף לעץ'}${n.when?' · '+n.when:''}</p></div><button id="x" aria-label="סגירה">×</button></div><div class="cd">
+ ${K?`<div class="kin">${K.t}${K.via||K.sub?`<small>${K.sub||'האבות המשותפים: '+K.via}</small>`:''}</div>`:''}
+ <div class="pics" id="pics"></div>
+ <dl>${row('לידה',[withH(n.b),n.bp].filter(Boolean).join('<br>'))}${row('מגורים',n.lived)}${row(n.d=='H'||n.Q?'גורל':'פטירה',[n.d=='H'||n.Q?fate(n):withH(n.d),n.dp,a&&a.a>0?`${G(n,'חי','חיה')} ${a.x?'':'כ־'}${a.a} שנים`:''].filter(Boolean).join('<br>'))}${row('יום השנה',ny?`${hebS(e,1)}. הבא: ${gd(ny)}`:'')}${row(r.guess?'הורים (השערה)':'הורים',L(r.par))}${row(r.sp.length>1?G(n,'נשותיו','בעליה'):G(n,'אשתו','בעלה'),L(r.sp))}${row('ילדים',L(r.ch))}${row('אחים',L(r.sib))}${row('אחים למחצה',L(r.half))}${row('עוד לא ידוע',miss.join(', '))}</dl>
+ ${sec('סיפור',(STORY[i]||(n.bio?[n.bio]:[])).map(p=>`<p>${p}</p>`).join('')+stats(i,r))}
+ <div class="mz">${memo(n,r)}${clips(n)}</div>
+ ${PHOTO[i]?sec(i=='ee'?'המצבה':'תצלומים ברשת',PHOTO[i].map(p=>`<p><a href="${p[1]}">${p[0]}</a></p>`).join('')+(i=='ee'?'':'<p class="small">אפשר לפתוח, לשמור לטלפון ולהוסיף לכרטיס כאן למטה.</p>')):''}
+ ${time(i,r)}
+ <div class="says" id="says"></div>
+ ${sec('מקורות',n.src||MORE[i]?`<p>${srcs(n)}</p>`:`<p>${young(i)?'לפי העץ המקורי בלבד. על דור זה לא נערך תחקיר.':tried.has(i)?'העץ המקורי. נערך חיפוש ראשוני לפי השם, ולא נמצאה התאמה ודאית.':'העץ המקורי. טרם נערך חיפוש פרטני.'}</p>`)}
+ <section><h3>להציג בעץ</h3>${at.map(k=>`<button class="lnk" data-at="${k}">${CH[k][0]}</button>`).join('<br>')}</section></div>`;
+ paint();form();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;$('x').onclick=()=>$('dlg').close();
+ $('dlg').querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{$('dlg').close();go(i,b.dataset.at);V.scrollIntoView({block:'center'})})};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;if(P[i].priv)return;if(b.closest('#hits')){go(i);menu(0,1)}open(i)}else if(e.target==$('dlg'))$('dlg').close()});
+
+$('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay','chan','nuch','ep','ay0','jak','zew'].map(i=>{const n=P[i];return `<article><h3>${n.name}</h3><p class="when">${n.when||[y(n.b),n.d=='H'?fate(n):y(n.d)].filter(Boolean).join(' – ')}</p><p>${STORY[i][{nach:1,fz:3,tova:1,al:1,mich:1,ee:2,chan:1,zew:1,sor:1}[i]||0]}</p><button class="more" data-p="${i}">לכרטיס המלא</button></article>`}).join('');
+
+{const Y=ids.map(i=>({i,d:exact(P[i].d)})).filter(o=>o.d).map(o=>({...o,n:nextY(o.d)})).filter(o=>o.n).sort((a,b)=>a.n-b.n),li=o=>`<li><b>${hebS(o.d,1)}<small>${gd(o.n)}</small></b><span><button data-p="${o.i}">${nm(o.i)}</button><small>${heb(o.n).y-heb(o.d).y} שנים לפטירה</small></span></li>`;
+ $('cal').innerHTML=Y.slice(0,8).map(li).join('');$('cal2').innerHTML=Y.slice(8).map(li).join('')}
+
+const H1=ids.filter(i=>P[i].H);$('nH').textContent=cnt(H1);$('nQ').textContent=cnt(ids.filter(i=>P[i].Q));
+$('mem').innerHTML=[['B','צאצאי אליהו אליעזר ורבקה ראדל ברומברג ובני זוגם'],['R','רובינשטיין ואורזל'],['L','בלומנקופף']].map(([f,t])=>`<div><h3>${t}</h3><p>${H1.filter(i=>P[i].f==f).map(i=>`<span>${nm(i)}${y(P[i].b)?` <small>${y(P[i].b)}</small>`:''}</span>`).join(' · ')}</p></div>`).join('');
+
+const line=i=>{const vis=a=>a.filter(k=>!P[k].priv),r=rel(i);r.par=vis(r.par);r.sp=vis(r.sp);r.ch=vis(r.ch);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
+const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר']].map(([f,t])=>{const a=ids.filter(i=>!P[i].priv&&P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+$('find').oninput=()=>{const q=$('find').value.trim();$('hits').innerHTML=q.length<2?'':ids.filter(i=>!P[i].priv&&nm(i).includes(q)).slice(0,12).map(i=>`<button data-p="${i}">${nm(i)}<small>${line(i)||'&nbsp;'}</small></button>`).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+$('q').oninput=()=>list($('q').value.trim());list($('q').value.trim());
+}
+</script>
+</body>
+</html>
