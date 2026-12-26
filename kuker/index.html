@@ -3,30 +3,20 @@
 <title>עץ משפחת קוקר</title>
 <meta name="description" content="אילן היוחסין של משפחת קוקר ונתיב, מדלטין שבגליציה לירושלים, עם סיפורי המשפחה.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap">
+<link rel="icon" href="../assets/tree.svg">
+<script src="../assets/archive.js"></script>
+<script src="../assets/tree.js"></script>
 <style>
-:root{--deep:#0f4231;--ink:#14261d;--soft:#4d6257;--line:#c9d8cf;--pale:#eaf2ec;--sun:#ffd166;--link:#0d6546;--rail:#8fb8a3}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Assistant,Arial,sans-serif}
 h1,h2,h3{font-family:"Frank Ruhl Libre",David,serif;line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,6vw,60px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:22px}h3{font-size:25px}
 p{margin:0 0 12px;max-width:64ch}a{color:var(--link);text-underline-offset:3px}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .band{padding:clamp(34px,5vw,64px) max(18px,calc((100vw - 1180px)/2))}
-.top{background:var(--deep);color:#fff;padding-inline:max(18px,calc((100vw - 1500px)/2))}
-.top a{color:#fff}.top p{color:#d8e8df}
-.home{display:inline-block;margin-bottom:22px}
-.bar{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;margin:22px 0 30px}
-.bar label{display:grid;gap:4px;font-weight:600;flex:0 1 300px}
-.bar input{font:inherit;min-height:46px;padding:0 14px;border:0;border-radius:8px;background:#fff;color:var(--ink);width:100%}
-.dl{min-height:46px;padding:0 18px;border:1px solid #fff;border-radius:8px;background:none;color:#fff;font-weight:600}.dl:hover{background:#fff;color:var(--deep)}
 #panel figure{margin:18px 0}#panel img{display:block;max-width:100%;max-height:460px;border-radius:8px}#panel figcaption{font-size:15px;color:var(--soft);margin-top:6px}
 .key{display:flex;gap:9px;align-items:center;min-height:46px}
 .dot{width:11px;height:11px;border-radius:50%;background:var(--sun);flex:none}
-#scroll{overflow-x:auto;padding:4px 4px 18px}
 .nd{display:flex;align-items:flex-start;width:max-content}
 .cp{width:146px;flex:none;background:#fff;color:var(--ink);border-radius:8px;overflow:hidden;margin-bottom:12px}
 .pr{display:flex;gap:6px;align-items:flex-start;justify-content:space-between;width:100%;text-align:start;border:0;background:none;padding:7px 10px;line-height:1.25;font-size:15px}
@@ -43,7 +33,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kd>li:not(:only-child)::after{content:"";position:absolute;right:0;top:0;bottom:0;width:2px;background:var(--rail)}
 .kd>li:first-child::after{top:22px}.kd>li:last-child:not(:only-child)::after{bottom:auto;height:24px}
 #panel{position:fixed;z-index:5;inset-block:0;left:0;width:min(430px,100vw);background:#fff;color:var(--ink);overflow-y:auto;padding:22px 26px 40px;box-shadow:0 0 0 1px var(--line),0 0 40px #0005}
-#panel[hidden]{display:none}
 #panel h2{font-size:30px;margin:6px 0 4px;outline:0}
 #panel .x{display:block;margin-inline-start:auto;border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 16px;min-height:42px}
 #panel dl{margin:18px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 16px}
@@ -67,21 +56,30 @@ button{font:inherit;color:inherit;cursor:pointer}
 .kd>li:not(:only-child)::after,.kd>li:only-child::after{content:"";position:absolute;right:0;top:-8px;bottom:0;width:2px;background:var(--rail);height:auto}
 .kd>li:last-child:not(:only-child)::after,.kd>li:only-child::after{bottom:auto;height:32px}
 #panel{inset:auto 0 0;width:auto;max-height:82vh;border-radius:14px 14px 0 0}}
-</style></head><body>
-<header class="band top">
-<a class="home" href="../index.html">כל עצי המשפחה</a>
+</style><link rel="stylesheet" href="../assets/archive.css">
+<link rel="stylesheet" href="../assets/trees.css">
+</head><body class="tree-page kuker">
+<header class="tree-title"><div class="shell">
 <h1>עץ משפחת קוקר</h1>
-<p style="margin-top:12px">מאברהם צבי, חייט מדלטין שבגליציה שעלה לארץ ב־1874, ועד משפחות נתיב, נוה, רמון ורואה. לחיצה על שם פותחת את הפרטים ואת הסיפורים.</p>
-<div class="bar"><label>חיפוש אדם<input id="q" list="names" autocomplete="off" placeholder="שם פרטי או משפחה"><datalist id="names"></datalist></label>
-<span class="key"><i class="dot"></i>יש סיפור על האדם הזה</span><button class="dl" id="dl">הורדת כל הנתונים (JSON)</button></div>
+<p>מאברהם צבי, חייט מדלטין שבגליציה שעלה לארץ ב־1874, ועד משפחות נתיב, נוה, רמון ורואה.</p>
+</div></header>
+<div class="explorer shell">
+<div class="controls"><div class="finder">
+  <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+  <input id="find" type="search" autocomplete="off" aria-label="חיפוש אדם בעץ" placeholder="חיפוש אדם בעץ…" aria-controls="hits" enterkeyhint="search">
+  <div id="hits" hidden></div>
+</div>
+<span class="key"><i class="dot"></i>יש סיפור על האדם הזה</span>
+<button hidden id="dl">הורדת כל הנתונים (JSON)</button>
+</div>
 <nav id="scroll" aria-label="העץ" tabindex="-1"><div id="tree"></div></nav>
-</header>
+</div>
 <main>
 <section class="band" id="stories"><h2>סיפורי המשפחה</h2><div class="st" id="st"></div></section>
 <section class="band pale" id="open"><h2>מה עוד לא יודעים</h2><ul class="op" id="op"></ul></section>
 <section class="band" id="sources"><h2>מקורות</h2><ul class="ss" id="ss"></ul></section>
 </main>
-<aside id="panel" aria-label="פרטי האדם" hidden></aside>
+<dialog id="panel" aria-labelledby="person-title"></dialog>
 <script src="people.js"></script><script src="export.js"></script>
 <script>
 const $=i=>document.getElementById(i),E=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -98,7 +96,7 @@ const has=k=>ST.some(s=>s[1].includes(k));
 const pr=(p,sp)=>`<button class="pr${sp?' sp':''}" data-id="${p.id}" aria-pressed="false"><span><b>${E(p.y||p.n)}</b>${yr(p)?`<small><bdi>${yr(p)}</bdi></small>`:''}</span>${has(p.id)?'<i class="dot" title="יש סיפור"></i>':''}</button>`;
 const nd=p=>{const c=kids(p.id);return `<div class="nd"><div class="cp">${pr(p)}${mates(p.id).map(m=>pr(m,1)).join('')}</div>${c.length?`<ul class="kd">${c.map(x=>`<li>${nd(x)}</li>`).join('')}</ul>`:''}</div>`};
 $('tree').innerHTML=nd(P.moshe);
-$('names').innerHTML=all.map(p=>`<option value="${E(p.n+(yr(p)?', '+yr(p):''))}">`).join('');
+TreeUI.search(all.map(p=>({id:p.id,name:p.n,detail:yr(p)||(p.p?"הורה: "+P[p.p].n:"")})),id=>{from=$('find');show(id,1)});
 $('st').innerHTML=ST.map(s=>`<article><h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}<div class="who">${s[1].map(k=>lk(P[k])).join('')}</div><p class="sr" style="margin-top:8px">מקור: ${src(s[3])}</p></article>`).join('');
 $('op').innerHTML=OPEN.map(o=>`<li><b>${E(o[0])}</b>${G(o[1])}</li>`).join('');
 $('ss').innerHTML=Object.keys(SRC).map(k=>`<li>${src([k])}</li>`).join('');
@@ -115,13 +113,16 @@ function show(k,jump){const p=P[k];if(!p)return;
  add(parT.length>1?'הורים':parT.length&&parT[0].x=='f'?'אם':'אב',parT.map(lk).join('<br>'));add(p.x=='f'?'בן זוג':m.length>1?'בנות זוג':'בת זוג',m.map(lk).join('<br>'));
  if(!wm)add('ילדים',ch.map(lk).join('<br>'));
  const ss=ST.filter(s=>s[1].includes(k));
- $('panel').innerHTML=`<button class="x">סגירה</button><h2 tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
- $('panel').hidden=false;$('panel').scrollTop=0;$('panel').querySelector('h2').focus({preventScroll:true});
+ $('panel').innerHTML=`<button class="x">סגירה</button><h2 id="person-title" tabindex="-1">${E(p.n)}</h2>${p.t?`<p>${G(p.t)}</p>`:''}${(p.img||[]).map(i=>`<figure><img src="${E(i[0])}" alt="${E(i[1])}"><figcaption>${E(i[1])}</figcaption></figure>`).join('')}<dl>${f.join('')}</dl>${p.guess?`<p><span class="gs"><b>השערה לא מבוססת:</b> ${E(p.guess)}</span></p>`:''}${p.note?`<p class="nt">${E(p.note)}</p>`:''}${ss.map(s=>`<h3>${E(s[0])}</h3>${s[2].map(t=>`<p>${G(t)}</p>`).join('')}`).join('')}<p class="sr" style="margin-top:22px">מקורות: ${src([...new Set([...p.src,...ss.flatMap(s=>s[3])])])}</p>`;
+ if(!$('panel').open)$('panel').showModal();$('panel').scrollTop=0;$('panel').querySelector('h2').focus({preventScroll:true});
  history.replaceState(null,'','#'+k);
  if(jump){const b=document.querySelector(`.pr[data-id="${k}"]`);b.scrollIntoView({block:'center',inline:'center'})}}
-function hide(){$('panel').hidden=true;document.querySelectorAll('.pr[aria-pressed=true]').forEach(b=>b.setAttribute('aria-pressed',false));history.replaceState(null,'',location.pathname);if(from&&from.isConnected)from.focus({preventScroll:true})}
+function hide(){$('panel').close();document.querySelectorAll('.pr[aria-pressed=true]').forEach(b=>b.setAttribute('aria-pressed',false));history.replaceState(null,'',location.pathname);if(from&&from.isConnected&&from!==$('find'))from.focus({preventScroll:true})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b){if(!b.closest('#panel'))from=b;show(b.dataset.id,!!b.closest('#panel'))}else if(e.target.closest('.x'))hide()});
-document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('panel').hidden)hide()});
-$('q').addEventListener('change',e=>{const v=e.target.value.trim();if(!v)return;const p=all.find(p=>p.n+(yr(p)?', '+yr(p):'')==v)||all.find(p=>(p.n+' '+(p.y||'')).includes(v));if(p){from=e.target;show(p.id,1)}});
-if(P[location.hash.slice(1)])show(location.hash.slice(1),1);
+$('panel').addEventListener('cancel',e=>{e.preventDefault();hide()});
+$('panel').addEventListener('click',e=>{
+ const r=$('panel').getBoundingClientRect();
+ if(e.target===$('panel')&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))hide()
+});
+if(Object.hasOwn(P,location.hash.slice(1)))show(location.hash.slice(1),1);
 </script></body></html>

@@ -1,0 +1,364 @@
+.tree-page {
+  --bg: var(--card);
+  --ink: var(--body);
+  --soft: var(--muted);
+  --field: #234e3c;
+  --link: var(--accent);
+  --acc: var(--gold);
+  --tint: var(--wash);
+  --mint: var(--wash);
+  --sea: var(--wash);
+  --land: var(--card);
+  --sun: #d99518;
+  --disc: var(--card);
+  --hair: var(--edge);
+  --line: var(--edge);
+  --pale: var(--wash);
+  --red: light-dark(#a3502b,#eaa077);
+  --redtxt: var(--gold);
+  --blue: light-dark(#245f80,#97cfee);
+  --rail: light-dark(#85a392,#7ba38d);
+  --surface: light-dark(#f0f2e9,#192c24);
+  --dot: light-dark(#3b5b441e,#b4d6bd19);
+  --canvas-height: clamp(490px,64svh,720px);
+  --gutter: clamp(22px,4vw,70px);
+  --width: 1380px;
+  overflow-wrap: break-word;
+}
+.tree-page h1, .tree-page h2, .tree-page h3 { letter-spacing: -.018em; line-height: 1.18 }
+.tree-page h2 { font-weight: 740 }
+.tree-page h3 { font-weight: 700 }
+.tree-page a { text-underline-offset: 4px }
+.tree-page :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px }
+.tree-page :where(section[id]) { scroll-margin-top: 10px }
+.tree-page :is(.band, .in) { overflow-wrap: anywhere }
+.tree-page .band { padding-inline: max(var(--gutter), calc((100vw - 1200px)/2)) }
+.tree-page .in { max-width: 1200px }
+.tree-page .tree-title {
+  position: relative;
+  overflow: hidden;
+  background: light-dark(#f4eddb,#20362b);
+  border-bottom: 1px solid var(--edge);
+  isolation: isolate;
+}
+.tree-title::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 53%;
+  min-width: 460px;
+  aspect-ratio: 2;
+  mask-image: linear-gradient(90deg,#000 30%, transparent 99%);
+  background: url(landscapes.webp) var(--scene) / 201% auto;
+}
+[data-theme=dark] .tree-title::before { opacity: .68 }
+.bromberg-halpin { --scene: left top }
+.dain-kogan { --scene: right top }
+.kuker { --scene: left bottom }
+.nativ-halevi { --scene: right bottom }
+.tree-title .shell { padding-block: clamp(26px, 2.75vw, 44px) }
+.tree-title h1 { color: var(--forest); font: 760 clamp(36px,4.1vw,58px)/1.1 var(--serif) }
+.tree-title p { width: min(63%, 66ch); font-size: 19px; font-weight: 500; margin: 8px 0 0; line-height: 1.45 }
+.explorer { padding-block: 22px 12px }
+.controls, .branches, .identity, .explorer .key, .key span, .legend summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.controls { gap: 24px; margin-bottom: 18px }
+.controls, .branches { font-weight: 620; font-size: 17px }
+.controls .identity { white-space: nowrap }
+.explorer select, .finder input {
+  height: 48px;
+  border-radius: 12px;
+  background: var(--card);
+  font: 540 17px var(--sans);
+  color: var(--body);
+  border: 1px solid color-mix(in srgb, var(--muted) 35%, transparent);
+  padding-inline: 13px;
+}
+.explorer select { width: min(245px,21vw) }
+.finder { position: relative; width: clamp(260px, 32vw, 410px); z-index: 5 }
+.finder > svg { position: absolute; right: 15px; top: 14px; color: var(--accent); pointer-events: none }
+.finder input { width: 100%; padding-inline-start: 46px; scroll-margin-top: 20px }
+.finder input::placeholder { color: var(--soft); opacity: 1 }
+#hits:not([hidden]), .legend > div {
+  position: absolute;
+  top: calc(100% + 6px);
+  inset-inline: 0;
+  overflow-y: auto;
+  max-height: min(42svh, 360px);
+  box-shadow: 0 12px 32px #13271e26;
+  border-radius: 13px;
+  border: 1px solid var(--edge);
+  background: var(--card);
+  z-index: 4;
+  padding: 8px;
+  overscroll-behavior: contain;
+  font-size: 17px;
+}
+#hits button {
+  width: 100%;
+  min-height: 46px;
+  text-align: start;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+#hits small { display: block; font-size: 15px; color: var(--soft); font-weight: 460 }
+#hits button:hover, #hits button:focus { background: var(--wash); outline-offset: -2px }
+.legend { position: relative; margin-inline-start: auto }
+.legend summary { color: var(--accent); font: 650 17px var(--sans); min-height: 44px; list-style: none; padding: 0 4px }
+.legend summary::before { content: "i"; font: 700 15px serif; text-align: center; width: 18px; border: 1.6px solid; border-radius: 50% }
+.legend > div { inset-inline: auto 0; width: min(340px,90vw); padding: 16px; font-weight: 460 }
+.legend p { margin: 0; font-size: 17px }
+.legend p + p { margin-top: 10px }
+.explorer .key { color: var(--muted); font-size: 16px; font-weight: 550; gap: 18px; margin-inline-start: auto }
+.key span { gap: 7px }
+.explorer .key span i, .explorer .key span b { margin: 0 }
+.branches { margin-bottom: 16px }
+.branches .key i { width: 20px; height: 16px; background: var(--card); border-radius: 5px; border: 1px solid var(--rail) }
+.branches .key .n i { background: var(--field) }
+.explorer .jump {
+  margin: -3px 0 10px;
+  overflow: auto;
+  flex-wrap: nowrap;
+  padding-block: 5px;
+  scrollbar-width: thin;
+}
+.jump button { border: 1px solid var(--edge); color: var(--accent); background: var(--card); white-space: nowrap; flex: none; font: 620 16px var(--sans); min-height: 40px; border-radius: 22px }
+.jump button:hover { background: var(--wash); border-color: var(--accent) }
+
+/* Diagram surfaces */
+.work { display: grid; grid-template-columns: minmax(0,1fr) minmax(336px,32%); gap: 22px; margin-top: 0 }
+.stage, .canvas, #scroll {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid var(--edge);
+  border-radius: 19px;
+  overflow: hidden;
+  background: radial-gradient(var(--dot) .9px,transparent 1px) 0 0 / 17px 17px var(--surface);
+}
+#wrap, #view, #scroll {
+  position: relative;
+  overflow: auto;
+  cursor: grab;
+  scrollbar-color: var(--rail) transparent;
+  overscroll-behavior-x: contain;
+  user-select: none;
+  margin: 0;
+  top: 0;
+  height: var(--canvas-height);
+  padding: 22px 0 60px;
+  direction: ltr;
+}
+#view { padding: 0; touch-action: pan-x pan-y }
+#wrap:active, #view:active, #scroll:active { cursor: grabbing }
+.tree-page :is(#wrap,#view,#scroll):focus-visible { outline-offset: -3px }
+#wrap #tree { margin: 0 auto }
+#wrap .n { color: var(--body); font-weight: 700; font-size: 16px; text-shadow: 0 1px var(--surface) }
+#wrap .n i {
+  background-color: var(--card);
+  border: 2px solid var(--rail);
+  color: var(--forest);
+  box-shadow: var(--shade);
+  transition: transform .2s, box-shadow .2s;
+}
+#wrap .n.d i { border: 3px solid var(--red) }
+#wrap .n.q i { border-style: dashed }
+#wrap .n.new i { background-color: #ffdfb2; border-color: #b07938; color: #77411f }
+#wrap .n:hover i { transform: scale(1.07); outline: none }
+#wrap .n[aria-pressed=true] i {
+  color: #fff;
+  background-color: var(--field);
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 7px var(--card);
+  text-shadow: none;
+}
+#wrap .n small { font-weight: 550; font-size: 14px; color: var(--muted) }
+#wrap .n em { color: var(--gold) }
+#wrap svg path:first-child { stroke: var(--rail) }
+.zoom, .zs {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  display: flex;
+  background: var(--card);
+  color: var(--forest);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #25312118;
+}
+:is(.zoom,.zs) button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  font: 600 24px var(--sans);
+  color: inherit;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+:is(.zoom,.zs) button:hover { background: var(--wash) }
+.zoom button:last-child { width: 60px; font-size: 15px }
+.zoom button:disabled { opacity: .48 }
+
+/* The Bromberg diagram uses absolute coordinates and a custom zoom scale. */
+#size { position: relative; margin: auto; overflow: clip }
+#size #tree { position: absolute; inset: 0 auto auto 0; transform-origin: 0 0 }
+#size svg { position: absolute; inset: 0; overflow: visible }
+#size button {
+  position: absolute;
+  direction: rtl;
+  width: 120px;
+  height: 66px;
+  padding: 3px 5px;
+  border: 1px solid var(--rail);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--body);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.13;
+  text-align: center;
+  box-shadow: 0 3px 5px #1e342414;
+}
+#size button.new { background: var(--field); color: white; border-color: var(--rail) }
+#size button:hover { box-shadow: 0 0 0 2px var(--rail) }
+#size button.on { outline: 3px solid var(--gold); outline-offset: 2px }
+#size small { display: block; font-weight: 500; font-size: 14px; margin-top: 3px }
+#dlg .hd.new, .tree-page .warn, .tree-page .add button { background: #89502e }
+.tree-page #dlg { border-radius: 22px; max-height: 90svh }
+.tree-page .cd h3 { border-bottom: 1px solid var(--edge); padding-bottom: 10px }
+.tree-page .cards article { border-radius: 16px; box-shadow: var(--shade) }
+.tree-page .cards .more, .tree-page #q { border-radius: 10px }
+
+/* Kuker runs from right to left, then becomes an indented list on phones. */
+#scroll { direction: rtl; padding: 22px }
+#scroll .cp { border: 1px solid var(--rail); border-radius: 12px; box-shadow: var(--shade); background: var(--card) }
+#scroll .pr { font-size: 16px; min-height: 46px; align-items: center; padding: 9px 12px }
+#scroll .pr small { font-size: 14px }
+#scroll .pr:hover, #scroll .pr[aria-pressed=true] { background: var(--field); color: white }
+#scroll .pr:hover small, #scroll .pr[aria-pressed=true] small { color: #edf7f0 }
+.kuker .dot { background: #d99518 }
+#panel { background: var(--card); max-height: none; height: 100dvh; max-width: 100vw; margin: 0; right: auto; border: none; padding-top: 12px }
+#panel .x, .sheet form button { position: sticky; top: 0; border: 1px solid var(--edge); background: var(--card); color: var(--accent); border-radius: 22px; min-height: 44px; padding: 0 18px; font-weight: 650 }
+#panel .x { box-shadow: var(--shade) }
+
+/* Profile panels */
+html:has(dialog[open]) { overflow: hidden }
+dialog::backdrop { background: #081e18a8 }
+#card {
+  padding: clamp(16px,1.6vw,26px);
+  display: block;
+  margin-top: 0;
+  height: var(--canvas-height);
+  overflow-y: auto;
+  background: var(--card);
+  border: 1px solid var(--edge);
+  border-radius: 19px;
+  box-shadow: var(--shade);
+  scrollbar-width: thin;
+  scrollbar-color: var(--rail) transparent;
+}
+#card h3 { font-size: 30px; color: var(--forest) }
+#card h3:focus { outline: none }
+#card dl { font-size: 17px; margin-bottom: 18px; row-gap: 8px }
+#card .lk { text-align: start; color: var(--accent) }
+#card .src { line-height: 1.6 }
+#card .pic { max-height: 260px; object-fit: contain; background: var(--wash) }
+#card .cap { margin-bottom: 16px }
+.sheet { padding: 0; color: var(--body); border: 0; background: var(--card) }
+.sheet form { position: sticky; top: 0; background: var(--card); padding: 10px 18px 0; text-align: left }
+.sheet #card { height: auto; padding: 8px 22px 32px; border: 0; box-shadow: none; overflow: visible }
+.sheet, #panel { overscroll-behavior: contain }
+@media (max-width: 960px) {
+  .tree-page { --gutter: 4vw; --canvas-height: clamp(380px, 60svh, 640px) }
+  .work { grid-template-columns: 1fr }
+  .tree-title::before { min-width: 400px; mask-image: linear-gradient(90deg,#000,transparent 83%) }
+  .sheet { margin: auto auto 0; max-width: 100vw; width: min(100%,640px); max-height: 82svh; border-radius: 22px 22px 0 0 }
+  .controls { gap: 12px }
+  .explorer .key { gap: 10px; font-size: 15px }
+  .branches select { width: 25% }
+}
+@media (max-width: 760px) {
+  .tree-page { --gutter: 16px; font-size: 17px; line-height: 1.65 }
+  .tree-title .shell { padding-block: 22px }
+  .tree-title::before { min-width: 330px; opacity: .58; mask-image: linear-gradient(90deg,#000,#0005 25%,transparent 68%) }
+  [data-theme=dark] .tree-title::before { opacity: .24 }
+  .tree-title h1 { font-size: clamp(29px,7.65vw,40px) }
+  .tree-title p { font-size: 16px; width: 94%; margin-top: 6px }
+  .controls, .branches { flex-wrap: wrap; gap: 10px; margin-bottom: 12px; font-size: 16px }
+  .controls .finder { width: 100% }
+  .finder input, .explorer select { height: 46px; font-size: 16px; padding-inline-end: 8px }
+  .identity { flex: 1; gap: 6px }
+  .identity select { width: 100%; flex: 1 }
+  .legend summary { font-size: 16px; gap: 5px }
+  .explorer { padding-top: 14px }
+  .explorer .key { margin-inline-start: 0; min-height: 28px; gap: 16px; flex-wrap: wrap }
+  .branches select { width: calc(50% - 5px); padding-inline-start: 8px }
+  .jump button { min-height: 44px; padding-inline: 12px }
+  .zoom, .zs { bottom: 8px; left: 8px }
+  .stage, .canvas, #scroll { border-radius: 14px }
+  #view { height: clamp(360px,100svh - 436px,590px) }
+  .nativ-halevi #wrap { height: clamp(360px,100svh - 384px,590px) }
+  .tree-page #dlg, #panel { border-radius: 22px 22px 0 0; margin: auto auto 0; height: auto; max-height: 86svh }
+  #panel { padding: 14px 20px 32px }
+  #scroll { height: auto; overflow: visible; padding: 12px; cursor: auto }
+  #scroll .cp { max-width: none }
+  #scroll .pr { min-height: 48px }
+  .tree-page .mg span { white-space: normal }
+  .tree-page .tl li { gap: 6px; font-size: 16px }
+  .tree-page .cd dl { grid-template-columns: 4.6em minmax(0,1fr) }
+  .tree-page .dir summary { font-size: 20px }
+}
+.kuker .gs, #card .guess { background: light-dark(#fff0cb,#563e19); color: var(--body) }
+.nativ-halevi .key b { border-color: var(--rail) }
+.tree-page .cd :focus-visible, .tree-page .hd button:focus-visible { outline-color: currentColor }
+
+/* Keep the diagram controls in reach when the tree fills the screen. */
+.expand {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: var(--card);
+  color: var(--forest);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #25312118;
+}
+.diagram-hint { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.4 }
+.expand:hover { background: var(--wash) }
+.expand path + path, .expanded .expand path:first-child { display: none }
+.expanded .expand path + path { display: block }
+.expanded {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  background: var(--paper);
+  color: var(--body);
+  padding: 0;
+  margin: 0;
+}
+.expanded .work { gap: 0 }
+.expanded :is(#wrap,#view,#card) { height: 100dvh; border-radius: 0 }
+.expanded .sheet #card { height: auto }
+.expanded :is(.stage,.canvas) { border: none; border-radius: 0 }
+@media (max-width:760px) {
+  .expand { bottom: 8px; right: 8px }
+  .expanded :is(.expand,.zoom,.zs) { bottom: max(8px,env(safe-area-inset-bottom)) }
+}

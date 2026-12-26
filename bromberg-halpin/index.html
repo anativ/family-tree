@@ -5,15 +5,13 @@
 <title>עץ משפחת ברומברג חלפין</title>
 <meta name="description" content="אילן היוחסין של משפחת ברומברג חלפין: רובינשטיין, קנטור, פינקלשטיין, חרי, אורזל ובלומנקופף, מאוסטרוב מזובייצקה ומטרספול.">
 <meta property="og:title" content="עץ משפחת ברומברג חלפין"><meta property="og:type" content="website"><meta property="og:url" content="https://anativ.github.io/family-tree/bromberg-halpin/"><meta property="og:image" content="https://anativ.github.io/family-tree/bromberg-halpin/og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4231'/%3E%3Cpath d='M16 26V12M16 18l-7-5M16 18l7-5' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;800&display=swap">
+<link rel="icon" href="../assets/tree.svg">
+<script src="../assets/archive.js"></script>
+<script src="../assets/tree.js"></script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a14);--ink:light-dark(#14241d,#eaf3ee);--soft:light-dark(#4b5f56,#a9bdb3);--line:light-dark(#cfdbd4,#2b4438);--field:light-dark(#0f4231,#0c3527);--tint:light-dark(#e8f1ec,#12281f);--red:#c9203f;--redtxt:light-dark(#b5173a,#ff8d9c);--link:light-dark(#0d5c43,#8fe0bf)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Open Sans",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Frank Ruhl Libre","Times New Roman",serif;line-height:1.1;margin:0;text-wrap:balance}
 h1{font-size:clamp(34px,6vw,52px);font-weight:800}h2{font-size:clamp(28px,4vw,40px);font-weight:800}h3{font-size:22px;font-weight:800}
 p{margin:0;max-width:68ch}a{color:var(--link);text-underline-offset:3px}
@@ -23,68 +21,36 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <style>.guess{border-inline-start:5px solid #c98a00;background:#fff6dc;color:#3a2c00;padding:12px 16px;border-radius:6px}.guess h3{color:#7a5200;border:0;margin:0 0 4px}</style>
+<link rel="stylesheet" href="../assets/archive.css">
+<link rel="stylesheet" href="../assets/trees.css">
 </head>
-<body>
+<body class="tree-page bromberg-halpin">
 
-<style>
-.mbar{background:var(--field);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px) 0}.mbar button,.mbar small,.menu h2,.menu nav,.menu .x,#shade{display:none}
-.top{background:var(--field);color:#fff}
-.menu{display:flow-root}.menu .in{padding-inline:max(5vw,16px);max-width:none}.menu p{color:#e3f2ea}
-.key{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:15px}
-.key span{display:flex;align-items:center;gap:8px}.key i{width:26px;height:16px;border-radius:7px 2px;background:#fff;flex:none}.key .n i{background:var(--red)}
-.who{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:16px}.who label{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600}
-.who select,.who input{min-height:44px;max-width:100%;padding:0 12px;font:inherit;font-size:16px;font-weight:400;color:#14241d;background:#fff;border:0;border-radius:12px 4px}
-#hits:empty{display:none}#hits{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#hits button{min-height:44px;padding:4px 14px;border:0;border-radius:12px 4px;background:#ffffff1f;color:#fff;font-weight:600;text-align:start}#hits small{display:block;font-weight:400;font-size:14px;color:#d5eadf}
-.bar{display:flex;gap:8px;overflow-x:auto;padding:16px max(5vw,16px) 12px}
-.bar button{flex:none;min-height:44px;padding:0 14px;border:1px solid #ffffff66;background:transparent;color:#fff;border-radius:12px 4px;font-weight:600;font-size:16px}
-.bar button:hover{background:#ffffff22}.bar.tabs{padding-bottom:0}.bar [aria-pressed=true],.bar [aria-pressed=true]:hover{background:#fff;color:#14241d}
-.stage{position:relative}.zs{position:absolute;left:16px;bottom:20px;display:grid;gap:8px}.zs button{width:48px;height:48px;border:0;border-radius:15px 4px;background:#fff;color:#14241d;font-size:24px;font-weight:700;line-height:1;box-shadow:0 3px 10px #0006}.zs svg{display:block;margin:auto}
-#view{direction:ltr;overflow:auto;height:min(74vh,740px);background:linear-gradient(#0000,#0003);overscroll-behavior-x:contain;touch-action:pan-x pan-y}
-#size{position:relative;margin:auto}#tree{position:absolute;inset:0 auto auto 0;transform-origin:0 0}
-#tree svg{position:absolute;inset:0;overflow:visible}
-#tree button{position:absolute;direction:rtl;width:102px;height:56px;padding:3px 6px;border:0;border-radius:15px 4px;background:#fff;color:#14241d;font-weight:700;font-size:14.5px;line-height:1.15;text-align:center;box-shadow:0 3px 0 #0005}
-#tree button.new{background:var(--red);color:#fff}#tree button:hover{filter:brightness(.93)}#tree button.on{outline:4px solid #ffb3c0}
-#tree small{display:block;font-weight:600;font-size:13px;margin-top:2px}
-@media(max-width:900px){
-html{scroll-padding-top:76px}html.lock{overflow:hidden}
-.mbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;height:60px;padding:0 8px;box-shadow:0 1px 0 #ffffff2e}
-.mbar div{flex:1}.mbar h1{font-size:20px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mbar small{display:block;font-size:14px;line-height:1.2;color:#cfe6da}
-.mbar button{display:grid;place-items:center;width:48px;height:48px;flex:none;border:0;background:none;color:#fff;border-radius:12px 4px}
-.menu{position:fixed;z-index:40;inset:0 0 0 auto;width:min(370px,90vw);display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;background:var(--field);padding:0 16px max(24px,env(safe-area-inset-bottom));transform:translateX(102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
-.menu.open{transform:none;visibility:visible;transition:transform .22s ease}
-#shade{position:fixed;inset:0;z-index:30;background:#04140dbb;border:0}.open+#shade{display:block}
-.menu .x{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:1;height:60px;flex:none;background:var(--field);font:800 22px "Frank Ruhl Libre",serif}.menu .x button{width:48px;height:48px;border:0;background:#ffffff1f;color:#fff;border-radius:12px 4px;font-size:22px}
-.menu .in{display:contents}.menu h2{display:block;font:700 15px/1.3 Assistant,sans-serif;color:#bfe3d2;margin:22px 0 8px}
-.who{display:contents}.who label{display:grid;gap:6px}.who label+label{order:1;margin-top:14px}.who select,.who input{width:100%;min-height:48px}
-#hits{order:0;display:grid}
-.menu .g1{order:2}.menu .tabs{order:3}.menu .g2{order:4}.menu .jump{order:5}.menu .g3{order:6}.menu nav{order:7;display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu .g4{order:8}.menu .key{order:9;margin:0;display:grid}.menu .lead{order:10;font-size:16px;margin-top:12px}
-.menu .bar{overflow:visible;padding:0;display:grid;gap:8px}.menu .jump{grid-template-columns:1fr 1fr}.menu .bar button{white-space:normal;text-align:start;min-height:48px;line-height:1.2}
-.menu nav a{display:flex;align-items:center;min-height:48px;padding:4px 14px;border-radius:12px 4px;background:#ffffff1f;color:#fff;font-weight:600;text-decoration:none;line-height:1.2}
-#view{height:calc(100vh - 116px);height:calc(100svh - 116px);min-height:360px}
-}
-</style>
-<div class="mbar"><button id="mopen" aria-label="תפריט" aria-controls="menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg></button><div><h1>עץ משפחת ברומברג חלפין</h1><small id="now"></small></div><button id="msearch" aria-label="חיפוש אדם"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11.5" cy="11.5" r="7"/><path d="M17 17l5 5"/></svg></button></div>
-<header class="top">
-<div class="menu" id="menu"><div class="x">תפריט<button id="mclose" aria-label="סגירת התפריט">×</button></div>
-<div class="in">
-<p class="lead">העץ גדל לגובה ולרוחב: שני דורות נוספו מעל אברהם יצחק ורבקה לאה, עד הרשק ברומברג, יליד 1770 בערך, וענפים שלמים נוספו לצד רובינשטיין, קנטור, פינקלשטיין, חרי, אורזל ובלומנקופף.</p>
-<div class="key"><span><i></i><b id="nOld"></b> אנשים מהעץ המקורי</span><span class="n"><i></i><b id="nNew"></b> אנשים שנוספו</span><span>לחיצה על שם פותחת את הכרטיס שלו</span></div>
-<div class="who"><label for="find">חיפוש אדם <input id="find" type="search" autocomplete="off" placeholder="שם פרטי או משפחה"></label><label for="me">מי אתם בעץ? <select id="me"></select></label></div>
-<div id="hits" aria-live="polite"></div>
+<header class="tree-title"><div class="shell">
+<h1>עץ משפחת ברומברג חלפין</h1>
+<p>ענפי המשפחה מאוסטרוב מזובייצקה ומטרספול, הסיפורים והמקורות.</p>
+</div></header>
+<main>
+<div class="explorer shell">
+<div class="controls"><div class="finder">
+  <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+  <input id="find" type="search" autocomplete="off" aria-label="חיפוש אדם בעץ" placeholder="חיפוש אדם בעץ…" aria-controls="hits" enterkeyhint="search">
+  <div id="hits" hidden></div>
+</div><label class="identity">מי אתם בעץ?<select id="me"></select></label>
+<details class="legend"><summary>על העץ</summary><div><p class="lead">העץ גדל לגובה ולרוחב: שני דורות נוספו מעל אברהם יצחק ורבקה לאה, עד הרשק ברומברג, יליד 1770 בערך, וענפים שלמים נוספו לצד רובינשטיין, קנטור, פינקלשטיין, חרי, אורזל ובלומנקופף.</p></div></details>
 </div>
-<h2 class="g1">איזה עץ להציג</h2>
-<div class="bar tabs" id="tabs" role="toolbar" aria-label="בחירת עץ"></div>
-<h2 class="g2">קפיצה בעץ המרכזי</h2>
-<div class="bar jump" role="toolbar" aria-label="ניווט בעץ">
-<button data-go="ay0">השורשים</button><button data-go="ee">אליהו אליעזר</button><button data-go="al">אהרון לייב ושרה</button><button data-go="shm">חלפין ובאומן</button><button data-go="eli">שיין</button><button data-go="uri">הדור הצעיר</button>
+<div class="branches">
+<select id="tabs" aria-label="בחירת ענף"></select>
+<select id="jump" aria-label="מעבר לאדם בעץ המרכזי">
+<option value="">קפיצה לאדם או לדור</option><option value="ay0">השורשים</option><option value="ee">אליהו אליעזר</option><option value="al">אהרון לייב ושרה</option><option value="shm">חלפין ובאומן</option><option value="eli">שיין</option><option value="uri">הדור הצעיר</option></select>
+<div class="key">
+<span><i></i><b id="nOld"></b> מהעץ המקורי</span>
+<span class="n"><i></i><b id="nNew"></b> נוספו לעץ</span>
 </div>
-<h2 class="g3">חלקי העמוד</h2>
-<nav aria-label="חלקי העמוד"><a href="#stories">סיפורים</a><a href="#people">כל האנשים</a><a href="#calendar">לוח אזכרות</a><a href="#memorial">לזכרם</a><a href="#evidence">מה מבוסס</a><a href="#names">השמות</a><a href="#towns">העיירות</a><a href="#missing">מה חסר</a></nav>
-<h2 class="g4">על העץ</h2>
-</div><button id="shade" aria-label="סגירת התפריט" tabindex="-1"></button>
+</div>
 <div class="stage"><div id="view" tabindex="0" aria-label="עץ המשפחה, ניתן לגלילה"><div id="size"><div id="tree"></div></div></div>
-<div class="zs"><button id="zin" aria-label="הגדלה">+</button><button id="zout" aria-label="הקטנה">−</button><button id="fit" aria-label="כל העץ"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8V2h6M14 2h6v6M20 14v6h-6M8 20H2v-6"/></svg></button></div></div>
-</header>
+<div class="zs"><button id="zin" aria-label="הגדלה">+</button><button id="zout" aria-label="הקטנה">−</button><button id="fit" aria-label="כל העץ" title="התאמת העץ לרוחב המסך"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v14M20 4v14M6 11h10m-7-3-3 3 3 3m4-6 3 3-3 3"/></svg></button></div></div>
+</div>
 
 <style>
 .steps{list-style:none;margin:28px 0 0;padding:0;border-top:2px solid var(--ink)}
@@ -244,6 +210,7 @@ dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decor
 .more{margin-top:12px;min-height:44px;padding:0 16px;border:0;border-radius:12px 4px;background:var(--field);color:#fff;font-weight:600}
 @media(max-width:600px){dialog{margin:auto 0 0;border-radius:26px 26px 0 0}.hd{padding:16px}.cd{padding:16px 16px 28px}}
 </style>
+</main>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
 <script src="people.js"></script><script src="stories.js"></script><script src="docs.js"></script><script src="export.js"></script>
@@ -271,12 +238,7 @@ const build=(id,g,stop)=>{
  return{N,E,px,w:Math.max(w,s+row.length)}};
 for(const k in CH)if(k!='main')lay[k]=build(CH[k][1],0,CH[k][2]);
 
-const UX=114,RY=106,W=102,H=56,PAD=26,col={B:'#ffffff',S:'#7fe3bd',H:'#ffb0a3',R:'#bcd9ff',L:'#eec4ff',K:'#ffd98a',D:'#a8e6f0',G:'#d6e89a'};
-// תפריט לנייד
-const M=$('menu'),mq=matchMedia('(max-width:900px)');
-const menu=(on,top)=>{const o=!!on&&mq.matches;M.classList.toggle('open',o);document.documentElement.classList.toggle('lock',o);M.inert=mq.matches&&!o;$('mopen').setAttribute('aria-expanded',o);if(top&&mq.matches)scrollTo(0,0)};
-$('mopen').onclick=()=>{menu(1);M.scrollTop=0;$('mclose').focus()};$('msearch').onclick=()=>{menu(1);M.scrollTop=0;$('find').focus()};$('mclose').onclick=$('shade').onclick=()=>{menu(0);$('mopen').focus()};
-addEventListener('keydown',e=>{if(e.key=='Escape'&&M.classList.contains('open')){menu(0);$('mopen').focus()}});mq.addEventListener('change',()=>menu(0));document.querySelectorAll('.menu nav a').forEach(a=>a.addEventListener('click',()=>menu(0)));menu(0);
+const UX=134,RY=118,W=120,H=66,PAD=26,col={B:'var(--rail)',S:'#76aa96',H:'#c27a54',R:'#7599bb',L:'#b391c5',K:'#c0995b',D:'#65a6b0',G:'#92a36e'};
 let cur='main',z=1,FW,FH,cx,ty;const V=$('view');
 const draw=k=>{cur=k;const {N,E}=lay[k],xs=N.map(n=>n.x),mx=Math.max(...xs),mn=Math.min(...xs),mg=Math.max(...N.map(n=>n.g));
  cx=x=>PAD+(mx-x)*UX+W/2;ty=g=>PAD+g*RY;FW=(mx-mn)*UX+W+PAD*2;FH=mg*RY+H+PAD*2+22;let s='';
@@ -287,18 +249,18 @@ const draw=k=>{cur=k;const {N,E}=lay[k],xs=N.map(n=>n.x),mx=Math.max(...xs),mn=M
   const by=ty(e.g+1)-24+(e.off||0),q=[...e.ks.map(cx),sx],a=Math.min(...q),b=Math.max(...q);
   ln(`M${sx} ${sy}V${by}`,c,e.guess);if(b-a>1)ln(`M${a} ${by}H${b}`,c,e.guess);e.ks.forEach(v=>ln(`M${cx(v)} ${by}V${ty(e.g+1)}`,c,e.guess))}
  $('tree').innerHTML=`<svg width="${FW}" height="${FH}">${s}</svg>`+N.map(n=>`<button data-p="${n.id}" class="${P[n.id].o?'':'new'}" style="left:${cx(n.x)-W/2}px;top:${ty(n.g)}px">${SHORT[n.id]||nm(n.id)}${yr(P[n.id])}</button>`).join('');
- document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t==k));$('now').textContent=CH[k][0];zoom(z)};
+ $('tabs').value=k;zoom(z)};
 const zoom=(n,ax=V.clientWidth/2,ay=V.clientHeight/2)=>{n=Math.min(1.6,Math.max(.05,n));const px=(V.scrollLeft+ax)/z,py=(V.scrollTop+ay)/z;z=n;$('tree').style.transform=`scale(${z})`;$('size').style.width=FW*z+'px';$('size').style.height=FH*z+'px';V.scrollLeft=px*z-ax;V.scrollTop=py*z-ay};
-const go=(i,k=cur)=>{if(!lay[k].N.some(n=>n.id==i))k=Object.keys(CH).find(c=>lay[c].N.some(n=>n.id==i));if(k!=cur)draw(k);if(z<.7)zoom(innerWidth<700?.86:1);const n=lay[k].N.find(n=>n.id==i);V.scrollLeft=cx(n.x)*z-V.clientWidth/2;V.scrollTop=(ty(n.g)+H/2)*z-V.clientHeight/2;document.querySelectorAll('#tree .on').forEach(e=>e.classList.remove('on'));document.querySelector(`#tree [data-p="${i}"]`).classList.add('on')};
-$('tabs').innerHTML=Object.entries(CH).map(([k,c])=>`<button data-t="${k}">${c[0]}</button>`).join('');
-document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{const k=b.dataset.t;draw(k);go(k=='main'?'ay0':CH[k][1],k);V.scrollTop=0;menu(0,1)});
+const go=(i,k=cur)=>{if(!lay[k].N.some(n=>n.id==i))k=Object.keys(CH).find(c=>lay[c].N.some(n=>n.id==i));if(!k)return;if(k!=cur)draw(k);if(z<.7)zoom(1);const n=lay[k].N.find(n=>n.id==i);V.scrollLeft=cx(n.x)*z-V.clientWidth/2;V.scrollTop=(ty(n.g)+H/2)*z-V.clientHeight/2;document.querySelectorAll('#tree .on').forEach(e=>e.classList.remove('on'));document.querySelector(`#tree [data-p="${i}"]`).classList.add('on')};
+$('tabs').innerHTML=Object.entries(CH).map(([k,c])=>`<option value="${k}">${c[0]}</option>`).join('');
+$('tabs').onchange=()=>{const k=$('tabs').value;draw(k);go(k=='main'?'ay0':CH[k][1],k);V.scrollTop=0};
+$('jump').onchange=()=>{if($('jump').value)go($('jump').value,'main');$('jump').value=''};
 {let p=null;const at=t=>{const r=V.getBoundingClientRect(),[a,b]=t;return{d:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),x:(a.clientX+b.clientX)/2-r.left,y:(a.clientY+b.clientY)/2-r.top}};
  V.addEventListener('touchstart',e=>{if(e.touches.length==2)p={...at(e.touches),z}},{passive:true});
  V.addEventListener('touchmove',e=>{if(p&&e.touches.length==2){e.preventDefault();const q=at(e.touches);V.scrollLeft-=q.x-p.x;V.scrollTop-=q.y-p.y;p.x=q.x;p.y=q.y;zoom(p.z*q.d/p.d,q.x,q.y)}},{passive:false});
  V.addEventListener('touchend',e=>{if(e.touches.length<2)p=null})}
 $('zin').onclick=()=>zoom(z*1.25);$('zout').onclick=()=>zoom(z/1.25);$('fit').onclick=()=>zoom((V.clientWidth-4)/FW);
-document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{go(b.dataset.go,'main');menu(0,1)});
-z=innerWidth<700?.86:1;draw('main');go('ay0');V.scrollTop=0;
+draw('main');go('ay0');V.scrollTop=innerWidth<700?RY:0;
 $('nOld').textContent=cnt(ids.filter(i=>P[i].o));$('nNew').textContent=cnt(ids.filter(i=>!P[i].o));
 
 const rel=i=>{const r={par:[],sp:[],ch:[],sib:[],half:[]};for(const [a,b,ch,,g] of FAM){if(ch.includes(i)){r.par=[a,b].filter(Boolean);r.guess=g;r.sib=ch.filter(k=>k!=i)}if(a==i||b==i){const o=a==i?b:a;if(o)r.sp.push(o);r.ch.push(...ch)}}
@@ -367,7 +329,7 @@ const kin=(me,i)=>{let r=blood(me,i);if(r)return r;for(const s of spOf(i)){const
 let me='';try{me=localStorage.getItem('me')||''}catch(e){}if(!P[me])me='';
 {const o=a=>a.map(i=>`<option value="${i}">${nm(i)}</option>`).join(''),g=n=>ids.filter(i=>(A[i]||[0])[0]==n);
  $('me').innerHTML=`<option value="">בחירת שם</option><optgroup label="הדור הצעיר">${o(g(7))}</optgroup><optgroup label="דור ההורים">${o(g(6))}</optgroup><optgroup label="כל השאר">${o(ids.filter(i=>(A[i]||[0])[0]<6).sort((a,b)=>nm(a).localeCompare(nm(b),'he')))}</optgroup>`;$('me').value=me;
- $('me').onchange=()=>{me=$('me').value;try{localStorage.setItem('me',me)}catch(e){}if(me){go(me);menu(0,1)}}}
+ $('me').onchange=()=>{me=$('me').value;try{localStorage.setItem('me',me)}catch(e){}if(me){go(me)}}}
 
 // תמונות וסיפורים שהמשפחה מוסיפה
 let db=null,assets=null,notes=[],cur1=null,ready=0;
@@ -412,7 +374,7 @@ const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>[...new Set(a)].map(k=>`<button
  paint();form();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;$('x').onclick=()=>$('dlg').close();
  $('dlg').querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{$('dlg').close();go(i,b.dataset.at);V.scrollIntoView({block:'center'})})};
 $('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(exportTree(),null,1)],{type:'application/json'}));a.download='bromberg-halpin.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;if(b.closest('#hits')){go(i);menu(0,1)}open(i)}else if(e.target==$('dlg'))$('dlg').close()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;open(i)}else if(e.target==$('dlg'))$('dlg').close()});
 
 $('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay','chan','nuch','ep','ay0','jak','zew'].map(i=>{const n=P[i];return `<article><h3>${n.name}</h3><p class="when">${n.when||[y(n.b),n.d=='H'?fate(n):y(n.d)].filter(Boolean).join(' – ')}</p><p>${STORY[i][{nach:1,fz:3,tova:1,al:1,mich:1,ee:2,chan:1,zew:1,sor:1}[i]||0]}</p><button class="more" data-p="${i}">לכרטיס המלא</button></article>`}).join('');
 
@@ -424,7 +386,9 @@ $('mem').innerHTML=[['B','צאצאי אליהו אליעזר ורבקה ראדל
 
 const line=i=>{const r=rel(i);const n=P[i],t=[];if(r.par.length&&!r.guess)t.push('הורים: '+r.par.map(nm).join(' ו'));if(r.sp.length)t.push('זוג: '+r.sp.map(nm).join(', '));if(!t.length&&r.ch.length)t.push('ילדים: '+r.ch.map(nm).join(', '));return t.join(' · ')};
 const list=q=>{$('dir').innerHTML=[['B','ברומברג, קנטור, פינקלשטיין וחרי'],['R','רובינשטיין ואורזל'],['L','בלומנקופף'],['S','שיין, פיזיץ ויפה'],['H','חלפין, באומן וגלר'],['K','קוקר ונתיב'],['D','דיסקין־ינובר'],['G','סגל ולוי']].map(([f,t])=>{const a=ids.filter(i=>P[i].f==f&&nm(i).includes(q));return a.length?`<details ${q?'open':''}><summary>${t} (${cnt(a)})</summary><div>${a.map(i=>`<button data-p="${i}"><b>${nm(i)}</b> ${P[i].o?'':'<em>חדש</em>'}<span>${line(i)}</span></button>`).join('')}</div></details>`:''}).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
-$('find').oninput=()=>{const q=$('find').value.trim();$('hits').innerHTML=q.length<2?'':ids.filter(i=>nm(i).includes(q)).slice(0,12).map(i=>`<button data-p="${i}">${nm(i)}<small>${line(i)||'&nbsp;'}</small></button>`).join('')||'<p>לא נמצא שם כזה בעץ.</p>'};
+TreeUI.search(ids.map(i=>({id:i,name:nm(i),detail:[P[i].b,line(i)].filter(Boolean).join(' · ')})),i=>{go(i);open(i)});
+const initial=location.hash.slice(1);
+if(Object.hasOwn(P,initial)){go(initial);open(initial)}
 $('q').oninput=()=>list($('q').value.trim());list($('q').value.trim());
 }
 </script>

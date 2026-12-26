@@ -1,0 +1,201 @@
+h1, h2, h3, p { margin: 0 }
+h1, h2, h3 { font: 740 36px/1.1 var(--serif); color: var(--forest); letter-spacing: -.025em }
+.landscape {
+  position: relative;
+  background: #fff4df url(oak.webp) center 59% / cover no-repeat;
+  border-bottom: 1px solid var(--edge);
+}
+.landscape .shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(335px, 26vw, 444px);
+  padding-block: 44px;
+}
+.intro { width: min(47%, 552px) }
+h1 { font-size: clamp(60px, 6.1vw, 96px); font-weight: 790; line-height: 1 }
+.intro p { font-size: clamp(20px, 1.6vw, 26px); margin: 10px 0 29px; font-weight: 530; line-height: 1.4; text-wrap: pretty }
+[data-theme=dark] .landscape {
+  background-image: linear-gradient(265deg, #0f241efc 3%, #162e24ed 38%, #18291d30 75%), url(oak.webp);
+}
+.lookup { position: relative; width: min(100%, 490px); z-index: 2 }
+.query {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--card);
+  border: 1px solid #6b5c3d38;
+  padding: 0 21px;
+  border-radius: 32px;
+  color: var(--forest);
+  box-shadow: 0 4px 16px #543b1914, 0 2px 3px #543b1909;
+  cursor: text;
+}
+.query:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent) }
+.query .symbol { width: 24px; height: 24px }
+#search { min-width: 0; width: 100%; background: none; border: none; padding: 0; height: 60px; font-size: 19px; outline: none }
+#search::placeholder { color: var(--muted); opacity: 1 }
+kbd { font: 16px/24px var(--sans); min-width: 25px; text-align: center; border-radius: 6px; border: 1px solid var(--edge); background: var(--paper); color: var(--muted) }
+.query:has(input:not(:placeholder-shown)) kbd { display: none }
+#matches {
+  background: var(--card);
+  border-radius: 18px;
+  position: absolute;
+  inset: calc(100% + 8px) 0 auto;
+  border: 1px solid var(--edge);
+  box-shadow: 0 14px 42px #1b25162b;
+  max-height: min(394px, 48svh);
+  overflow-y: auto;
+  padding: 8px;
+  overscroll-behavior: contain;
+}
+#summary { font-size: 16px; color: var(--muted); padding: 6px 10px }
+#results a { display: flex; gap: 12px; align-items: center; color: var(--body); padding: 9px 10px; border-radius: 10px; text-decoration: none; line-height: 1.35 }
+#results a:hover, #results a:focus { background: var(--wash); outline-offset: -2px }
+#results strong { font-weight: 700 }
+#results small { display: block; color: var(--muted); font-size: 16px }
+#results .symbol { margin-inline-start: auto; color: var(--accent) }
+.portrait { display: grid; place-items: center; width: 42px; height: 42px; flex: none; background: var(--wash); color: var(--accent); border-radius: 50%; font: 700 21px var(--serif) }
+
+.collection { margin-block: clamp(28px, 3vw, 48px) 60px }
+.collection-heading, .switch, .stats, .family p, .stats > span { display: flex; align-items: center }
+.collection-heading { gap: 25px; margin-bottom: 22px }
+.rule { flex: 1; border-top: 1px solid var(--edge) }
+.switch { padding: 3px; background: var(--card); border: 1px solid var(--edge); border-radius: 13px; gap: 2px }
+.switch button { display: grid; place-items: center; border: none; background: transparent; border-radius: 9px; color: var(--muted); width: 43px; height: 36px }
+.switch button:hover { background: var(--wash) }
+.switch [aria-pressed=true], .switch [aria-pressed=true]:hover { color: var(--card); background: var(--forest) }
+.switch .symbol { width: 19px; height: 19px }
+#families-list { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: clamp(16px, 1.7vw, 26px) }
+.family {
+  --pad: clamp(15px,1.55vw,24px);
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--card);
+  text-decoration: none;
+  color: var(--muted);
+  box-shadow: var(--shade), 0 0 0 1px var(--edge);
+  transition: transform .25s, box-shadow .25s;
+}
+.art {
+  width: 100%;
+  aspect-ratio: 1.98;
+  background: url(landscapes.webp) var(--scene) / 201% auto;
+  transition: transform .4s;
+}
+.bromberg-halpin { --scene: left top }
+.dain-kogan { --scene: right top }
+.kuker { --scene: left bottom }
+.nativ-halevi { --scene: right bottom }
+[data-theme=dark] .art { filter: brightness(.8) }
+.description { padding: 20px var(--pad) 17px; flex: 1 }
+h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
+.family p { font-size: 17px; line-height: 1.4; gap: 6px; margin-top: 7px; font-weight: 500 }
+.family p .symbol { color: var(--gold); width: 17px; height: 17px }
+.stats { justify-content: space-between; border-top: 1px solid var(--edge); margin-inline: var(--pad); padding-block: 12px 15px; gap: 6px }
+.stats > span { gap: 5px; font-size: 16px; font-weight: 570 }
+.stats .symbol { width: 19px; height: 19px; margin-inline-end: 2px }
+.stats .enter { border-radius: 50%; width: 38px; height: 38px; flex: none; justify-content: center; background: var(--wash); color: var(--forest); transition: color .2s,background-color .2s }
+.enter .symbol { margin: 0; width: 21px; height: 21px }
+@media (hover: hover) {
+  .family:hover { transform: translateY(-4px); box-shadow: 0 12px 26px #263c261a, 0 0 0 1px var(--edge) }
+  .family:hover .art { transform: scale(1.04) }
+}
+.family:is(:hover,:focus-visible) .enter { background: var(--forest); color: var(--paper) }
+
+#families-list.list { grid-template-columns: 1fr; gap: 14px }
+.list .family { flex-direction: row; align-items: center; border-radius: 14px }
+.list .art { width: clamp(134px,15vw,205px) }
+.list .description { padding-block: 12px }
+.list h3 { font-size: 26px }
+.list .stats { border: 0; gap: 24px; margin-inline-start: 0 }
+#information { border: none; border-radius: 22px; width: min(92vw,540px); padding: 0; background: var(--card); color: var(--body); max-height: 88svh }
+#information::backdrop { background: #0f241dc4 }
+#information > div { padding: 32px }
+#information form { float: left }
+#information button { background: var(--wash); border-radius: 50%; width: 44px; height: 44px; font-size: 26px; line-height: 1; border: none }
+#information p { margin-top: 16px }
+#message:not(:empty) {
+  position: fixed;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  translate: -50%;
+  z-index: 12;
+  width: max-content;
+  max-width: 90%;
+  box-shadow: var(--shade);
+  padding: 10px 20px;
+  background: var(--forest);
+  color: var(--card);
+  border-radius: 12px;
+}
+@media (max-width: 1080px) {
+  .collection { --gutter: 3vw }
+  .family p { font-size: 16px }
+}
+@media (max-width: 960px) {
+  #families-list { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px }
+  .family { --pad: 20px }
+  .collection { --gutter: 4vw }
+  .landscape { background-position: 80% center }
+  .intro { width: 48% }
+  .intro p { max-width: 30ch; margin-bottom: 22px }
+  .landscape .shell { min-height: 310px }
+}
+@media (pointer: coarse) {
+  kbd { display: none }
+  .switch button { height: 42px }
+}
+@media (max-width: 700px) {
+  .landscape {
+    background-image: linear-gradient(to bottom, #fff1dc00 29%, #fff2dc 56%), url(oak.webp);
+    background-size: 100% 100%, auto 61%;
+    background-position: top left;
+  }
+  [data-theme=dark] .landscape {
+    background-image: linear-gradient(to bottom, #15271f30 22%, var(--card) 54%), url(oak.webp);
+    background-color: var(--card);
+  }
+  .landscape .shell { padding: clamp(154px, 39vw, 196px) 0 26px }
+  .intro { width: 100%; text-align: center }
+  h1 { font-size: clamp(46px, 12vw, 64px) }
+  .intro p { font-size: clamp(16px,4.35vw,20px); margin: 7px auto 18px; max-width: none }
+  .lookup { margin: auto; width: min(100%,430px); text-align: start }
+  .query { padding: 0 16px; gap: 10px }
+  #search { height: 50px; font-size: 17px }
+  .query .symbol { width: 21px }
+  .collection { margin-block: 22px 36px }
+  .collection-heading { gap: 16px; margin-bottom: 16px }
+  h2 { font-size: 30px }
+  #families-list { gap: 14px }
+  .family { --pad: 14px; border-radius: 14px }
+  .description { padding-block: 14px 12px }
+  .family h3 { font-size: clamp(20px,5.3vw,26px) }
+  .stats { padding-block: 9px 11px }
+  .stats .enter { width: 32px; height: 32px }
+  .stats .symbol { width: 17px; height: 17px }
+  .stats > span { font-size: 15px; gap: 4px }
+  .family p { align-items: flex-start; font-size: 15px; gap: 4px }
+  .family p .symbol { width: 15px; margin-top: 2px }
+  .list .art { width: 24%; aspect-ratio: 1; background-size: auto 204%; align-self: stretch }
+  .list .description { padding: 15px 10px }
+  .list h3 { font-size: 21px }
+  .list .stats > span:first-child { display: none }
+  .list .family p { margin-top: 3px }
+  .list p .symbol { display: none }
+  #information > div { padding: 22px }
+}
+@media (max-width: 480px) {
+  .family { --pad: 11px }
+  #families-list:not(.list) .art { aspect-ratio: 1.5; background-size: auto 202% }
+  .stats > span { font-size: 14px }
+}
+@media (max-width: 370px) {
+  #families-list { gap: 10px }
+  .family { --pad: 9px }
+  .family p .symbol, .stats > span:first-child .symbol { display: none }
+  .family h3 { font-size: 19px }
+}
+#search { scroll-margin-top: 14px }

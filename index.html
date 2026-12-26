@@ -1,35 +1,118 @@
-<!DOCTYPE html>
-<html lang="he" dir="rtl"><head><meta charset="utf-8">
-<title>עצי המשפחה</title>
-<script>if(location.hash)location.replace('bromberg-halpin/'+location.hash)</script>
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600&family=Frank+Ruhl+Libre:wght@700&display=swap">
-<style>
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#0f4231;color:#fff;font:18px/1.55 Assistant,Arial,sans-serif;padding:clamp(28px,7vw,90px) max(18px,calc((100vw - 900px)/2))}
-h1{font:700 clamp(38px,6vw,56px)/1.1 "Frank Ruhl Libre",David,serif;margin:0 0 28px}
-a{display:block;color:inherit;text-decoration:none;border-top:1px solid #ffffff55;padding:22px 0}
-a b{display:block;font:700 30px/1.25 "Frank Ruhl Libre",David,serif}
-a:hover b,a:focus-visible b{text-decoration:underline;text-underline-offset:6px}
-button{font:600 18px/1.4 Assistant,Arial,sans-serif;color:#0f4231;background:#fff;border:0;border-radius:12px 4px;padding:12px 20px;min-height:48px;cursor:pointer;margin-top:22px}
-button:focus-visible{outline:3px solid #ffd76a;outline-offset:3px}
-</style></head><body>
-<h1>עצי המשפחה</h1>
-<a href="bromberg-halpin/"><b>משפחת ברומברג חלפין</b>מאוסטרוב מזובייצקה ומטרספול</a>
-<a href="dain-kogan/"><b>משפחת דאין קוגן</b>מבלצי ומקישינב</a>
-<a href="kuker/"><b>משפחת קוקר</b>מדלטין שבגליציה ומירושלים, כולל נתיב</a>
-<a href="nativ-halevi/"><b>נתיב הלוי</b>מקאלושין ומלוקוב</a>
-<button id="dl">הורדת כל הנתונים (JSON)</button>
-<p id="msg" role="status"></p>
-<script>
-// לכל עץ יש קובץ data.json בתיקייה שלו. עץ שהקובץ שלו עוד לא קיים מדולג ונרשם בהודעה.
-document.getElementById('dl').onclick=async()=>{
- const trees={},missing=[],msg=document.getElementById('msg');msg.textContent='מכין את הקובץ…';
- await Promise.all([...document.querySelectorAll('body>a')].map(async a=>{
-  const dir=a.getAttribute('href').split('/')[0];
-  try{const r=await fetch(dir+'/data.json',{cache:'no-cache'});if(!r.ok)throw 0;trees[dir]=await r.json()}catch(e){missing.push(a.querySelector('b').textContent)}}));
- if(!Object.keys(trees).length){msg.textContent='לא ניתן היה לטעון את הנתונים. אפשר להוריד אותם מתוך כל עץ.';return}
- const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify({trees},null,1)],{type:'application/json'}));l.download='family-trees.json';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1000);
- msg.textContent=missing.length?'הקובץ ירד. עדיין אין בו נתונים של: '+missing.join(', ')+'.':'הקובץ ירד, עם כל העצים.'};
-</script>
-</body></html>
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>עצי המשפחה | שורשים</title>
+  <meta name="description" content="עצי המשפחה של ברומברג חלפין, דאין קוגן, קוקר ונתיב הלוי. חיפוש קרובים, סיפורים ותצלומים מהארכיון המשפחתי.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script>if (location.hash) location.replace('bromberg-halpin/' + location.hash)</script>
+  <link rel="icon" href="assets/tree.svg">
+  <link rel="preload" as="image" href="assets/oak.webp">
+  <link rel="stylesheet" href="assets/archive.css">
+  <link rel="stylesheet" href="assets/home.css">
+  <script src="assets/archive.js"></script>
+  <script defer src="assets/home.js"></script>
+</head>
+<body class="home">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="pin"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></g>
+      <g id="people"><circle cx="9" cy="8" r="3.4"/><path d="M2 20v-1.6c0-6.1 14-6.1 14 0V20m0-15.5a3.5 3.5 0 0 1 0 6.8m2.5 3.2Q22 15.2 22 19v1"/></g>
+      <path id="arrow" d="M20 12H4m7-7-7 7 7 7"/>
+    </defs>
+  </svg>
+  <main>
+    <div class="landscape">
+      <div class="shell">
+        <div class="intro">
+          <h1>עצי המשפחה</h1>
+          <p>האנשים, הקשרים והסיפורים של המשפחה שלנו</p>
+          <div class="lookup" role="search">
+            <label class="query">
+              <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.4" cy="10.4" r="7.2"/><path d="m16 16 5 5"/></svg>
+              <input type="search" id="search" autocomplete="off" aria-label="חיפוש אדם בכל העצים" placeholder="חיפוש אדם בכל העצים…" aria-controls="matches" enterkeyhint="search">
+              <kbd aria-hidden="true">/</kbd>
+            </label>
+            <div id="matches" hidden>
+              <div role="status" id="summary"></div>
+              <div id="results"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="collection shell" aria-labelledby="families">
+      <div class="collection-heading">
+        <h2 id="families">המשפחות</h2>
+        <div class="rule"></div>
+        <div class="switch" role="group" aria-label="תצוגת המשפחות">
+          <button aria-pressed="true" aria-label="תצוגת כרטיסים" title="תצוגת כרטיסים" data-layout="grid">
+            <svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg>
+          </button>
+          <button aria-pressed="false" aria-label="תצוגת רשימה" title="תצוגת רשימה" data-layout="list">
+            <svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h12M4 12h12M4 19h12M20 5h.3M20 12h.3M20 19h.3" stroke-width="2.3"/></svg>
+          </button>
+        </div>
+      </div>
+      <div id="families-list">
+        <a class="family bromberg-halpin" href="bromberg-halpin/index.html">
+          <div class="art" aria-hidden="true"></div>
+          <div class="description">
+            <h3>ברומברג חלפין</h3>
+            <p><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg>אוסטרוב מזובייצקה וטרספול</p>
+          </div>
+          <div class="stats">
+            <span><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg><span class="count">291</span> כרטיסים</span>
+            <span class="enter"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="family dain-kogan" href="dain-kogan/index.html">
+          <div class="art" aria-hidden="true"></div>
+          <div class="description">
+            <h3>דאין קוגן</h3>
+            <p><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg>בלצי וקישינב</p>
+          </div>
+          <div class="stats">
+            <span><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg><span class="count">31</span> כרטיסים</span>
+            <span class="enter"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="family kuker" href="kuker/index.html">
+          <div class="art" aria-hidden="true"></div>
+          <div class="description">
+            <h3>קוקר</h3>
+            <p><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg>דלטין וירושלים · כולל נתיב</p>
+          </div>
+          <div class="stats">
+            <span><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg><span class="count">152</span> כרטיסים</span>
+            <span class="enter"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+        <a class="family nativ-halevi" href="nativ-halevi/index.html">
+          <div class="art" aria-hidden="true"></div>
+          <div class="description">
+            <h3>נתיב הלוי</h3>
+            <p><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg>קאלושין ולוקוב</p>
+          </div>
+          <div class="stats">
+            <span><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#people"/></svg><span class="count">65</span> כרטיסים</span>
+            <span class="enter"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <dialog id="information" aria-labelledby="about-title">
+    <div>
+      <form method="dialog"><button aria-label="סגירה">×</button></form>
+      <h2 id="about-title">על הארכיון</h2>
+      <p>כאן אפשר לעקוב אחרי ארבעה עצי משפחה ולקרוא את הסיפורים שעברו מדור לדור.</p>
+      <p>אפשר לבחור עץ או לחפש שם בכל העצים. לחיצה על שם פותחת כרטיס ובו פרטים על האדם וקישורים לקרובים שלו.</p>
+      <p>חלק מהאנשים מופיעים ביותר מעץ אחד. קרובים חיים מופיעים בשמם, ללא תאריכי לידה. מידע שעדיין לא אומת מסומן בעץ.</p>
+      <p>איורי הנוף נועדו להמחשה בלבד. התצלומים והמקורות מופיעים בתוך העצים.</p>
+      <p>כפתור ההורדה בעמוד הבית שומר את כל העצים בקובץ JSON אחד. בתוך כל עץ אפשר להוריד את הנתונים שלו בנפרד.</p>
+    </div>
+  </dialog>
+  <div id="message" role="status"></div>
+</body>
+</html>
