@@ -23,7 +23,12 @@ const given = p => p.short.replace(/^(ד״ר|ר׳|הרב)\s+/, '').split(' ')[0]
 function face(p, size) {
   const e = el('span', {className: 'face', ariaHidden: 'true', data: {tone: p.tone}});
   if (size) e.style.setProperty('--size', size + 'px');
-  if (!p.face) { e.textContent = given(p)[0]; return e; }
+  if (!p.face) {
+    const t = document.createElement('template');
+    t.innerHTML = p.sex ? `<svg viewBox="0 0 64 64"><use href="#cameo-${p.sex}"/></svg>` : '<svg class="symbol" viewBox="0 0 24 24"><use href="#i-me"/></svg>';
+    e.append(t.content);
+    return e;
+  }
   const [file, x, y, zoom] = p.face;
   e.classList.add('photo');
   const img = new Image();       // ממקם את הפנים במרכז העיגול
@@ -155,7 +160,7 @@ function place(next, from) {
     e.classList.remove('off');
     e.classList.toggle('me', id === me);
     const mates = s.mates || (s.kind === 'pill' && !lifeLine(p) ? mateNames(p) : '');
-    e.querySelector('.with').replaceChildren(...mates ? [icon('rings'), mates] : []);
+    e.querySelector('.with').replaceChildren(...mates ? [icon('heart'), mates] : []);
     e.querySelector('.kin').textContent = s.kind === 'focus' ? toMe(p) : '';
     const more = e.querySelector('.more'); more.replaceChildren(); more.classList.toggle('top', s.more === 'up');
     if (s.more === 'up') more.append(icon('up')); else if (s.more) more.append('+' + s.more);
@@ -176,7 +181,7 @@ function draw(paths, words) {
     e.setAttribute('d', d); e.dataset.tone = tone; if (cls) e.setAttribute('class', cls); if (width) e.style.strokeWidth = width;
     return e;
   }));
-  labels.replaceChildren(...words.map(([x, y, text, cls, tone]) => { const e = el('div', {className: 'label ' + cls, data: tone ? {tone} : {}}, /ring|mates/.test(cls) && icon('rings'), text); e.style.left = x + 'px'; e.style.top = y + 'px'; return e; }));
+  labels.replaceChildren(...words.map(([x, y, text, cls, tone]) => { const e = el('div', {className: 'label ' + cls, data: tone ? {tone} : {}}, /ring|mates/.test(cls) && icon('heart'), text); e.style.left = x + 'px'; e.style.top = y + 'px'; return e; }));
   clearTimeout(settle);
   settle = setTimeout(() => world.classList.remove('lines-off'), calm.matches ? 0 : 520);
 }
@@ -201,7 +206,7 @@ function around(id, o) {
   const pw = n ? 250 : 176, py = -H - (n ? 72 : 60) - (n ? 43 : 67);
   const width = i => Math.max(1, get(i).parents.length), total = p.parents.reduce((s, i) => s + (n ? 1 : width(i)), 0);
   let x = total * pw / 2;
-  // זוג: קו בין שני הכרטיסים, טבעות באמצע, וממנו יורד הענף אל הילדים
+  // זוג: קו בין שני הכרטיסים, לב באמצע, וממנו יורד הענף אל הילדים
   const ring = (x, y, cls = '') => W.push([X(x), Y(y), '', 'ring ' + cls]);
   const couple = (a, b, xa, xb, y, tx, ty, child) => {
     const mid = (xa + xb) / 2;
@@ -254,7 +259,7 @@ function around(id, o) {
   for (const c of p.children) { const other = get(c).parents.find(i => i !== id) || ''; groups.set(other, [...groups.get(other) || [], c]); }
   const named = groups.size > 1, order = [...groups];
   let top = H + (named ? 92 : 62) + (mates.length > 1 ? 22 : 0);
-  const low = mates.length > 1 ? 146 : H;     // הענף יורד מהטבעות, בין שני הכרטיסים
+  const low = mates.length > 1 ? 146 : H;     // הענף יורד מהלב, בין שני הכרטיסים
   const stem = other => { const [x, y] = from.get(other) || from.get(''); return x ? `M${X(x)} ${Y(y)}V${Y(low)}` : `M${X(0)} ${Y(H)}`; };
   if (n) for (const [other, cs] of order) {
     if (named) { W.push([X(0), Y(top - 22), other ? 'עם ' + get(other).short : 'ילדים נוספים', 'row-name']); top += 6; }
@@ -350,11 +355,12 @@ async function chart() {
 // מקום פנוי לשם המשפחה, קרוב ככל האפשר למרכז הענף שלה
 function titles() {
   const dots = [...sky.spots.values()], used = [], px = Math.min(36, Math.max(21, innerWidth * .025));
+  const f = frame(), outside = (x, y, w, h) => (x - w) * cam.k + cam.x < f.left + 6 || (x + w) * cam.k + cam.x > f.left + f.w - 6 || (y - h) * cam.k + cam.y < f.top;
   return sky.words.map(([mx, my, text, cls, tone]) => {
     const w = (text.length * px * .52 + 14) / cam.k / 2, h = px * 1.1 / cam.k / 2; let best = [mx, my], score = Infinity;
     for (let x = mx - 520; x <= mx + 520; x += 13) for (let y = my - 520; y <= my + 520; y += 13) {
       const hit = dots.filter(s => Math.abs(s.x - x) < w + s.w / 2 && Math.abs(s.y - y) < h + s.h / 2).length, clash = used.some(u => Math.abs(u.x - x) < w + u.w && Math.abs(u.y - y) < h + u.h);
-      const cost = Math.hypot(x - mx, y - my) + hit * 95 + clash * 4000;
+      const cost = Math.hypot(x - mx, y - my) + hit * 95 + clash * 4000 + (outside(x, y, w, h) ? 4000 : 0);
       if (cost < score) { score = cost; best = [x, y]; }
     }
     used.push({x: best[0], y: best[1], w, h});
@@ -448,7 +454,7 @@ function profile(p) {
   card.replaceChildren(...[
     el('h2', {textContent: p.name}),
     (p.life || p.holocaust) && el('p', {className: 'life', textContent: [p.life, fate(p)].filter(Boolean).join(' · ')}),
-    p.spouses.length && el('p', {className: 'wed'}, icon('rings'), el('span', {}, `${he(p, 'בן הזוג', 'בת הזוג')} של `, p.spouses.flatMap((i, n) => { const b = el('button', {type: 'button', textContent: get(i).short}); b.onclick = () => go(i); return [n ? ' ושל ' : '', b]; }))),
+    p.spouses.length && el('p', {className: 'wed'}, icon('heart'), el('span', {}, `${he(p, 'בן הזוג', 'בת הזוג')} של `, p.spouses.flatMap((i, n) => { const b = el('button', {type: 'button', textContent: get(i).short}); b.onclick = () => go(i); return [n ? ' ושל ' : '', b]; }))),
     toMe(p) && el('p', {className: 'tie'}, el('em', {textContent: toMe(p) + far(tie)})),
     acts, slot,
     pics.length && el('div', {className: 'photos', tabIndex: 0, ariaLabel: 'תצלומים'}, pics.map(x => el('figure', {}, el('img', {src: x.src, alt: x.caption || p.name}), el('figcaption', {textContent: x.caption || '', title: x.credit || ''})))),

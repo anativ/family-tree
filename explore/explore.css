@@ -4,6 +4,7 @@
   --kuker: light-dark(#3d7a45, #8fd08f);
   --nativ-halevi: light-dark(#85519f, #cf9fe6);
   --joint: light-dark(#a87400, #f1c550);
+  --heart: light-dark(#b5603f, #eba184);
   --ground: light-dark(#f0f2e9, #14231c);
   --bar: 68px;
   --panel: 392px;
@@ -62,10 +63,12 @@ h1, h2, h3, p { margin: 0 }
 .row b { display: block; font-weight: 700 }
 .row small { display: block; font-size: 15px; color: var(--muted) }
 .face {
-  --size: 40px; flex: none; display: grid; place-items: center; width: var(--size); height: var(--size); border-radius: 50%; overflow: hidden;
-  background: color-mix(in srgb, var(--tone) 17%, var(--card)); color: var(--tone); box-shadow: inset 0 0 0 2px var(--tone);
-  font: 740 calc(var(--size) * .48)/1 var(--serif); background-repeat: no-repeat;
+  --size: 40px; --avatar-bg: color-mix(in srgb, var(--tone) 17%, var(--card)); flex: none; display: grid; place-items: center; width: var(--size); height: var(--size); border-radius: 50%; overflow: hidden;
+  background: var(--avatar-bg); color: var(--tone); box-shadow: 0 0 0 1.5px var(--tone);
 }
+.face svg { display: block; width: 100%; height: 100% }
+.face .symbol { width: 58%; height: 58% }
+.node[data-k=dot] .face svg { display: none }
 .face.photo { box-shadow: 0 0 0 2px var(--tone); filter: sepia(.12) }
 
 /* משטח העץ */
@@ -104,7 +107,7 @@ h1, h2, h3, p { margin: 0 }
 @media (hover: hover) { .node:is([data-k=card], [data-k=pill], [data-k=wide]):hover { box-shadow: 0 0 0 2px var(--tone), 0 10px 26px #2b311a24 } }
 .node[data-k=card] { flex-direction: column; justify-content: center; gap: 5px; padding: 8px }
 .node:is([data-k=card], [data-k=wide], [data-k=pill]) .with:not(:empty) { display: block; overflow: hidden; text-overflow: ellipsis }
-.with .symbol { width: 16px; height: 16px; stroke: var(--gold); stroke-width: 2.4; vertical-align: -3px; margin-inline-end: 4px }
+.with .symbol { width: 13px; height: 13px; color: var(--heart); vertical-align: -2px; margin-inline-end: 4px }
 .node[data-k=card] .txt { max-width: 100% }
 .node[data-k=pill] { border-radius: 26px; text-align: start; gap: 8px; padding: 0 7px 0 10px }
 .node[data-k=pill] .face { --size: 34px }
@@ -131,7 +134,7 @@ h1, h2, h3, p { margin: 0 }
 .node .more .symbol { width: 15px; height: 15px; stroke-width: 3 }
 
 .node[data-k=dot] { justify-content: center }
-.node[data-k=dot] .face { --size: var(--w); font-size: 0; box-shadow: none; background-color: var(--tone); transition: scale .2s; outline: 2px solid var(--ground) }
+.node[data-k=dot] .face { --size: var(--w); box-shadow: none; background-color: var(--tone); transition: scale .2s; outline: 2px solid var(--ground) }
 .node[data-k=dot] .face.photo { outline: 2px solid var(--tone) }
 .node[data-k=dot] .txt { position: absolute; top: 100%; left: 50%; transform-origin: 50% 0; transform: translateX(-50%) scale(var(--inv, 1)); padding-top: 3px; opacity: 0; pointer-events: none; text-shadow: 0 0 4px var(--ground), 0 0 4px var(--ground), 0 0 2px var(--ground) }
 .node[data-k=dot] b { font-size: 14px; white-space: nowrap; display: block }
@@ -147,11 +150,11 @@ h1, h2, h3, p { margin: 0 }
 .label { position: absolute; direction: rtl; white-space: nowrap; transform: translate(-50%, -50%) scale(var(--inv, 1)) }
 .label.row-name { transform: translate(-50%, -50%); color: var(--muted); font-size: 16px; font-weight: 600; padding: 0 10px; border-radius: 12px; background: color-mix(in srgb, var(--ground) 82%, transparent) }
 .label.step { transform: translate(-50%, -50%); padding: 1px 11px; border-radius: 14px; background: var(--gold); color: var(--card); font-size: 15px; font-weight: 700; z-index: 4 }
-.label.ring { transform: translate(-50%, -50%); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--card); color: var(--gold); box-shadow: 0 0 0 1.5px var(--gold), 0 3px 10px #0002; pointer-events: none }
-.label.ring .symbol { width: 24px; height: 24px; stroke-width: 2.2 }
+.label.ring { transform: translate(-50%, -50%); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--card); color: var(--heart); box-shadow: 0 0 0 1px var(--edge), 0 3px 10px #0002; pointer-events: none }
+.label.ring .symbol { width: 17px; height: 17px }
 .label.ring.tiny { width: 22px; height: 22px }
-.label.ring.tiny .symbol { width: 16px; height: 16px; stroke-width: 2.6 }
-.label.mates .symbol { width: 19px; height: 19px; stroke-width: 2.4; vertical-align: -4px; margin-inline-end: 4px }
+.label.ring.tiny .symbol { width: 12px; height: 12px }
+.label.mates .symbol { width: 14px; height: 14px; vertical-align: -2px; margin-inline-end: 4px }
 .label.family { font: 790 clamp(21px, 2.5vw, 36px)/1 var(--serif); color: var(--tone); text-shadow: 0 0 9px var(--ground), 0 0 9px var(--ground), 0 0 4px var(--ground), 0 0 3px var(--ground); pointer-events: none; z-index: 2; transition: opacity .3s }
 .names .label.family { opacity: 0 }
 #labels { position: relative; z-index: 4; transition: opacity .4s }
@@ -180,7 +183,7 @@ h1, h2, h3, p { margin: 0 }
 #card h2 { font: 790 32px/1.08 var(--serif); color: var(--forest); letter-spacing: -.02em; padding-inline-end: 48px; text-wrap: balance }
 #card .life { margin-top: 5px; font-size: 18px; color: var(--muted); font-weight: 550 }
 .wed { display: flex; gap: 8px; margin-top: 8px !important; font-size: 18px; font-weight: 600 }
-.wed .symbol { color: var(--gold); margin-top: 3px }
+.wed .symbol { width: 17px; height: 17px; color: var(--heart); margin-top: 6px }
 .wed button { padding: 0; border: 0; background: none; color: var(--accent); font-weight: 700; text-decoration: underline; text-underline-offset: 4px }
 #card .tie { margin-top: 12px; font-size: 19px; font-weight: 650; color: var(--body) }
 #card .tie em { font-style: normal; color: var(--tone) }

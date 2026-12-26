@@ -27,8 +27,8 @@ const SAME = [
  ['kuker/rachel', 'bromberg-halpin/krck'],
  ['kuker/israel', 'bromberg-halpin/kysr'],
  ['kuker/shimon', 'bromberg-halpin/kcsk'],
- ['kuker/shlomo', 'bromberg-halpin/kshk'],
- ['kuker/breina', 'bromberg-halpin/kbrk'],
+ ['kuker/shlomo', 'bromberg-halpin/kshk', 'nativ-halevi/fatherCnd'],
+ ['kuker/breina', 'bromberg-halpin/kbrk', 'nativ-halevi/motherCnd'],
  ['kuker/hd', 'bromberg-halpin/kcnd', 'nativ-halevi/cnd'],
  ['kuker/hrivka', 'bromberg-halpin/kcrv', 'nativ-halevi/crv'],
  ['kuker/sara', 'bromberg-halpin/ksra'],
@@ -38,6 +38,14 @@ const SAME = [
  ['kuker/frida', 'bromberg-halpin/kfra'],
  ['kuker/bilha', 'bromberg-halpin/kblh'],
  ['kuker/shulamit', 'bromberg-halpin/kshl'],
+ // דיסקין וסגל
+ ['bromberg-halpin/kavs', 'kuker/abdisk'],
+ ['bromberg-halpin/kmyd', 'kuker/mosdisk'],
+ ['bromberg-halpin/kssd', 'kuker/simdisk'],
+ ['bromberg-halpin/kcdn', 'kuker/dinadisk'],
+ ['bromberg-halpin/kyss', 'kuker/yosefseg'],
+ ['bromberg-halpin/kacs', 'kuker/ahseg', 'nativ-halevi/fatherCrv'],
+ ['bromberg-halpin/kvtr', 'kuker/vitaseg', 'nativ-halevi/motherCrv'],
 ];
 
 // הזוג שבו נפגשות המשפחות. הצאצאים מקבלים צבע משלהם.
