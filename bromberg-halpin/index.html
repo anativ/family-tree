@@ -22,6 +22,7 @@ button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px soli
 .lead{margin-top:12px;font-size:18px}.small{font-size:15px;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>.guess{border-inline-start:5px solid #c98a00;background:#fff6dc;color:#3a2c00;padding:12px 16px;border-radius:6px}.guess h3{color:#7a5200;border:0;margin:0 0 4px}</style>
 </head>
 <body>
 
@@ -96,9 +97,10 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 </style>
 <section id="evidence" class="band"><div class="in">
 <h2>מה כבר מבוסס ומה עדיין השערה</h2>
-<p class="lead">מהעץ שלכם כלפי מעלה, כל שלב נשען על מקורות אחרים.</p>
+<p class="lead">מהעץ שלכם כלפי מעלה, כל שלב נשען על מקורות אחרים. מידע שלא אומת מסומן בכרטיסים בכותרת ״השערה לא מבוססת״.</p>
 <ol class="steps">
 <li><b class="t">אהרון לייב, אברהם יצחק וזלאטא, אליהו אליעזר ורבקה ראדל</b><p>מסמכי המשפחה מוסיפים שנות לידה ותאריכי פטירה. מצבה בוורשה מאשרת אותם: אליהו אליעזר הלוי ברומברג, ״מטרספול, חי 79 שנה״, נפטר ב־10 באוגוסט 1930, בדיוק התאריך שבמסמכים. <a href="https://www.findagrave.com/memorial/281429431/eliyahu_eliezer_halevi-bromberg">Find a Grave</a></p><div class="lv l3"><i><u></u></i>מבוסס, שני מקורות</div></li>
+<li><b class="t">מקס, פלה ורבקה חלפין</b><p>דפי העד ביד ושם, כרטיס האסיר ותעודת הפטירה בארכיון ארולסן מאשרים את מה שאברהם ברומברג כתב בזיכרונותיו.</p><div class="lv l3"><i><u></u></i>מבוסס, כמה מקורות</div></li>
 <li><b class="t">חנוך ורחל רובינשטיין</b><p>המסמכים מוסיפים את שם נעוריה של רחל, ביילקין, את שנות חייהם ואת חמשת אחיה ואחיותיה של רבקה ראדל, על צאצאיהם.</p><div class="lv l3"><i><u></u></i>מבוסס על המסמכים</div></li>
 <li><b class="t">אברהם יצחק ורבקה לאה ברומברג</b><p>ב־Geni מופיע אברהם יצחק ברומברג, יליד 2 ביולי 1832 באוסטרוב מזובייצקה, עם אישה בשם רבקה לאה ובן בשם אליהו אליעזר הלוי. שלושת השמות זהים לעץ שלכם. <a href="https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558">Geni</a></p><div class="lv l2"><i><u></u></i>סביר מאוד, דורש אימות</div></li>
 <li><b class="t">וולף הרשק ובלומה לבית בוינוס</b><p>הוריו של אברהם יצחק. וולף נולד ב־1788 לפי Geni, וב־1800 לפי אילן ב־MyHeritage, שמוסיף כי נפטר לפני 1861. <a href="https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840">Geni</a>, <a href="https://www.myheritage.de/names/wolf_bromberg">MyHeritage</a></p><div class="lv l2"><i><u></u></i>סביר, התאריכים חלוקים</div></li>
@@ -142,7 +144,7 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 </style>
 <section id="memorial" class="band mem"><div class="in">
 <h2>לזכרם</h2>
-<p class="lead">במסמכים רשומים <b id="nH"></b> בני משפחה שנספו בשואה. גורלם של <b id="nQ"></b> נוספים לא ידוע.</p>
+<p class="lead">בעץ רשומים <b id="nH"></b> בני משפחה שנספו בשואה. גורלם של <b id="nQ"></b> נוספים לא ידוע.</p>
 <div class="mg" id="mem"></div>
 </div></section>
 
@@ -191,6 +193,7 @@ html{scroll-padding-top:76px}html.lock{overflow:hidden}
 <p class="lead">קרובי משפחה חיים מופיעים בעץ בשמם בלבד, בלי תאריכים ובלי פרטים נוספים.</p>
 <label for="q" class="small" style="display:block;margin-top:18px">חיפוש לפי שם</label><input id="q" type="search" autocomplete="off" style="margin-top:4px">
 <div class="dir" id="dir"></div>
+<p><button class="more" id="dl">הורדת כל הנתונים (JSON)</button></p>
 </div></section>
 
 <style>
@@ -203,14 +206,14 @@ figure{margin:40px 0 0}img{display:block;max-width:100%;height:auto;border-radiu
 <div class="two">
 <div><h3>לברר במשפחה</h3><ul>
 <li><b>חנה ברומברג, ילידת 1887.</b> אחות שלא הופיעה בעץ המקורי וגורלה לא ידוע. גם גורל בנם של בערל ולאה, יליד 1938, לא ידוע.</li>
-<li><b>חלפין, באומן, שיין ופיזיץ.</b> המסמכים כמעט לא נוגעים בהם, וחיפוש לפי שמות לא העלה התאמה. שם עיירה ושנת לידה יאפשרו חיפוש ממוקד.</li>
+<li><b>חלפין, באומן, שיין ופיזיץ.</b> הזיכרונות של אברהם ודפי העד הוסיפו את הדור של שרה ומקס. על הדורות שלפניהם ידועים רק שמות. ייתכן שמשפחת חלפין באה מפלוצק.</li>
 <li><b>״לחיים יפה״.</b> כך מודפס בעץ, אולי טעות הקלדה של ״חיים״.</li>
 </ul>
 </div>
 <div><h3>היכן לחפש</h3><ul>
 <li><a href="https://cemetery.jewish.org.pl">מאגר בתי הקברות היהודיים בפולין</a>: צילום המצבה של אליהו אליעזר, חלקה 4, שורה 18, קבר 11, ובו שם אביו.</li>
 <li><a href="https://www.jri-poland.org">JRI-Poland</a>: לידה בסביבות 1851 באוסטרוב או בטרספול, ונישואי ברומברג ורובינשטיין לפני 1871.</li>
-<li><a href="https://collections.yadvashem.org/en/names">מאגר השמות של יד ושם</a>: דפי עד על טובה קנטור, אתל פינקלשטיין, שכנא, בערל ודוד ברומברג, ועל מיכאל ברומברג.</li>
+<li><a href="https://collections.yadvashem.org/en/names">מאגר השמות של יד ושם</a>: דפי עד על טובה קנטור, אתל פינקלשטיין, שכנא, בערל ודוד ברומברג. על מיכאל כבר נמצא דף עד.</li>
 <li><a href="https://infocenters.co.il/gfh/notebook_ext.asp?book=157668&amp;lang=heb&amp;site=gfh">אוסף משפחת פיז׳יץ בבית לוחמי הגטאות</a>: משפחה אמידה בעלת שם נדיר ודומה לפיזיץ, שגורשה לגטו ורשה ב־1940. לא נמצא קשר מוכח.</li>
 <li><a href="https://www.jewishgen.org/yizkor/ostrow/ost069.html">משה ברומברג מאוסטרוב</a>: נולד ב־1918, הגיע לארץ ב־1946 ונפל בינואר 1948 בהגנה על תל אביב. ייתכן שהוא מענף אוסטרוב. לא נמצא קשר מוכח.</li>
 </ul></div>
@@ -243,7 +246,7 @@ dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decor
 </style>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
-<script src="people.js"></script><script src="stories.js"></script><script src="docs.js"></script>
+<script src="people.js"></script><script src="stories.js"></script><script src="docs.js"></script><script src="export.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),P={};
@@ -326,7 +329,7 @@ const given=i=>nm(i).replace(/ ?לבית .*/,'').replace(/ ?\(.*?\)/g,'').split(
 const ICO={jug:'<path d="M18 18h24l-4 9c7 6 9 12 9 19 0 9-8 14-17 14s-17-5-17-14c0-7 2-13 9-19z"/><path d="M41 27c14-3 15 16 5 22M20 18l-9-7" fill="none" stroke="#23282a" stroke-width="4"/>',candles:'<path d="M12 30h8v26h-8zM40 30h8v26h-8zM6 56h20v5H6zM34 56h20v5H34z"/><path d="M16 10c5 7 5 12 0 16-5-4-5-9 0-16zM44 10c5 7 5 12 0 16-5-4-5-9 0-16z"/>',star:'<path d="M30 8l19 33H11zM30 52L11 19h38z" fill="none" stroke="#23282a" stroke-width="4"/>'};
 const memo=(n,r)=>{const e=exact(n.d);if(!n.d||n.Q||/לפני/.test(n.d))return '';
  const f=r.par.find(k=>P[k].g=='m'),par=f&&!r.guess&&!n.n?`<div>${G(n,'בן','בת')} ר׳ ${given(f)}</div>`:'';
- if(n.H)return `<figure><div class="stone fire"><svg viewBox="0 0 64 92" aria-hidden="true"><path d="M32 4c11 15 11 25 0 33-11-8-11-18 0-33z" fill="#ffcf6b"/><path d="M32 18c5 7 5 13 0 18-5-5-5-11 0-18z" fill="#fff6d8"/><path d="M31 36h2v8h-2z" fill="#777"/><path d="M12 44h40l-4 44H16z" fill="#e9f1ee" opacity=".92"/><path d="M14 58h36l-3 30H17z" fill="#fff"/></svg><b>${nm(n.id)}</b>${par}<div>${e?hebS(e):n.n?'נספו בשואה':G(n,'נספה בשואה','נספתה בשואה')}</div><div>הי״ד</div></div><figcaption>נר זיכרון. מקום קבורה לא מופיע במסמכים.</figcaption></figure>`;
+ if(n.H)return `<figure><div class="stone fire"><svg viewBox="0 0 64 92" aria-hidden="true"><path d="M32 4c11 15 11 25 0 33-11-8-11-18 0-33z" fill="#ffcf6b"/><path d="M32 18c5 7 5 13 0 18-5-5-5-11 0-18z" fill="#fff6d8"/><path d="M31 36h2v8h-2z" fill="#777"/><path d="M12 44h40l-4 44H16z" fill="#e9f1ee" opacity=".92"/><path d="M14 58h36l-3 30H17z" fill="#fff"/></svg><b>${nm(n.id)}</b>${par}<div>${e?hebS(e):n.n?'נספו בשואה':G(n,'נספה בשואה','נספתה בשואה')}</div><div>הי״ד</div></div><figcaption>נר זיכרון. מקום קבורה מדויק לא ידוע.</figcaption></figure>`;
  const ic=LEV.has(n.id)?'jug':n.g=='f'?'candles':'star',yy=y(n.d);
  return `<figure><div class="stone"><svg viewBox="0 0 60 64" fill="#23282a" aria-hidden="true">${ICO[ic]}</svg>פ״נ<b>${nm(n.id)}</b>${par}<div>${G(n,'נפטר','נפטרה')} ${e?hebS(e):(n.d.match(/\((.+?)\)/)||[])[1]||'ב־'+yy}</div><div>ת.נ.צ.ב.ה</div></div><figcaption>איור לזיכרון, לא צילום של המצבה.${ic=='jug'?' הכד הוא הסמל המסורתי על מצבות של לויים.':ic=='candles'?' הנרות הם סמל מסורתי על מצבות של נשים.':''}${n.id=='ee'?' המצבה עצמה עומדת בוורשה, חלקה 4, שורה 18, קבר 11.':''}</figcaption></figure>`};
 const clips=n=>{let s='';const c=SCAN[n.id],k=ILAN[n.id];
@@ -396,8 +399,10 @@ const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>[...new Set(a)].map(k=>`<button
  $('dlg').innerHTML=`<div class="hd ${n.o?'':'new'}"><div><h2 id="dn">${n.name}</h2><p>${n.o?'מהעץ המקורי':'נוסף לעץ'}${n.when?' · '+n.when:''}</p></div><button id="x" aria-label="סגירה">×</button></div><div class="cd">
  ${K?`<div class="kin">${K.t}${K.via||K.sub?`<small>${K.sub||'האבות המשותפים: '+K.via}</small>`:''}</div>`:''}
  <div class="pics" id="pics"></div>
- <dl>${row('לידה',[withH(n.b),n.bp].filter(Boolean).join('<br>'))}${row('מגורים',n.lived)}${row(n.d=='H'||n.Q?'גורל':'פטירה',[n.d=='H'||n.Q?fate(n):withH(n.d),n.dp,a&&a.a>0?`${G(n,'חי','חיה')} ${a.x?'':'כ־'}${a.a} שנים`:''].filter(Boolean).join('<br>'))}${row('יום השנה',ny?`${hebS(e,1)}. הבא: ${gd(ny)}`:'')}${row(r.guess?'הורים (השערה)':'הורים',L(r.par))}${row(r.sp.length>1?G(n,'נשותיו','בעליה'):G(n,'אשתו','בעלה'),L(r.sp))}${row('ילדים',L(r.ch))}${row('אחים',L(r.sib))}${row('אחים למחצה',L(r.half))}${row('עוד לא ידוע',miss.join(', '))}</dl>
+ <dl>${row('לידה',[withH(n.b),n.bp].filter(Boolean).join('<br>'))}${row('מגורים',n.lived)}${row(n.d=='H'||n.Q?'גורל':'פטירה',[n.d=='H'||n.Q?fate(n):withH(n.d),n.dp,a&&a.a>0?`${G(n,'חי','חיה')} ${a.x?'':'כ־'}${a.a} שנים`:''].filter(Boolean).join('<br>'))}${row('יום השנה',ny?`${hebS(e,1)}. הבא: ${gd(ny)}`:'')}${row(r.guess?'הורים (השערה לא מבוססת)':'הורים',L(r.par))}${row(r.sp.length>1?G(n,'נשותיו','בעליה'):G(n,'אשתו','בעלה'),L(r.sp))}${row('ילדים',L(r.ch))}${row('אחים',L(r.sib))}${row('אחים למחצה',L(r.half))}${row('עוד לא ידוע',miss.join(', '))}</dl>
  ${sec('סיפור',(STORY[i]||(n.bio?[n.bio]:[])).map(p=>`<p>${p}</p>`).join('')+stats(i,r))}
+ ${n.guess?`<section class="guess"><h3>השערה לא מבוססת</h3>${n.guess.map(p=>`<p>${p}</p>`).join('')}</section>`:''}
+ ${PIC[i]?sec('תצלומים מהאוסף המשפחתי',`<div class="mz">${PIC[i].map(p=>`<figure><img src="${p[0]}" alt="${p[1]}" loading="lazy" style="max-width:100%;height:auto"><figcaption>${p[1]}. ${p[2]}</figcaption></figure>`).join('')}</div>`):''}
  <div class="mz">${memo(n,r)}${clips(n)}</div>
  ${PHOTO[i]?sec(i=='ee'?'המצבה':'תצלומים ברשת',PHOTO[i].map(p=>`<p><a href="${p[1]}">${p[0]}</a></p>`).join('')+(i=='ee'?'':'<p class="small">אפשר לפתוח, לשמור לטלפון ולהוסיף לכרטיס כאן למטה.</p>')):''}
  ${time(i,r)}
@@ -406,6 +411,7 @@ const open=i=>{cur1=i;const n=P[i],r=rel(i),L=a=>[...new Set(a)].map(k=>`<button
  <section><h3>להציג בעץ</h3>${at.map(k=>`<button class="lnk" data-at="${k}">${CH[k][0]}</button>`).join('<br>')}</section></div>`;
  paint();form();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;$('x').onclick=()=>$('dlg').close();
  $('dlg').querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{$('dlg').close();go(i,b.dataset.at);V.scrollIntoView({block:'center'})})};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(exportTree(),null,1)],{type:'application/json'}));a.download='bromberg-halpin.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){const i=b.dataset.p;if(b.closest('#hits')){go(i);menu(0,1)}open(i)}else if(e.target==$('dlg'))$('dlg').close()});
 
 $('cards').innerHTML=['fz','nach','ee','sor','mich','abb','tova','etel','al','ay','chan','nuch','ep','ay0','jak','zew'].map(i=>{const n=P[i];return `<article><h3>${n.name}</h3><p class="when">${n.when||[y(n.b),n.d=='H'?fate(n):y(n.d)].filter(Boolean).join(' – ')}</p><p>${STORY[i][{nach:1,fz:3,tova:1,al:1,mich:1,ee:2,chan:1,zew:1,sor:1}[i]||0]}</p><button class="more" data-p="${i}">לכרטיס המלא</button></article>`}).join('');

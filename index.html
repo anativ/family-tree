@@ -11,10 +11,25 @@ h1{font:700 clamp(38px,6vw,56px)/1.1 "Frank Ruhl Libre",David,serif;margin:0 0 2
 a{display:block;color:inherit;text-decoration:none;border-top:1px solid #ffffff55;padding:22px 0}
 a b{display:block;font:700 30px/1.25 "Frank Ruhl Libre",David,serif}
 a:hover b,a:focus-visible b{text-decoration:underline;text-underline-offset:6px}
+button{font:600 18px/1.4 Assistant,Arial,sans-serif;color:#0f4231;background:#fff;border:0;border-radius:12px 4px;padding:12px 20px;min-height:48px;cursor:pointer;margin-top:22px}
+button:focus-visible{outline:3px solid #ffd76a;outline-offset:3px}
 </style></head><body>
 <h1>עצי המשפחה</h1>
 <a href="bromberg-halpin/"><b>משפחת ברומברג חלפין</b>מאוסטרוב מזובייצקה ומטרספול</a>
 <a href="dain-kogan/"><b>משפחת דאין קוגן</b>מבלצי ומקישינב</a>
 <a href="kuker/"><b>משפחת קוקר</b>מדלטין שבגליציה ומירושלים, כולל נתיב</a>
 <a href="nativ-halevi/"><b>נתיב הלוי</b>מקאלושין ומלוקוב</a>
+<button id="dl">הורדת כל הנתונים (JSON)</button>
+<p id="msg" role="status"></p>
+<script>
+// לכל עץ יש קובץ data.json בתיקייה שלו. עץ שהקובץ שלו עוד לא קיים מדולג ונרשם בהודעה.
+document.getElementById('dl').onclick=async()=>{
+ const trees={},missing=[],msg=document.getElementById('msg');msg.textContent='מכין את הקובץ…';
+ await Promise.all([...document.querySelectorAll('body>a')].map(async a=>{
+  const dir=a.getAttribute('href').split('/')[0];
+  try{const r=await fetch(dir+'/data.json',{cache:'no-cache'});if(!r.ok)throw 0;trees[dir]=await r.json()}catch(e){missing.push(a.querySelector('b').textContent)}}));
+ if(!Object.keys(trees).length){msg.textContent='לא ניתן היה לטעון את הנתונים. אפשר להוריד אותם מתוך כל עץ.';return}
+ const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([JSON.stringify({trees},null,1)],{type:'application/json'}));l.download='family-trees.json';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),1000);
+ msg.textContent=missing.length?'הקובץ ירד. עדיין אין בו נתונים של: '+missing.join(', ')+'.':'הקובץ ירד, עם כל העצים.'};
+</script>
 </body></html>

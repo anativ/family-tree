@@ -15,11 +15,12 @@
 
 ## הקבצים
 
-- `index.html`: עמוד הפתיחה, עם קישור לכל עץ
+- `index.html`: עמוד הפתיחה, עם קישור לכל עץ וכפתור שמוריד את `data.json` של כולם כקובץ אחד
 - `bromberg-halpin/index.html`: העמוד, העיצוב והלוגיקה
 - `bromberg-halpin/people.js`: האנשים, הקשרים והמיקום בעץ
 - `bromberg-halpin/stories.js`: הסיפורים, המקורות והקישורים לתצלומים
 - `bromberg-halpin/docs.js`: מיקום כל אדם בצילום העץ המקורי
+- `bromberg-halpin/data.json`: כל הנתונים בקובץ אחד, כפי שהם מופיעים בעמוד. אחרי שינוי מריצים `node bromberg-halpin/export.js`
 - `bromberg-halpin/original.jpg`: צילום העץ המקורי
 - `dain-kogan/index.html`: העמוד כולו, כולל הנתונים
 - `dain-kogan/data.json`: כל הנתונים של העץ, אותו קובץ שכפתור ההורדה בעמוד שומר

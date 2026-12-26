@@ -1,0 +1,7773 @@
+{
+ "tree": "עץ משפחת ברומברג חלפין",
+ "language": "he",
+ "note": "השדות unverified ו־unverifiedParents הם השערה לא מבוססת.",
+ "people": [
+  {
+   "id": "hersh",
+   "name": "הרשק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1770 בערך",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "inOriginalTree": false,
+   "children": [
+    "wulf"
+   ],
+   "stories": [
+    "מופיע באילן אחד כאביו של וולף. שם אשתו לא ידוע. זהו האדם המוקדם ביותר שנמצא בענף."
+   ],
+   "unverified": [
+    "מופיע באילן אחד ב־MyHeritage, שסותר את עצמו בשנת הלידה של וולף. הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+   ],
+   "sources": [
+    {
+     "title": "MyHeritage",
+     "url": "https://www.myheritage.de/names/wolf_bromberg"
+    }
+   ]
+  },
+  {
+   "id": "chb",
+   "name": "חיים בוינוס",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "bluma"
+   ],
+   "stories": [
+    "לא נמצא רישום עצמאי עליו. שמו נגזר משם האב של בתו בלומה, Chaimowna, ״בת חיים״.",
+    "השם בוינוס נשאר באוסטרוב עד השואה: ברשימת הנספים שבספר הזיכרון מופיעים חמישה בני בוינוס, ואחד מהם נקרא גם הוא חיים."
+   ],
+   "unverified": [
+    "כל מה שידוע עליו נגזר משם האב של בתו. הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    },
+    {
+     "title": "מפתח השמות של ספר הזיכרון",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost900.html"
+    }
+   ]
+  },
+  {
+   "id": "wulf",
+   "name": "וולף הרשק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1788 (Geni) או 1800 (MyHeritage)",
+   "death": "לפני 1861",
+   "deathPlace": "אוסטרוב מזובייצקה, פולין",
+   "years": "נולד ב־1788 או ב־1800, נפטר לפני 1861",
+   "inOriginalTree": false,
+   "parents": [
+    "hersh"
+   ],
+   "spouses": [
+    "bluma"
+   ],
+   "children": [
+    "mosz",
+    "sora",
+    "dwo",
+    "rr0",
+    "chaim",
+    "ay0"
+   ],
+   "stories": [
+    "אבי הענף באוסטרוב. לפי Geni ילדיו הם שרה שיינדל, רבקה רוחלה, דבורה, מושק, אברהם יצחק וחיים.",
+    "נכדו זאב וולף, שנולד בסביבות 1863, נושא את שמו."
+   ],
+   "unverified": [
+    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    },
+    {
+     "title": "MyHeritage",
+     "url": "https://www.myheritage.de/names/wolf_bromberg"
+    }
+   ]
+  },
+  {
+   "id": "bluma",
+   "name": "בלומה ברומברג לבית בוינוס",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1812, לפי Geni",
+   "death": "1871, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "chb"
+   ],
+   "spouses": [
+    "wulf"
+   ],
+   "children": [
+    "mosz",
+    "sora",
+    "dwo",
+    "rr0",
+    "chaim",
+    "ay0"
+   ],
+   "stories": [
+    "רשומה כ־Bluma Chaimowna, בלומה בת חיים.",
+    "לפי השנים ב־Geni הייתה בת 14 כשנולדה הבת הבכורה, ולכן אחת השנים כנראה שגויה."
+   ],
+   "unverified": [
+    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    }
+   ]
+  },
+  {
+   "id": "mosz",
+   "name": "מושק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1839, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    }
+   ]
+  },
+  {
+   "id": "sora",
+   "name": "שרה שיינדל שפירא",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1826",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    }
+   ]
+  },
+  {
+   "id": "dwo",
+   "name": "דבורה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    }
+   ]
+  },
+  {
+   "id": "rr0",
+   "name": "רבקה רוחלה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1829",
+   "inOriginalTree": false,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+    }
+   ]
+  },
+  {
+   "id": "chaim",
+   "name": "חיים ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "fz",
+   "name": "פייגה זיסל ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1827 בערך, לפי גיל 96 בפטירתה",
+   "death": "1923 (תרפ״ג)",
+   "deathPlace": "ורשה",
+   "years": "1827 בערך – 1923",
+   "inOriginalTree": false,
+   "parents": [
+    "zys"
+   ],
+   "spouses": [
+    "ay0"
+   ],
+   "children": [
+    "dan",
+    "chm",
+    "jak",
+    "zew",
+    "her",
+    "nat",
+    "ep",
+    "zg",
+    "mar",
+    "eo"
+   ],
+   "stories": [
+    "אחת הנשים המפורסמות בפולין בזמנה, לפי ספר הזיכרון. התייתמה בילדותה, והצדיק מצ׳כנוב בירך אותה בשתי ברכות: עושר ואריכות ימים. היא חיה עד גיל 96. לפי נכדה, שתי הברכות התקיימו גם בילדיה.",
+    "סוחרת היער: היא ניהלה עסקי יער ותבואה עם האצילים בסביבה, בזמן שבעלה למד. נאמן הכספים שלה היה ר׳ תנחום, שמש בית המדרש. פעם הציעו לו שוחד של 1,000 רובל והוא סירב, בטענה שאם ייקח, איש כבר לא ישלם לו על שליחויות.",
+    "החוב של נפוליאון: לפי המסופר, סבה ר׳ דן מפלוצק הלווה לנפוליאון 10,000 טאלר זהב ב־1812 וקיבל קבלה חתומה. פייגה ירשה את הקבלה, תבעה את צרפת במשך שנים, שלחה לשם עורך דין והפסידה. יש לזה אחיזה: ספר הזיכרון של פלוצק מספר שר׳ דן לנדאו סיפק את הצבא הצרפתי.",
+    "הישיבה שקמה פעמיים: היא בנתה בית לישיבה. קוזקים שהתאמנו באזור שרפו אותו, והיא בנתה מיד בית שני, הפעם מלבנים. למדו בו גם כ־200 ילדי תלמוד תורה, והיא מימנה חצי מהמזון לנזקקים. הבניין שרד את המלחמה.",
+    "כשבנה זאב נקרא לצבא הרוסי בלומז׳ה, נאבקה חצי שנה והוציאה 50,000 רובל עד שקיבל פטור. בפסח אירחו עוזריה מאות חיילים יהודים מהקסרקטין.",
+    "את סיפורה כתב נכדה, הרב אברהם יצחק ברומברג מירושלים. ככל הנראה הוא מחבר הסדרה ״מגדולי החסידות״, 24 כרכים."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 217",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost206.html"
+    },
+    {
+     "title": "תצלום של פייגה זיסל ובנה יעקב",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    },
+    {
+     "title": "הישיבה והקוזקים: ספר הזיכרון, עמ׳ 199",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost176.html"
+    },
+    {
+     "title": "ר׳ דן לנדאו: ספר הזיכרון של פלוצק",
+     "url": "http://www.zchor.org/plock/sefer1.htm"
+    },
+    {
+     "title": "״מגדולי החסידות״ בספרייה הלאומית",
+     "url": "https://www.nli.org.il/en/books/NNL_ALEPH990018592590205171/NLI"
+    }
+   ],
+   "photos": [
+    {
+     "title": "פייגה זיסל ובנה יעקב",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    }
+   ]
+  },
+  {
+   "id": "zys",
+   "name": "זיסקינד ויינברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "fz"
+   ],
+   "stories": [
+    "אביה של פייגה זיסל, לפי Geni בלבד. לפי ספר הזיכרון היא התייתמה בילדותה."
+   ],
+   "unverified": [
+    "השם מופיע רק ב־Geni, בשני כתיבים: Wajnberg ו־Wajberg. לא ידוע אם הגאון ר׳ דן מפלוצק, סבה של פייגה, היה אביו או חותנו."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "ay0",
+   "name": "אברהם יצחק ברומברג הלוי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "2 ביולי 1832",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "deathPlace": "אוסטרוב, תאריך לא נמצא",
+   "years": "נולד ב־2 ביולי 1832",
+   "inOriginalTree": true,
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "spouses": [
+    "fz",
+    "rl"
+   ],
+   "children": [
+    "dan",
+    "chm",
+    "jak",
+    "zew",
+    "her",
+    "nat",
+    "ep",
+    "zg",
+    "mar",
+    "eo",
+    "ee"
+   ],
+   "stories": [
+    "למד תורה יום ולילה ועסק בצורכי ציבור, בעוד אשתו פייגה זיסל ניהלה את העסקים. בא ממשפחת מתנגדים, ובניו נעשו חסידי גור בהשפעת ר׳ בן־ציון רבינוביץ מאוסטרוב.",
+    "בזיכרונות על בית המדרש הישן נזכר ״ברומברג הפטריארך״ בין הנכבדים שישבו בכותל המזרח. ייתכן שהכוונה אליו.",
+    "נכדו ששמו כשמו נולד ב־1879, ולכן ייתכן שהסב נפטר לפני כן. הזיהוי עם אברהם יצחק מהעץ שלכם סביר מאוד אך טרם אומת."
+   ],
+   "unverified": [
+    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך. לטובת הזיהוי: שלושת השמות זהים. נגדו: ספר הזיכרון מונה רק את ילדי פייגה זיסל."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "כותל המזרח: ספר הזיכרון, עמ׳ 199",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost176.html"
+    }
+   ]
+  },
+  {
+   "id": "rl",
+   "name": "רבקה לאה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "death": "1852, לפי Geni",
+   "inOriginalTree": true,
+   "spouses": [
+    "ay0"
+   ],
+   "children": [
+    "ee"
+   ],
+   "stories": [
+    "ב־Geni שם נעוריה צינוביצקה, ושנת פטירתה 1852. אם זה נכון, היא נפטרה זמן קצר אחרי הולדת אליהו אליעזר."
+   ],
+   "unverified": [
+    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "dan",
+   "name": "דן אריה לייב ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1856, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "הבן הבכור. תלמיד חכם ואיש עסקים משפיע באוסטרוב, שישב בכותל המזרח של בית המדרש הישן והתפלל שם בימים הנוראים. נשא את בתו של ר׳ הרשל מנדלסון. עבר לוורשה במלחמת העולם הראשונה.",
+    "נושא כנראה את שמו של ר׳ דן מפלוצק, סבה של אמו."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "כותל המזרח: ספר הזיכרון, עמ׳ 199",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost176.html"
+    }
+   ]
+  },
+  {
+   "id": "chm",
+   "name": "חיים מרדכי ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1861, לפי Geni",
+   "death": "1921, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "למדן, סוחר מצליח, משכיל ויודע שפות. נשא את בתו של ר׳ זיסקינד ביאלר, חסיד אמיד מוורשה."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "Geni, חיים מרדכי ברומברג",
+     "url": "https://www.geni.com/people/Chaim-Bromberg/6000000104933383027"
+    }
+   ]
+  },
+  {
+   "id": "jak",
+   "name": "יעקב ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1865, לפי Geni",
+   "death": "1935",
+   "deathPlace": "ירושלים",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "למדן ובנקאי. נשא את בתו של ר׳ יהודה מאיר ליפסקר, חסיד מקוטנו. עלה לארץ, חי בירושלים ונפטר בה ב־1935.",
+    "הוא האח היחיד שיש ממנו תצלום: הוא מצולם לצד אמו פייגה זיסל בספר הזיכרון."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "תצלום של פייגה זיסל ובנה יעקב",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    }
+   ],
+   "photos": [
+    {
+     "title": "יעקב עם אמו פייגה זיסל",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
+    }
+   ]
+  },
+  {
+   "id": "zew",
+   "name": "זאב וולף ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1863 בערך",
+   "years": "נולד בסביבות 1863",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "איש עשיר מאוד, שנשא בת של חסיד ידוע מוורשה.",
+    "כשהתייצב בפני ועדת הגיוס בלומז׳ה, המושל רצה לגייס אותו דווקא משום שהיה בנה של אישה עשירה. אמו נאבקה חצי שנה והוציאה 50,000 רובל עד שקיבל פטור."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "MyHeritage",
+     "url": "https://www.myheritage.de/names/wolf_bromberg"
+    }
+   ]
+  },
+  {
+   "id": "her",
+   "name": "הרשל צבי ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1866, לפי Geni",
+   "death": "1931, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "נודע ביושרו ובהקמת עסקים גדולים. נשא את בתו של ר׳ לייב שכטר, חסיד אמיד מלודז׳."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "Geni, הרשל צבי ברומברג",
+     "url": "https://www.geni.com/people/Herszel-Tzvi-Bromberg/6000000018386588117"
+    }
+   ]
+  },
+  {
+   "id": "nat",
+   "name": "נתן ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "years": "אוסטרוב, אחר כך ורשה",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "למדן וחסיד אמיד. נשא את בתו של ר׳ חיים שידלובסקי מפיוטרקוב. גר כמה שנים באוסטרוב ואז עבר לוורשה, שם חילק את זמנו בין עסקים לתורה. שנים רבות נציג אגודת ישראל בהנהלת הקהילה.",
+    "לפי ספר הזיכרון, שתי בנות שלו שרדו בפולין ושני בניו הצעירים חיו בישראל."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "ep",
+   "name": "אסתר פרל גולדברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "20 בספטמבר 1858",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "death": "1 במאי 1917",
+   "deathPlace": "ורשה",
+   "years": "20 בספטמבר 1858 – 1 במאי 1917",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "spouses": [
+    "nach"
+   ],
+   "children": [
+    "fgd"
+   ],
+   "stories": [
+    "הבת הבכורה של פייגה זיסל. אם לשישה עשר ילדים, שניהלה את חנות הטקסטיל הגדולה של המשפחה בזמן שבעלה ניהל את הבנק. עברה לוורשה עם פרוץ מלחמת העולם הראשונה.",
+    "ספר הזיכרון מוסר שנפטרה בט׳ באייר תרע״ז, וב־Geni רשום 1 במאי 1917. זה אותו יום בדיוק.",
+    "מילדיה ידועים ב־Geni: וולף, גיטלה, טובה, רבקה, שפרה, מאיר, יעקב, חיים, סנדר, יהודה־משה, לאה, נחמה ואברהם־איציק, שנקרא כשם סבו."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Esther-Perle-Goldberg-Bromberg/6000000000954475620"
+    },
+    {
+     "title": "תצלום של נחמן ואסתר פרל, 1",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
+    },
+    {
+     "title": "תצלום 2",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"
+    }
+   ],
+   "photos": [
+    {
+     "title": "נחמן גולדברג ואסתר פרל, תצלום ראשון",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
+    },
+    {
+     "title": "תצלום שני",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nach",
+   "name": "נחמן גולדברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1857 בערך, לפי גיל 69 בפטירתו",
+   "birthPlace": "טרסטינה, ליד ביאליסטוק",
+   "death": "1926 (תרפ״ו)",
+   "deathPlace": "ורשה",
+   "years": "1857 בערך – 1926",
+   "inOriginalTree": false,
+   "spouses": [
+    "ep"
+   ],
+   "children": [
+    "fgd"
+   ],
+   "stories": [
+    "סוחר, בנקאי וראש הקהילה באוסטרוב עד מלחמת העולם הראשונה. בנם של יהודה ומירקה גולדברג, לפי Geni.",
+    "הזקן: היה ידוע בזקנו הלבן והיפה. כשנאם בבית הכנסת נגד השובתים, הציע רופא השיניים של העיירה לגזור לו חצי זקן כדי שיפסיק לדבר. זה לא קרה.",
+    "החנות הפתוחה: בליל שבת אחד בוורשה ראה חנות של שכן יהודי פתוחה. הוא פרץ בבכי, הכה את ראשו בקיר ולא נרגע עד שהחנות נסגרה.",
+    "כרזת הכינה: בימי המגפה במלחמת העולם הראשונה נתלתה על קיר בית הלבנים שלו כרזה ענקית של כינה, בגרמנית, בפולנית וביידיש, שהזהירה שהיא נושאת מוות מבית לבית.",
+    "התחיל כמתנגד ונעשה מקורב לאדמו״ר יוסף קאליש. היה חבר בחברה קדישא. חתנו, אברהם יעקב פרידמן, למד בישיבת וולוז׳ין והיה חבר ילדות של ביאליק."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "תצלום של נחמן ואסתר פרל, 1",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
+    },
+    {
+     "title": "כרזת הכינה: ספר הזיכרון, עמ׳ 180",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost176.html"
+    },
+    {
+     "title": "הזקן: ספר הזיכרון, עמ׳ 334",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost310.html"
+    },
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Nachman-Goldberg/6000000000954705151"
+    }
+   ],
+   "photos": [
+    {
+     "title": "נחמן גולדברג ואסתר פרל, תצלום ראשון",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042a.jpg"
+    },
+    {
+     "title": "תצלום שני",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost042b.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fgd",
+   "name": "בתם של אסתר פרל ונחמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "ep",
+    "nach"
+   ],
+   "spouses": [
+    "fry"
+   ],
+   "stories": [
+    "אחת משישה עשר הילדים. שמה לא מופיע בספר הזיכרון, רק שם בעלה."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    }
+   ]
+  },
+  {
+   "id": "fry",
+   "name": "אברהם יעקב פרידמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "fgd"
+   ],
+   "stories": [
+    "חתנם של נחמן ואסתר פרל. למד בישיבת וולוז׳ין והיה חבר נעורים של חיים נחמן ביאליק."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    }
+   ]
+  },
+  {
+   "id": "zg",
+   "name": "זלטה גיטלה רייכמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "spouses": [
+    "szl"
+   ],
+   "stories": [
+    "הבת השנייה שמוזכרת בספר הזיכרון, שם בלי שמה הפרטי. השם מ־Geni."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    }
+   ]
+  },
+  {
+   "id": "szl",
+   "name": "שלמה רייכמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "years": "צ׳נסטוחובה",
+   "inOriginalTree": false,
+   "spouses": [
+    "zg"
+   ],
+   "stories": [
+    "איש אמיד מצ׳נסטוחובה."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "name": "מרים ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1853, לפי Geni",
+   "death": "1856, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "לפי Geni נפטרה בילדותה, ולכן ספר הזיכרון אינו מזכיר אותה."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    },
+    {
+     "title": "Geni, מרים ברומברג",
+     "url": "https://www.geni.com/people/Maryam-Bromberg/6000000104931224290"
+    }
+   ]
+  },
+  {
+   "id": "eo",
+   "name": "אסתר הודס ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "20 בינואר 1855",
+   "death": "1855, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "stories": [
+    "לפי Geni נפטרה בשנת לידתה, ולכן ספר הזיכרון אינו מזכיר אותה."
+   ],
+   "sources": [
+    {
+     "title": "Geni",
+     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+    }
+   ]
+  },
+  {
+   "id": "ee",
+   "name": "אליהו אליעזר ברומברג הלוי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1851 בערך",
+   "death": "10 באוגוסט 1930",
+   "deathPlace": "קבור בוורשה, חלקה 4, שורה 18, קבר 11",
+   "years": "1851 בערך – 10 באוגוסט 1930",
+   "lived": "טרספול",
+   "inOriginalTree": true,
+   "parents": [
+    "ay0",
+    "rl"
+   ],
+   "spouses": [
+    "rrad"
+   ],
+   "children": [
+    "tova",
+    "etel",
+    "ay",
+    "chava",
+    "chanb",
+    "shach",
+    "berl",
+    "david"
+   ],
+   "stories": [
+    "במסמכים הוא מופיע כאלי־לייזר. על המצבה בוורשה כתוב שהגיע מטרספול ושחי 79 שנה, ותאריך הפטירה בה זהה לזה שבמסמכי המשפחה. זהו הפרט שקושר את המשפחה לעיירה.",
+    "הוא ורבקה ראדל גידלו שמונה ילדים, מטובה (1871) ועד דוד (1895).",
+    "המסמכים מונים לו 19 נכדים. 14 מהם נספו בשואה, אחד נפטר בילדותו וגורלו של אחד לא ידוע. רק על שלושה ידוע שחיו אחרי המלחמה: אהרון לייב, אלימלך וסורצ׳ה.",
+    "לפי נכדו אברהם היה רב חשוב בחסידות קוצק בטרספול. את עסק הקמח ניהלה בפועל אשתו רבקה."
+   ],
+   "unverified": [
+    "זהות הוריו: העץ המקורי מציין את אברהם יצחק ורבקה לאה. הזיהוי שלהם עם הזוג מאוסטרוב לא הוכח, וספר הזיכרון של אוסטרוב אינו מזכיר בן בשם אליעזר."
+   ],
+   "sources": [
+    {
+     "title": "Find a Grave",
+     "url": "https://www.findagrave.com/memorial/281429431/eliyahu_eliezer_halevi-bromberg"
+    },
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ],
+   "photos": [
+    {
+     "title": "רישום המצבה בוורשה",
+     "url": "https://www.findagrave.com/memorial/281429431/eliyahu_eliezer_halevi-bromberg"
+    }
+   ]
+  },
+  {
+   "id": "rrad",
+   "name": "רבקה ראדל רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1854 בערך",
+   "death": "17 בפברואר 1926",
+   "deathPlace": "פולין",
+   "years": "1854 בערך – 17 בפברואר 1926",
+   "inOriginalTree": true,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "spouses": [
+    "ee"
+   ],
+   "children": [
+    "tova",
+    "etel",
+    "ay",
+    "chava",
+    "chanb",
+    "shach",
+    "berl",
+    "david"
+   ],
+   "stories": [
+    "בתם הבכורה של חנוך ורחל. אם לשמונה ילדים: טובה, אתל, אברהם יצחק, חוה, חנה, שכנא, בערל ודוד. ילדה את הבכורה בסביבות גיל 17 ואת הצעיר בסביבות גיל 41.",
+    "נפטרה ארבע שנים לפני בעלה. אחותה הצעירה חיה־רוחלה הייתה אמו של אברהם בלומנקופף מוורשה.",
+    "ניהלה בעצמה את עסקי הקמח, שקיבלה מאביה חנוך רובינשטיין.",
+    "ב־Geni רשומה שנת פטירה אחרת, 1930, שהיא גם שנת הפטירה של בעלה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "Geni, רבקה ראדל ברומברג",
+     "url": "https://www.geni.com/people/Rywka-Bromberg/6000000019268105624"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "tova",
+   "name": "טובה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1871",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "mkan"
+   ],
+   "children": [
+    "rdk",
+    "josk",
+    "tow"
+   ],
+   "stories": [
+    "במסמכים: טאובה. הבכורה מבין שמונת הילדים.",
+    "היא ושלושת בניה נספו. מתשעת נכדיה ידועים רק שניים ששרדו: רפאל, שנפטר באוקראינה ב־1990, ורפאל (ריי), שנפטר בארצות הברית ב־2018 בגיל 95 בערך."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mkan",
+   "name": "מושקו־הרש קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1871 בערך",
+   "death": "29 ביולי 1942",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "tova"
+   ],
+   "children": [
+    "rdk",
+    "josk",
+    "tow"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rdk",
+   "name": "רובין־דוד קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1889 או 1891",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "tova",
+    "mkan"
+   ],
+   "spouses": [
+    "bfr"
+   ],
+   "children": [
+    "shif",
+    "hen",
+    "raff"
+   ],
+   "stories": [
+    "הבכור מבין שלושת האחים קנטור. נספה עם בתו שפרה ובנו רפאל־פישל. גורלם של אשתו ושל בנו חנוך לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "bfr",
+   "name": "ביילה־פריידלה לבית זוסמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1891",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "spouses": [
+    "rdk"
+   ],
+   "children": [
+    "shif",
+    "hen",
+    "raff"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shif",
+   "name": "שפרה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1913",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rdk",
+    "bfr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "hen",
+   "name": "חנוך קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1916",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "rdk",
+    "bfr"
+   ],
+   "stories": [
+    "נולד ב־1916, השנה שבה נפטר אבי סבתו, חנוך רובינשטיין. כנראה נקרא על שמו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "raff",
+   "name": "רפאל־פישל קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1922",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rdk",
+    "bfr"
+   ],
+   "stories": [
+    "אחד משלושה בני דודים בשם רפאל שנולדו ב־1922–1923, כל אחד לאח אחר. כנראה כולם נקראו על שם אותו קרוב שנפטר. הוא נספה, והשניים האחרים שרדו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "josk",
+   "name": "יוסל קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1895",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "tova",
+    "mkan"
+   ],
+   "spouses": [
+    "pes"
+   ],
+   "children": [
+    "rafk",
+    "twod"
+   ],
+   "stories": [
+    "אשתו פסיה נפטרה ב־1927 והשאירה אותו עם ילדים קטנים. הוא ושתי בנותיו נספו, ובנו רפאל שרד."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "pes",
+   "name": "פסיה לבית ליטווינוביץ׳",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1896",
+   "death": "15 בדצמבר 1927",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "josk"
+   ],
+   "children": [
+    "rafk",
+    "twod"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rafk",
+   "name": "רפאל קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1922",
+   "death": "7 ביולי 1990",
+   "deathPlace": "אוקראינה",
+   "inOriginalTree": false,
+   "parents": [
+    "josk",
+    "pes"
+   ],
+   "stories": [
+    "אחד משלושה בני דודים בשם רפאל שנולדו ב־1922–1923, כל אחד לאח אחר. התייתם מאמו בגיל חמש בערך. אביו ושתי אחיותיו נספו, והוא נפטר באוקראינה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "twod",
+   "name": "שתי בנות",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "josk",
+    "pes"
+   ],
+   "stories": [
+    "בנותיהם של יוסל ופסיה. שמותיהן לא ידועים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "tow",
+   "name": "טוביה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1896",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "tova",
+    "mkan"
+   ],
+   "spouses": [
+    "chp"
+   ],
+   "children": [
+    "ray",
+    "shlk",
+    "rivk"
+   ],
+   "stories": [
+    "נספה עם אשתו חוה וילדיהם שלמה ורבקה. בנם הבכור, רפאל (ריי), שרד."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chp",
+   "name": "חוה לבית פרייז׳רוביץ׳",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1900",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "tow"
+   ],
+   "children": [
+    "ray",
+    "shlk",
+    "rivk"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ray",
+   "name": "רפאל (ריי) קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "4 ביולי 1923",
+   "death": "16 באפריל 2018",
+   "deathPlace": "סינסינטי, אוהיו",
+   "years": "4 ביולי 1923 – 16 באפריל 2018",
+   "inOriginalTree": false,
+   "parents": [
+    "tow",
+    "chp"
+   ],
+   "spouses": [
+    "lyd"
+   ],
+   "stories": [
+    "אחד משלושה בני דודים בשם רפאל שנולדו ב־1922–1923, כל אחד לאח אחר. הוריו, אחיו שלמה ואחותו רבקה נספו. הוא הגיע לארצות הברית, שם נקרא ריי.",
+    "חי בסינסינטי שבאוהיו. אשתו לידיה נפטרה לפניו. מודעת הפטירה מאשרת את התאריך שבמסמכי המשפחה, ומוסיפה את יום הלידה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "בית הלוויות Weil Kahn, סינסינטי: מודעת הפטירה",
+     "url": "https://www.weilkahnfuneralhome.com/obituaries/Ray-Kantor-17288/"
+    }
+   ]
+  },
+  {
+   "id": "lyd",
+   "name": "לידיה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "ray"
+   ],
+   "stories": [
+    "אשתו של ריי. נפטרה לפניו, לפי מודעת הפטירה שלו."
+   ],
+   "sources": [
+    {
+     "title": "בית הלוויות Weil Kahn, סינסינטי: מודעת הפטירה",
+     "url": "https://www.weilkahnfuneralhome.com/obituaries/Ray-Kantor-17288/"
+    }
+   ]
+  },
+  {
+   "id": "shlk",
+   "name": "שלמה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1924",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "tow",
+    "chp"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rivk",
+   "name": "רבקה קנטור",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1929",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "tow",
+    "chp"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "etel",
+   "name": "אתל פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1874",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "enf"
+   ],
+   "children": [
+    "ziv",
+    "lea",
+    "abf",
+    "elim",
+    "yeh",
+    "faj",
+    "shf",
+    "mof"
+   ],
+   "stories": [
+    "אם לשמונה. היא ושבעה מילדיה נספו, ורק אלימלך נותר.",
+    "בתה לאה נישאה לבערל, אחיה של אתל."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "enf",
+   "name": "אנוך (חנוך) פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1877 בערך",
+   "death": "31 באוקטובר 1936",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "etel"
+   ],
+   "children": [
+    "ziv",
+    "lea",
+    "abf",
+    "elim",
+    "yeh",
+    "faj",
+    "shf",
+    "mof"
+   ],
+   "stories": [
+    "נפטר שלוש שנים לפני המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ziv",
+   "name": "צביה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1897 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "stories": [
+    "לפי מסמכי המשפחה גם בעלה, ששמו לא ידוע, נספה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "lea",
+   "name": "לאה ברומברג לבית פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1900 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "spouses": [
+    "berl"
+   ],
+   "children": [
+    "lbs"
+   ],
+   "stories": [
+    "נישאה לדודה בערל ברומברג, אחיה של אמה. הוא היה מבוגר ממנה בכשבע שנים. לבנם היחיד, שנולד ב־1938, אין שם במסמכים וגורלו לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "lbs",
+   "name": "בנם של בערל ולאה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1938",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "lea",
+    "berl"
+   ],
+   "stories": [
+    "שמו לא ידוע. היה בן שנה בערך בפרוץ המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "abf",
+   "name": "אברהם פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1902 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "elim",
+   "name": "אלימלך פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1905",
+   "death": "1 באוקטובר 1991",
+   "deathPlace": "ישראל",
+   "lived": "כפר פינס ואחר כך נהריה",
+   "inOriginalTree": true,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "spouses": [
+    "manf"
+   ],
+   "children": [
+    "chf",
+    "dani",
+    "esf"
+   ],
+   "stories": [
+    "היחיד מבין שמונת ילדיהם של אתל ואנוך שידוע שחי אחרי המלחמה. עלה לארץ ונפטר בגיל 86 בערך.",
+    "קנה למשפחת ברומברג עז וגדייה כדי לעזור בפרנסה, וסייע להם ברכישת דירה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "manf",
+   "name": "מניה (מלכה) פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1914",
+   "death": "7 בינואר 1986",
+   "deathPlace": "ישראל",
+   "lived": "כפר פינס",
+   "inOriginalTree": true,
+   "spouses": [
+    "elim"
+   ],
+   "children": [
+    "chf",
+    "dani",
+    "esf"
+   ],
+   "stories": [
+    "בעץ המקורי שמה מניה, ובמסמכים מלכה.",
+    "בחופשות התארחו אצלה ואצל אלימלך ילדיהם של אהרון ושרה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "yeh",
+   "name": "יהושע פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1906 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "spouses": [
+    "yehu"
+   ],
+   "stories": [
+    "לפי מסמכי המשפחה, אשתו יהודית נפטרה ב־1991."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yehu",
+   "name": "יהודית",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1919",
+   "death": "1991",
+   "inOriginalTree": false,
+   "spouses": [
+    "yeh"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "faj",
+   "name": "פייגה פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1911 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shf",
+   "name": "שכנא פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1917 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mof",
+   "name": "משה פינקלשטיין",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1920 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chf",
+   "name": "חנוך",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "elim",
+    "manf"
+   ]
+  },
+  {
+   "id": "dani",
+   "name": "דני",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1942",
+   "death": "12 בספטמבר 2017",
+   "deathPlace": "ישראל",
+   "inOriginalTree": true,
+   "parents": [
+    "elim",
+    "manf"
+   ],
+   "stories": [
+    "שמו המלא במסמכים: אברהם־יעקב־דני פינקלשטיין."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "esf",
+   "name": "אסתר",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1946",
+   "death": "2 באוקטובר 2022",
+   "deathPlace": "ישראל",
+   "inOriginalTree": true,
+   "parents": [
+    "elim",
+    "manf"
+   ],
+   "stories": [
+    "במסמכים: אסתר טיקטינסקי."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ay",
+   "name": "אברהם יצחק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1879",
+   "death": "31 באוגוסט 1936",
+   "deathPlace": "פולין",
+   "years": "1879 – 31 באוגוסט 1936",
+   "lived": "בריסק ואחר כך ורשה",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "zl"
+   ],
+   "children": [
+    "mic",
+    "al"
+   ],
+   "stories": [
+    "במסמכים: אברהם־איציק. נקרא ככל הנראה על שם סבו, אברהם יצחק הלוי.",
+    "נפטר ב־31 באוגוסט 1936. נכדו אברהם, שנולד ב־1941, נושא את שמו.",
+    "סיטונאי קמח. קנה קמח מכל רחבי פולין וסיפק אותו למאפיות ורשה בעגלות רתומות לסוסים. לפי המשפחה, העסק החל בזיכיון לאספקה לצבא הצאר. הוא נקלע למשבר בשנים שלפני המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "zl",
+   "name": "זלאטא שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "birth": "1878 בערך",
+   "death": "8 בנובמבר 1937",
+   "deathPlace": "פולין",
+   "years": "1878 בערך – 8 בנובמבר 1937",
+   "lived": "בריסק ואחר כך ורשה",
+   "inOriginalTree": true,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "spouses": [
+    "ay"
+   ],
+   "children": [
+    "mic",
+    "al"
+   ],
+   "stories": [
+    "נפטרה כארבעה עשר חודשים אחרי בעלה. בנה הבכור אהרון לייב נושא את שמו של סבה, אהרון לייב פיזיץ.",
+    "בתם של ישראל מרדכי שיין וחסיה לבית פיזיץ. לפי נכדה אברהם הייתה בת 57 במותה, כלומר ילידת 1880 בערך. המסמכים מציינים 1878."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "mic",
+   "name": "מיכאל ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1914 בערך",
+   "birthPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
+   "lived": "נובוליפי 40, ורשה",
+   "inOriginalTree": true,
+   "parents": [
+    "ay",
+    "zl"
+   ],
+   "stories": [
+    "במסמכים: מרדכי, הוא מיכאל. במסמכים מופיע לצד שמו בסוגריים גם הכינוי ״חולע״.",
+    "ייתכן שנקרא על שם סבו, ישראל מרדכי שיין. היה בן 25 בערך בפרוץ המלחמה.",
+    "נשאר בוורשה כשאהרון נמלט לבריסק, ומאז אבדו עקבותיו. בדף העד רשומה כתובתו ברחוב נובוליפי 40."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף העד של מיכאל ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/10606586"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "al",
+   "name": "אהרון לייב ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "10 במרץ 1910",
+   "birthPlace": "בריסק (ברסט־ליטובסק)",
+   "death": "6 בספטמבר 1997",
+   "deathPlace": "ישראל",
+   "years": "10 במרץ 1910 – 6 בספטמבר 1997",
+   "lived": "ורשה, שצ׳צ׳ין, באר יעקב וחולון",
+   "inOriginalTree": true,
+   "parents": [
+    "ay",
+    "zl"
+   ],
+   "spouses": [
+    "sarh"
+   ],
+   "children": [
+    "zah",
+    "avr"
+   ],
+   "stories": [
+    "נושא את שמו של אהרון לייב פיזיץ, אבי סבתו חסיה.",
+    "כשפרצה המלחמה היה בן 29 בערך, אחרי מות שני הוריו. אחיו היחיד מיכאל נספה, וכך גם דודיו שכנר, בערל ודוד ודודותיו טובה ואתל.",
+    "נפטר בישראל כעשרה חודשים אחרי אשתו שרה.",
+    "בשבוע השני למלחמה ברח ברגל מוורשה לבריסק, אל דודתו אסתר. ב־1940 הוגלה עם שרה לסמנובקה שבסיביר, שם כרת עצים.",
+    "לילה אחד נתקעה רגלו בין קורות בשלג, והמגף נשאר בפנים. שני עגלונים שפינה להם את הדרך חזרו, עיסו את רגלו בוודקה והצילו אותה.",
+    "בקזחסטן גויס לעבודה בברנאול ואחר כך במפעל מוקשים בקרגנדה. בשצ׳צ׳ין ניהל את מחסן הבדים של קואופרטיב חייטים. המשפחה עלתה ב־3 במרץ 1949.",
+    "ברשימה מהמחוז של שצ׳צ׳ין רשומה ורשה כמקום הלידה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "ארכיון ארולסן: רשימת שצ׳צ׳ין, שורה 123",
+     "url": "https://collections.arolsen-archives.org/en/document/78786752"
+    }
+   ]
+  },
+  {
+   "id": "sarh",
+   "name": "שרה חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "birth": "20 ביוני 1916",
+   "birthPlace": "ורשה",
+   "death": "30 באוקטובר 1996",
+   "deathPlace": "ישראל",
+   "years": "20 ביוני 1916 – 30 באוקטובר 1996",
+   "inOriginalTree": true,
+   "parents": [
+    "shm",
+    "riv"
+   ],
+   "spouses": [
+    "al"
+   ],
+   "children": [
+    "zah",
+    "avr"
+   ],
+   "stories": [
+    "אשתו של אהרון לייב. בנם אברהם נולד ב־1941, בזמן המלחמה.",
+    "בתם הצעירה של שמואל ורבקה. עבדה במפעל הממתקים של דודתה גוצ׳ה ובעלה אדק, ונישאה לאהרון לייב בוורשה במרץ 1939. הם פתחו חנות מעדנים.",
+    "ב־1940 הוגלו מבריסק לסמנובקה שבסיביר. יום אחד הלכה לאיבוד ביער, ומנהל המחנה שלח רוכבים שירו באוויר. היא ענתה להם בצעקת טרזן, שלמדה מבני דודיה בוורשה, וכך נמצאה.",
+    "מסיביר עברו לאזור אלמטה בקזחסטן. אהרון גויס לעבודה רחוקה, והיא פרנסה את המשפחה במסחר בשוק. אחרי המלחמה הגיעו לשצ׳צ׳ין, וב־3 במרץ 1949 נחתו בלוד. גרו בבאר יעקב ואחר כך בחולון."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "avr",
+   "name": "אברהם ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "9 בפברואר 1941",
+   "birthPlace": "סמנובקה, סיביר",
+   "death": "2019",
+   "years": "9 בפברואר 1941 – 2019",
+   "inOriginalTree": true,
+   "parents": [
+    "al",
+    "sarh"
+   ],
+   "spouses": [
+    "anat"
+   ],
+   "children": [
+    "dror",
+    "rin",
+    "yar"
+   ],
+   "stories": [
+    "בנם של אהרון לייב ושרה. נקרא כנראה על שם סבו אברהם יצחק, שנפטר חמש שנים לפני שנולד.",
+    "נולד במחנה הגולים סמנובקה. עלה עם משפחתו ב־3 במרץ 1949, למד בחולון, שירת בגולני ועשה דוקטורט במכון ויצמן.",
+    "כתב את הזיכרונות ״שנים ראשונות״, שמהם באים רוב הסיפורים על הענף הזה, ומסר ליד ושם ארבעה דפי עד: על רבקה, מקס, פלה ומיכאל."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "anat",
+   "name": "ענת בידל",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "avr"
+   ],
+   "children": [
+    "dror",
+    "rin",
+    "yar"
+   ]
+  },
+  {
+   "id": "zah",
+   "name": "זהבה נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "al",
+    "sarh"
+   ],
+   "spouses": [
+    "hag"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ]
+  },
+  {
+   "id": "hag",
+   "name": "חגי נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "kna",
+    "kpn"
+   ],
+   "spouses": [
+    "zah"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ]
+  },
+  {
+   "id": "chava",
+   "name": "חוה חרי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1883",
+   "death": "6 בינואר 1917",
+   "deathPlace": "פולין",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "chch"
+   ],
+   "children": [
+    "yos",
+    "bej",
+    "sor",
+    "ashd"
+   ],
+   "stories": [
+    "נפטרה בראשית 1917, באמצע מלחמת העולם הראשונה, בת 34 לכל היותר. השאירה ילדים קטנים, ובהם אשר־דוד בן שלוש או ארבע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chch",
+   "name": "חיים חרו (חרי)",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1880",
+   "death": "9 ביוני 1922",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "chava"
+   ],
+   "children": [
+    "yos",
+    "bej",
+    "sor",
+    "ashd"
+   ],
+   "stories": [
+    "נפטר חמש שנים אחרי אשתו. במסמכים שם המשפחה מופיע בשתי צורות: חרו וחרי."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "bej",
+   "name": "ביילה־ציבייה חרי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1904",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "chava",
+    "chch"
+   ],
+   "spouses": [
+    "chc2"
+   ],
+   "children": [
+    "nis"
+   ],
+   "stories": [
+    "נישאה לחיים חרי, ששמו זהה לשם אביה. כנראה היה קרוב משפחה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chc2",
+   "name": "חיים חרו (חרי)",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1900",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "spouses": [
+    "bej"
+   ],
+   "children": [
+    "nis"
+   ],
+   "stories": [
+    "נושא את אותו שם כמו חותנו. לפי מקור אחד גורלו לא ידוע, ולפי אחר נספה בשואה עם משפחתו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nis",
+   "name": "ניסן חרי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1932",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "bej",
+    "chc2"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "sor",
+   "name": "סורצ׳ה אלמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "24 בספטמבר 1909",
+   "birthPlace": "פולין",
+   "death": "30 בדצמבר 2007",
+   "deathPlace": "ישראל",
+   "years": "24 בספטמבר 1909 – 30 בדצמבר 2007",
+   "inOriginalTree": true,
+   "parents": [
+    "chava",
+    "chch"
+   ],
+   "spouses": [
+    "szen",
+    "moal"
+   ],
+   "children": [
+    "ava",
+    "sha"
+   ],
+   "stories": [
+    "שרה לבית חרי. נולדה בערב יום כיפור תר״ע. התייתמה מאמה בגיל שבע ומאביה בגיל שתים עשרה.",
+    "בעלה הראשון, שמואל שיינגרוס, מת בסיביר ב־1942, ולכן נראה שהמשפחה ניצלה מזרחה, בברית המועצות. אחותה ואחיה, שנשארו, נספו עם משפחותיהם.",
+    "נישאה שנית למשה אלמן, שנפטר באנגליה ב־1964. נפטרה בישראל בגיל 98.",
+    "היא, בעלה שמואל ובתם הוגלו לסמנובקה יחד עם אהרון ושרה, ונשארו שם אחרי שמשפחת ברומברג עזבה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "szen",
+   "name": "שמואל שיינגרוס",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1906",
+   "death": "1942",
+   "deathPlace": "סיביר",
+   "inOriginalTree": false,
+   "spouses": [
+    "sor"
+   ],
+   "children": [
+    "ava"
+   ],
+   "stories": [
+    "מת בסיביר ב־1942, כשבתו הייתה פעוטה.",
+    "עבד במחסן במחנה סמנובקה. לקח הביתה חופן חיטה כדי לבשל לבתו, שסבלה מתת תזונה. הוא נתפס, נכלא ומת בכלא כעבור שנה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "moal",
+   "name": "משה אלמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1897 בערך",
+   "death": "8 במרץ 1964",
+   "deathPlace": "אנגליה",
+   "inOriginalTree": false,
+   "spouses": [
+    "sor"
+   ],
+   "children": [
+    "sha"
+   ],
+   "stories": [
+    "בעלה השני של סורצ׳ה. נפטר באנגליה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ava",
+   "name": "אווה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "sor",
+    "szen"
+   ]
+  },
+  {
+   "id": "sha",
+   "name": "שלום",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1950",
+   "death": "2020",
+   "inOriginalTree": true,
+   "parents": [
+    "sor",
+    "moal"
+   ],
+   "stories": [
+    "שמו המלא במסמכים: שולם־נחמן אלמן."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ashd",
+   "name": "אשר־דוד חרי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1913",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "chava",
+    "chch"
+   ],
+   "spouses": [
+    "ashw"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ashw",
+   "name": "אשתו וילדם",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "ashd"
+   ],
+   "stories": [
+    "שמותיהם לא ידועים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yos",
+   "name": "יוסף פלד",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "chava",
+    "chch"
+   ],
+   "children": [
+    "isr",
+    "chay",
+    "amn"
+   ]
+  },
+  {
+   "id": "isr",
+   "name": "ישראל",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "yos"
+   ]
+  },
+  {
+   "id": "chay",
+   "name": "חיה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "yos"
+   ]
+  },
+  {
+   "id": "amn",
+   "name": "אמנון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "yos"
+   ]
+  },
+  {
+   "id": "chanb",
+   "name": "חנה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1887",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "stories": [
+    "בת שלא הופיעה בעץ המקורי. אין שום פרט עליה מלבד שנת הלידה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shach",
+   "name": "שכנר ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1890",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "ita"
+   ],
+   "children": [
+    "rivb"
+   ],
+   "stories": [
+    "במסמכים: שכנא. נספה עם אשתו איטה ובתם רבקה, שהייתה בת 12 בפרוץ המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ita",
+   "name": "איטה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1893",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "shach"
+   ],
+   "children": [
+    "rivb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rivb",
+   "name": "רבקה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1927",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "shach",
+    "ita"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "berl",
+   "name": "בערל ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1893",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "lea"
+   ],
+   "children": [
+    "lbs"
+   ],
+   "stories": [
+    "במסמכים: ברקו. נשא לאישה את אחייניתו לאה פינקלשטיין, בתה של אחותו אתל."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "david",
+   "name": "דוד ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1895",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "spouses": [
+    "chd"
+   ],
+   "children": [
+    "yl"
+   ],
+   "stories": [
+    "הצעיר מבין שמונת האחים. בנו יהודה־לייב נפטר ב־1937, בן שלוש. דוד ואשתו חוה נספו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chd",
+   "name": "חוה",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "david"
+   ],
+   "children": [
+    "yl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yl",
+   "name": "יהודה־לייב ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1934",
+   "death": "1937",
+   "inOriginalTree": false,
+   "parents": [
+    "david",
+    "chd"
+   ],
+   "stories": [
+    "נפטר בן שלוש, שנתיים לפני המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yael",
+   "name": "יעל נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "yoav"
+   ]
+  },
+  {
+   "id": "yoav",
+   "name": "יואב נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "zah",
+    "hag"
+   ],
+   "spouses": [
+    "yael"
+   ]
+  },
+  {
+   "id": "tam",
+   "name": "תמר נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "uri"
+   ]
+  },
+  {
+   "id": "uri",
+   "name": "אורי נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "zah",
+    "hag"
+   ],
+   "spouses": [
+    "tam"
+   ]
+  },
+  {
+   "id": "alon",
+   "name": "אלון נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "zah",
+    "hag"
+   ],
+   "spouses": [
+    "dina"
+   ]
+  },
+  {
+   "id": "dina",
+   "name": "דינה נתיב",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "alon"
+   ]
+  },
+  {
+   "id": "rchl",
+   "name": "רחלי ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "dror"
+   ]
+  },
+  {
+   "id": "dror",
+   "name": "דרור ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "avr",
+    "anat"
+   ],
+   "spouses": [
+    "rchl"
+   ]
+  },
+  {
+   "id": "rin",
+   "name": "רינת נבו",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "avr",
+    "anat"
+   ],
+   "spouses": [
+    "ita2"
+   ]
+  },
+  {
+   "id": "ita2",
+   "name": "איתי נבו",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "spouses": [
+    "rin"
+   ]
+  },
+  {
+   "id": "yar",
+   "name": "ירון ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "avr",
+    "anat"
+   ],
+   "spouses": [
+    "dana"
+   ]
+  },
+  {
+   "id": "dana",
+   "name": "דנה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "yar"
+   ]
+  },
+  {
+   "id": "pizi",
+   "name": "אהרון לייב פיזיץ",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "children": [
+    "chas"
+   ]
+  },
+  {
+   "id": "im",
+   "name": "ישראל מרדכי שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "spouses": [
+    "chas"
+   ],
+   "children": [
+    "zl",
+    "est",
+    "aber",
+    "eli",
+    "sars"
+   ]
+  },
+  {
+   "id": "chas",
+   "name": "חסיה פיזיץ",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "pizi"
+   ],
+   "spouses": [
+    "im"
+   ],
+   "children": [
+    "zl",
+    "est",
+    "aber",
+    "eli",
+    "sars"
+   ]
+  },
+  {
+   "id": "est",
+   "name": "אסתר וולובלסקי",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "lived": "בריסק",
+   "inOriginalTree": true,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "stories": [
+    "אהרון לייב מצא אצלה מקלט בספטמבר 1939. בעצתה שלח שליח להביא את שרה מוורשה."
+   ],
+   "unverified": [
+    "קרבה לשלום וולובלסקי, יליד בריסק 1903, שהקים את מרכז וולובלסקי בתל אביב. אברהם כתב שזו אותה משפחה, אך הקשר המדויק לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "אנציקלופדיית תדהר: שלום וולובלסקי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1514"
+    }
+   ]
+  },
+  {
+   "id": "aber",
+   "name": "אברהם בער שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "children": [
+    "eiz"
+   ]
+  },
+  {
+   "id": "eli",
+   "name": "אליעזר שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "lived": "הרצליה",
+   "inOriginalTree": true,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "children": [
+    "mena",
+    "lch",
+    "fri",
+    "bat",
+    "mash"
+   ],
+   "stories": [
+    "אחיה של זלאטא. חי בהרצליה ונישא פעמיים. מהנישואים הראשונים נולדו מנחם, לחיים ופרידה, ומהשניים בתיה ומאשה."
+   ],
+   "unverified": [
+    "השם יפה שנשאו בניו הוא כנראה תרגום של שיין."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "sars",
+   "name": "שרה שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "children": [
+    "mos"
+   ]
+  },
+  {
+   "id": "eiz",
+   "name": "אייזיק שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "lived": "תל אביב",
+   "inOriginalTree": true,
+   "parents": [
+    "aber"
+   ],
+   "spouses": [
+    "yona"
+   ],
+   "children": [
+    "dsh"
+   ],
+   "stories": [
+    "בן דודו של אהרון לייב. אהרון ושרה ביקרו אצלו ואצל יונה לעיתים קרובות אחרי העלייה."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "yona",
+   "name": "יונה שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "lived": "תל אביב",
+   "inOriginalTree": true,
+   "spouses": [
+    "eiz"
+   ],
+   "children": [
+    "dsh"
+   ],
+   "stories": [
+    "לפי הזיכרונות הייתה בנעוריה מלכת היופי של יהודי ורשה."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "mena",
+   "name": "מנחם יפה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "eli"
+   ]
+  },
+  {
+   "id": "lch",
+   "name": "לחיים יפה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "eli"
+   ],
+   "children": [
+    "rami",
+    "dal"
+   ],
+   "unverified": [
+    "ייתכן ששמו היה חיים. הכתיב ״לחיים״ מופיע גם בעץ המקורי וגם בזיכרונות."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "fri",
+   "name": "פרידה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "eli"
+   ]
+  },
+  {
+   "id": "bat",
+   "name": "בתיה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "eli"
+   ]
+  },
+  {
+   "id": "mash",
+   "name": "מאשה לנדמן",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "eli"
+   ]
+  },
+  {
+   "id": "mos",
+   "name": "משה גבירצמן",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "sars"
+   ],
+   "children": [
+    "shos"
+   ]
+  },
+  {
+   "id": "dsh",
+   "name": "דוד שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "eiz",
+    "yona"
+   ],
+   "spouses": [
+    "hsh"
+   ],
+   "children": [
+    "yossi",
+    "ruch"
+   ]
+  },
+  {
+   "id": "hsh",
+   "name": "חנה שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "dsh"
+   ],
+   "children": [
+    "yossi",
+    "ruch"
+   ]
+  },
+  {
+   "id": "rami",
+   "name": "רמי",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "lch"
+   ]
+  },
+  {
+   "id": "dal",
+   "name": "דליה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "lch"
+   ]
+  },
+  {
+   "id": "shos",
+   "name": "שושנה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "mos"
+   ]
+  },
+  {
+   "id": "yossi",
+   "name": "יוסי",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "dsh",
+    "hsh"
+   ]
+  },
+  {
+   "id": "ruch",
+   "name": "רוחלה",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "dsh",
+    "hsh"
+   ]
+  },
+  {
+   "id": "elh",
+   "name": "אליעזר חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "inOriginalTree": true,
+   "spouses": [
+    "rah"
+   ],
+   "children": [
+    "shm"
+   ],
+   "stories": [
+    "לפי הזיכרונות היה בנקאי, וזה כנראה מקור השם חלפין. שמו הפרטי מופיע רק בעץ המקורי."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "rah",
+   "name": "רחל חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "elh"
+   ],
+   "children": [
+    "shm"
+   ]
+  },
+  {
+   "id": "zvi",
+   "name": "צבי באומן",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "inOriginalTree": true,
+   "spouses": [
+    "sho"
+   ],
+   "children": [
+    "riv",
+    "gut",
+    "man",
+    "sarb"
+   ],
+   "stories": [
+    "ניהל תזמורת שליוותה סרטים אילמים באולמות הקולנוע של ורשה. נכדו מקס ניגן בה בתופים."
+   ],
+   "unverified": [
+    "ברשימה מאחרי המלחמה הסב של שרה רשום בשם הרש. כנראה זהו צבי, כי הסב השני נקרא אליעזר."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "יד ושם: דף העד של רבקה חלפין",
+     "url": "https://collections.yadvashem.org/he/names/10606584"
+    }
+   ]
+  },
+  {
+   "id": "sho",
+   "name": "שושנה באומן",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "spouses": [
+    "zvi"
+   ],
+   "children": [
+    "riv",
+    "gut",
+    "man",
+    "sarb"
+   ],
+   "stories": [
+    "שמה מופיע גם בדף העד של בתה רבקה, שנולדה בוורשה ב־1879."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של רבקה חלפין",
+     "url": "https://collections.yadvashem.org/he/names/10606584"
+    }
+   ]
+  },
+  {
+   "id": "shm",
+   "name": "שמואל חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "death": "1918",
+   "inOriginalTree": true,
+   "parents": [
+    "elh",
+    "rah"
+   ],
+   "spouses": [
+    "riv"
+   ],
+   "children": [
+    "sarh",
+    "max",
+    "fela"
+   ],
+   "stories": [
+    "שמו המלא היה משלשצ׳ינר חלפין. הוא ניהל בנק יהודי קטן בוורשה.",
+    "לפי הסיפור המשפחתי, רבני הקהילה הוסיפו את השם חלפין בגלל העיסוק: אביו היה בנקאי. אחרי מותו ב־1918 הורע מצב המשפחה, ושרה יצאה לעבוד מיד אחרי בית הספר היסודי."
+   ],
+   "unverified": [
+    "מוצא המשפחה מפלוצק: השם הנדיר Masalszczyner מופיע ברשימות השמות של פלוצק וורשה, ובשתיהן מופיע גם Chalfin. לא נמצאה רשומה שמוכיחה זאת."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "רשימת שמות המשפחה בפלוצק, JRI-Poland",
+     "url": "https://jri-poland.org/town/plock/plock-surnames-list/"
+    }
+   ]
+  },
+  {
+   "id": "riv",
+   "name": "רבקה חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "birth": "1879",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "Chłodna 38, ורשה",
+   "inOriginalTree": true,
+   "parents": [
+    "zvi",
+    "sho"
+   ],
+   "spouses": [
+    "shm"
+   ],
+   "children": [
+    "sarh",
+    "max",
+    "fela"
+   ],
+   "stories": [
+    "נקראה גם רגינה. בתם של צבי ושושנה באומן, אלמנתו של שמואל ואם לפלה, מקס ושרה.",
+    "גרה עם בנה מקס ברחוב חלודנה 38, ונשארה בגטו ורשה. לפי דף העד שמסר נכדה אברהם, נספתה בין 1941 ל־1944."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של רבקה חלפין",
+     "url": "https://collections.yadvashem.org/he/names/10606584"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "name": "גוטשה",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "zvi",
+    "sho"
+   ],
+   "spouses": [
+    "edk"
+   ],
+   "stories": [
+    "גוצ׳ה ובעלה אדק היו בעלים של מפעל ממתקים קטן בוורשה, ואחייניתם שרה עבדה בו. ילדיהם נזכרים במכתב מדצמבר 1940, בלי שמות."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "edk",
+   "name": "אדק",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "gut"
+   ],
+   "stories": [
+    "בעלה של גוצ׳ה ושותפה במפעל הממתקים בוורשה. שם המשפחה לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "man",
+   "name": "מניה בורנשטיין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "zvi",
+    "sho"
+   ],
+   "children": [
+    "kiki",
+    "syd",
+    "pepe"
+   ]
+  },
+  {
+   "id": "sarb",
+   "name": "שרה",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "zvi",
+    "sho"
+   ],
+   "children": [
+    "reiz"
+   ]
+  },
+  {
+   "id": "max",
+   "name": "מקס חלפין",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "birth": "22 במרץ 1906",
+   "birthPlace": "ורשה",
+   "death": "28 במרץ 1945, בשואה",
+   "deathPlace": "שדה התעופה בפוקינג, בוואריה",
+   "fate": "murdered in the Holocaust",
+   "lived": "Chłodna 38, ורשה",
+   "inOriginalTree": true,
+   "parents": [
+    "shm",
+    "riv"
+   ],
+   "stories": [
+    "שמו המלא במסמכים: מקסימיליאן משלשצ׳ינר חלפין (Maksymilian Masalszczyner vel Chałfin).",
+    "היה מתופף בתזמורת של סבו צבי באומן, שליוותה סרטים אילמים.",
+    "בסתיו 1939 ליווה את אחותו שרה מוורשה לבריסק. היא התחננה שיישאר, אך הוא חזר כדי לדאוג לאמם האלמנה ולאחותם פלה. מכתבו מדצמבר 1940 היה אות החיים האחרון מהמשפחה, ושרה שמרה אותו כל חייה.",
+    "ב־1942 פורסמה בעיתון Gazeta Żydowska הודעה על ביטול טופס רישום שלו, מספר 64347, מגטו ורשה. אחר כך היה אסיר בפלאשוב, מספר 26197, והגיע לפלוסנבירג ב־6 בפברואר 1945, מספר 47613.",
+    "תעודת הפטירה, מס׳ 114, הונפקה ב־10 בדצמבר 1946. המקום מתאים למחנה המשנה קירכהאם, שבו כ־400 אסירים בנו מסלול לשדה התעופה. 96 מהם מתו מרעב וממחלות."
+   ],
+   "unverified": [
+    "מקום הקבורה: 95 אסירים נקברו ליד פוקינג, ומאוחר יותר הועברו לבית הקברות של מחנה פלוסנבירג. סביר שמקס ביניהם, אך שמו לא נמצא ברשימה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של מקס חלפין",
+     "url": "https://collections.yadvashem.org/he/names/13908349"
+    },
+    {
+     "title": "ארכיון ארולסן: כרטיס האסיר של מקס",
+     "url": "https://collections.arolsen-archives.org/en/document/10942376"
+    },
+    {
+     "title": "ארכיון ארולסן: תעודת הפטירה של מקס",
+     "url": "https://collections.arolsen-archives.org/en/document/10942375"
+    },
+    {
+     "title": "מאגר גטו ורשה: Maksymilian Masalszczyner",
+     "url": "https://getto.pl/en/People/M/Masalszczyner-Maksymilian-Unknown"
+    },
+    {
+     "title": "אתר ההנצחה פלוסנבירג: מחנה המשנה קירכהאם",
+     "url": "https://www.gedenkstaette-flossenbuerg.de/en/history/satellite-camps/kirchham"
+    },
+    {
+     "title": "בית ההיסטוריה הבווארית: בית הקברות בפוקינג־ולדשטט",
+     "url": "https://hdbg.eu/juedisches_leben/friedhof/pocking-waldstadt-kz-friedhof-und-gedenkstaette/469"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "fela",
+   "name": "פלה גלר",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "birth": "1903",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": true,
+   "parents": [
+    "shm",
+    "riv"
+   ],
+   "spouses": [
+    "heg"
+   ],
+   "children": [
+    "rom"
+   ],
+   "stories": [
+    "הבכורה מבין ילדי שמואל ורבקה. נישאה להנריק גלר.",
+    "נשארה בוורשה. הקשר איתה אבד בדצמבר 1940, ולפי דף העד נספתה בין 1941 ל־1944."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של פלה גלר",
+     "url": "https://collections.yadvashem.org/he/names/10606585"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "heg",
+   "name": "הנריק גלר",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "spouses": [
+    "fela"
+   ],
+   "children": [
+    "rom"
+   ],
+   "stories": [
+    "בעלה של פלה. נזכר בזיכרונות ובדף העד שלה. לא נמצא עליו רישום נפרד."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "יד ושם: דף העד של פלה גלר",
+     "url": "https://collections.yadvashem.org/he/names/10606585"
+    }
+   ]
+  },
+  {
+   "id": "kiki",
+   "name": "קיקי",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "man"
+   ]
+  },
+  {
+   "id": "syd",
+   "name": "סידניי",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "man"
+   ]
+  },
+  {
+   "id": "pepe",
+   "name": "פפה",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "inOriginalTree": true,
+   "parents": [
+    "man"
+   ]
+  },
+  {
+   "id": "reiz",
+   "name": "רייזלה",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "female",
+   "inOriginalTree": true,
+   "parents": [
+    "sarb"
+   ]
+  },
+  {
+   "id": "rom",
+   "name": "רומק גלר",
+   "branch": "חלפין, באומן וגלר",
+   "sex": "male",
+   "birth": "1936 בערך",
+   "fate": "unknown",
+   "inOriginalTree": true,
+   "parents": [
+    "fela",
+    "heg"
+   ],
+   "stories": [
+    "אחיינה של שרה כתב שלפלה ולהנריק היה בפרוץ המלחמה ״רומק בת השלוש״. דף העד של פלה מציין ילד אחד, ואין רישום נפרד."
+   ],
+   "unverified": [
+    "רומק נשארה בוורשה עם אמה, ולכן סביר שנספתה. בעץ המקורי המין לא מצוין, ורומק הוא בדרך כלל שם של בן."
+   ],
+   "sources": [
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "יד ושם: דף העד של פלה גלר",
+     "url": "https://collections.yadvashem.org/he/names/10606585"
+    }
+   ]
+  },
+  {
+   "id": "chan",
+   "name": "חנוך רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1838 בערך",
+   "death": "13 בפברואר 1916",
+   "deathPlace": "פולין",
+   "years": "1838 בערך – 13 בפברואר 1916",
+   "inOriginalTree": true,
+   "spouses": [
+    "rach"
+   ],
+   "children": [
+    "rrad",
+    "ecr",
+    "chl",
+    "mw",
+    "hud",
+    "chr2"
+   ],
+   "stories": [
+    "אבי ענף רובינשטיין. לו ולרחל נולדו שישה ילדים: רבקה, אטלה־צירלה, חנה־לאה, מאיר־וולף, הודס וחיה־רוחלה.",
+    "נפטר ב־13 בפברואר 1916, באמצע מלחמת העולם הראשונה ושנתיים אחרי אשתו. באותה שנה נולד נינו חנוך קנטור, כנראה על שמו.",
+    "לפי הזיכרונות, עסק הקמח של המשפחה התחיל אצלו ועבר לבתו רבקה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    }
+   ]
+  },
+  {
+   "id": "rach",
+   "name": "רחל רובינשטיין לבית ביילקין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1840 בערך",
+   "death": "1914",
+   "deathPlace": "פולין",
+   "inOriginalTree": true,
+   "spouses": [
+    "chan"
+   ],
+   "children": [
+    "rrad",
+    "ecr",
+    "chl",
+    "mw",
+    "hud",
+    "chr2"
+   ],
+   "stories": [
+    "במסמכים: רוחלה. שם נעוריה, ביילקין (Bielkin), לא הופיע בעץ המקורי."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ecr",
+   "name": "אטלה־צירלה טננבאום",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1856",
+   "death": "13 ביוני 1878",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "spouses": [
+    "chut"
+   ],
+   "stories": [
+    "נפטרה בת 22 לכל היותר, בלי ילדים. כשנתיים אחר כך נולדה לאחותה חנה־לאה בת, והיא קיבלה את שמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chut",
+   "name": "חונה טננבאום",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1850 בערך",
+   "inOriginalTree": false,
+   "spouses": [
+    "ecr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chl",
+   "name": "חנה־לאה אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1859",
+   "death": "15 בדצמבר 1927",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "spouses": [
+    "suc"
+   ],
+   "children": [
+    "cho",
+    "eco",
+    "jmo",
+    "rub",
+    "jme",
+    "git",
+    "maj",
+    "abo"
+   ],
+   "stories": [
+    "אם לשמונה. בקיץ 1887 איבדה שני בנים בתוך שמונה ימים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "suc",
+   "name": "סוכר אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1857 בערך",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "spouses": [
+    "chl"
+   ],
+   "children": [
+    "cho",
+    "eco",
+    "jmo",
+    "rub",
+    "jme",
+    "git",
+    "maj",
+    "abo"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "cho",
+   "name": "חוה גרוסמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1878",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "spouses": [
+    "lei"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "lei",
+   "name": "לייבוס גרוסמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1872 בערך",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "spouses": [
+    "cho"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "name": "אטלה־צירלה בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1880 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "spouses": [
+    "sza"
+   ],
+   "children": [
+    "itab",
+    "nuc2",
+    "cw2",
+    "rm",
+    "mich",
+    "hel"
+   ],
+   "stories": [
+    "לבית אורזל. נקראה כנראה על שם דודתה, שנפטרה צעירה ב־1878.",
+    "נישאה לשעיה, אחיו של חיים־וולף בלומנקופף, בעלה של דודתה חיה־רוחלה. כך התחברו שתי המשפחות פעמיים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "sza",
+   "name": "שעיה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1874 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "eco"
+   ],
+   "children": [
+    "itab",
+    "nuc2",
+    "cw2",
+    "rm",
+    "mich",
+    "hel"
+   ],
+   "stories": [
+    "אחיו של חיים־וולף. שני האחים נישאו לתוך אותה משפחה: האחד לחיה־רוחלה רובינשטיין והאחר לאחייניתה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "itab",
+   "name": "איטה בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1900",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nuc2",
+   "name": "נוחים בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1902",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "stories": [
+    "אחד מחמישה בני דודים בשם נוחים, על שם הסב המשותף."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "cw2",
+   "name": "חיים־וולף בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1905",
+   "death": "21 בספטמבר 1942, בשואה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "stories": [
+    "נספה ביום הכיפורים תש״ג, 21 בספטמבר 1942."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rm",
+   "name": "רובין־מאיר בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1906",
+   "death": "1907",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "stories": [
+    "נפטר כתינוק. נושא את שם דודו רובין אורזל, שגם הוא נפטר בילדותו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mich",
+   "name": "מיכל בורובי (משה בלומנקופף)",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1913",
+   "death": "11 באפריל 1978",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "spouses": [
+    "henr"
+   ],
+   "stories": [
+    "נולד בשם משה בלומנקופף ושינה את שמו למיכל בורובי. היה בוגר בית ספר גבוה לבניית מכונות.",
+    "ב־1954–1956 היה המנהל הכללי הראשון של צקופ (CEKOP), חברת סחר החוץ הממשלתית של פולין לייצוא מפעלים תעשייתיים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "מאמר על צקופ, הערה 44 (פולנית)",
+     "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.desklight-fe676213-031c-496a-8e94-93a523226052/c/398-429_Zglobica.pdf"
+    }
+   ]
+  },
+  {
+   "id": "henr",
+   "name": "הנריקה לבית קמפל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1915",
+   "death": "18 במרץ 1985",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "mich"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "hel",
+   "name": "הלנה (חיה־רוחלה) אטינגר",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1914",
+   "death": "16 ביולי 1974",
+   "deathPlace": "אוסטרליה",
+   "inOriginalTree": false,
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "spouses": [
+    "kro",
+    "mau"
+   ],
+   "stories": [
+    "נודעה כהלנה. התגרשה מאברהם־יצחק קרוננברג, נישאה למוריס אטינגר ונפטרה באוסטרליה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "kro",
+   "name": "אברהם־יצחק קרוננברג",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1911",
+   "inOriginalTree": false,
+   "spouses": [
+    "hel"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mau",
+   "name": "מוריס אטינגר",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1912 בערך",
+   "death": "2 בינואר 1990",
+   "deathPlace": "אוסטרליה",
+   "inOriginalTree": false,
+   "spouses": [
+    "hel"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "jmo",
+   "name": "יוסל־מושקו אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1882",
+   "death": "21 ביולי 1887",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "stories": [
+    "נפטר ב־21 ביולי 1887, בן חמש בערך. אחיו רובין, בן שנתיים בערך, נפטר שמונה ימים אחריו, כנראה מאותה מחלה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rub",
+   "name": "רובין אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1885",
+   "death": "29 ביולי 1887",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "stories": [
+    "נפטר בן שנתיים בערך, שמונה ימים אחרי אחיו יוסל־מושקו. כנראה מאותה מחלה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "jme",
+   "name": "ינקל־מאיר אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1887",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "spouses": [
+    "chb2"
+   ],
+   "children": [
+    "est2",
+    "hei"
+   ],
+   "stories": [
+    "נולד ב־1887, השנה שבה איבדו הוריו שני בנים. נספה עם אשתו חיה ושני ילדיהם, אסתר והייניק."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chb2",
+   "name": "חיה לבית ברמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1887 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "jme"
+   ],
+   "children": [
+    "est2",
+    "hei"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "est2",
+   "name": "אסתר אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1915",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jme",
+    "chb2"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "hei",
+   "name": "הייניק אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1924",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jme",
+    "chb2"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "git",
+   "name": "גיטלה אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1890",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "maj",
+   "name": "מיילך אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1892 או 1893",
+   "death": "29 ביולי 1941",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "abo",
+   "name": "אברהם אורזל",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1895",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mw",
+   "name": "מאיר־וולף רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1861",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "spouses": [
+    "gitf"
+   ],
+   "children": [
+    "chr",
+    "sn",
+    "jsr",
+    "men1",
+    "nucr",
+    "mor",
+    "mosr",
+    "men2",
+    "jack"
+   ],
+   "stories": [
+    "היה בן 78 בערך כשפרצה המלחמה, ונספה עם אשתו גיטלה.",
+    "מתשעת בניו נפטרו שלושה בילדותם, שניים היגרו לארצות הברית וגורלם של ארבעה לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "gitf",
+   "name": "גיטלה לבית פינקלשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1863 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "mw"
+   ],
+   "children": [
+    "chr",
+    "sn",
+    "jsr",
+    "men1",
+    "nucr",
+    "mor",
+    "mosr",
+    "men2",
+    "jack"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chr",
+   "name": "חיים רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1881",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "sn",
+   "name": "שמה־נוטה רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1882",
+   "death": "19 ביוני 1885",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "stories": [
+    "נפטר בן שלוש לכל היותר."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "jsr",
+   "name": "יוסל רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1884",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "men1",
+   "name": "מנדל רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1885",
+   "death": "4 בנובמבר 1888",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "stories": [
+    "נפטר בן שלוש. כשנולד להוריו בן נוסף ב־1892, הוא קיבל את אותו שם."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nucr",
+   "name": "נתן (נוחים) רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1887",
+   "death": "1983",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "spouses": [
+    "helk"
+   ],
+   "stories": [
+    "היגר לארצות הברית, שם נקרא נתן. חי 95 שנה בערך."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "helk",
+   "name": "הלן לבית קלינדט",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1907",
+   "inOriginalTree": false,
+   "spouses": [
+    "nucr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mor",
+   "name": "מורדקו רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1889",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mosr",
+   "name": "מושקו רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1891",
+   "death": "11 בפברואר 1892",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "stories": [
+    "נפטר בינקותו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "men2",
+   "name": "מנדל רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1892",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "stories": [
+    "קיבל את שמו של אחיו מנדל, שנפטר ב־1888 בן שלוש."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "jack",
+   "name": "ג׳ק (יעקב) רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1893",
+   "death": "30 בנובמבר 1965",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "spouses": [
+    "este"
+   ],
+   "children": [
+    "haro"
+   ],
+   "stories": [
+    "היגר לארצות הברית, שם נקרא ג׳ק. בנו היחיד נשא את שם נעוריה של אמו, רטינג."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "este",
+   "name": "אסטל לבית רטינג",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1900",
+   "death": "28 באוקטובר 1976",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "spouses": [
+    "jack"
+   ],
+   "children": [
+    "haro"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "haro",
+   "name": "הרולד־דייוויד רטינג",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "birth": "1925",
+   "death": "13 באוגוסט 2007",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "parents": [
+    "jack",
+    "este"
+   ],
+   "stories": [
+    "נשא את שם נעוריה של אמו, רטינג, ולא את השם רובינשטיין."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "hud",
+   "name": "הודס רובינשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1867",
+   "death": "17 בדצמבר 1868",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "stories": [
+    "נפטרה כתינוקת."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chr2",
+   "name": "חיה־רוחלה בלומנקופף",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1870 או 1859",
+   "death": "14 במרץ 1939",
+   "deathPlace": "פולין",
+   "years": "1870 בערך – 14 במרץ 1939",
+   "inOriginalTree": false,
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "spouses": [
+    "cwb"
+   ],
+   "children": [
+    "chawb",
+    "ick",
+    "malk",
+    "surb",
+    "lg",
+    "abb",
+    "nucb",
+    "chab",
+    "fajb",
+    "mosb",
+    "davb"
+   ],
+   "stories": [
+    "אחותה הצעירה של רבקה ראדל. אם לאחד עשר ילדים: שניים נפטרו בילדותם, אחד נספה וגורלם של שמונה לא ידוע.",
+    "נפטרה כחצי שנה לפני פרוץ המלחמה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chawb",
+   "name": "חוה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1888",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ick",
+   "name": "איצקו בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1889",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "malk",
+   "name": "מלכה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1891",
+   "death": "1893",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "surb",
+   "name": "שורה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1893",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "lg",
+   "name": "לאה־גולדה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1895",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "abb",
+   "name": "אברהם בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "2 בדצמבר 1896",
+   "birthPlace": "פולין",
+   "fate": "murdered in the Holocaust",
+   "years": "2 בדצמבר 1896 – נספה בשואה",
+   "lived": "ורשה",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "spouses": [
+    "iren"
+   ],
+   "children": [
+    "wolb"
+   ],
+   "stories": [
+    "בן דודם הראשון של אברהם יצחק ברומברג ואחיו. נולד בנר שלישי של חנוכה תרנ״ז.",
+    "נספה עם אשתו אירנה ובנם וולף, שנולד ב־1939."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "iren",
+   "name": "אירנה (יהודית) לבית הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1910 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "abb"
+   ],
+   "children": [
+    "wolb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "wolb",
+   "name": "וולף בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1939",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "abb",
+    "iren"
+   ],
+   "stories": [
+    "נולד ב־1939, שנת פרוץ המלחמה. נקרא כנראה על שם סבו חיים־וולף."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nucb",
+   "name": "נוחים בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1898",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "stories": [
+    "הראשון מחמישה נכדים שנקראו על שם הסב נוחים, שנפטר באותה שנה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chab",
+   "name": "חנה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1901",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "fajb",
+   "name": "פייגה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1903",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mosb",
+   "name": "מושקו בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1906",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "davb",
+   "name": "דוד בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1908",
+   "death": "1909",
+   "inOriginalTree": false,
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nuch",
+   "name": "נוחים בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1845 בערך",
+   "death": "2 במרץ 1898",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "mand"
+   ],
+   "children": [
+    "cwb",
+    "moszb",
+    "icb",
+    "lejz",
+    "sza",
+    "szy",
+    "bor",
+    "gol",
+    "shev"
+   ],
+   "stories": [
+    "אבי ענף בלומנקופף. חמישה מנכדיו נקראים נוחים, אצל חמישה מבניו, וכולם נולדו בשנת פטירתו או אחריה.",
+    "לפי מסמכי המשפחה היו לו ולמנדזיה עשרה ילדים. שמו של אחד מהם לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mand",
+   "name": "מנדזיה (אסתר) לבית אלטשטדט",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1847 בערך",
+   "death": "7 ביוני 1913",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "nuch"
+   ],
+   "children": [
+    "cwb",
+    "moszb",
+    "icb",
+    "lejz",
+    "sza",
+    "szy",
+    "bor",
+    "gol",
+    "shev"
+   ],
+   "stories": [
+    "נפטרה ב־1913. שנה אחר כך נולדה נכדתה שורה־מנדזה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "cwb",
+   "name": "חיים־וולף בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1864",
+   "death": "25 במאי 1929",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "chr2"
+   ],
+   "children": [
+    "chawb",
+    "ick",
+    "malk",
+    "surb",
+    "lg",
+    "abb",
+    "nucb",
+    "chab",
+    "fajb",
+    "mosb",
+    "davb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "moszb",
+   "name": "מושק בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1868",
+   "death": "3 באפריל 1932",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "surl"
+   ],
+   "children": [
+    "meib",
+    "rivz",
+    "nucm",
+    "cad",
+    "dvm",
+    "frb",
+    "chnor"
+   ],
+   "stories": [
+    "מתוך שבעת ילדיו, ארבעה נספו עם משפחותיהם וגורלם של שלושה לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "surl",
+   "name": "שורה־לאה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1880 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "moszb"
+   ],
+   "children": [
+    "meib",
+    "rivz",
+    "nucm",
+    "cad",
+    "dvm",
+    "frb",
+    "chnor"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "meib",
+   "name": "מאיר בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1897 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "spouses": [
+    "esth"
+   ],
+   "children": [
+    "mord",
+    "elaz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "esth",
+   "name": "אסתרה־חנה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1900",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "meib"
+   ],
+   "children": [
+    "mord",
+    "elaz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "mord",
+   "name": "מרדכי בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1926",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "meib",
+    "esth"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "elaz",
+   "name": "אלעזר בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1929",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "meib",
+    "esth"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "rivz",
+   "name": "רבקה זילברייך",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1898 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "spouses": [
+    "shmz"
+   ],
+   "children": [
+    "nachz",
+    "gitz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shmz",
+   "name": "שמול זילברייך",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1897",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "rivz"
+   ],
+   "children": [
+    "nachz",
+    "gitz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nachz",
+   "name": "נחמן־ישראל זילברייך",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1925",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rivz",
+    "shmz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "gitz",
+   "name": "גיטלה זילברייך",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1927",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "rivz",
+    "shmz"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nucm",
+   "name": "נוחים בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1900",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "spouses": [
+    "perl"
+   ],
+   "children": [
+    "estb",
+    "shmb"
+   ],
+   "stories": [
+    "אחד מחמישה בני דודים בשם נוחים, על שם הסב המשותף."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "perl",
+   "name": "פרלה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1900",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "nucm"
+   ],
+   "children": [
+    "estb",
+    "shmb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "estb",
+   "name": "אסתרה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1930",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nucm",
+    "perl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shmb",
+   "name": "שמואל בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1931",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nucm",
+    "perl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "cad",
+   "name": "צדוק בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1901",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "dvm",
+   "name": "דוד בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1909",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "frb",
+   "name": "פייגה־רוחלה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1910",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chnor",
+   "name": "חיה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1907",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "spouses": [
+    "norb"
+   ],
+   "children": [
+    "masha"
+   ],
+   "stories": [
+    "אשתו הראשונה של בן דודה נחום, לימים נורברט זיברט. נספתה עם בתם מאשה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "icb",
+   "name": "איצק בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1870",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "estg"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "estg",
+   "name": "אסתרה־גיטלה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1876",
+   "inOriginalTree": false,
+   "spouses": [
+    "icb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "lejz",
+   "name": "לייזר בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1873 בערך",
+   "death": "5 ביוני 1923",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "surr"
+   ],
+   "children": [
+    "norb",
+    "simb",
+    "helb",
+    "twob",
+    "jur"
+   ],
+   "stories": [
+    "אשתו שורה־רבקה וארבעה מילדיהם נספו. שני בניו ששרדו אימצו את שם נעוריה של אמם, זיברט."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "surr",
+   "name": "שורה־רבקה לבית זיברט",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1882 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "lejz"
+   ],
+   "children": [
+    "norb",
+    "simb",
+    "helb",
+    "twob",
+    "jur"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "norb",
+   "name": "נורברט זיברט (נחום בלומנקופף)",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1901–1906",
+   "death": "29 ביולי 1988",
+   "deathPlace": "איטליה",
+   "inOriginalTree": false,
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "spouses": [
+    "chnor",
+    "evaz"
+   ],
+   "children": [
+    "masha"
+   ],
+   "stories": [
+    "נולד בשם נחום בלומנקופף ואימץ את שם נעוריה של אמו, זיברט. נשא לאישה את בת דודו חיה, שנספתה עם בתם מאשה. נישא שוב ונפטר באיטליה."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "evaz",
+   "name": "אווה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1923",
+   "death": "2018",
+   "inOriginalTree": false,
+   "spouses": [
+    "norb"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "masha",
+   "name": "מאשה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "norb",
+    "chnor"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "simb",
+   "name": "שמחה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1906 בערך",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "helb",
+   "name": "הלנה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "twob",
+   "name": "שתי בנות",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "stories": [
+    "בנותיהם של לייזר ושורה־רבקה. שמותיהן לא ידועים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "jur",
+   "name": "יורק (יוסף) זיברט",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1915–1917",
+   "death": "19 בפברואר 1985",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "spouses": [
+    "bilha"
+   ],
+   "stories": [
+    "נולד בשם יוסף בלומנקופף. כמו אחיו נורברט, אימץ את שם נעוריה של אמם, זיברט. נפטר בישראל."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "bilha",
+   "name": "בלהה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1939",
+   "death": "2026",
+   "inOriginalTree": false,
+   "spouses": [
+    "jur"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "szy",
+   "name": "שמעון בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1876",
+   "death": "8 במאי 1921",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "chf2"
+   ],
+   "children": [
+    "chad",
+    "ruf",
+    "nucs",
+    "surm"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chf2",
+   "name": "חיה־פייגה לבית נז׳אר",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1880 בערך",
+   "death": "19 בדצמבר 1930",
+   "deathPlace": "פולין",
+   "inOriginalTree": false,
+   "spouses": [
+    "szy"
+   ],
+   "children": [
+    "chad",
+    "ruf",
+    "nucs",
+    "surm"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "chad",
+   "name": "חנה דודסון",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1909",
+   "death": "11 בינואר 1949",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "parents": [
+    "szy",
+    "chf2"
+   ],
+   "spouses": [
+    "yosd"
+   ],
+   "children": [
+    "elch",
+    "tzi"
+   ],
+   "stories": [
+    "אחת משתי אחיות שהגיעו לארץ. נפטרה בגיל 40 בערך והשאירה בן ובת צעירים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yosd",
+   "name": "יוסף דודסון",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1906",
+   "death": "31 במאי 1961",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "spouses": [
+    "chad"
+   ],
+   "children": [
+    "elch",
+    "tzi"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "elch",
+   "name": "אלחנן דודסון",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1934",
+   "death": "27 ביולי 1995",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "parents": [
+    "chad",
+    "yosd"
+   ],
+   "spouses": [
+    "dalia",
+    "zehv"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "tzi",
+   "name": "ציפורה הראל",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1940 או 1941",
+   "death": "23 ביולי 2026",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "parents": [
+    "chad",
+    "yosd"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "dalia",
+   "name": "דליה דודסון",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1937",
+   "death": "1978",
+   "inOriginalTree": false,
+   "spouses": [
+    "elch"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "zehv",
+   "name": "זהבה דודסון",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1937",
+   "death": "2016",
+   "inOriginalTree": false,
+   "spouses": [
+    "elch"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "ruf",
+   "name": "רחל פרידלנד",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1910",
+   "death": "31 בינואר 1973",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "parents": [
+    "szy",
+    "chf2"
+   ],
+   "spouses": [
+    "yaaf"
+   ],
+   "stories": [
+    "אחת משתי אחיות שהגיעו לארץ. לא היו לה ולבעלה ילדים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "yaaf",
+   "name": "יעקב פרידלנד",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1910",
+   "death": "18 ביוני 1982",
+   "deathPlace": "ישראל",
+   "inOriginalTree": false,
+   "spouses": [
+    "ruf"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "nucs",
+   "name": "נוחים בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1914",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "szy",
+    "chf2"
+   ],
+   "stories": [
+    "אחד מחמישה בני דודים בשם נוחים. הוא ואחותו שורה־מנדזה נולדו באותה שנה, וייתכן שהיו תאומים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "surm",
+   "name": "שורה־מנדזה בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1914",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "szy",
+    "chf2"
+   ],
+   "stories": [
+    "נקראה כנראה על שם סבתה מנדזיה. היא ואחיה נוחים נולדו באותה שנה, וייתכן שהיו תאומים."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "bor",
+   "name": "ברוך בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1877",
+   "death": "5 באפריל 1941, בשואה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "stories": [
+    "נספה ב־5 באפריל 1941."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "gol",
+   "name": "גולדה־לאה שוורצאואר",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1884",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "spouses": [
+    "arw"
+   ],
+   "children": [
+    "felk",
+    "helq"
+   ],
+   "stories": [
+    "היא נספתה, וכך גם בתה הלה עם בעלה ובתם. בתה השנייה, פלה, נפטרה בארצות הברית."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "arw",
+   "name": "אהרון־וולף שוורצאואר",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1868",
+   "death": "25 בנובמבר 1940, בשואה",
+   "deathPlace": "פולין",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "gol"
+   ],
+   "children": [
+    "felk",
+    "helq"
+   ],
+   "stories": [
+    "נספה ב־25 בנובמבר 1940."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "felk",
+   "name": "פלה (פייגה־ריבה) קופרמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1909",
+   "death": "13 ביולי 1996",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "parents": [
+    "gol",
+    "arw"
+   ],
+   "spouses": [
+    "morr"
+   ],
+   "children": [
+    "saun",
+    "will"
+   ],
+   "stories": [
+    "נודעה כפלה. בתה סונדרה נולדה ב־1940. נפטרה בארצות הברית."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "morr",
+   "name": "מוריס־ג׳וזף קופרמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1896",
+   "death": "25 בנובמבר 1969",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "spouses": [
+    "felk"
+   ],
+   "children": [
+    "saun",
+    "will"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "saun",
+   "name": "סונדרה־שיינדל טקמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1940",
+   "death": "26 באפריל 2019",
+   "deathPlace": "ארצות הברית",
+   "inOriginalTree": false,
+   "parents": [
+    "felk",
+    "morr"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "will",
+   "name": "ויליאם־ארון קופרמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birth": "1943",
+   "birthPlace": "ברונקס, ניו יורק",
+   "death": "30 ביוני 2024",
+   "deathPlace": "לה הויה, קליפורניה",
+   "inOriginalTree": false,
+   "parents": [
+    "felk",
+    "morr"
+   ],
+   "stories": [
+    "פרופ׳ ויליאם (ביל) קופרמן היה פיזיקאי וחוקר אקוסטיקה של הים. למד בפוליטכניק של ברוקלין, בשיקגו ובמרילנד, עבד במעבדת המחקר של הצי האמריקאי, והצטרף למכון סקריפס ב־1992. ניהל שם את המעבדה לפיזיקה ימית עד 2020.",
+    "היה ממחברי ספר הלימוד Computational Ocean Acoustics.",
+    "הזיהוי שלו עם בן המשפחה מבוסס על השם, שנת הלידה ויום הפטירה, שזהים במסמכים. ההספדים אינם מזכירים את הוריו."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "מכון סקריפס: William Kuperman, 1943–2024",
+     "url": "https://scripps.ucsd.edu/news/william-kuperman-1943-2024"
+    },
+    {
+     "title": "Acoustics Today: דברים לזכרו (PDF)",
+     "url": "https://acousticstoday.org/wp-content/uploads/2024/09/Obituary-Kuperman-Fall2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "helq",
+   "name": "הלה קלקה",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "gol",
+    "arw"
+   ],
+   "spouses": [
+    "itz"
+   ],
+   "children": [
+    "qd"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "itz",
+   "name": "יצחק־משה קלקה",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "helq"
+   ],
+   "children": [
+    "qd"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "qd",
+   "name": "בתם של הלה ויצחק",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "helq",
+    "itz"
+   ],
+   "stories": [
+    "שמה לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "shev",
+   "name": "שבע בלומנקופף",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birth": "1888",
+   "fate": "unknown",
+   "inOriginalTree": false,
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "sources": [
+    {
+     "title": "מסמכי המשפחה"
+    }
+   ]
+  },
+  {
+   "id": "kydk",
+   "name": "יעקב דיסקין",
+   "branch": "דיסקין־ינובר",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "kavs"
+   ],
+   "stories": [
+    "אביו של ר׳ אברהם החזן. לא נמצאו עליו פרטים נוספים."
+   ],
+   "sources": [
+    {
+     "title": "ויקיפדיה, משפחת דיסקין",
+     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    }
+   ]
+  },
+  {
+   "id": "kavs",
+   "name": "ר׳ אברהם ש״ץ דיסקין־ינובר",
+   "branch": "דיסקין־ינובר",
+   "sex": "male",
+   "birth": "1805",
+   "death": "1862",
+   "years": "1805–1862, לפי Geni",
+   "inOriginalTree": false,
+   "parents": [
+    "kydk"
+   ],
+   "spouses": [
+    "ksst"
+   ],
+   "children": [
+    "kmyd",
+    "kssd"
+   ],
+   "stories": [
+    "חזן. עלה מהורודנה לירושלים ב־1853 בקירוב עם בניו שמחה שלמה ומשה יהושע, והתמנה לחזן בבית הכנסת החורבה. נקרא יאניווער כי למד חזנות ביאנובה. לפי המסופר, נפטר בעמדו לפני התיבה, כשמנורה נפלה על ראשו מתקרת בית הכנסת. השנים לפי Geni. מצבות שני בניו מאשרות את שמו."
+   ],
+   "sources": [
+    {
+     "title": "ויקיפדיה, משפחת דיסקין",
+     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    },
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+    }
+   ]
+  },
+  {
+   "id": "ksst",
+   "name": "שרה סטאשה דיסקין",
+   "branch": "דיסקין־ינובר",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "kavs"
+   ],
+   "children": [
+    "kmyd",
+    "kssd"
+   ],
+   "stories": [
+    "אשתו של ר׳ אברהם, לפי Geni בלבד."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    }
+   ]
+  },
+  {
+   "id": "kmyd",
+   "name": "משה יהושע דיסקין־ינובר",
+   "branch": "דיסקין־ינובר",
+   "sex": "male",
+   "death": "17 בנובמבר 1902",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kavs",
+    "ksst"
+   ],
+   "stories": [
+    "עלה לירושלים עם אביו ואחיו. על מצבתו כתוב: ״ר׳ משה יהושע ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+    },
+    {
+     "title": "ויקיפדיה, משפחת דיסקין",
+     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    }
+   ]
+  },
+  {
+   "id": "kssd",
+   "name": "שמחה שלמה דיסקין־ינובר",
+   "branch": "דיסקין־ינובר",
+   "sex": "male",
+   "birth": "1846",
+   "birthPlace": "הורודנה",
+   "death": "24 באפריל 1909",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kavs",
+    "ksst"
+   ],
+   "spouses": [
+    "kcdn"
+   ],
+   "children": [
+    "kbrk",
+    "kyyd"
+   ],
+   "stories": [
+    "חרש אבן, יוצק מתכת ועושה שופרות, והראשון בירושלים שעשה כלים מאבן שחורה. גביעים מעשה ידיו ניתנו לקיסר פרנץ יוזף בביקורו ב־1869. היה ממייסדי מאה שערים, עזר בבניין בית הכנסת החורבה ודאג ליתומים. על מצבתו כתוב: ״ר׳ שמחה שלמה ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״."
+   ],
+   "sources": [
+    {
+     "title": "ויקיפדיה, משפחת דיסקין",
+     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F"
+    },
+    {
+     "title": "מגנזי ירושלם, פנחס גרייבסקי",
+     "url": "https://benyehuda.org/read/33076"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    },
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+    }
+   ]
+  },
+  {
+   "id": "kcdn",
+   "name": "חיה דינה דיסקין",
+   "branch": "דיסקין־ינובר",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "kssd"
+   ],
+   "children": [
+    "kbrk"
+   ],
+   "stories": [
+    "אשתו של שמחה שלמה, לפי Geni."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    }
+   ]
+  },
+  {
+   "id": "kyyd",
+   "name": "יצחק יעקב דיסקין",
+   "branch": "דיסקין־ינובר",
+   "sex": "male",
+   "death": "27 ביוני 1932",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kssd"
+   ],
+   "stories": [
+    "בנו של שמחה שלמה, לפי המצבה. שם אמו אינו כתוב עליה."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: יצחק יעקב דיסקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
+    }
+   ]
+  },
+  {
+   "id": "kavh",
+   "name": "אברהם צבי (הרש) קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "krck"
+   ],
+   "children": [
+    "kysr",
+    "kcsk",
+    "kshk"
+   ],
+   "stories": [
+    "הקוקר הקדום ביותר שנמצא. שמו כתוב על מצבות בניו שלמה וחיים שמעון. ייתכן שאברהם צבי נתיב נקרא על שמו."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: שלמה קוקר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: חיים שמעון קוקר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35981"
+    }
+   ]
+  },
+  {
+   "id": "krck",
+   "name": "רחל קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "kavh"
+   ],
+   "children": [
+    "kysr",
+    "kcsk",
+    "kshk"
+   ],
+   "stories": [
+    "אשתו של אברהם צבי, לפי Geni. הכרטיס שלה מציין מקום באוקראינה, רמז אפשרי למוצא המשפחה."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kysr",
+   "name": "ישראל קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1866",
+   "death": "1957",
+   "inOriginalTree": false,
+   "parents": [
+    "kavh",
+    "krck"
+   ],
+   "stories": [
+    "הפרטים לפי Geni בלבד."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kcsk",
+   "name": "חיים שמעון קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1878",
+   "death": "30 באוקטובר 1944",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kavh",
+    "krck"
+   ],
+   "stories": [
+    "המכונה החייט. נפטר חודשיים לפני אחיו שלמה, ושניהם קבורים באותה שורה. שנת הלידה לפי Geni."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: חיים שמעון קוקר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35981"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kshk",
+   "name": "שלמה קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "death": "30 בדצמבר 1944",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kavh",
+    "krck"
+   ],
+   "spouses": [
+    "kbrk"
+   ],
+   "children": [
+    "kcnd"
+   ],
+   "stories": [
+    "על מצבתו כתוב: ״ר׳ שלמה ב״ר אברהם צבי קוקר״."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: שלמה קוקר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kbrk",
+   "name": "חיה בריינה קוקר לבית דיסקין־ינובר",
+   "branch": "דיסקין־ינובר",
+   "sex": "female",
+   "death": "1 במרץ 1942",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kssd",
+    "kcdn"
+   ],
+   "spouses": [
+    "kshk"
+   ],
+   "children": [
+    "kcnd"
+   ],
+   "stories": [
+    "על מצבתה כתוב: ״חנה בריינה ב״ר שמחה שלמה, אשת ר׳ שלמה קוקר״. ב־Geni שמה חיה בריינה."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: בריינה קוקר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    },
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    }
+   ]
+  },
+  {
+   "id": "kcnd",
+   "name": "חיים דן קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1890",
+   "death": "1964",
+   "inOriginalTree": false,
+   "parents": [
+    "kshk",
+    "kbrk"
+   ],
+   "spouses": [
+    "kcrv"
+   ],
+   "children": [
+    "kysk",
+    "kna",
+    "ksra",
+    "kahn",
+    "kmsn",
+    "kfra",
+    "kblh",
+    "kshl"
+   ],
+   "stories": [
+    "אב לשמונה. שלושה מבניו, אברהם צבי, אהרון יהודה ומשה, החליפו את השם קוקר לנתיב. הקשר שלו לשלמה מופיע רק ב־Geni. אם על מצבתו כתוב ״בן שלמה״, הקשר יאושר."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    },
+    {
+     "title": "Geni, אהרון יהודה נתיב",
+     "url": "https://www.geni.com/people/Aharon-Nativ/6000000134310815246"
+    }
+   ]
+  },
+  {
+   "id": "kcrv",
+   "name": "חיה רבקה קוקר לבית סגל",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "birth": "1890",
+   "death": "1960",
+   "inOriginalTree": false,
+   "parents": [
+    "kacs",
+    "kvtr"
+   ],
+   "spouses": [
+    "kcnd"
+   ],
+   "children": [
+    "kysk",
+    "kna",
+    "ksra",
+    "kahn",
+    "kmsn",
+    "kfra",
+    "kblh",
+    "kshl"
+   ],
+   "stories": [
+    "אם לשמונה. השנים לפי Geni. לפי עץ משפחת סגל נפטרה בגיל 73, ולכן אחת השנים כנראה אינה מדויקת."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kysk",
+   "name": "יוסף קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1911",
+   "death": "1990",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "הבן שנשאר בשם קוקר."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kna",
+   "name": "אברהם צבי נתיב (קוקר)",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1914",
+   "death": "1985",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "spouses": [
+    "kpn"
+   ],
+   "children": [
+    "hag"
+   ],
+   "stories": [
+    "בנם של חיים דן וחיה רבקה מירושלים. החליף את שמו מקוקר לנתיב."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kpn",
+   "name": "פנינה נתיב לבית לוי",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "birth": "5 באוגוסט 1919",
+   "death": "17 בפברואר 2007",
+   "deathPlace": "באר שבע, בית הקברות הראשון",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnl",
+    "ktzl"
+   ],
+   "spouses": [
+    "kna"
+   ],
+   "children": [
+    "hag"
+   ],
+   "stories": [
+    "על מצבתה כתוב: ״בת צילה וחיים נתן הלוי״."
+   ],
+   "sources": [
+    {
+     "title": "הכיתוב על מצבת פנינה נתיב, באר שבע"
+    },
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "ksra",
+   "name": "שרה קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "female",
+   "birth": "1917",
+   "death": "1984",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "לפי עץ משפחת סגל נפטרה בכ״ד באלול תשמ״ד."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kahn",
+   "name": "אהרון יהודה נתיב",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "15 במרץ 1917",
+   "birthPlace": "ירושלים",
+   "death": "23 באוגוסט 2002",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "מורה. קבור בפתח תקווה."
+   ],
+   "sources": [
+    {
+     "title": "Geni, אהרון יהודה נתיב",
+     "url": "https://www.geni.com/people/Aharon-Nativ/6000000134310815246"
+    },
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kmsn",
+   "name": "משה נתיב",
+   "branch": "קוקר ונתיב",
+   "sex": "male",
+   "birth": "1919",
+   "death": "1991",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "גם הוא החליף את השם קוקר לנתיב."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kfra",
+   "name": "פרידה עליזה קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "female",
+   "birth": "1922",
+   "death": "1939 בקירוב",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "נפטרה בצעירותה, בגיל 17 בערך."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kblh",
+   "name": "בלהה בן־דוד לבית קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "female",
+   "birth": "1925",
+   "death": "2012",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "אחותו של אברהם צבי."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kshl",
+   "name": "שולמית שלייפר לבית קוקר",
+   "branch": "קוקר ונתיב",
+   "sex": "female",
+   "birth": "1929",
+   "death": "2013",
+   "inOriginalTree": false,
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "stories": [
+    "הצעירה מבין שמונת הילדים."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kyss",
+   "name": "יוסף",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "kvtr"
+   ],
+   "stories": [
+    "שמו ידוע ממצבת בתו. שם משפחתו אינו ידוע."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ויטא רחל סגל",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+    }
+   ]
+  },
+  {
+   "id": "kvtr",
+   "name": "ויטה רחל סגל",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "death": "4 בדצמבר 1939",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "inOriginalTree": false,
+   "parents": [
+    "kyss"
+   ],
+   "spouses": [
+    "kacs"
+   ],
+   "children": [
+    "kcrv",
+    "kels"
+   ],
+   "stories": [
+    "על מצבתה כתוב: ״ויטא רחל סגל בת ר׳ יוסף״."
+   ],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: ויטא רחל סגל",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+    },
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kacs",
+   "name": "אהרון חיים סגל",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "death": "1915",
+   "inOriginalTree": false,
+   "spouses": [
+    "kvtr"
+   ],
+   "children": [
+    "kcrv",
+    "kels"
+   ],
+   "stories": [
+    "אביהם של חיה רבקה ואליהו. ייתכן שנכדו אהרון יהודה נתיב נקרא על שמו. שנת הפטירה לפי Geni."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, משפחת קוקר",
+     "url": "https://www.geni.com/search?search_type=people&names=%D7%A7%D7%95%D7%A7%D7%A8"
+    }
+   ]
+  },
+  {
+   "id": "kels",
+   "name": "אליהו סגל",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "parents": [
+    "kacs",
+    "kvtr"
+   ],
+   "spouses": [
+    "knch"
+   ],
+   "stories": [
+    "ספר משפחת שבדרון מכנה אותו ״המדפיס בירושלים״. קבור עם אשתו בגבעת שאול."
+   ],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל־קוקר, 2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "knch",
+   "name": "נחמה סגל לבית שבדרון",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "birth": "1895",
+   "inOriginalTree": false,
+   "spouses": [
+    "kels"
+   ],
+   "stories": [
+    "אביה, ר׳ יצחק שבדרון, רשם בכתב ידו שנולדה בפרשת נח תרנ״ו."
+   ],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kcnl",
+   "name": "חיים נתן לוי",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "ktzl"
+   ],
+   "children": [
+    "kpn"
+   ],
+   "stories": [
+    "שמו כתוב על מצבת בתו פנינה. בהר הזיתים קבורים זה ליד זה חיים נתן לוי, בן ר׳ אליעזר דב, וצלה (צירל) לוי, בת ר׳ יצחק מאיר. היא נפטרה ב־1986, והוא כנראה ב־1990. סביר שאלה הוריה של פנינה, אך הדבר טרם הוכח."
+   ],
+   "sources": [
+    {
+     "title": "הכיתוב על מצבת פנינה נתיב, באר שבע"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: חיים נתן לוי",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: צלה לוי",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    }
+   ]
+  },
+  {
+   "id": "ktzl",
+   "name": "צילה לוי",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "kcnl"
+   ],
+   "children": [
+    "kpn"
+   ],
+   "stories": [
+    "שמה כתוב על מצבת בתה פנינה. שם נעוריה אינו ידוע. בהר הזיתים קבורים זה ליד זה חיים נתן לוי, בן ר׳ אליעזר דב, וצלה (צירל) לוי, בת ר׳ יצחק מאיר. היא נפטרה ב־1986, והוא כנראה ב־1990. סביר שאלה הוריה של פנינה, אך הדבר טרם הוכח."
+   ],
+   "sources": [
+    {
+     "title": "הכיתוב על מצבת פנינה נתיב, באר שבע"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: צלה לוי",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47381"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: חיים נתן לוי",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
+    }
+   ]
+  }
+ ],
+ "families": [
+  {
+   "parents": [
+    "hersh"
+   ],
+   "children": [
+    "wulf"
+   ]
+  },
+  {
+   "parents": [
+    "chb"
+   ],
+   "children": [
+    "bluma"
+   ]
+  },
+  {
+   "parents": [
+    "wulf",
+    "bluma"
+   ],
+   "children": [
+    "mosz",
+    "sora",
+    "dwo",
+    "rr0",
+    "chaim",
+    "ay0"
+   ]
+  },
+  {
+   "parents": [
+    "ay0",
+    "fz"
+   ],
+   "children": [
+    "dan",
+    "chm",
+    "jak",
+    "zew",
+    "her",
+    "nat",
+    "ep",
+    "zg",
+    "mar",
+    "eo"
+   ]
+  },
+  {
+   "parents": [
+    "ay0",
+    "rl"
+   ],
+   "children": [
+    "ee"
+   ]
+  },
+  {
+   "parents": [
+    "ep",
+    "nach"
+   ],
+   "children": [
+    "fgd"
+   ]
+  },
+  {
+   "parents": [
+    "fgd",
+    "fry"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "zys"
+   ],
+   "children": [
+    "fz"
+   ]
+  },
+  {
+   "parents": [
+    "zg",
+    "szl"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "chan",
+    "rach"
+   ],
+   "children": [
+    "rrad",
+    "ecr",
+    "chl",
+    "mw",
+    "hud",
+    "chr2"
+   ]
+  },
+  {
+   "parents": [
+    "ee",
+    "rrad"
+   ],
+   "children": [
+    "tova",
+    "etel",
+    "ay",
+    "chava",
+    "chanb",
+    "shach",
+    "berl",
+    "david"
+   ]
+  },
+  {
+   "parents": [
+    "tova",
+    "mkan"
+   ],
+   "children": [
+    "rdk",
+    "josk",
+    "tow"
+   ]
+  },
+  {
+   "parents": [
+    "rdk",
+    "bfr"
+   ],
+   "children": [
+    "shif",
+    "hen",
+    "raff"
+   ]
+  },
+  {
+   "parents": [
+    "josk",
+    "pes"
+   ],
+   "children": [
+    "rafk",
+    "twod"
+   ]
+  },
+  {
+   "parents": [
+    "tow",
+    "chp"
+   ],
+   "children": [
+    "ray",
+    "shlk",
+    "rivk"
+   ]
+  },
+  {
+   "parents": [
+    "ray",
+    "lyd"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "etel",
+    "enf"
+   ],
+   "children": [
+    "ziv",
+    "lea",
+    "abf",
+    "elim",
+    "yeh",
+    "faj",
+    "shf",
+    "mof"
+   ]
+  },
+  {
+   "parents": [
+    "lea",
+    "berl"
+   ],
+   "children": [
+    "lbs"
+   ]
+  },
+  {
+   "parents": [
+    "elim",
+    "manf"
+   ],
+   "children": [
+    "chf",
+    "dani",
+    "esf"
+   ]
+  },
+  {
+   "parents": [
+    "yeh",
+    "yehu"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "ay",
+    "zl"
+   ],
+   "children": [
+    "mic",
+    "al"
+   ]
+  },
+  {
+   "parents": [
+    "al",
+    "sarh"
+   ],
+   "children": [
+    "zah",
+    "avr"
+   ]
+  },
+  {
+   "parents": [
+    "zah",
+    "hag"
+   ],
+   "children": [
+    "yoav",
+    "uri",
+    "alon"
+   ]
+  },
+  {
+   "parents": [
+    "avr",
+    "anat"
+   ],
+   "children": [
+    "dror",
+    "rin",
+    "yar"
+   ]
+  },
+  {
+   "parents": [
+    "yoav",
+    "yael"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "uri",
+    "tam"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "alon",
+    "dina"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "dror",
+    "rchl"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "rin",
+    "ita2"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "yar",
+    "dana"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "chava",
+    "chch"
+   ],
+   "children": [
+    "yos",
+    "bej",
+    "sor",
+    "ashd"
+   ]
+  },
+  {
+   "parents": [
+    "bej",
+    "chc2"
+   ],
+   "children": [
+    "nis"
+   ]
+  },
+  {
+   "parents": [
+    "sor",
+    "szen"
+   ],
+   "children": [
+    "ava"
+   ]
+  },
+  {
+   "parents": [
+    "sor",
+    "moal"
+   ],
+   "children": [
+    "sha"
+   ]
+  },
+  {
+   "parents": [
+    "ashd",
+    "ashw"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "yos"
+   ],
+   "children": [
+    "isr",
+    "chay",
+    "amn"
+   ]
+  },
+  {
+   "parents": [
+    "shach",
+    "ita"
+   ],
+   "children": [
+    "rivb"
+   ]
+  },
+  {
+   "parents": [
+    "david",
+    "chd"
+   ],
+   "children": [
+    "yl"
+   ]
+  },
+  {
+   "parents": [
+    "pizi"
+   ],
+   "children": [
+    "chas"
+   ]
+  },
+  {
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "children": [
+    "zl",
+    "est",
+    "aber",
+    "eli",
+    "sars"
+   ]
+  },
+  {
+   "parents": [
+    "aber"
+   ],
+   "children": [
+    "eiz"
+   ]
+  },
+  {
+   "parents": [
+    "eli"
+   ],
+   "children": [
+    "mena",
+    "lch",
+    "fri",
+    "bat",
+    "mash"
+   ]
+  },
+  {
+   "parents": [
+    "sars"
+   ],
+   "children": [
+    "mos"
+   ]
+  },
+  {
+   "parents": [
+    "eiz",
+    "yona"
+   ],
+   "children": [
+    "dsh"
+   ]
+  },
+  {
+   "parents": [
+    "dsh",
+    "hsh"
+   ],
+   "children": [
+    "yossi",
+    "ruch"
+   ]
+  },
+  {
+   "parents": [
+    "lch"
+   ],
+   "children": [
+    "rami",
+    "dal"
+   ]
+  },
+  {
+   "parents": [
+    "mos"
+   ],
+   "children": [
+    "shos"
+   ]
+  },
+  {
+   "parents": [
+    "elh",
+    "rah"
+   ],
+   "children": [
+    "shm"
+   ]
+  },
+  {
+   "parents": [
+    "zvi",
+    "sho"
+   ],
+   "children": [
+    "riv",
+    "gut",
+    "man",
+    "sarb"
+   ]
+  },
+  {
+   "parents": [
+    "shm",
+    "riv"
+   ],
+   "children": [
+    "sarh",
+    "max",
+    "fela"
+   ]
+  },
+  {
+   "parents": [
+    "gut",
+    "edk"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "man"
+   ],
+   "children": [
+    "kiki",
+    "syd",
+    "pepe"
+   ]
+  },
+  {
+   "parents": [
+    "sarb"
+   ],
+   "children": [
+    "reiz"
+   ]
+  },
+  {
+   "parents": [
+    "fela",
+    "heg"
+   ],
+   "children": [
+    "rom"
+   ]
+  },
+  {
+   "parents": [
+    "ecr",
+    "chut"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "chl",
+    "suc"
+   ],
+   "children": [
+    "cho",
+    "eco",
+    "jmo",
+    "rub",
+    "jme",
+    "git",
+    "maj",
+    "abo"
+   ]
+  },
+  {
+   "parents": [
+    "cho",
+    "lei"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "eco",
+    "sza"
+   ],
+   "children": [
+    "itab",
+    "nuc2",
+    "cw2",
+    "rm",
+    "mich",
+    "hel"
+   ]
+  },
+  {
+   "parents": [
+    "mich",
+    "henr"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "hel",
+    "kro"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "hel",
+    "mau"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "jme",
+    "chb2"
+   ],
+   "children": [
+    "est2",
+    "hei"
+   ]
+  },
+  {
+   "parents": [
+    "mw",
+    "gitf"
+   ],
+   "children": [
+    "chr",
+    "sn",
+    "jsr",
+    "men1",
+    "nucr",
+    "mor",
+    "mosr",
+    "men2",
+    "jack"
+   ]
+  },
+  {
+   "parents": [
+    "nucr",
+    "helk"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "jack",
+    "este"
+   ],
+   "children": [
+    "haro"
+   ]
+  },
+  {
+   "parents": [
+    "chr2",
+    "cwb"
+   ],
+   "children": [
+    "chawb",
+    "ick",
+    "malk",
+    "surb",
+    "lg",
+    "abb",
+    "nucb",
+    "chab",
+    "fajb",
+    "mosb",
+    "davb"
+   ]
+  },
+  {
+   "parents": [
+    "abb",
+    "iren"
+   ],
+   "children": [
+    "wolb"
+   ]
+  },
+  {
+   "parents": [
+    "nuch",
+    "mand"
+   ],
+   "children": [
+    "cwb",
+    "moszb",
+    "icb",
+    "lejz",
+    "sza",
+    "szy",
+    "bor",
+    "gol",
+    "shev"
+   ]
+  },
+  {
+   "parents": [
+    "moszb",
+    "surl"
+   ],
+   "children": [
+    "meib",
+    "rivz",
+    "nucm",
+    "cad",
+    "dvm",
+    "frb",
+    "chnor"
+   ]
+  },
+  {
+   "parents": [
+    "meib",
+    "esth"
+   ],
+   "children": [
+    "mord",
+    "elaz"
+   ]
+  },
+  {
+   "parents": [
+    "rivz",
+    "shmz"
+   ],
+   "children": [
+    "nachz",
+    "gitz"
+   ]
+  },
+  {
+   "parents": [
+    "nucm",
+    "perl"
+   ],
+   "children": [
+    "estb",
+    "shmb"
+   ]
+  },
+  {
+   "parents": [
+    "icb",
+    "estg"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "lejz",
+    "surr"
+   ],
+   "children": [
+    "norb",
+    "simb",
+    "helb",
+    "twob",
+    "jur"
+   ]
+  },
+  {
+   "parents": [
+    "norb",
+    "chnor"
+   ],
+   "children": [
+    "masha"
+   ]
+  },
+  {
+   "parents": [
+    "norb",
+    "evaz"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "jur",
+    "bilha"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "szy",
+    "chf2"
+   ],
+   "children": [
+    "chad",
+    "ruf",
+    "nucs",
+    "surm"
+   ]
+  },
+  {
+   "parents": [
+    "chad",
+    "yosd"
+   ],
+   "children": [
+    "elch",
+    "tzi"
+   ]
+  },
+  {
+   "parents": [
+    "elch",
+    "dalia"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "elch",
+    "zehv"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "ruf",
+    "yaaf"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "gol",
+    "arw"
+   ],
+   "children": [
+    "felk",
+    "helq"
+   ]
+  },
+  {
+   "parents": [
+    "felk",
+    "morr"
+   ],
+   "children": [
+    "saun",
+    "will"
+   ]
+  },
+  {
+   "parents": [
+    "helq",
+    "itz"
+   ],
+   "children": [
+    "qd"
+   ]
+  },
+  {
+   "parents": [
+    "kydk"
+   ],
+   "children": [
+    "kavs"
+   ]
+  },
+  {
+   "parents": [
+    "kavs",
+    "ksst"
+   ],
+   "children": [
+    "kmyd",
+    "kssd"
+   ]
+  },
+  {
+   "parents": [
+    "kssd",
+    "kcdn"
+   ],
+   "children": [
+    "kbrk"
+   ]
+  },
+  {
+   "parents": [
+    "kssd"
+   ],
+   "children": [
+    "kyyd"
+   ]
+  },
+  {
+   "parents": [
+    "kavh",
+    "krck"
+   ],
+   "children": [
+    "kysr",
+    "kcsk",
+    "kshk"
+   ]
+  },
+  {
+   "parents": [
+    "kshk",
+    "kbrk"
+   ],
+   "children": [
+    "kcnd"
+   ]
+  },
+  {
+   "parents": [
+    "kcnd",
+    "kcrv"
+   ],
+   "children": [
+    "kysk",
+    "kna",
+    "ksra",
+    "kahn",
+    "kmsn",
+    "kfra",
+    "kblh",
+    "kshl"
+   ]
+  },
+  {
+   "parents": [
+    "kyss"
+   ],
+   "children": [
+    "kvtr"
+   ]
+  },
+  {
+   "parents": [
+    "kacs",
+    "kvtr"
+   ],
+   "children": [
+    "kcrv",
+    "kels"
+   ]
+  },
+  {
+   "parents": [
+    "kels",
+    "knch"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "kcnl",
+    "ktzl"
+   ],
+   "children": [
+    "kpn"
+   ]
+  },
+  {
+   "parents": [
+    "kna",
+    "kpn"
+   ],
+   "children": [
+    "hag"
+   ]
+  }
+ ]
+}
