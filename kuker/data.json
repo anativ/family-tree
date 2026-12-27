@@ -1408,7 +1408,10 @@
       "spouses": [
         "yael"
       ],
-      "children": [],
+      "children": [
+        "romi",
+        "omern"
+      ],
       "bio": null,
       "note": null,
       "unprovenGuess": null,
@@ -1434,7 +1437,10 @@
       "spouses": [
         "yoav"
       ],
-      "children": [],
+      "children": [
+        "romi",
+        "omern"
+      ],
       "bio": null,
       "note": null,
       "unprovenGuess": null,
@@ -1443,6 +1449,60 @@
         {
           "title": "עץ משפחת ברומברג חלפין",
           "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "romi",
+      "name": "רומי נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yoav",
+        "yael"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מידע מאורי נתיב, דצמבר 2026",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "omern",
+      "name": "עומר נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yoav",
+        "yael"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מידע מאורי נתיב, דצמבר 2026",
+          "url": null
         }
       ]
     },
@@ -1463,7 +1523,11 @@
       "spouses": [
         "tamar"
       ],
-      "children": [],
+      "children": [
+        "itain",
+        "roni",
+        "roein"
+      ],
       "bio": null,
       "note": null,
       "unprovenGuess": null,
@@ -1489,7 +1553,11 @@
       "spouses": [
         "uri"
       ],
-      "children": [],
+      "children": [
+        "itain",
+        "roni",
+        "roein"
+      ],
       "bio": null,
       "note": null,
       "unprovenGuess": null,
@@ -1498,6 +1566,87 @@
         {
           "title": "עץ משפחת ברומברג חלפין",
           "url": "../bromberg-halpin/index.html"
+        }
+      ]
+    },
+    {
+      "id": "itain",
+      "name": "איתי נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "uri",
+        "tamar"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מידע מאורי נתיב, דצמבר 2026",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "roni",
+      "name": "רוני נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "uri",
+        "tamar"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מידע מאורי נתיב, דצמבר 2026",
+          "url": null
+        }
+      ]
+    },
+    {
+      "id": "roein",
+      "name": "רועי נתיב",
+      "sex": null,
+      "living": true,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "uri",
+        "tamar"
+      ],
+      "spouses": [],
+      "children": [],
+      "bio": null,
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "מידע מאורי נתיב, דצמבר 2026",
+          "url": null
         }
       ]
     },
@@ -5236,6 +5385,10 @@
     },
     {
       "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
+      "url": null
+    },
+    {
+      "title": "מידע מאורי נתיב, דצמבר 2026",
       "url": null
     },
     {
