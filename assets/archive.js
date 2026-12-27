@@ -44,7 +44,9 @@ const archiveHomeLink = `<a class="home-button" href="../index.html">
     if (document.body.classList.contains('explore')) return bindTheme();
     const home = document.body.classList.contains('home');
     const base = home ? '' : '../';
-    const contents = home ? '' : `
+    // Video and presentation pages have no family data or chapters.
+    const media = document.body.classList.contains('media');
+    const contents = home ? '' : media ? archiveHomeLink : `
       ${archiveHomeLink}
       <details class="chapters">
         <summary>${icon('book')}תוכן העמוד${icon('down')}</summary>
@@ -59,14 +61,15 @@ const archiveHomeLink = `<a class="home-button" href="../index.html">
           ${contents}
           <div class="tools">
             ${home ? `<button id="about" aria-label="על הארכיון">${icon('book')}<span>על הארכיון</span></button>` : ''}
-            <button id="download" aria-label="${home ? 'הורדת נתונים מכל העצים' : 'הורדת נתונים מהעץ'} (JSON)" title="הורדת נתונים (JSON)">
+            ${media ? '' : `<button id="download" aria-label="${home ? 'הורדת נתונים מכל העצים' : 'הורדת נתונים מהעץ'} (JSON)" title="הורדת נתונים (JSON)">
               ${icon('download')}<span>הורדת נתונים</span>
-            </button>
+            </button>`}
             <button id="theme">${icon('moon')}${icon('sun')}</button>
           </div>
         </div>
       </div>`);
     bindTheme();
+    if (media) return;
     const download = document.getElementById('download');
     if (home) {
       const about = document.getElementById('information');

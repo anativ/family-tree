@@ -130,6 +130,12 @@ h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
 .list .description { padding-block: 12px }
 .list h3 { font-size: 26px }
 .list .stats { border: 0; gap: 24px; margin-inline-start: 0 }
+.media-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(16px, 1.7vw, 26px) }
+.feature { display: flex; flex-direction: column; border-radius: 20px; overflow: hidden; background: var(--card); color: var(--body); text-decoration: none; box-shadow: var(--shade), 0 0 0 1px var(--edge); transition: box-shadow .25s }
+.feature:hover { box-shadow: 0 12px 26px #263c261a, 0 0 0 2px var(--accent) }
+.feature img { display: block; width: 100%; height: auto; aspect-ratio: 16/9 }
+.feature > div { padding: 20px 24px 24px }
+.feature p { margin: 7px 0 16px; font-size: 18px; line-height: 1.4 }
 #information { border: none; border-radius: 22px; width: min(92vw,540px); padding: 0; background: var(--card); color: var(--body); max-height: 88svh }
 #information::backdrop { background: #0f241dc4 }
 #information > div { padding: 32px }
@@ -190,6 +196,8 @@ h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
   .unified > div { order: 3; padding: 18px 18px 20px }
   .unified p { margin: 6px 0 14px }
   .collection { margin-block: 22px 36px }
+  .media-list { grid-template-columns: 1fr }
+  .feature > div { padding: 16px 18px 20px }
   .collection-heading { gap: 16px; margin-bottom: 16px }
   h2 { font-size: 30px }
   #families-list { gap: 14px }

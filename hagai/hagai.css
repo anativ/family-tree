@@ -1,0 +1,31 @@
+h1, h2 { margin: 0; font-family: var(--serif); color: var(--forest); letter-spacing: -.025em; line-height: 1.1 }
+h1 { font-size: clamp(46px, 6vw, 80px); font-weight: 790 }
+h2 { font-size: clamp(30px, 3.3vw, 42px); font-weight: 750 }
+main { max-width: 1100px; padding-block: clamp(28px, 4vw, 52px) 60px }
+main > p, main section > p { margin: 8px 0 18px; font-size: 20px; line-height: 1.45 }
+main > .lead { font-size: clamp(20px, 1.8vw, 25px); margin-bottom: 36px }
+main section { margin-bottom: 56px; scroll-margin-top: calc(var(--header-height) + 16px) }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #043834; border-radius: 18px; box-shadow: var(--shade), 0 0 0 1px var(--edge) }
+.save, .controls button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px; border-radius: 28px; border: 1px solid color-mix(in srgb, var(--forest) 36%, transparent); background: var(--card); color: var(--forest); font: 680 19px/1.2 var(--sans); text-decoration: none }
+.save { margin-top: 16px }
+.save:hover, .controls button:hover { background: var(--wash) }
+.controls #next, .controls #back { min-width: 118px; background: var(--forest); color: var(--paper) }
+.controls #next:hover, .controls #back:hover { background: var(--accent) }
+.controls button:disabled { opacity: .4; cursor: default }
+.stage { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 18px; background: #F5F2E8; box-shadow: var(--shade), 0 0 0 1px var(--edge); touch-action: pan-y pinch-zoom }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px }
+#place { min-width: 92px; text-align: center; font-size: 19px; font-weight: 650 }
+#more { margin-inline-start: auto }
+#notes { margin: 16px 0 0; padding: 18px 22px; background: var(--card); border: 1px solid var(--edge); border-radius: 14px; font-size: 21px; line-height: 1.55 }
+.origin { color: var(--muted); font-size: 17px !important }
+.turn { display: none }
+.show:fullscreen { display: flex; flex-direction: column; align-items: center; justify-content: safe center; background: var(--paper); padding: 12px; overflow: auto }
+.show:fullscreen .stage { width: min(100%, (100vh - 100px) * 16 / 9); flex: none }
+.show:fullscreen .controls { width: min(100%, 1100px) }
+@media (max-width: 700px) {
+  .stage, video { border-radius: 10px }
+  .controls { gap: 8px }
+  .controls #next, .controls #back { flex: 1; min-width: 0 }
+  #more, #full { flex: 1 1 100%; margin: 0 }
+}
+@media (max-width: 700px) and (orientation: portrait) { .turn { display: inline } }
