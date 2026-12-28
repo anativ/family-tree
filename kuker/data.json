@@ -1372,9 +1372,14 @@
     "toiba"
    ],
    "children": [
-    "matit"
+    "matit",
+    "esthermich",
+    "chaimrab",
+    "avrahamdovrab",
+    "mosherab",
+    "miriamziv"
    ],
-   "bio": "אביו של מתתיהו רבינוביץ. נולד ב־21 בינואר 1875 בלידא (פלך וילנה), בנם של אברהם דוב. התייתם בילדותו וגדל אצל סבו מצד אמו, הרה״ג ר׳ טודרוס ליבוביץ, משגיח ישיבת עץ חיים בירושלים, שעלה איתו לארץ ב־1882. עבד בראשון לציון ובחדרה, סחר בתבואה בעזה וביפו/תל אביב, היה ממייסדי רמת השרון, וב־1924 הקים ליד פתח תקווה את בית החרושת הראשון ליי״ש ולשמרים בארץ ישראל. נפטר בתל אביב ביוני 1939 (לפי חברה קדישא/Gravez ב־7 ביוני; לפי תדהר ב־9 ביוני / כ״ב בסיון תרצ״ט) ונקבר בטרומפלדור. ילדיו לפי תדהר: חיים (ז״ל), מרים (אשת משה זיו), אברהם, אסתר (אשת ד״ר יעקב מיכלין), מתתיהו (בעל איילה קוקר) ומשה.",
+   "bio": "אביו של מתתיהו רבינוביץ. נולד ב־21 בינואר 1875 בלידא (פלך וילנה), בנם של אברהם דוב. התייתם בילדותו וגדל אצל סבו מצד אמו, הרה״ג ר׳ טודרוס ליבוביץ, משגיח ישיבת עץ חיים בירושלים, שעלה איתו לארץ ב־1882. עבד בראשון לציון ובחדרה, סחר בתבואה בעזה וביפו/תל אביב, היה ממייסדי רמת השרון, וב־1924 הקים ליד פתח תקווה את בית החרושת הראשון ליי״ש ולשמרים בארץ ישראל. במפקד המנדט הבריטי בתל אביב מ־1922 (עיל״ם, מזהה 38982) נרשם כזליג רבינוביץ, בן 47, נשוי לטובה, שכונת אוהל משה, סוחר, 30 שנה בארץ. נפטר בתל אביב ביוני 1939 (לפי חברה קדישא/Gravez ב־7 ביוני; לפי תדהר ב־9 ביוני / כ״ב בסיון תרצ״ט) ונקבר בטרומפלדור. ילדיו: חיים (ז״ל), מרים (אשת משה זיו), אברהם דב, אסתר (אשת ד״ר יעקב מיכלין), מתתיהו (בעל איילה קוקר) ומשה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1392,6 +1397,10 @@
      "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
     },
     {
+     "title": "מפקד המנדט הבריטי בתל אביב 1922 (עיל״ם/IGRA): זליג רבינוביץ, מזהה 38982",
+     "url": "https://isragen.org.il/irm/person/38982/%D7%96%D7%9C%D7%99%D7%92-%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/"
+    },
+    {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
     }
@@ -1406,7 +1415,7 @@
     {
      "file": "img/toiba-rabinowitz-1945-gravestone-gravez.jpg",
      "caption": "מצבה כפולה של זליג אריה וטובה רבינוביץ בטרומפלדור",
-     "credit": "צילום מ־GraveZ. חלקה 42–43, אזור ב, שורה טו.",
+     "credit": "צילום מ־Gravez. חלקה 42–43, אזור ב, שורה טו.",
      "source": "https://gravez.me/en/deceased/522FA789-D6F2-4816-8A0F-B058B3D14AA9"
     }
    ]
@@ -1429,9 +1438,14 @@
     "zeligaryeh"
    ],
    "children": [
-    "matit"
+    "matit",
+    "esthermich",
+    "chaimrab",
+    "avrahamdovrab",
+    "mosherab",
+    "miriamziv"
    ],
-   "bio": "אמו של מתתיהו רבינוביץ ואשת זליג אריה. בת ר׳ חיים לוי, ילידת ירושלים (~1875–1876). על המצבה הכפולה בטרומפלדור: \"טובה רבינוביץ בת ר׳ חיים … לוי, ילידת ירושלים, אשה יראת ה׳ וצנועה, אם מסורה גדלה וחנכה ילדיה לאהבת העם והארץ… נפטרה כ״ח ניסן תש״ה בת ס״ט שנה לחייה\". נפטרה ב־10–11 באפריל 1945.",
+   "bio": "אמו של מתתיהו רבינוביץ ואשת זליג אריה. בת ר׳ חיים לוי, ילידת ירושלים (~1875–1876). במפקד תל אביב 1922 נרשמה כטובה, אשת זליג רבינוביץ, בשכונת אוהל משה. על המצבה הכפולה בטרומפלדור: \"טובה רבינוביץ בת ר׳ חיים … לוי, ילידת ירושלים, אשה יראת ה׳ וצנועה, אם מסורה גדלה וחנכה ילדיה לאהבת העם והארץ… נפטרה כ״ח ניסן תש״ה בת ס״ט שנה לחייה\". נפטרה ב־10–11 באפריל 1945.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1443,6 +1457,10 @@
     {
      "title": "GraveZ, מצבת טובה רבינוביץ, טרומפלדור",
      "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+    },
+    {
+     "title": "מפקד המנדט הבריטי בתל אביב 1922 (עיל״ם/IGRA): זליג רבינוביץ, מזהה 38982",
+     "url": "https://isragen.org.il/irm/person/38982/%D7%96%D7%9C%D7%99%D7%92-%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/"
     },
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
@@ -1534,6 +1552,595 @@
      "caption": "מצבת מתתיהו רבינוביץ בסגולה, פתח תקווה",
      "credit": "צילום מ־GraveZ. על האבן: ב״ר זליג אריה, י״ט שבט תשמ״ח.",
      "source": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
+    }
+   ]
+  },
+  {
+   "id": "esthermich",
+   "name": "אסתר מיכלין לבית רבינוביץ",
+   "sex": "f",
+   "living": false,
+   "birth": "1903-08-08",
+   "birthHebrew": "ט״ו באב תרס״ג",
+   "death": "1966-02-05",
+   "deathHebrew": "ט״ו בשבט תשכ״ו",
+   "married": null,
+   "burial": "נחלת יצחק, תל אביב, גוש 2, אזור 33, שורה 14, חלקה 12",
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
+   "spouses": [
+    "yaakovmich"
+   ],
+   "children": [],
+   "bio": "בתם של זליג אריה וטובה רבינוביץ. נישאה לד״ר יעקב מיכלין. נולדה ב־8 באוגוסט 1903 (ט״ו באב תרס״ג) ונפטרה ב־5 בפברואר 1966 (ט״ו בשבט תשכ״ו). על מצבתה בנחלת יצחק: \"אסתר מיכלין / בת אריה זליג רבינוביץ / ט״ו באב תרס״ג / ט״ו בשבט תשכ״ו / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת אסתר מיכלין, נחלת יצחק",
+     "url": "https://gravez.me/en/deceased/5A09D892-C2F9-4D5F-BB93-33948C3FC590"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/esther-michlin-rabinowitz-1966-gravestone-gravez.jpg",
+     "caption": "מצבת אסתר מיכלין בנחלת יצחק",
+     "credit": "צילום מ־GraveZ. על האבן: בת אריה זליג רבינוביץ, ט״ו באב תרס״ג – ט״ו בשבט תשכ״ו.",
+     "source": "https://gravez.me/en/deceased/5A09D892-C2F9-4D5F-BB93-33948C3FC590"
+    }
+   ]
+  },
+  {
+   "id": "yaakovmich",
+   "name": "ד״ר יעקב מיכלין",
+   "sex": "m",
+   "living": false,
+   "birth": "1890-11-09",
+   "birthHebrew": "כ״ו בחשוון תרנ״א",
+   "death": "1951-07-04",
+   "deathHebrew": "ל׳ בסיון תשי״א",
+   "married": null,
+   "burial": "נחלת יצחק, תל אביב, גוש 2, אזור 33, שורה 14, חלקה 11",
+   "parents": [
+    "chaimmichel",
+    "badanamich"
+   ],
+   "spouses": [
+    "esthermich"
+   ],
+   "children": [],
+   "bio": "בנם של ר׳ חיים מיכל מיכלין ובדנה; ירושלמי דור רביעי. נולד ב־9 בנובמבר 1890 בירושלים. מנהיג ציבורי בתל אביב, מפעילי מגן דוד אדום ומראשי הבונים החופשיים (תדהר כרך א׳, עמ׳ 356–357). נישא לאסתר רבינוביץ. נפטר ב־4 ביולי 1951 ונקבר בנחלת יצחק לצד אשתו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 356–357 — ד״ר יעקב מיכלין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת ד״ר יעקב מיכלין, נחלת יצחק",
+     "url": "https://gravez.me/en/deceased/54521F37-9655-4394-80E4-B8B5866609DB"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/dr-yaakov-michlin-portrait-gravez.jpg",
+     "caption": "ד״ר יעקב מיכלין",
+     "credit": "דיוקן ארכיוני מ־GraveZ/תדהר. נולד בירושלים ב־1890, נפטר ב־1951.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+    }
+   ]
+  },
+  {
+   "id": "chaimmichel",
+   "name": "ר׳ חיים מיכל מיכלין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "badanamich"
+   ],
+   "children": [
+    "yaakovmich"
+   ],
+   "bio": "אביו של ד״ר יעקב מיכלין. שמו נזכר בתדהר לצד אשתו בדנה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 356–357 — ד״ר יעקב מיכלין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+    }
+   ]
+  },
+  {
+   "id": "badanamich",
+   "name": "בדנה מיכלין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chaimmichel"
+   ],
+   "children": [
+    "yaakovmich"
+   ],
+   "bio": "אמו של ד״ר יעקב מיכלין. שמה נזכר בתדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 356–357 — ד״ר יעקב מיכלין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+    }
+   ]
+  },
+  {
+   "id": "chaimrab",
+   "name": "חיים רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1947-01-28",
+   "deathHebrew": "ז׳ בשבט תש״ז",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה א, שורה כו, מקום 48",
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
+   "spouses": [
+    "tovarab"
+   ],
+   "children": [
+    "avrahamkia"
+   ],
+   "bio": "בנם של זליג אריה וטובה רבינוביץ. בעלה של טובה ואביו של טוראי אברהם רבינוביץ. נפטר ב־28 בינואר 1947 (ז׳ בשבט תש״ז). על מצבתו בסגולה: \"פ״נ / חיים ב״ר זליג אריה / רבינוביץ ז״ל / דרכו בחיים היה / סמל הטוב והענוה / רחום ומוקיר רבנן / נקטף בלא עת / ז׳ שבט תש״ז\". בתדהר (1947) כבר נזכר כחיים (ז״ל).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת חיים רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/19131BF9-5C5F-4670-8E33-B426ACB0C995"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/chaim-rabinowitz-gravestone-gravez.jpg",
+     "caption": "מצבת חיים רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר זליג אריה, ז׳ שבט תש״ז.",
+     "source": "https://gravez.me/en/deceased/19131BF9-5C5F-4670-8E33-B426ACB0C995"
+    }
+   ]
+  },
+  {
+   "id": "tovarab",
+   "name": "טובה רבינוביץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chaimrab"
+   ],
+   "children": [
+    "avrahamkia"
+   ],
+   "bio": "אשתו של חיים רבינוביץ ואמו של טוראי אברהם רבינוביץ. שמה נזכר על מצבת בנה בסגולה: \"אברהם רבינוביץ בן טובה וחיים\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת טוראי אברהם רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/358BCB5F-75CF-4634-A1E1-F5C51520B956"
+    },
+    {
+     "title": "אתר יזכור: טוראי אברהם רבינוביץ",
+     "url": "https://www.izkor.gov.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/en_04b6cc25da7593da11da8cc908be0b50"
+    }
+   ]
+  },
+  {
+   "id": "avrahamkia",
+   "name": "טוראי אברהם רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1929",
+   "birthHebrew": null,
+   "death": "1948-07-17",
+   "deathHebrew": "י׳ בתמוז תש״ח",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה א, שורה כו, מקום 49",
+   "parents": [
+    "chaimrab",
+    "tovarab"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של חיים וטובה רבינוביץ; נולד בתל אביב סביב 1929. שירת כחובש קרבי בחטיבת אלכסנדרוני. נפל ב־17 ביולי 1948 (י׳ בתמוז תש״ח) ליד רנתיה, כשהיה בן 19, מקליע אויב בעת חילוץ פצועים תחת אש (מבצע דני). על מצבתו בסגולה, לצד אביו: \"אברהם רבינוביץ / בן טובה וחיים / נולד בתל-אביב נפל בקרב / ע״י רנתיה י׳ תמוז תש״ח / בן 19 בנפלו תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "אתר יזכור: טוראי אברהם רבינוביץ",
+     "url": "https://www.izkor.gov.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/en_04b6cc25da7593da11da8cc908be0b50"
+    },
+    {
+     "title": "GraveZ, מצבת טוראי אברהם רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/358BCB5F-75CF-4634-A1E1-F5C51520B956"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-rabinowitz-1948-gravestone-gravez.jpg",
+     "caption": "מצבת טוראי אברהם רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בן טובה וחיים, נפל ליד רנתיה י׳ תמוז תש״ח, בן 19.",
+     "source": "https://gravez.me/en/deceased/358BCB5F-75CF-4634-A1E1-F5C51520B956"
+    }
+   ]
+  },
+  {
+   "id": "avrahamdovrab",
+   "name": "אברהם דב רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1961-05-10",
+   "deathHebrew": "כ״ד באייר תשכ״א",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז, שורה יד/א, מקום 14",
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
+   "spouses": [
+    "miriamkamin"
+   ],
+   "children": [],
+   "bio": "בנם של זליג אריה וטובה רבינוביץ; נקרא על שם סבו אברהם דוב. נישא למרים (מריקה) לבית קמיניץ. נפטר ב־10 במאי 1961 (כ״ד באייר תשכ״א). על מצבתו בסגולה: \"אברהם דב / רבינוביץ / בן זליג אריה ז״ל / נפ׳ כ״ד אייר תשכ״א / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת אברהם דב רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/405E738C-474F-4AFF-A65C-19103806D7BD"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-dov-rabinowitz-1961-gravestone-gravez.jpg",
+     "caption": "מצבת אברהם דב רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בן זליג אריה, כ״ד אייר תשכ״א.",
+     "source": "https://gravez.me/en/deceased/405E738C-474F-4AFF-A65C-19103806D7BD"
+    }
+   ]
+  },
+  {
+   "id": "miriamkamin",
+   "name": "מרים (מריקה) רבינוביץ לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1989-05-22",
+   "deathHebrew": "י״ז באייר תשמ״ט",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז, שורה יד/א, מקום 13",
+   "parents": [
+    "betzalelkamin"
+   ],
+   "spouses": [
+    "avrahamdovrab"
+   ],
+   "children": [],
+   "bio": "בת בצלאל אברהם קמיניץ ואשת אברהם דב רבינוביץ. נפטרה ב־22 במאי 1989 (י״ז באייר תשמ״ט). על מצבתה בסגולה, לצד בעלה: \"מרים (מריקה) / רבינוביץ / בת בצלאל אברהם / קמיניץ ז״ל / נפ׳ י״ז אייר תשמ״ט / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/miriam-rabinowitz-kamin-gravestone-gravez.jpg",
+     "caption": "מצבת מרים (מריקה) רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בת בצלאל אברהם קמיניץ, י״ז אייר תשמ״ט.",
+     "source": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+    }
+   ]
+  },
+  {
+   "id": "betzalelkamin",
+   "name": "בצלאל אברהם קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "miriamkamin"
+   ],
+   "bio": "אביה של מרים (מריקה) רבינוביץ לבית קמיניץ. שמו נזכר על מצבת בתו בסגולה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+    }
+   ]
+  },
+  {
+   "id": "mosherab",
+   "name": "משה רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1983-07-04",
+   "deathHebrew": "כ״ג בתמוז תשמ״ג",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז, שורה יד/א, מקום 11",
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
+   "spouses": [
+    "yonatova"
+   ],
+   "children": [],
+   "bio": "בנם של זליג אריה וטובה רבינוביץ. נישא ליונה (יונה טובה). נפטר ב־4 ביולי 1983 (כ״ג בתמוז תשמ״ג). על מצבתו בסגולה, במצבה כפולה עם אשתו: \"רבינוביץ / פ״נ / בעלי אבינו סבנו ואחי היקר / משה / בן זליג אריה ז״ל / נפ׳ כ״ג תמוז תשמ״ג / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת משה רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/8BA27907-E95D-4C30-94D8-C8212465394D"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-rabinowitz-1983-gravestone-gravez.jpg",
+     "caption": "מצבת משה רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בן זליג אריה, כ״ג תמוז תשמ״ג.",
+     "source": "https://gravez.me/en/deceased/8BA27907-E95D-4C30-94D8-C8212465394D"
+    }
+   ]
+  },
+  {
+   "id": "yonatova",
+   "name": "יונה (יונה טובה) רבינוביץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1994-02-10",
+   "deathHebrew": "כ״ט בשבט תשנ״ד",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז, שורה יד/א, מקום 12",
+   "parents": [
+    "avrahamyonaf"
+   ],
+   "spouses": [
+    "mosherab"
+   ],
+   "children": [],
+   "bio": "בת אברהם ואשת משה רבינוביץ. נפטרה ב־10 בפברואר 1994 (כ״ט בשבט תשנ״ד). על מצבתה בסגולה: \"פ״נ / אמנו סבתנו ואחותנו היקרה / יונה / בת אברהם ז״ל / נפ׳ כ״ט שבט תשנ״ד / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת יונה טובה רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/FEAB9B5B-4D5D-4D11-AA77-B60E2955B63E"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/yona-tova-rabinowitz-1994-gravestone-gravez.jpg",
+     "caption": "מצבת יונה (יונה טובה) רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בת אברהם, כ״ט שבט תשנ״ד.",
+     "source": "https://gravez.me/en/deceased/FEAB9B5B-4D5D-4D11-AA77-B60E2955B63E"
+    }
+   ]
+  },
+  {
+   "id": "avrahamyonaf",
+   "name": "אברהם",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "yonatova"
+   ],
+   "bio": "אביה של יונה (יונה טובה) רבינוביץ. שמו נזכר על מצבת בתו בסגולה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת יונה טובה רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/FEAB9B5B-4D5D-4D11-AA77-B60E2955B63E"
+    }
+   ]
+  },
+  {
+   "id": "miriamziv",
+   "name": "מרים זיו לבית רבינוביץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1975-11-26",
+   "deathHebrew": "כ״ב בכסלו תשל״ו",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ו, שורה יד/א, מקום 20",
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
+   "spouses": [
+    "mosheziv"
+   ],
+   "children": [],
+   "bio": "בתם של זליג אריה וטובה רבינוביץ. נישאה למשה (יצחק) זיו. נפטרה ב־26 בנובמבר 1975 (כ״ב בכסלו תשל״ו). על מצבתה בסגולה: \"יקירתנו / מרים זיו / בת זליג רבינוביץ / רעיה אמא וסבתא / אוהבת מסורה ואהובה / שמחת תמיד את לבנו / נפ׳ כ״ב כסלו תשל״ו / תנצב״ה\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת מרים זיו, סגולה",
+     "url": "https://gravez.me/en/deceased/A0C1467F-370C-4C06-B5B1-B54C25A6F3B9"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/miriam-ziv-rabinowitz-1975-gravestone-gravez.jpg",
+     "caption": "מצבת מרים זיו בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בת זליג רבינוביץ, כ״ב כסלו תשל״ו.",
+     "source": "https://gravez.me/en/deceased/A0C1467F-370C-4C06-B5B1-B54C25A6F3B9"
+    }
+   ]
+  },
+  {
+   "id": "mosheziv",
+   "name": "משה (יצחק) זיו",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1994-02-27",
+   "deathHebrew": "ט״ז באדר תשנ״ד",
+   "married": null,
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ו, שורה יד/א, מקום 21",
+   "parents": [
+    "yosefziv"
+   ],
+   "spouses": [
+    "miriamziv"
+   ],
+   "children": [],
+   "bio": "בנם של יוסף, איש ירושלים, ובעלה של מרים זיו לבית רבינוביץ. נפטר ב־27 בפברואר 1994 (ט״ז באדר תשנ״ד). על מצבתו בסגולה, לצד אשתו: \"משה זיו / בן יוסף / איש ירושלים / אדם ישר וצנוע / אוהב ספר / נפ׳ ט״ז אדר תשנ״ד\".",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת משה זיו, סגולה",
+     "url": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-yitzchak-ziv-1994-gravestone-gravez.jpg",
+     "caption": "מצבת משה (יצחק) זיו בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בן יוסף, איש ירושלים, ט״ז אדר תשנ״ד.",
+     "source": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C"
+    }
+   ]
+  },
+  {
+   "id": "yosefziv",
+   "name": "יוסף זיו",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "mosheziv"
+   ],
+   "bio": "אביו של משה (יצחק) זיו. שמו נזכר על מצבת בנו בסגולה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת משה זיו, סגולה",
+     "url": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C"
     }
    ]
   },
@@ -6781,6 +7388,58 @@
   {
    "title": "GraveZ, מצבת זליג רבינוביץ, בית העלמין החדש בחדרה",
    "url": "https://gravez.me/en/deceased/5DBF1175-D5D6-4D02-B92A-ECFFEA8B2744"
+  },
+  {
+   "title": "GraveZ, מצבת אסתר מיכלין, נחלת יצחק",
+   "url": "https://gravez.me/en/deceased/5A09D892-C2F9-4D5F-BB93-33948C3FC590"
+  },
+  {
+   "title": "GraveZ, מצבת ד״ר יעקב מיכלין, נחלת יצחק",
+   "url": "https://gravez.me/en/deceased/54521F37-9655-4394-80E4-B8B5866609DB"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 356–357 — ד״ר יעקב מיכלין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+  },
+  {
+   "title": "GraveZ, מצבת חיים רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/19131BF9-5C5F-4670-8E33-B426ACB0C995"
+  },
+  {
+   "title": "GraveZ, מצבת טוראי אברהם רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/358BCB5F-75CF-4634-A1E1-F5C51520B956"
+  },
+  {
+   "title": "אתר יזכור: טוראי אברהם רבינוביץ",
+   "url": "https://www.izkor.gov.il/%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/en_04b6cc25da7593da11da8cc908be0b50"
+  },
+  {
+   "title": "GraveZ, מצבת אברהם דב רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/405E738C-474F-4AFF-A65C-19103806D7BD"
+  },
+  {
+   "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+  },
+  {
+   "title": "GraveZ, מצבת משה רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/8BA27907-E95D-4C30-94D8-C8212465394D"
+  },
+  {
+   "title": "GraveZ, מצבת יונה טובה רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/FEAB9B5B-4D5D-4D11-AA77-B60E2955B63E"
+  },
+  {
+   "title": "GraveZ, מצבת מרים זיו, סגולה",
+   "url": "https://gravez.me/en/deceased/A0C1467F-370C-4C06-B5B1-B54C25A6F3B9"
+  },
+  {
+   "title": "GraveZ, מצבת משה זיו, סגולה",
+   "url": "https://gravez.me/en/deceased/223290B7-A90F-4528-8098-F23069442B0C"
+  },
+  {
+   "title": "מפקד המנדט הבריטי בתל אביב 1922 (עיל״ם/IGRA): זליג רבינוביץ, מזהה 38982",
+   "url": "https://isragen.org.il/irm/person/38982/%D7%96%D7%9C%D7%99%D7%92-%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5/"
   },
   {
    "title": "דואר היום, 24 בינואר 1935: אברהם צבי קוקר, החייט האירופי הראשון בירושלים",

@@ -66,6 +66,11 @@
   ancestors('gitelkramer');
   ancestors('matit');
   ancestors('toiba');
+  ancestors('yaakovmich');
+  ancestors('miriamkamin');
+  ancestors('yonatova');
+  ancestors('mosheziv');
+  ancestors('avrahamkia');
   // Spouses and children the ancestor walk never reached (for example Moshe's
   // children, or Simcha's other wives) still need chart coordinates. Place them
   // beside an already-laid-out relative without moving anyone who is already set.
