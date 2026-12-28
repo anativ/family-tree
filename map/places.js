@@ -197,9 +197,10 @@ const ROUTES = {
   yl: 'poland *1934', rm: 'poland *1906', malk: 'poland *1891', davb: 'poland *1908',
  },
  'dain-kogan': {
+  yudko: 'balti *?1850', itsko: 'balti *?1850', koppel: 'balti *?1855', chayat: 'balti *?1860',
   haim: 'balti *?1860', meir: 'balti 1882, kokand 1942, chisinau *?1950', hava: 'balti 1884, chisinau *?1950', boris: 'balti *?1915',
   oscar: 'balti 1912, chisinau 1925, bucharest 1930, brussels 1931, prague 1932, paris 1937, kokand 1941, chisinau 1944',
-  feiga: 'berlin 1945, chisinau ?1946',
+  feiga: 'balti 1912, berlin 1945, chisinau 1950, chisinau 1992',
  },
  'kuker': {
   moshe: 'delatyn *?1815', heifetz: 'slutsk ?1835',
