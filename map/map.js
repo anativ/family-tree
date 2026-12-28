@@ -73,6 +73,8 @@ function countToday() {
   let home = 0;
   for (const p of people.values()) {
     const b = +yearOf(p.birth);
+    // מי שלאחד מילדיו או מבני זוגו יש מסלול ישן שייך לדור קודם, גם אם תאריך הפטירה שלו לא רשום
+    if ([...p.children, ...p.spouses].some(i => trips.get(i)?.stops[0].year < 1915)) continue;
     if (!trips.has(p.id) && !p.death && !p.fate && !(b && b < 1930) && base(p.id) === 'il') home++;
   }
   return home;

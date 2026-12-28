@@ -6,6 +6,8 @@ const PLACES = {
  // פולין של היום
  ostrow: ['אוסטרוב מזובייצקה', 52.80, 21.89, 'פולין'],
  warsaw: ['ורשה', 52.23, 21.01, 'פולין'],
+ sniadowo: ['שניאדובה', 53.04, 21.99, 'פולין'],
+ makow: ['מקוב מזובייצקי', 52.87, 21.10, 'פולין'],
  terespol: ['טרספול', 52.08, 23.62, 'פולין'],
  kaluszyn: ['קאלושין', 52.21, 21.81, 'פולין'],
  lukow: ['לוקוב', 51.93, 22.38, 'פולין'],
@@ -22,7 +24,7 @@ const PLACES = {
  // בלארוס, אוקראינה ומולדובה
  brest: ['בריסק', 52.10, 23.73, 'בלארוס'],
  yanov: ['יאנוב', 52.15, 25.54, 'בלארוס'],
- grodno: ['הורודנה', 53.68, 23.83, 'בלארוס', 'near'],
+ lithuania: ['ליטא', 55.2, 23.9, 'ליטא', 'vague'],
  slutsk: ['סלוצק', 53.03, 27.55, 'בלארוס'],
  delatyn: ['דלטין', 48.53, 24.62, 'אוקראינה'],
  odesa: ['עיירה ליד אודסה', 46.6, 30.6, 'אוקראינה', 'near'],
@@ -80,7 +82,8 @@ const PLACES = {
 const ROUTES = {
  'bromberg-halpin': {
   // ברומברג
-  hersh: 'ostrow ~1770', chb: 'ostrow *?1785', wulf: 'ostrow ~1800', bluma: 'ostrow ?1826',
+  hersh: 'ostrow ~1723', chb: 'sniadowo *~1747', wulf: 'ostrow ~1800', bluma: 'sniadowo ?1812, ostrow ?1826',
+  zys: 'makow ?1800', gitla: 'makow *?1810',
   mosz: 'ostrow *1839', sora: 'ostrow 1826', dwo: 'ostrow *?1832', rr0: 'ostrow *1829', chaim: 'ostrow *?1836',
   ay0: 'ostrow 1832', fz: 'ostrow ?1845, warsaw ?1915', rl: 'ostrow *?1850',
   mar: 'ostrow *1853', eo: 'ostrow *1855', dan: 'ostrow 1856, warsaw ~1915', ep: 'ostrow 1858, warsaw 1914',
@@ -90,7 +93,7 @@ const ROUTES = {
   rabai: 'ostrow 1898, warsaw ~1899, jerusalem ?1945', lmosha: 'warsaw ?1926', jkbra: 'warsaw ?1928', fzbra: 'warsaw ?1930',
   yisco: 'jerusalem 1932, haifa ?1936', batis: 'jerusalem ?1935',
   nach: 'trzcianne ~1857, ostrow ?1878, warsaw 1914', fgd: 'ostrow *?1885',
-  ee: 'ostrow *~1851, terespol ?1871, warsaw *?1928', rrad: 'terespol *?1871',
+  ee: 'ostrow *~1851, terespol ?1871, warsaw *?1928', rrad: 'terespol 1854, warsaw ?1928',
   // ילדי טרספול
   tova: 'terespol *1871', etel: 'terespol *1874', chava: 'terespol *1883', chanb: 'terespol *1887',
   shach: 'terespol *1890', berl: 'terespol *1893', david: 'terespol *1895',
@@ -118,9 +121,9 @@ const ROUTES = {
   ruf: 'poland *1910, israel ?1935', yaaf: 'israel ?1935',
   felk: 'poland *1909, bronx *?1940', morr: 'bronx *?1940', saun: 'bronx *?1940', will: 'bronx 1943, lajolla 1992',
   // דיסקין וסגל
-  kydk: 'yanov *?1780', kavs: 'yanov 1805, jerusalem 1852', ksst: 'yanov *?1815, jerusalem 1852',
-  kmyd: 'yanov *1834, jerusalem 1852', kssd: 'grodno 1846, jerusalem 1852', kyak: 'yanov *1849, jerusalem 1852',
-  kcdn: 'jerusalem *?1865', kyyd: 'jerusalem ?1870', kalt: 'jerusalem ?1875',
+  kydk: 'lithuania ~1740, jerusalem ?1790', kavs: 'yanov 1805, jerusalem 1852', ksst: 'yanov *?1815, jerusalem 1852',
+  kmyd: 'yanov *1834, jerusalem 1852', kssd: 'yanov 1846, jerusalem 1852', kyak: 'yanov *1849, jerusalem 1852',
+  kcdn: 'jerusalem *?1865', khfe: 'jerusalem ~1862', kyyt: 'jerusalem ?1890', kyyd: 'jerusalem ?1870', kalt: 'jerusalem ?1875',
   kacs: 'odesa ?1870, jerusalem ~1900', kvtr: 'odesa ?1870, jerusalem ~1900', kelk: 'odesa *1878, jerusalem ?1900',
   kels: 'odesa *?1885, jerusalem ~1900', knch: 'jerusalem *?1915',
   // מי שבעץ כתוב עליו רק פולין, או שנולד למשפחה שחיה שם

@@ -4,7 +4,7 @@ const CHAPTERS = [
  {year: 1850, from: 1700, view: ['ostrow', 'delatyn', 'yanov', 'kaluszyn', 'warsaw', 'piotrkow'], title: 'השורשים',
   text: 'באמצע המאה ה־19 חיו המשפחות בעיירות של פולין, בלארוס וגליציה: הברומברגים באוסטרוב, משפחת לוי בקאלושין, הקוקרים בדלטין ומשפחת דיסקין ביאנוב.'},
  {year: 1852, from: 1851, who: ['bromberg-halpin/kavs', 'bromberg-halpin/ksst', 'bromberg-halpin/kmyd', 'bromberg-halpin/kssd', 'bromberg-halpin/kyak'],
-  view: ['yanov', 'grodno', 'jerusalem'], title: 'הראשונים בירושלים',
+  view: ['yanov', 'jerusalem'], title: 'מיאנוב לירושלים',
   text: 'החזן אברהם שמואל דיסקין עלה מיאנוב לירושלים עם בניו. בנו שמחה שלמה היה לחרש אבן, והגביעים שעשה ניתנו לקיסר פרנץ יוזף.'},
  {year: 1874, from: 1873, who: ['kuker/avz', 'kuker/rachel', 'kuker/israel'], view: ['delatyn', 'jerusalem'], title: 'מדלטין לירושלים',
   text: 'החייט אברהם צבי קוקר עלה עם אשתו רחל ועם בנם ישראל בן השמונה. כשלא הייתה די עבודה, נסע לשנה למצרים וחזר.'},
