@@ -8,4 +8,12 @@ function toData(P,ST,OPEN,SRC){
   return o});
  return {tree:'משפחת קוקר',people,stories:ST.map(s=>({title:s[0],people:s[1],text:s[2].map(clean),sources:src(s[3])})),openQuestions:OPEN.map(o=>({question:o[0],details:clean(o[1])})),sources:src(Object.keys(SRC))}
 }
-if(typeof module!=='undefined')module.exports=toData;
+if(typeof module!=='undefined'){
+ module.exports=toData;
+ if(require.main===module){
+  const fs=require('fs'),path=require('path');
+  const src=fs.readFileSync(path.join(__dirname,'people.js'),'utf8');
+  const {P,ST,OPEN,SRC}=new Function(src+'\nreturn {P,ST,OPEN,SRC}')();
+  fs.writeFileSync(path.join(__dirname,'data.json'),JSON.stringify(toData(P,ST,OPEN,SRC),null,1)+'\n');
+ }
+}

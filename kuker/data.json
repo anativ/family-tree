@@ -1141,10 +1141,10 @@
    "living": false,
    "birth": "1895-04-01",
    "birthHebrew": null,
-   "death": "1991-08-03",
-   "deathHebrew": "כ״ג באב תשנ״א",
+   "death": "1982-08-12",
+   "deathHebrew": "כ״ג במנחם אב תשמ״ב",
    "married": null,
-   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ח׳, שורה קכד, קברים 29 ו־30, עם יפה",
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ח׳, שורה קכד, מקום 29",
    "parents": [
     "israel",
     "hanarachel"
@@ -1153,7 +1153,7 @@
     "yafa"
    ],
    "children": [],
-   "bio": "הבן הבכור. ב־1924 פתח לו אביו בית מלאכה למברשות ביפו, ואחר כך הייתה לו חנות מברשות בתל אביב. נפטר בן 96.",
+   "bio": "הבן הבכור. ב־1924 פתח לו אביו בית מלאכה למברשות ביפו, ואחר כך הייתה לו חנות מברשות בתל אביב. על מצבתו: \"חיים מרדכי זאב קוקר ב״ר ישראל, נפ׳ כ״ג מנ׳ אב תשמ״ב בשנת פ״ח לחייו\" — נפטר ב־12 באוגוסט 1982 בן 88, ונקבר ליד אשתו יפה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [
@@ -1167,26 +1167,38 @@
     {
      "title": "תדהר, עמ׳ 668",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+    },
+    {
+     "title": "GraveZ, מצבת חיים מרדכי זאב קוקר, סגולה",
+     "url": "https://gravez.me/en/deceased/7815AAA8-7E49-4237-AE2A-211B6C352DB6"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/chaim-mordechai-zeev-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת חיים מרדכי זאב קוקר בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר ישראל, כ״ג מנחם אב תשמ״ב, בשנת פ״ח לחייו.",
+     "source": "https://gravez.me/en/deceased/7815AAA8-7E49-4237-AE2A-211B6C352DB6"
     }
    ]
   },
   {
    "id": "yafa",
-   "name": "יפה קוקר לבית גלוברמן",
+   "name": "יפה (שיינדל) קוקר לבית גלוברמן",
    "sex": "f",
    "living": false,
    "birth": "1896-05-05",
    "birthHebrew": null,
    "death": "1984-11-12",
-   "deathHebrew": "י״ח בחשוון תשמ״ה, אחרי השקיעה",
+   "deathHebrew": "י״ז בחשוון תשמ״ה",
    "married": null,
-   "burial": "בית העלמין סגולה, פתח תקווה",
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ח׳, שורה קכד, מקום 30",
    "parents": [],
    "spouses": [
     "hmz"
    ],
    "children": [],
-   "bio": "בתם של מרדכי וחיה. לפי הדוח הייתה מקורבת לוייספיש.",
+   "bio": "בת מרדכי (וחיה). לפי הדוח הייתה מקורבת לוייספיש. על מצבתה: \"יפה שיינדל קוקר בת מרדכי, נפ׳ י״ז חשון תשמ״ה בשנת פ״ה לחייה\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1194,6 +1206,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת יפה שיינדל קוקר, סגולה",
+     "url": "https://gravez.me/en/deceased/65F371B8-D19C-4624-8696-74370770C784"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/yafa-kuker-globerman-gravestone-gravez.jpg",
+     "caption": "מצבת יפה שיינדל קוקר בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בת מרדכי, י״ז חשון תשמ״ה, בשנת פ״ה לחייה.",
+     "source": "https://gravez.me/en/deceased/65F371B8-D19C-4624-8696-74370770C784"
     }
    ]
   },
@@ -1216,7 +1240,7 @@
     "zahavag"
    ],
    "children": [],
-   "bio": "גם הוא יצרן מברשות. בית המלאכה שאביו פתח לו ביפו ב־1924 עמד ליד הסראיה.",
+   "bio": "גם הוא יצרן מברשות. בית המלאכה שאביו פתח לו ביפו ב־1924 עמד ליד הסראיה. על מצבתו: \"אליהו אשר קוקר בן ישראל, נפ׳ כ״ד אב תשי״ג בן נ״ג שנה\".",
    "note": "בגוף הדוח כתוב גם 1958. התאריך העברי מתאים ל־1953.",
    "unprovenGuess": null,
    "stories": [
@@ -1230,6 +1254,18 @@
     {
      "title": "תדהר, עמ׳ 668",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+    },
+    {
+     "title": "GraveZ, מצבת אליהו אשר קוקר, קריית שאול",
+     "url": "https://gravez.me/en/deceased/279AAB46-7C5C-4611-A5E8-B79E8C34EF3F"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/eliyahu-asher-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת אליהו אשר קוקר בקריית שאול",
+     "credit": "צילום מ־GraveZ. על האבן: בן ישראל, כ״ד אב תשי״ג, בן נ״ג.",
+     "source": "https://gravez.me/en/deceased/279AAB46-7C5C-4611-A5E8-B79E8C34EF3F"
     }
    ]
   },
@@ -1240,8 +1276,8 @@
    "living": false,
    "birth": "1893-02-22",
    "birthHebrew": null,
-   "death": "1993-01-20",
-   "deathHebrew": "כ״ז בטבת תשנ״ג",
+   "death": "1993-01-24",
+   "deathHebrew": "ב׳ בשבט תשנ״ג",
    "married": null,
    "burial": "בית העלמין ירקון, גוש 5, אזור 2, שורה 13, מקום 26",
    "parents": [],
@@ -1249,7 +1285,7 @@
     "ea"
    ],
    "children": [],
-   "bio": "בתם של ניסן ומרים. לפי הדוח נפטרה חודש לפני יום הולדתה המאה.",
+   "bio": "בת ניסן (ומרים). על מצבתה: \"אמנו זהבה קוקר בת ניסן, נפ׳ ב׳ שבט תשנ״ג, 24.1.1993\". לפי הדוח נפטרה חודש לפני יום הולדתה המאה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1257,6 +1293,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת זהבה קוקר, ירקון",
+     "url": "https://gravez.me/en/deceased/8DFC376B-1532-40A4-861C-8BFB9FAC3069"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/zahava-kuker-tziminski-gravestone-gravez.jpg",
+     "caption": "מצבת זהבה קוקר בבית העלמין ירקון",
+     "credit": "צילום מ־GraveZ. על האבן: בת ניסן, ב׳ שבט תשנ״ג, 24.1.1993.",
+     "source": "https://gravez.me/en/deceased/8DFC376B-1532-40A4-861C-8BFB9FAC3069"
     }
    ]
   },
@@ -1268,9 +1316,9 @@
    "birth": "1909",
    "birthHebrew": null,
    "death": "1996-05-09",
-   "deathHebrew": "כ״א באייר תשנ״ו, אחרי השקיעה",
+   "deathHebrew": "כ׳ באייר תשנ״ו",
    "married": null,
-   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה ידא, קבר 9",
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה יד/א, מקום 9",
    "parents": [
     "israel",
     "hanarachel"
@@ -1279,7 +1327,7 @@
     "matit"
    ],
    "children": [],
-   "bio": "אביה ישראל עבר לגור בביתה בפתח תקווה לעת זקנתו.",
+   "bio": "אביה ישראל עבר לגור בביתה בפתח תקווה לעת זקנתו. על מצבתה: \"בת ר׳ ישראל קוקר ז״ל, נפ׳ כ׳ אייר תשנ״ו\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1291,6 +1339,18 @@
     {
      "title": "תדהר, עמ׳ 668",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+    },
+    {
+     "title": "GraveZ, מצבת איילה רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/33D6AA3E-E34C-467D-886B-95D02D7B367E"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/ayala-rabinowitz-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת איילה רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: בת ר׳ ישראל קוקר, כ׳ אייר תשנ״ו.",
+     "source": "https://gravez.me/en/deceased/33D6AA3E-E34C-467D-886B-95D02D7B367E"
     }
    ]
   },
@@ -1302,15 +1362,15 @@
    "birth": "1903",
    "birthHebrew": null,
    "death": "1988-02-07",
-   "deathHebrew": "כ׳ בשבט תשמ״ח, אחרי השקיעה",
+   "deathHebrew": "י״ט בשבט תשמ״ח",
    "married": null,
-   "burial": "בית העלמין סגולה, פתח תקווה, ליד איילה",
+   "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה יד/א, מקום 10",
    "parents": [],
    "spouses": [
     "ayala"
    ],
    "children": [],
-   "bio": "בנם של זליג אריה וטובה.",
+   "bio": "בנם של זליג אריה וטובה. על מצבתו: \"ב״ר זליג אריה ז״ל, נפ׳ י״ט שבט תשמ״ח\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1322,6 +1382,18 @@
     {
      "title": "תדהר, עמ׳ 668",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
+    },
+    {
+     "title": "GraveZ, מצבת מתתיהו רבינוביץ, סגולה",
+     "url": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/matityahu-rabinowitz-gravestone-gravez.jpg",
+     "caption": "מצבת מתתיהו רבינוביץ בסגולה, פתח תקווה",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר זליג אריה, י״ט שבט תשמ״ח.",
+     "source": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
     }
    ]
   },
@@ -1440,7 +1512,7 @@
    "death": "1964-06-04",
    "deathHebrew": "כ״ד בסיוון תשכ״ד",
    "married": null,
-   "burial": "חיפה, כפר סמיר, חלקה ה׳, שורה 73, מספר 27",
+   "burial": "בית העלמין חוף הכרמל, חיפה, חלקה ה׳, שורה 73, מקום 27",
    "parents": [
     "shlomo",
     "breina"
@@ -1459,7 +1531,7 @@
     "bilha",
     "shulamit"
    ],
-   "bio": "יליד הארץ. גר בשערי חסד בירושלים ולימד בבית היתומים ״עץ חיים״. אב לשמונה. אחרי שהתגרש מחיה רבקה עבר לחיפה ונישא לנעמי אשכנזי. ב־1930 ביקש נתינות פלשתינאית במקום אוסטרו־הונגרית, והמסמך המקורי שמור אצל יצחק נתיב.",
+   "bio": "יליד הארץ. גר בשערי חסד בירושלים ולימד בבית היתומים ״עץ חיים״. אב לשמונה. אחרי שהתגרש מחיה רבקה עבר לחיפה ונישא לנעמי אשכנזי. ב־1930 ביקש נתינות פלשתינאית במקום אוסטרו־הונגרית, והמסמך המקורי שמור אצל יצחק נתיב. על מצבתו: \"ר׳ חיים ב״ר שלמה דן קוקר ז״ל, נפטר כ״ד סיון תשכ״ד בשנת 74 לחייו\".",
    "note": "ב־Geni שנת הלידה היא 1890.",
    "unprovenGuess": "ברשומה של הספרייה הלאומית מתרפ״ג נזכר חיים דן קוקר כאחד מנציגי צפת בוועד העזרה לבני גליציה המזרחית ובוקובינה. שם האב אינו מצוין בתיאור, ולכן הזיהוי עם חיים דן מהעץ דורש אימות.",
    "stories": [],
@@ -1475,6 +1547,18 @@
     {
      "title": "הספרייה הלאומית, אוסף צפת, ועד העזרה לבני גליציה המזרחית ובוקובינה, תרפ״ג, ARC. 4* 1262 5 229",
      "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990034628410205171/NLI"
+    },
+    {
+     "title": "GraveZ, מצבת חיים דן קוקר, חוף הכרמל",
+     "url": "https://gravez.me/en/deceased/6BE1B62B-9C17-497E-A772-1D58BB94D24A"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/chaim-dan-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת חיים דן קוקר בחוף הכרמל, חיפה",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר שלמה דן, כ״ד סיון תשכ״ד, בשנת 74 לחייו.",
+     "source": "https://gravez.me/en/deceased/6BE1B62B-9C17-497E-A772-1D58BB94D24A"
     }
    ]
   },
@@ -1587,7 +1671,7 @@
    ],
    "spouses": [],
    "children": [],
-   "bio": "הבכורה מבין שמונת הילדים. נישאה והתגרשה כעבור זמן קצר.",
+   "bio": "הבכורה מבין שמונת הילדים. נישאה והתגרשה כעבור זמן קצר. על מצבתה: \"שרה קוקר בת ר׳ חיים דן ז״ל, נפטרה כ״ד אלול תשמ״ד\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1595,6 +1679,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת שרה קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/E810A1C7-DD1F-420F-BEDA-F7E8651CB1E4"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/sara-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת שרה קוקר בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: בת ר׳ חיים דן, כ״ד אלול תשמ״ד.",
+     "source": "https://gravez.me/en/deceased/E810A1C7-DD1F-420F-BEDA-F7E8651CB1E4"
     }
    ]
   },
@@ -1635,6 +1731,10 @@
     {
      "title": "BillionGraves, מצבת יוסף קוקר, קריית שאול",
      "url": "https://billiongraves.com/grave/%D7%99%D7%95%D7%A1%D7%A3-%D7%A7%D7%95%D7%A7%D7%A8/17226327"
+    },
+    {
+     "title": "GraveZ, מצבת יוסף וחיה דבורה קוקר, קריית שאול",
+     "url": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
     }
    ],
    "images": [
@@ -1649,6 +1749,12 @@
      "caption": "קבר יוסף קוקר בקריית שאול, מבט רחב",
      "credit": "צילום מ־BillionGraves.",
      "source": "https://billiongraves.com/grave/%D7%99%D7%95%D7%A1%D7%A3-%D7%A7%D7%95%D7%A7%D7%A8/17226327"
+    },
+    {
+     "file": "img/yosef-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת יוסף וחיה דבורה קוקר בקריית שאול",
+     "credit": "צילום מ־GraveZ.",
+     "source": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
     }
    ]
   },
@@ -1662,7 +1768,7 @@
    "death": "2007-03-03",
    "deathHebrew": "י״ג באדר תשס״ז",
    "married": "1939-02-01",
-   "burial": "קריית שאול, תל אביב, ליד יוסף",
+   "burial": "קריית שאול, תל אביב, גוש 32, אזור 2, שורה 11, קבר 8",
    "parents": [],
    "spouses": [
     "yosef"
@@ -1684,6 +1790,10 @@
     {
      "title": "BillionGraves, מצבת חיה דבורה קוקר, קריית שאול",
      "url": "https://billiongraves.com/grave/%D7%97%D7%99%D7%94-%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%A7%D7%95%D7%A7%D7%A8/17226326"
+    },
+    {
+     "title": "GraveZ, מצבת יוסף וחיה דבורה קוקר, קריית שאול",
+     "url": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
     }
    ],
    "images": [
@@ -1692,6 +1802,12 @@
      "caption": "מצבת חיה דבורה קוקר בקריית שאול",
      "credit": "צילום מ־BillionGraves. על האבן: נולדה כ״ו בסיוון תרע״ו, נפ׳ י״ג באדר תשס״ז.",
      "source": "https://billiongraves.com/grave/%D7%97%D7%99%D7%94-%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%A7%D7%95%D7%A7%D7%A8/17226326"
+    },
+    {
+     "file": "img/yosef-kuker-gravestone-gravez.jpg",
+     "caption": "מצבת יוסף וחיה דבורה קוקר בקריית שאול",
+     "credit": "צילום מ־GraveZ.",
+     "source": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
     }
    ]
   },
@@ -4090,7 +4206,7 @@
     "chava"
    ],
    "bio": "בת ר׳ יהודה אריה ליב בור. לפי הדוח נולדה בצ׳כוסלובקיה והייתה בת דודה של הרב קוק. על מצבתה: \"נחמה קוקר בת ר׳ יהודה אריה ליב בור נפטרה ה׳ כסלו תש״י בשנת ע״ה לחייה\" — נפטרה ב־26 בנובמבר 1949 בגיל 75 (לידה בערך 1874).",
-   "note": "בדבר מ־5 בדצמבר 1945 פורסמה הודעה של בית המשפט המחוזי בירושלים, תיק עזבונות 230/45: נחמה קוקר מתל אביב ביקשה צו ירושה על עיזבון המנוח שמעון קוקר מירושלים. ההודעה אינה מציינת את הקרבה ביניהם. Gravez רושם קבורה בקריית שאול (גוש 4, אזור 1, שורה 38, מקום 39), ואילו ברישומים קודמים בעץ צוין נחלת יצחק.",
+   "note": "בדבר מ־5 בדצמבר 1945 פורסמה הודעה של בית המשפט המחוזי בירושלים, תיק עזבונות 230/45: נחמה קוקר מתל אביב ביקשה צו ירושה על עיזבון המנוח שמעון קוקר מירושלים. ההודעה אינה מציינת את הקרבה ביניהם. Gravez רושם קבורה בקריית שאול (גוש 4, אזור 1, שורה 38, מקום 39), ואילו ברישומים קודמים בעץ צוין נחלת יצחק. קבורתו המאומתת של אליהו אשר קוקר באותו גוש 4 (אזור 4, 1953) מחזקת את שיוך נחמה לקריית שאול באותן שנים.",
    "unprovenGuess": null,
    "stories": [
     "מטבע הזהב של הקיסר"
@@ -4107,6 +4223,10 @@
     {
      "title": "GraveZ, מצבת נחמה קוקר, קריית שאול",
      "url": "https://gravez.me/en/deceased/A61C1279-A82D-4C4A-884A-421F87A051DC"
+    },
+    {
+     "title": "GraveZ, מצבת אליהו אשר קוקר, קריית שאול",
+     "url": "https://gravez.me/en/deceased/279AAB46-7C5C-4611-A5E8-B79E8C34EF3F"
     }
    ],
    "images": [
@@ -6441,6 +6561,42 @@
   {
    "title": "GraveZ, מצבת נחמה קוקר, קריית שאול",
    "url": "https://gravez.me/en/deceased/A61C1279-A82D-4C4A-884A-421F87A051DC"
+  },
+  {
+   "title": "GraveZ, מצבת חיים מרדכי זאב קוקר, סגולה",
+   "url": "https://gravez.me/en/deceased/7815AAA8-7E49-4237-AE2A-211B6C352DB6"
+  },
+  {
+   "title": "GraveZ, מצבת יפה שיינדל קוקר, סגולה",
+   "url": "https://gravez.me/en/deceased/65F371B8-D19C-4624-8696-74370770C784"
+  },
+  {
+   "title": "GraveZ, מצבת חיים דן קוקר, חוף הכרמל",
+   "url": "https://gravez.me/en/deceased/6BE1B62B-9C17-497E-A772-1D58BB94D24A"
+  },
+  {
+   "title": "GraveZ, מצבת שרה קוקר, חולון",
+   "url": "https://gravez.me/en/deceased/E810A1C7-DD1F-420F-BEDA-F7E8651CB1E4"
+  },
+  {
+   "title": "GraveZ, מצבת יוסף וחיה דבורה קוקר, קריית שאול",
+   "url": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
+  },
+  {
+   "title": "GraveZ, מצבת אליהו אשר קוקר, קריית שאול",
+   "url": "https://gravez.me/en/deceased/279AAB46-7C5C-4611-A5E8-B79E8C34EF3F"
+  },
+  {
+   "title": "GraveZ, מצבת זהבה קוקר, ירקון",
+   "url": "https://gravez.me/en/deceased/8DFC376B-1532-40A4-861C-8BFB9FAC3069"
+  },
+  {
+   "title": "GraveZ, מצבת איילה רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/33D6AA3E-E34C-467D-886B-95D02D7B367E"
+  },
+  {
+   "title": "GraveZ, מצבת מתתיהו רבינוביץ, סגולה",
+   "url": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
   },
   {
    "title": "דואר היום, 24 בינואר 1935: אברהם צבי קוקר, החייט האירופי הראשון בירושלים",
