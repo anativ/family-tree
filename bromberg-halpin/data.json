@@ -362,7 +362,8 @@
     "gitla"
    ],
    "children": [
-    "fz"
+    "fz",
+    "esterg"
    ],
    "stories": [
     "אביה של פייגה זיסל. לפי Geni נפטר במקוב מזובייצקי. לפי ספר הזיכרון פייגה התייתמה בילדותה."
@@ -375,6 +376,10 @@
     {
      "title": "Geni, פייגה (Paiga) זיסל ברומברג",
      "url": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+    },
+    {
+     "title": "JRI-Poland, מקוב מזובייצקי, פטירה 1901 מעשה 16: אסתר גורוביץ",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
     }
    ]
   },
@@ -391,10 +396,12 @@
     "zys"
    ],
    "children": [
-    "fz"
+    "fz",
+    "esterg"
    ],
    "stories": [
-    "אמה של פייגה זיסל ואשת זיסקינד זיסל ויינברג. לפי Geni שם נעוריה לנדאו; סביר שהיא בת ר׳ דן לנדאו מפלוצק, אך חוליית הביניים לא אומתה במסמך אזרחי."
+    "אמה של פייגה זיסל ואשת זיסקינד זיסל ויינברג. לפי Geni שם נעוריה לנדאו; סביר שהיא בת ר׳ דן לנדאו מפלוצק, אך חוליית הביניים לא אומתה במסמך אזרחי.",
+    "ברישום הפטירה של בתה אסתר גורוביץ במקוב מזובייצקי (1901, מעשה 16) נרשמה האם ״גיטלה צווטלה לנדאו״. זה מאשר את שם הנעורים לנדאו. הרישום אינו מציין מי היה אביה של גיטלה, ולכן הקשר לר׳ דן לנדאו מפלוצק עדיין לא אומת במסמך."
    ],
    "sources": [
     {
@@ -420,6 +427,66 @@
     {
      "title": "ספר הזיכרון של אוסטרוב, עמ׳ 217",
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost206.html"
+    },
+    {
+     "title": "JRI-Poland, מקוב מזובייצקי, פטירה 1901 מעשה 16: אסתר גורוביץ",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    }
+   ]
+  },
+  {
+   "id": "esterg",
+   "name": "אסתר גורוביץ לבית ויינברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1823 בערך",
+   "death": "1901",
+   "deathPlace": "מקוב מזובייצקי (Maków Mazowiecki)",
+   "inOriginalTree": false,
+   "parents": [
+    "zys",
+    "gitla"
+   ],
+   "spouses": [
+    "jjg"
+   ],
+   "stories": [
+    "בתם של זיסקינד זיסל ויינברג וגיטלה. ברישום הפטירה שלה במקוב מזובייצקי, 1901, מעשה 16, נרשמה אסתר גורוביץ, בת 78, אשת יודה ינקל, בת זיסקינד ויינברג וגיטלה צווטלה לנדאו."
+   ],
+   "sources": [
+    {
+     "title": "JRI-Poland, מקוב מזובייצקי, פטירה 1901 מעשה 16: אסתר גורוביץ",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    },
+    {
+     "title": "Geni, אסתר גורוביץ",
+     "url": "https://www.geni.com/people/Ester-Gorowicz/6000000144037848000"
+    }
+   ]
+  },
+  {
+   "id": "jjg",
+   "name": "יודה ינקל (ינקל יודה) גורוביץ",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1824 בערך",
+   "death": "1904",
+   "deathPlace": "מקוב מזובייצקי (Maków Mazowiecki)",
+   "inOriginalTree": false,
+   "spouses": [
+    "esterg"
+   ],
+   "stories": [
+    "בעלה של אסתר גורוביץ לבית ויינברג. ברישום הפטירה שלו, 1904, מעשה 26, נרשם ינקל יודה גורוביץ, בן 80, אלמן, בן זלמן ושיינדל. זלמן ושיינדל אינם בעץ; הם נזכרים כאן כהערה בלבד."
+   ],
+   "sources": [
+    {
+     "title": "JRI-Poland, מקוב מזובייצקי, פטירה 1904 מעשה 26: ינקל יודה גורוביץ",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    },
+    {
+     "title": "Geni, יודה ינקל גורוביץ",
+     "url": "https://www.geni.com/people/Juda-Jankiel-Gorowicz/6000000144038568847"
     }
    ]
   },
@@ -3259,6 +3326,9 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1890",
+   "birthPlace": "טרספול (Terespol)",
+   "death": "1943",
+   "deathPlace": "גטו ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": true,
    "parents": [
@@ -3272,20 +3342,43 @@
     "rivb"
    ],
    "stories": [
-    "במסמכים: שכנא. נספה עם אשתו איטה ובתם רבקה, שהייתה בת 12 בפרוץ המלחמה."
+    "במסמכים: שכנא. נספה עם אשתו איטה ובתם רבקה, שהייתה בת 12 בפרוץ המלחמה.",
+    "בדף העד של יד ושם נרשם שכנא ברומברג, נולד 1889 בטרספול שליד בריסק, בן אליהו אליעזר ורבקה, נשוי לאיטה לבית בודנסקי, סוחר, נספה בגטו ורשה ב־1943. בעץ נשמרה שנת הלידה 1890; יד ושם רושם 1889.",
+    "הכתובת האחרונה: ורשה, רח׳ אוגרודובה(?) 8 — קריאת שם הרחוב אינה ודאית, וכנראה הכוונה ל־Ogrodowa."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף העד של שכנא ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/14031740"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/shachna-bromberg.jpg",
+     "caption": "דיוקן של גבר עם משקפיים, חליפה ועניבה. תצלום 14251430 של יד ושם, המקוטלג כ״תצלום קבוצתי״ ומצורף לדפי העד של שכנא ושל רבקה. כנראה שכנא, אך שם המצולם אינו רשום.",
+     "credit": "יד ושם, תצלום 14251430.",
+     "source": "https://collections.yadvashem.org/en/names/14031740"
+    },
+    {
+     "file": "img/shachna-testimony.jpg",
+     "caption": "דף העד של שכנא ברומברג ביד ושם",
+     "credit": "יד ושם, דף עד 742434, הוגש בידי משה בר אב ב־13 במאי 1955.",
+     "source": "https://collections.yadvashem.org/en/names/14031740"
     }
    ]
   },
   {
    "id": "ita",
-   "name": "איטה",
+   "name": "איטה (אידה) ברומברג לבית בודנסקי",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1893",
+   "birthPlace": "בריסק (Brześć nad Bugiem)",
+   "death": "1943",
+   "deathPlace": "גטו ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "spouses": [
@@ -3294,9 +3387,30 @@
    "children": [
     "rivb"
    ],
+   "stories": [
+    "בדף העד של יד ושם נרשמה אידה/איטה ברומברג, נולדה 1893 בבריסק, בת אשר וחשה/בילה, עקרת בית, נספתה בגטו ורשה ב־1943. מגיש הדף, משה בר אב, הוא אחיה. אותה כתובת אחרונה כמו אצל שכנא: ורשה, רח׳ אוגרודובה(?) 8, קריאה לא ודאית. אשר וחשה/בילה, הוריה, נזכרים כאן כהערה בלבד ואינם בעץ."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף העד של איטה ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/14022521"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/ita-bromberg.jpg",
+     "caption": "איטה ברומברג, דיוקן. תצלום 14239221 של יד ושם, ״Photograph of Bromberg, Ida, Ita, Ida״.",
+     "credit": "יד ושם, תצלום 14239221.",
+     "source": "https://collections.yadvashem.org/en/names/14022521"
+    },
+    {
+     "file": "img/ita-testimony.jpg",
+     "caption": "דף העד של איטה ברומברג ביד ושם",
+     "credit": "יד ושם, דף עד 636688, רישום 32631.",
+     "source": "https://collections.yadvashem.org/en/names/14022521"
     }
    ]
   },
@@ -3306,15 +3420,24 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1927",
+   "death": "1943",
+   "deathPlace": "גטו ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
     "shach",
     "ita"
    ],
+   "stories": [
+    "נספתה בגטו ורשה ב־1943. בדף העד של יד ושם נרשמה בת 16; שנת הלידה 1927 נשמרה בעץ, והיא מתיישבת גם עם היותה בת 12 בפרוץ המלחמה."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף העד של רבקה ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/14051742"
     }
    ]
   },
@@ -8754,8 +8877,16 @@
     "gitla"
    ],
    "children": [
-    "fz"
+    "fz",
+    "esterg"
    ]
+  },
+  {
+   "parents": [
+    "jjg",
+    "esterg"
+   ],
+   "children": []
   },
   {
    "parents": [
