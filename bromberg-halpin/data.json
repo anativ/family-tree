@@ -8,22 +8,25 @@
    "name": "הרשק ברומברג",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
-   "birth": "1770 בערך",
+   "birth": "1723 בערך",
    "birthPlace": "אוסטרוב מזובייצקה, פולין",
+   "death": "1783 בערך",
+   "years": "~1723–1783",
    "inOriginalTree": false,
    "children": [
     "wulf"
    ],
    "stories": [
-    "מופיע באילן אחד כאביו של וולף. שם אשתו לא ידוע. זהו האדם המוקדם ביותר שנמצא בענף."
-   ],
-   "unverified": [
-    "מופיע באילן אחד ב־MyHeritage, שסותר את עצמו בשנת הלידה של וולף. הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+    "אביו של וולף ברומברג. לפי Geni חי באוסטרוב מזובייצקה במאה ה־18 (~1723–1783). זהו האדם המוקדם ביותר בענף הברומברג המאומת."
    ],
    "sources": [
     {
-     "title": "MyHeritage",
-     "url": "https://www.myheritage.de/names/wolf_bromberg"
+     "title": "Geni, הרשק ברומברג",
+     "url": "https://www.geni.com/people/Herszek-Bromberg/6000000144169696822"
+    },
+    {
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     }
    ]
   },
@@ -32,21 +35,25 @@
    "name": "חיים בוינוס",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
+   "birth": "1747 בערך",
+   "death": "1807 בערך",
+   "years": "~1747–1807",
    "inOriginalTree": false,
    "children": [
     "bluma"
    ],
    "stories": [
-    "לא נמצא רישום עצמאי עליו. שמו נגזר משם האב של בתו בלומה, Chaimowna, ״בת חיים״.",
+    "אביה של בלומה (Chaimowna). לפי Geni חי ~1747–1807.",
     "השם בוינוס נשאר באוסטרוב עד השואה: ברשימת הנספים שבספר הזיכרון מופיעים חמישה בני בוינוס, ואחד מהם נקרא גם הוא חיים."
-   ],
-   "unverified": [
-    "כל מה שידוע עליו נגזר משם האב של בתו. הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, חיים בוינוס",
+     "url": "https://www.geni.com/people/Chaim-Boynos/6000000144163851994"
+    },
+    {
+     "title": "Geni, בלומה ברומברג לבית בוינוס",
+     "url": "https://www.geni.com/people/Bluma-Bromberg/6000000067095551821"
     },
     {
      "title": "מפתח השמות של ספר הזיכרון",
@@ -56,13 +63,13 @@
   },
   {
    "id": "wulf",
-   "name": "וולף הרשק ברומברג",
+   "name": "וולף (Wolf Herszek) ברומברג",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
-   "birth": "1788 (Geni) או 1800 (MyHeritage)",
-   "death": "לפני 1861",
+   "birth": "1788 בערך",
+   "birthPlace": "אוסטרוב מזובייצקה, פולין",
    "deathPlace": "אוסטרוב מזובייצקה, פולין",
-   "years": "נולד ב־1788 או ב־1800, נפטר לפני 1861",
+   "years": "נולד ~1788 באוסטרוב",
    "inOriginalTree": false,
    "parents": [
     "hersh"
@@ -79,20 +86,17 @@
     "ay0"
    ],
    "stories": [
-    "אבי הענף באוסטרוב. לפי Geni ילדיו הם שרה שיינדל, רבקה רוחלה, דבורה, מושק, אברהם יצחק וחיים.",
+    "אבי הענף באוסטרוב: נחושתאי, חנווני, בעל פונדק וממונה על בית הכנסת. מופיע בחמישה מעשי רישום אזרחי באוסטרוב 1826–1834. לפי Geni ילדיו הם שרה שיינדל, רבקה רוחלה, דבורה, מושק, אברהם יצחק וחיים.",
     "נכדו זאב וולף, שנולד בסביבות 1863, נושא את שמו."
-   ],
-   "unverified": [
-    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     },
     {
-     "title": "MyHeritage",
-     "url": "https://www.myheritage.de/names/wolf_bromberg"
+     "title": "Geni, בלומה ברומברג לבית בוינוס",
+     "url": "https://www.geni.com/people/Bluma-Bromberg/6000000067095551821"
     }
    ]
   },
@@ -101,8 +105,9 @@
    "name": "בלומה ברומברג לבית בוינוס",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
-   "birth": "1812, לפי Geni",
-   "death": "1871, לפי Geni",
+   "birthPlace": "שניאדובה (Śniadowo)",
+   "death": "1871",
+   "deathPlace": "אוסטרוב מזובייצקה, פולין",
    "inOriginalTree": false,
    "parents": [
     "chb"
@@ -119,16 +124,16 @@
     "ay0"
    ],
    "stories": [
-    "רשומה כ־Bluma Chaimowna, בלומה בת חיים.",
-    "לפי השנים ב־Geni הייתה בת 14 כשנולדה הבת הבכורה, ולכן אחת השנים כנראה שגויה."
-   ],
-   "unverified": [
-    "הקשר בין המשפחה מאוסטרוב לבין אליהו אליעזר מטרספול מופיע ב־Geni ולא הוכח במסמך."
+    "רשומה כ־Bluma Chaimowna, בלומה בת חיים בוינוס משניאדובה. נפטרה ב־1871 באוסטרוב מזובייצקה."
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, בלומה ברומברג לבית בוינוס",
+     "url": "https://www.geni.com/people/Bluma-Bromberg/6000000067095551821"
+    },
+    {
+     "title": "Geni, חיים בוינוס",
+     "url": "https://www.geni.com/people/Chaim-Boynos/6000000144163851994"
     }
    ]
   },
@@ -145,8 +150,8 @@
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     }
    ]
   },
@@ -164,8 +169,8 @@
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     }
    ]
   },
@@ -181,8 +186,8 @@
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     }
    ]
   },
@@ -199,8 +204,8 @@
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Wulf-Herszek-Bromberg/6000000104934427840"
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     }
    ]
   },
@@ -216,23 +221,24 @@
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     }
    ]
   },
   {
    "id": "fz",
-   "name": "פייגה זיסל ברומברג",
+   "name": "פייגה (Paiga) זיסל ברומברג לבית ויינברג",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
-   "birth": "1827 בערך, לפי גיל 96 בפטירתה",
-   "death": "1923 (תרפ״ג)",
+   "birth": "1827 בערך",
+   "death": "1923",
    "deathPlace": "ורשה",
-   "years": "1827 בערך – 1923",
+   "years": "~1827 – 1923, ורשה",
    "inOriginalTree": false,
    "parents": [
-    "zys"
+    "zys",
+    "gitla"
    ],
    "spouses": [
     "ay0"
@@ -259,6 +265,18 @@
     "את סיפורה כתב נכדה, הרב אברהם יצחק ברומברג מירושלים. ככל הנראה הוא מחבר הסדרה ״מגדולי החסידות״, 24 כרכים."
    ],
    "sources": [
+    {
+     "title": "Geni, פייגה (Paiga) זיסל ברומברג",
+     "url": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+    },
+    {
+     "title": "Geni, זיסקינד זיסל ויינברג",
+     "url": "https://www.geni.com/people/Zyskind-Zissel-Wajnberg/6000000066579417824"
+    },
+    {
+     "title": "Geni, גיטלה ויינברג לבית לנדאו",
+     "url": "https://www.geni.com/people/Gitla-Wajnberg/6000000066580444889"
+    },
     {
      "title": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, סריקת המקור בספריות טורו",
      "url": "https://www.zikaron.tourolib.org/ostrowmazowiecka1960"
@@ -294,6 +312,12 @@
      "url": "https://www.jewishgen.org/yizkor/ostrow/images/ost040.jpg"
     },
     {
+     "file": "img/feiga-zissel-bromberg.jpg",
+     "caption": "פייגה (Paiga) זיסל ברומברג לבית ויינברג, דיוקן היסטורי",
+     "credit": "דיוקן משפחתי היסטורי. ~1827–1923, ורשה.",
+     "source": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+    },
+    {
      "file": "img/feiga-yakov.jpg",
      "caption": "פייגה זיסל ברומברג משמאל ובנה יעקב מימין",
      "credit": "ספר הזיכרון לקהילת אוסטרוב מזובייצק, 1960, עמ׳ 40. סריקה מאוסף ספריות טורו.",
@@ -303,23 +327,85 @@
   },
   {
    "id": "zys",
-   "name": "זיסקינד ויינברג",
+   "name": "זיסקינד זיסל ויינברג",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
+   "deathPlace": "מקוב מזובייצקי (Maków Mazowiecki)",
    "inOriginalTree": false,
+   "spouses": [
+    "gitla"
+   ],
    "children": [
     "fz"
    ],
    "stories": [
-    "אביה של פייגה זיסל, לפי Geni בלבד. לפי ספר הזיכרון היא התייתמה בילדותה."
-   ],
-   "unverified": [
-    "השם מופיע רק ב־Geni, בשני כתיבים: Wajnberg ו־Wajberg. לא ידוע אם הגאון ר׳ דן מפלוצק, סבה של פייגה, היה אביו או חותנו."
+    "אביה של פייגה זיסל. לפי Geni נפטר במקוב מזובייצקי. לפי ספר הזיכרון פייגה התייתמה בילדותה."
    ],
    "sources": [
     {
-     "title": "Geni",
-     "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+     "title": "Geni, זיסקינד זיסל ויינברג",
+     "url": "https://www.geni.com/people/Zyskind-Zissel-Wajnberg/6000000066579417824"
+    },
+    {
+     "title": "Geni, פייגה (Paiga) זיסל ברומברג",
+     "url": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+    }
+   ]
+  },
+  {
+   "id": "gitla",
+   "name": "גיטלה (Gwetla) ויינברג לבית לנדאו",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "danl"
+   ],
+   "spouses": [
+    "zys"
+   ],
+   "children": [
+    "fz"
+   ],
+   "stories": [
+    "אמה של פייגה זיסל ואשת זיסקינד זיסל ויינברג. בת דניאל לנדאו."
+   ],
+   "sources": [
+    {
+     "title": "Geni, גיטלה ויינברג לבית לנדאו",
+     "url": "https://www.geni.com/people/Gitla-Wajnberg/6000000066580444889"
+    },
+    {
+     "title": "Geni, דניאל לנדאו",
+     "url": "https://www.geni.com/people/Daniel-Landau/6000000104933694997"
+    },
+    {
+     "title": "Geni, פייגה (Paiga) זיסל ברומברג",
+     "url": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+    }
+   ]
+  },
+  {
+   "id": "danl",
+   "name": "דניאל לנדאו",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "לפני 1813",
+   "inOriginalTree": false,
+   "children": [
+    "gitla"
+   ],
+   "stories": [
+    "אביה של גיטלה לנדאו וסבה של פייגה זיסל. לפי Geni נולד לפני 1813."
+   ],
+   "sources": [
+    {
+     "title": "Geni, דניאל לנדאו",
+     "url": "https://www.geni.com/people/Daniel-Landau/6000000104933694997"
+    },
+    {
+     "title": "Geni, גיטלה ויינברג לבית לנדאו",
+     "url": "https://www.geni.com/people/Gitla-Wajnberg/6000000066580444889"
     }
    ]
   },
@@ -328,10 +414,10 @@
    "name": "הרב אברהם יצחק (Abram Icek) ברומברג הלוי",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
-   "birth": "2 ביולי 1832",
+   "birth": "2/3 ביולי 1832",
    "birthPlace": "אוסטרוב מזובייצקה, פולין",
    "deathPlace": "אוסטרוב, תאריך לא נמצא",
-   "years": "נולד ב־2 ביולי 1832",
+   "years": "נולד ב־2/3 ביולי 1832",
    "inOriginalTree": true,
    "parents": [
     "wulf",
@@ -355,13 +441,14 @@
     "eo"
    ],
    "stories": [
+    "נולד ב־2/3 ביולי 1832 באוסטרוב; רישום אזרחי fond 79/94, לידות 1832 מעשה 34.",
     "למד תורה יום ולילה ועסק בצורכי ציבור, בעוד אשתו פייגה זיסל ניהלה את העסקים. בא ממשפחת מתנגדים, ובניו נעשו חסידי גור בהשפעת ר׳ בן־ציון רבינוביץ מאוסטרוב.",
     "בזיכרונות על בית המדרש הישן נזכר ״ברומברג הפטריארך״ בין הנכבדים שישבו בכותל המזרח. ייתכן שהכוונה אליו.",
     "ב־Geni הוא מזוהה כאביו של אליהו אליעזר מטרספול ושל הרשל צבי. נכדו ששמו כשמו נולד ב־1879, ולכן ייתכן שהסב נפטר לפני כן."
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -371,6 +458,10 @@
     {
      "title": "Geni, הרשל צבי ברומברג",
      "url": "https://www.geni.com/people/Herszel-Tzvi-Bromberg/6000000018386588117"
+    },
+    {
+     "title": "Geni, וולף (Wolf Herszek) ברומברג",
+     "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
     },
     {
      "title": "כותל המזרח: ספר הזיכרון, עמ׳ 199",
@@ -393,7 +484,7 @@
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     }
    ]
@@ -419,7 +510,7 @@
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -449,7 +540,7 @@
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -553,7 +644,7 @@
      "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
     },
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -597,7 +688,7 @@
      "url": "https://www.nli.org.il/he/books/NNL_ALEPH990018858130205171/NLI"
     },
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     }
    ]
@@ -1099,7 +1190,7 @@
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -1145,7 +1236,7 @@
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -1171,7 +1262,7 @@
    ],
    "sources": [
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     }
    ]
@@ -1223,7 +1314,7 @@
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
     },
     {
-     "title": "Geni",
+     "title": "Geni, הרב אברהם יצחק ברומברג",
      "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
     },
     {
@@ -1240,13 +1331,14 @@
   },
   {
    "id": "rrad",
-   "name": "רבקה ראדל רובינשטיין",
+   "name": "רבקה ראדל ברומברג לבית רובינשטיין",
    "branch": "רובינשטיין ואורזל",
    "sex": "female",
-   "birth": "1854 בערך",
-   "death": "17 בפברואר 1926",
-   "deathPlace": "פולין",
-   "years": "1854 בערך – 17 בפברואר 1926",
+   "birth": "1854",
+   "birthPlace": "טרספול (Terespol)",
+   "death": "17 בפברואר 1930",
+   "deathPlace": "ורשה",
+   "years": "1854, טרספול – 17 בפברואר 1930, ורשה",
    "inOriginalTree": true,
    "parents": [
     "chan",
@@ -1266,10 +1358,9 @@
     "david"
    ],
    "stories": [
-    "בתם הבכורה של חנוך ורחל. אם לשמונה ילדים: טובה, אתל, אברהם יצחק, חוה, חנה, שכנא, בערל ודוד. ילדה את הבכורה בסביבות גיל 17 ואת הצעיר בסביבות גיל 41.",
-    "נפטרה ארבע שנים לפני בעלה. אחותה הצעירה חיה־רוחלה הייתה אמו של אברהם בלומנקופף מוורשה.",
-    "ניהלה בעצמה את עסקי הקמח, שקיבלה מאביה חנוך רובינשטיין.",
-    "ב־Geni רשומה שנת פטירה אחרת, 1930, שהיא גם שנת הפטירה של בעלה."
+    "בתם הבכורה של חנוך ורחל. נולדה ב־1854 בטרספול ונפטרה ב־17 בפברואר 1930 בוורשה. אם לשמונה ילדים: טובה, אתל, אברהם יצחק, חוה, חנה, שכנא, בערל ודוד.",
+    "אחותה הצעירה חיה־רוחלה הייתה אמו של אברהם בלומנקופף מוורשה.",
+    "ניהלה בעצמה את עסקי הקמח, שקיבלה מאביה חנוך רובינשטיין."
    ],
    "sources": [
     {
@@ -1278,6 +1369,14 @@
     {
      "title": "Geni, רבקה ראדל ברומברג",
      "url": "https://www.geni.com/people/Rywka-Bromberg/6000000019268105624"
+    },
+    {
+     "title": "Geni, חנוך רובינשטיין",
+     "url": "https://www.geni.com/people/x/6000000041852742375"
+    },
+    {
+     "title": "Geni, רחל רובינשטיין",
+     "url": "https://www.geni.com/people/x/6000000041852974153"
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
@@ -2091,13 +2190,13 @@
   },
   {
    "id": "zl",
-   "name": "זלאטא שיין",
+   "name": "זלאטא ברומברג לבית שיין",
    "branch": "שיין, פיזיץ ויפה",
    "sex": "female",
-   "birth": "1878 בערך",
+   "birth": "1880",
    "death": "8 בנובמבר 1937",
    "deathPlace": "פולין",
-   "years": "1878 בערך – 8 בנובמבר 1937",
+   "years": "1880 – 8 בנובמבר 1937",
    "lived": "בריסק ואחר כך ורשה",
    "inOriginalTree": true,
    "parents": [
@@ -2113,7 +2212,7 @@
    ],
    "stories": [
     "נפטרה כארבעה עשר חודשים אחרי בעלה. בנה הבכור אהרון לייב נושא את שמו של סבה, אהרון לייב פיזיץ.",
-    "בתם של ישראל מרדכי שיין וחסיה לבית פיזיץ. לפי נכדה אברהם הייתה בת 57 במותה, כלומר ילידת 1880 בערך. המסמכים מציינים 1878."
+    "בתם של אליעזר שיין וחסיה לבית פיזיץ, לפי Geni. בזיכרונות המשפחה נזכר גם שם האב ישראל מרדכי. נולדה ב־1880 ונפטרה ב־8 בנובמבר 1937."
    ],
    "sources": [
     {
@@ -2121,6 +2220,18 @@
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "Geni, זלאטא ברומברג לבית שיין",
+     "url": "https://www.geni.com/people/x/6000000019267863288"
+    },
+    {
+     "title": "Geni, אליעזר שיין",
+     "url": "https://www.geni.com/people/x/6000000019267146921"
+    },
+    {
+     "title": "Geni, חסיה שיין לבית פיזיץ",
+     "url": "https://www.geni.com/people/x/6000000041852763466"
     }
    ],
    "photos": [
@@ -2222,7 +2333,7 @@
   },
   {
    "id": "sarh",
-   "name": "שרה חלפין",
+   "name": "שרה ברומברג לבית חלפין",
    "branch": "חלפין, באומן וגלר",
    "sex": "female",
    "birth": "20 ביוני 1916",
@@ -2254,6 +2365,18 @@
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "Geni, שרה ברומברג לבית חלפין",
+     "url": "https://www.geni.com/people/x/6000000019267813472"
+    },
+    {
+     "title": "Geni, שמואל חלפין",
+     "url": "https://www.geni.com/people/x/6000000041852708525"
+    },
+    {
+     "title": "Geni, רבקה חלפין לבית באומן",
+     "url": "https://www.geni.com/people/x/6000000041853026002"
     }
    ],
    "photos": [
@@ -3046,11 +3169,24 @@
    "inOriginalTree": true,
    "children": [
     "chas"
+   ],
+   "stories": [
+    "אביה של חסיה שיין וסבה של זלאטא ברומברג."
+   ],
+   "sources": [
+    {
+     "title": "Geni, אהרון לייב פיזיץ",
+     "url": "https://www.geni.com/people/x/6000000041852902320"
+    },
+    {
+     "title": "Geni, חסיה שיין לבית פיזיץ",
+     "url": "https://www.geni.com/people/x/6000000041852763466"
+    }
    ]
   },
   {
    "id": "im",
-   "name": "ישראל מרדכי שיין",
+   "name": "אליעזר שיין",
    "branch": "שיין, פיזיץ ויפה",
    "sex": "male",
    "inOriginalTree": true,
@@ -3063,11 +3199,24 @@
     "aber",
     "eli",
     "sars"
+   ],
+   "stories": [
+    "אביה של זלאטא ברומברג לבית שיין. בזיכרונות המשפחה נזכר גם בשם ישראל מרדכי."
+   ],
+   "sources": [
+    {
+     "title": "Geni, אליעזר שיין",
+     "url": "https://www.geni.com/people/x/6000000019267146921"
+    },
+    {
+     "title": "Geni, זלאטא ברומברג לבית שיין",
+     "url": "https://www.geni.com/people/x/6000000019267863288"
+    }
    ]
   },
   {
    "id": "chas",
-   "name": "חסיה פיזיץ",
+   "name": "חסיה שיין לבית פיזיץ",
    "branch": "שיין, פיזיץ ויפה",
    "sex": "female",
    "inOriginalTree": true,
@@ -3083,6 +3232,23 @@
     "aber",
     "eli",
     "sars"
+   ],
+   "stories": [
+    "אמה של זלאטא ואשת אליעזר שיין. בת אהרון לייב פיזיץ."
+   ],
+   "sources": [
+    {
+     "title": "Geni, חסיה שיין לבית פיזיץ",
+     "url": "https://www.geni.com/people/x/6000000041852763466"
+    },
+    {
+     "title": "Geni, אהרון לייב פיזיץ",
+     "url": "https://www.geni.com/people/x/6000000041852902320"
+    },
+    {
+     "title": "Geni, אליעזר שיין",
+     "url": "https://www.geni.com/people/x/6000000019267146921"
+    }
    ]
   },
   {
@@ -3394,6 +3560,10 @@
    "sources": [
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "Geni, אליעזר חלפין",
+     "url": "https://www.geni.com/people/x/6000000041852880324"
     }
    ]
   },
@@ -3408,6 +3578,15 @@
    ],
    "children": [
     "shm"
+   ],
+   "stories": [
+    "אמו של שמואל חלפין."
+   ],
+   "sources": [
+    {
+     "title": "Geni, רחל חלפין",
+     "url": "https://www.geni.com/people/x/6000000041853009056"
+    }
    ]
   },
   {
@@ -3428,9 +3607,6 @@
    "stories": [
     "ניהל תזמורת שליוותה סרטים אילמים באולמות הקולנוע של ורשה. נכדו מקס ניגן בה בתופים."
    ],
-   "unverified": [
-    "ברשימה מאחרי המלחמה הסב של שרה רשום בשם הרש. כנראה זהו צבי, כי הסב השני נקרא אליעזר."
-   ],
    "sources": [
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
@@ -3438,6 +3614,10 @@
     {
      "title": "יד ושם: דף העד של רבקה חלפין",
      "url": "https://collections.yadvashem.org/he/names/10606584"
+    },
+    {
+     "title": "Geni, צבי באומן",
+     "url": "https://www.geni.com/people/x/6000000041853155936"
     }
    ]
   },
@@ -3463,6 +3643,10 @@
     {
      "title": "יד ושם: דף העד של רבקה חלפין",
      "url": "https://collections.yadvashem.org/he/names/10606584"
+    },
+    {
+     "title": "Geni, שושנה באומן",
+     "url": "https://www.geni.com/people/x/6000000041852823319"
     }
    ]
   },
@@ -3499,12 +3683,24 @@
     {
      "title": "רשימת שמות המשפחה בפלוצק, JRI-Poland",
      "url": "https://jri-poland.org/town/plock/plock-surnames-list/"
+    },
+    {
+     "title": "Geni, שמואל חלפין",
+     "url": "https://www.geni.com/people/x/6000000041852708525"
+    },
+    {
+     "title": "Geni, אליעזר חלפין",
+     "url": "https://www.geni.com/people/x/6000000041852880324"
+    },
+    {
+     "title": "Geni, רחל חלפין",
+     "url": "https://www.geni.com/people/x/6000000041853009056"
     }
    ]
   },
   {
    "id": "riv",
-   "name": "רבקה חלפין",
+   "name": "רבקה חלפין לבית באומן",
    "branch": "חלפין, באומן וגלר",
    "sex": "female",
    "birth": "1879",
@@ -3535,6 +3731,18 @@
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "Geni, רבקה חלפין לבית באומן",
+     "url": "https://www.geni.com/people/x/6000000041853026002"
+    },
+    {
+     "title": "Geni, צבי באומן",
+     "url": "https://www.geni.com/people/x/6000000041853155936"
+    },
+    {
+     "title": "Geni, שושנה באומן",
+     "url": "https://www.geni.com/people/x/6000000041852823319"
     }
    ]
   },
@@ -3844,12 +4052,16 @@
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "Geni, חנוך רובינשטיין",
+     "url": "https://www.geni.com/people/x/6000000041852742375"
     }
    ]
   },
   {
    "id": "rach",
-   "name": "רחל רובינשטיין לבית ביילקין",
+   "name": "רחל רובינשטיין",
    "branch": "רובינשטיין ואורזל",
    "sex": "female",
    "birth": "1840 בערך",
@@ -3868,11 +4080,15 @@
     "chr2"
    ],
    "stories": [
-    "במסמכים: רוחלה. שם נעוריה, ביילקין (Bielkin), לא הופיע בעץ המקורי."
+    "במסמכים: רוחלה. שם נעוריה ביילקין (Bielkin) מופיע במסמכי המשפחה. ב־Geni רשומה כרחל רובינשטיין, אם רבקה ראדל."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "Geni, רחל רובינשטיין",
+     "url": "https://www.geni.com/people/x/6000000041852974153"
     }
    ]
   },
@@ -6361,14 +6577,27 @@
    "name": "יעקב דיסקין",
    "branch": "דיסקין־ינובר",
    "sex": "male",
+   "birth": "1740 בערך",
+   "birthPlace": "ליטא",
+   "death": "1800 בערך",
+   "deathPlace": "ירושלים",
+   "years": "~1740–1800, ליטא → ירושלים",
    "inOriginalTree": false,
    "children": [
     "kavs"
    ],
    "stories": [
-    "אביו של ר׳ אברהם החזן. לא נמצאו עליו פרטים נוספים."
+    "אב ישיר חדש: אביו של אברהם שמואל דיסקין יאנובר (ש״ץ). לפי Geni נולד בליטא במאה ה־18 ונפטר בירושלים."
    ],
    "sources": [
+    {
+     "title": "Geni, יעקב דיסקין",
+     "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
+    },
+    {
+     "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
+     "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+    },
     {
      "title": "ויקיפדיה, משפחת דיסקין",
      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F"
@@ -6386,9 +6615,9 @@
    "sex": "male",
    "birth": "1805",
    "birthPlace": "יאנוב (Ivanava), בלארוס",
-   "death": "1862",
-   "deathPlace": "ירושלים",
-   "years": "1805–1862",
+   "death": "11 באוקטובר 1862",
+   "deathPlace": "ירושלים, הר הזיתים",
+   "years": "1805 – 11 באוקטובר 1862",
    "inOriginalTree": false,
    "parents": [
     "kydk"
@@ -6402,7 +6631,7 @@
     "kyak"
    ],
    "stories": [
-    "חזן ולומד בכולל הפרושים. עלה מיאנוב לירושלים ב־1852, והתמנה לחזן. לפי המסופר, נפטר בעמדו לפני התיבה, כשמנורה נפלה על ראשו מתקרת בית הכנסת. מצבות בניו שמחה שלמה ומשה יהושע מאשרות את שמו; מפקד מונטיפיורי 1855 ו־Geni מזהים גם את שרה סטאשה ואת הבן יעקב."
+    "חזן בית הכנסת החורבה ולומד בכולל הפרושים. עלה מיאנוב לירושלים ב־1852. לפי המסופר, נפטר בעמדו לפני התיבה, כשמנורה נפלה על ראשו מתקרת בית הכנסת; נקבר בהר הזיתים. מצבות בניו שמחה שלמה ומשה יהושע מאשרות את שמו; מפקד מונטיפיורי 1855 ו־Geni מזהים גם את שרה סטאשה ואת הבן יעקב."
    ],
    "sources": [
     {
@@ -6420,6 +6649,10 @@
     {
      "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
      "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+    },
+    {
+     "title": "Geni, יעקב דיסקין",
+     "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
     },
     {
      "title": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
@@ -6477,10 +6710,11 @@
     "ksst"
    ],
    "children": [
-    "kalt"
+    "kalt",
+    "khfe"
    ],
    "stories": [
-    "עלה לירושלים עם אביו ואחיו. על מצבתו כתוב: ״ר׳ משה יהושע ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״. בנו אלתר אברהם חיים נקבר בהר הזיתים."
+    "עלה לירושלים עם אביו ואחיו. על מצבתו כתוב: ״ר׳ משה יהושע ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״. בנו אלתר אברהם חיים נקבר בהר הזיתים; בתו חנה פייגה נישאה לדודה שמחה שלמה."
    ],
    "sources": [
     {
@@ -6557,23 +6791,25 @@
    "branch": "דיסקין־ינובר",
    "sex": "male",
    "birth": "1846",
-   "birthPlace": "הורודנה",
+   "birthPlace": "יאנובה (Ivanava)",
    "death": "24 באפריל 1909",
    "deathPlace": "ירושלים, הר הזיתים",
+   "years": "1846–1909",
    "inOriginalTree": false,
    "parents": [
     "kavs",
     "ksst"
    ],
    "spouses": [
-    "kcdn"
+    "kcdn",
+    "khfe"
    ],
    "children": [
     "kbrk",
     "kyyd"
    ],
    "stories": [
-    "חרש אבן, יוצק מתכת ועושה שופרות, והראשון בירושלים שעשה כלים מאבן שחורה. גביעים מעשה ידיו ניתנו לקיסר פרנץ יוזף בביקורו ב־1869. אחיו משה יהושע (נולד 1834) ויעקב (סביב 1849); בנו יצחק יעקב נקבר בהר הזיתים בכ״ג סיון תרצ״ב. על מצבתו: ״ר׳ שמחה שלמה ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״."
+    "חרש אבן (שניצער), יוצק מתכת ועושה שופרות, והראשון בירושלים שעשה כלים מאבן שחורה. גביעים מעשה ידיו ניתנו לקיסר פרנץ יוזף ב־1869. במפקד מונטיפיורי 1875 (רשומה 9141 / משק בית 4260) נרשם כגבאי ״שמחה ייאניווער״ בבית מדרש אור תורה במנחם ציון, בן 35 מיאנובה, אשה ביילה וילדים אברהם, גיטל ויעקב. אשתו השנייה חנה פייגה, בת אחיו משה יהושע, הייתה אם חורגת לחנה בריינה. על מצבתו: ״ר׳ שמחה שלמה ב״ר אברהם יאניווער, בא לארץ בשנת תרי״ג״."
    ],
    "sources": [
     {
@@ -6599,6 +6835,29 @@
     {
      "title": "מאגר הקברים של הר הזיתים: יצחק יעקב דיסקין",
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
+    },
+    {
+     "title": "מפקד מונטיפיורי 1875, רשומה 9141: שמחה ייאניווער, גבאי בית מדרש אור תורה במנחם ציון",
+     "url": "https://www.montefioreendowment.org.uk/census-search/?view=9141"
+    },
+    {
+     "title": "מפקד מונטיפיורי 1875, משק בית 4260: שמחה בן 35 מיאנובה, שניצער, אשה ביילה וילדים",
+     "url": "https://www.montefioreendowment.org.uk/census-search/?view=4260"
+    },
+    {
+     "title": "מוזיאון ישראל, תצלום שמחה שלמה דיסקין יאנובר"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/simcha-shlomo-portrait.jpg",
+     "caption": "שמחה שלמה דיסקין יאנובר",
+     "credit": "מוזיאון ישראל. 1846–1909, ירושלים."
+    },
+    {
+     "file": "img/simcha-shlomo-media2.jpg",
+     "caption": "שמחה שלמה דיסקין יאנובר, תצלום נוסף",
+     "credit": "מוזיאון ישראל."
     }
    ]
   },
@@ -6615,7 +6874,7 @@
     "kbrk"
    ],
    "stories": [
-    "אשתו של שמחה שלמה, לפי Geni."
+    "אשתו של שמחה שלמה ואמה של חנה בריינה, לפי הדוח המשפחתי ו־Geni."
    ],
    "sources": [
     {
@@ -6625,6 +6884,37 @@
     {
      "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
      "url": "https://toladot.blogspot.com/2009/06/blog-post_27.html"
+    }
+   ]
+  },
+  {
+   "id": "khfe",
+   "name": "חנה פייגה דיסקין יאנובר",
+   "branch": "דיסקין־ינובר",
+   "sex": "female",
+   "birth": "1862 בערך",
+   "birthPlace": "ירושלים",
+   "inOriginalTree": false,
+   "parents": [
+    "kmyd"
+   ],
+   "spouses": [
+    "kssd"
+   ],
+   "stories": [
+    "בת משה יהושע דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, משפחת דיסקין־ינובר",
+     "url": "https://www.geni.com/search?search_type=people&names=Diskin+Janower"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/hanna-feiga-diskin.jpg",
+     "caption": "חנה פייגה דיסקין יאנובר",
+     "credit": "דיוקן היסטורי. נולדה ~1862 בירושלים, בת משה יהושע."
     }
    ]
   },
@@ -7255,7 +7545,7 @@
   },
   {
    "id": "kvtr",
-   "name": "ויטה רחל סגל",
+   "name": "וידה רחל סגל",
    "branch": "סגל ולוי",
    "sex": "female",
    "death": "4 בדצמבר 1939",
@@ -7273,7 +7563,7 @@
     "kels"
    ],
    "stories": [
-    "על מצבתה כתוב: ״ויטא רחל סגל בת ר׳ יוסף״."
+    "על מצבתה כתוב: ״ויטא רחל סגל בת ר׳ יוסף״. נפטרה ב־4 בדצמבר 1939 בירושלים."
    ],
    "sources": [
     {
@@ -7283,6 +7573,10 @@
     {
      "title": "עץ משפחת סגל־קוקר, 2019",
      "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "Geni, וידה רחל סגל",
+     "url": "https://www.geni.com/people/x/6000000134143985821"
     }
    ]
   },
@@ -7291,8 +7585,13 @@
    "name": "חיים אהרן סגל",
    "branch": "סגל ולוי",
    "sex": "male",
-   "death": "1915",
+   "death": "23 בדצמבר 1915",
+   "deathPlace": "ירושלים",
    "inOriginalTree": false,
+   "parents": [
+    "kyyt",
+    "ksrg"
+   ],
    "spouses": [
     "kvtr"
    ],
@@ -7302,7 +7601,7 @@
     "kels"
    ],
    "stories": [
-    "אביהן של חיה רבקה, אלקה זלוטניק ואליהו. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. שנת הפטירה לפי Geni."
+    "אביהן של חיה רבקה, אלקה זלוטניק ואליהו. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. בנם של יהודה יום־טוב הלוי סגל ושרה רבקה לבית גוטמן־הלר."
    ],
    "sources": [
     {
@@ -7320,6 +7619,14 @@
     {
      "title": "GraveZ, מצבת חיה רבקה קוקר, הר המנוחות",
      "url": "https://gravez.me/en/deceased/CC63164A-9B3C-4B35-8030-2091354D550A"
+    },
+    {
+     "title": "Geni, יהודה יום־טוב הלוי סגל",
+     "url": "https://www.geni.com/people/x/6000000036640237978"
+    },
+    {
+     "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+     "url": "https://www.geni.com/people/x/6000000065224514975"
     }
    ]
   },
@@ -7393,6 +7700,210 @@
     {
      "title": "ספר משפחת שבדרון",
      "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kyyt",
+   "name": "יהודה יום־טוב הלוי סגל (״רבי יהודה דער רייסישער״)",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "death": "16 בדצמבר 1916",
+   "deathPlace": "ירושלים",
+   "inOriginalTree": false,
+   "parents": [
+    "kesga"
+   ],
+   "spouses": [
+    "ksrg"
+   ],
+   "children": [
+    "kacs"
+   ],
+   "stories": [
+    "אביו של חיים אהרן סגל. מכונה ״רבי יהודה דער רייסישער״. בנו של אליהו סגל."
+   ],
+   "sources": [
+    {
+     "title": "Geni, יהודה יום־טוב הלוי סגל",
+     "url": "https://www.geni.com/people/x/6000000036640237978"
+    },
+    {
+     "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+     "url": "https://www.geni.com/people/x/6000000036641156863"
+    },
+    {
+     "title": "Geni, חיים אהרן סגל",
+     "url": "https://www.geni.com/people/Chaim-Segal/6000000134131949821"
+    }
+   ]
+  },
+  {
+   "id": "ksrg",
+   "name": "שרה רבקה סגל לבית גוטמן־הלר",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "kytg"
+   ],
+   "spouses": [
+    "kyyt"
+   ],
+   "children": [
+    "kacs"
+   ],
+   "stories": [
+    "אמו של חיים אהרן סגל ואשת יהודה יום־טוב. בת יום־טוב גוטמן־הלר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+     "url": "https://www.geni.com/people/x/6000000065224514975"
+    },
+    {
+     "title": "Geni, יום־טוב גוטמן־הלר",
+     "url": "https://www.geni.com/people/x/6000000036743544119"
+    },
+    {
+     "title": "Geni, יהודה יום־טוב הלוי סגל",
+     "url": "https://www.geni.com/people/x/6000000036640237978"
+    }
+   ]
+  },
+  {
+   "id": "kytg",
+   "name": "יום־טוב גוטמן־הלר",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "ksrg"
+   ],
+   "stories": [
+    "אביה של שרה רבקה סגל לבית גוטמן־הלר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, יום־טוב גוטמן־הלר",
+     "url": "https://www.geni.com/people/x/6000000036743544119"
+    },
+    {
+     "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+     "url": "https://www.geni.com/people/x/6000000065224514975"
+    }
+   ]
+  },
+  {
+   "id": "kesga",
+   "name": "אליהו סגל",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "parents": [
+    "kasga",
+    "kgkr"
+   ],
+   "children": [
+    "kyyt"
+   ],
+   "stories": [
+    "אביו של יהודה יום־טוב הלוי סגל. בנם של אברהם סגל וגיטל קרמר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+     "url": "https://www.geni.com/people/x/6000000036641156863"
+    },
+    {
+     "title": "Geni, אברהם סגל",
+     "url": "https://www.geni.com/people/x/6000000050882104598"
+    },
+    {
+     "title": "Geni, גיטל קרמר",
+     "url": "https://www.geni.com/people/x/6000000050882556034"
+    }
+   ]
+  },
+  {
+   "id": "kasga",
+   "name": "אברהם סגל",
+   "branch": "סגל ולוי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "kgkr"
+   ],
+   "children": [
+    "kesga"
+   ],
+   "stories": [
+    "אביו של אליהו סגל (אב יהודה יום־טוב) וסבו של חיים אהרן."
+   ],
+   "sources": [
+    {
+     "title": "Geni, אברהם סגל",
+     "url": "https://www.geni.com/people/x/6000000050882104598"
+    },
+    {
+     "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+     "url": "https://www.geni.com/people/x/6000000036641156863"
+    }
+   ]
+  },
+  {
+   "id": "kgkr",
+   "name": "גיטל קרמר",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "khvl"
+   ],
+   "spouses": [
+    "kasga"
+   ],
+   "children": [
+    "kesga"
+   ],
+   "stories": [
+    "אמו של אליהו סגל ואשת אברהם סגל. בת חנה וילנר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, גיטל קרמר",
+     "url": "https://www.geni.com/people/x/6000000050882556034"
+    },
+    {
+     "title": "Geni, חנה וילנר",
+     "url": "https://www.geni.com/people/x/6000000050882076453"
+    },
+    {
+     "title": "Geni, אברהם סגל",
+     "url": "https://www.geni.com/people/x/6000000050882104598"
+    }
+   ]
+  },
+  {
+   "id": "khvl",
+   "name": "חנה וילנר",
+   "branch": "סגל ולוי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "children": [
+    "kgkr"
+   ],
+   "stories": [
+    "אמה של גיטל קרמר."
+   ],
+   "sources": [
+    {
+     "title": "Geni, חנה וילנר",
+     "url": "https://www.geni.com/people/x/6000000050882076453"
+    },
+    {
+     "title": "Geni, גיטל קרמר",
+     "url": "https://www.geni.com/people/x/6000000050882556034"
     }
    ]
   },
@@ -7588,7 +8099,16 @@
   },
   {
    "parents": [
-    "zys"
+    "danl"
+   ],
+   "children": [
+    "gitla"
+   ]
+  },
+  {
+   "parents": [
+    "zys",
+    "gitla"
    ],
    "children": [
     "fz"
@@ -8370,7 +8890,8 @@
     "kmyd"
    ],
    "children": [
-    "kalt"
+    "kalt",
+    "khfe"
    ]
   },
   {
@@ -8381,6 +8902,13 @@
    "children": [
     "kbrk"
    ]
+  },
+  {
+   "parents": [
+    "kssd",
+    "khfe"
+   ],
+   "children": []
   },
   {
    "parents": [
@@ -8432,6 +8960,48 @@
    ],
    "children": [
     "kvtr"
+   ]
+  },
+  {
+   "parents": [
+    "khvl"
+   ],
+   "children": [
+    "kgkr"
+   ]
+  },
+  {
+   "parents": [
+    "kasga",
+    "kgkr"
+   ],
+   "children": [
+    "kesga"
+   ]
+  },
+  {
+   "parents": [
+    "kesga"
+   ],
+   "children": [
+    "kyyt"
+   ]
+  },
+  {
+   "parents": [
+    "kytg"
+   ],
+   "children": [
+    "ksrg"
+   ]
+  },
+  {
+   "parents": [
+    "kyyt",
+    "ksrg"
+   ],
+   "children": [
+    "kacs"
    ]
   },
   {

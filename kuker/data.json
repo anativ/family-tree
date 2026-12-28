@@ -58,16 +58,48 @@
       ]
     },
     {
+      "id": "yaacovdisk",
+      "name": "יעקב דיסקין",
+      "sex": "m",
+      "living": false,
+      "birth": "1740",
+      "death": "1800",
+      "deathHebrew": null,
+      "married": null,
+      "burial": "ירושלים",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "abdisk"
+      ],
+      "bio": "אב ישיר חדש: אביו של אברהם שמואל דיסקין יאנובר (ש״ץ). לפי Geni נולד בליטא במאה ה־18 (~1740) ונפטר בירושלים (~1800).",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, יעקב דיסקין",
+          "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
+        },
+        {
+          "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
+          "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+        }
+      ]
+    },
+    {
       "id": "abdisk",
       "name": "אברהם שמואל דיסקין יאנובר (ש״ץ)",
       "sex": "m",
       "living": false,
       "birth": "1805",
-      "death": "1862",
+      "death": "1862-10-11",
       "deathHebrew": null,
       "married": null,
-      "burial": null,
-      "parents": [],
+      "burial": "הר הזיתים, ירושלים",
+      "parents": [
+        "yaacovdisk"
+      ],
       "spouses": [
         "saradisk"
       ],
@@ -76,7 +108,7 @@
         "mosdisk",
         "yaakovdisk"
       ],
-      "bio": "חזן ולומד בכולל הפרושים. נולד ביאנוב (Ivanava) שבבלארוס בערך ב־1805, עלה לירושלים ב־1852, ונפטר ב־1862 בעמדו לפני התיבה, כשמנורה נפלה מתקרת בית הכנסת. מצבות בניו שמחה שלמה ומשה יהושע מאשרות את שמו, ומפקד מונטיפיורי 1855 ו־Geni מזהים אותו עם שרה סטאשה.",
+      "bio": "חזן בית הכנסת החורבה ולומד בכולל הפרושים. נולד ביאנוב (Ivanava) שבבלארוס בערך ב־1805, עלה לירושלים ב־1852, ונפטר ב־11 באוקטובר 1862 בעמדו לפני התיבה, כשמנורה נפלה מתקרת בית הכנסת; נקבר בהר הזיתים. מצבות בניו שמחה שלמה ומשה יהושע מאשרות את שמו, ומפקד מונטיפיורי 1855 ו־Geni מזהים אותו עם שרה סטאשה.",
       "note": null,
       "unprovenGuess": null,
       "stories": [],
@@ -96,6 +128,10 @@
         {
           "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
           "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+        },
+        {
+          "title": "Geni, יעקב דיסקין",
+          "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
         }
       ]
     },
@@ -148,13 +184,14 @@
         "saradisk"
       ],
       "spouses": [
+        "hannafeiga",
         "dinadisk"
       ],
       "children": [
         "yitzhakyaakov",
         "breina"
       ],
-      "bio": "אביה של חנה בריינה ואביו של יצחק יעקב. עסק בעבודות אבן ובמתכת בירושלים; גביעים מעשה ידיו ניתנו לקיסר פרנץ יוזף. אחיו משה יהושע (נולד 1834) ויעקב (סביב 1849). במצבה נכתב שעלה לארץ בשנת תרי״ג. שנת הפטירה כאן לפי המצבה, ויש הבדל בינה לבין השנה שהדפיס גריבסקי.",
+      "bio": "אביה של חנה בריינה ואביו של יצחק יעקב. חרש אבן (שניצער) ומתכת בירושלים; גביעים מעשה ידיו ניתנו לקיסר פרנץ יוזף. במפקד מונטיפיורי 1875 (רשומה 9141 / משק בית 4260) נרשם כגבאי ״שמחה ייאניווער״ בבית מדרש אור תורה במנחם ציון, בן 35 מיאנובה, אשה ביילה וילדים אברהם, גיטל ויעקב. אשתו השנייה חנה פייגה, בת אחיו משה יהושע, הייתה אם חורגת לחנה בריינה. במצבה נכתב שעלה לארץ בשנת תרי״ג.",
       "note": null,
       "unprovenGuess": null,
       "stories": [],
@@ -178,6 +215,30 @@
         {
           "title": "מצבת יצחק יעקב יאניווער דיסקין, הר הזיתים",
           "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
+        },
+        {
+          "title": "מפקד מונטיפיורי 1875, רשומה 9141: שמחה ייאניווער, גבאי בית מדרש אור תורה במנחם ציון",
+          "url": "https://www.montefioreendowment.org.uk/census-search/?view=9141"
+        },
+        {
+          "title": "מפקד מונטיפיורי 1875, משק בית 4260: שמחה בן 35 מיאנובה, שניצער, אשה ביילה וילדים",
+          "url": "https://www.montefioreendowment.org.uk/census-search/?view=4260"
+        },
+        {
+          "title": "מוזיאון ישראל, תצלום שמחה שלמה דיסקין יאנובר",
+          "url": null
+        }
+      ],
+      "images": [
+        {
+          "file": "img/simcha-shlomo-portrait.jpg",
+          "caption": "שמחה שלמה דיסקין יאנובר",
+          "credit": "מוזיאון ישראל. 1846–1909, ירושלים."
+        },
+        {
+          "file": "img/simcha-shlomo-media2.jpg",
+          "caption": "שמחה שלמה דיסקין יאנובר, תצלום נוסף",
+          "credit": "מוזיאון ישראל."
         }
       ]
     },
@@ -197,9 +258,10 @@
       ],
       "spouses": [],
       "children": [
-        "alterdisk"
+        "alterdisk",
+        "hannafeiga"
       ],
-      "bio": "אחיו של שמחה שלמה, נולד ב־1834 בקירוב. לפי גריבסקי, היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה. במצבתו מופיעות שנת העלייה תרי״ג ושנת הפטירה תרס״ג. בנו אלתר אברהם חיים נקבר בהר הזיתים.",
+      "bio": "אחיו של שמחה שלמה, נולד ב־1834 בקירוב. לפי גריבסקי, היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה. במצבתו מופיעות שנת העלייה תרי״ג ושנת הפטירה תרס״ג. בנו אלתר אברהם חיים נקבר בהר הזיתים; בתו חנה פייגה נישאה לדודה שמחה שלמה.",
       "note": null,
       "unprovenGuess": null,
       "stories": [],
@@ -260,8 +322,7 @@
       "married": null,
       "burial": "הר הזיתים, גוש חדש, חלקה ג׳, שורה ט״ו, קבר 35",
       "parents": [
-        "simdisk",
-        "dinadisk"
+        "simdisk"
       ],
       "spouses": [],
       "children": [],
@@ -311,6 +372,41 @@
       ]
     },
     {
+      "id": "hannafeiga",
+      "name": "חנה פייגה דיסקין יאנובר",
+      "sex": "f",
+      "living": false,
+      "birth": "1862",
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "mosdisk"
+      ],
+      "spouses": [
+        "simdisk"
+      ],
+      "children": [],
+      "bio": "בת משה יהושע דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
+          "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+        }
+      ],
+      "images": [
+        {
+          "file": "img/hanna-feiga-diskin.jpg",
+          "caption": "חנה פייגה דיסקין יאנובר",
+          "credit": "דיוקן היסטורי. נולדה ~1862 בירושלים."
+        }
+      ]
+    },
+    {
       "id": "dinadisk",
       "name": "חיה דינה דיסקין לבית מוהליבר",
       "sex": "f",
@@ -324,10 +420,7 @@
       "spouses": [
         "simdisk"
       ],
-      "children": [
-        "yitzhakyaakov",
-        "breina"
-      ],
+      "children": [],
       "bio": "אמה של חנה בריינה לפי הדוח המשפחתי. מצבת הבת מציינת את שם אביה בלבד.",
       "note": null,
       "unprovenGuess": null,
@@ -340,6 +433,249 @@
         {
           "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
           "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+        }
+      ]
+    },
+    {
+      "id": "chanavilner",
+      "name": "חנה וילנר",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "gitelkramer"
+      ],
+      "bio": "אמה של גיטל קרמר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, חנה וילנר",
+          "url": "https://www.geni.com/people/x/6000000050882076453"
+        },
+        {
+          "title": "Geni, גיטל קרמר",
+          "url": "https://www.geni.com/people/x/6000000050882556034"
+        }
+      ]
+    },
+    {
+      "id": "gitelkramer",
+      "name": "גיטל קרמר",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "chanavilner"
+      ],
+      "spouses": [
+        "avrahamseg"
+      ],
+      "children": [
+        "eliyahuseganc"
+      ],
+      "bio": "אמו של אליהו סגל (אב יהודה יום־טוב) ואשת אברהם סגל. בת חנה וילנר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, גיטל קרמר",
+          "url": "https://www.geni.com/people/x/6000000050882556034"
+        },
+        {
+          "title": "Geni, חנה וילנר",
+          "url": "https://www.geni.com/people/x/6000000050882076453"
+        },
+        {
+          "title": "Geni, אברהם סגל",
+          "url": "https://www.geni.com/people/x/6000000050882104598"
+        }
+      ]
+    },
+    {
+      "id": "avrahamseg",
+      "name": "אברהם סגל",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [
+        "gitelkramer"
+      ],
+      "children": [
+        "eliyahuseganc"
+      ],
+      "bio": "אביו של אליהו סגל (אב יהודה יום־טוב) וסבו של חיים אהרן.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, אברהם סגל",
+          "url": "https://www.geni.com/people/x/6000000050882104598"
+        },
+        {
+          "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+          "url": "https://www.geni.com/people/x/6000000036641156863"
+        }
+      ]
+    },
+    {
+      "id": "eliyahuseganc",
+      "name": "אליהו סגל",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "avrahamseg",
+        "gitelkramer"
+      ],
+      "spouses": [],
+      "children": [
+        "yehudaseg"
+      ],
+      "bio": "אביו של יהודה יום־טוב הלוי סגל. בנם של אברהם סגל וגיטל קרמר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+          "url": "https://www.geni.com/people/x/6000000036641156863"
+        },
+        {
+          "title": "Geni, אברהם סגל",
+          "url": "https://www.geni.com/people/x/6000000050882104598"
+        },
+        {
+          "title": "Geni, גיטל קרמר",
+          "url": "https://www.geni.com/people/x/6000000050882556034"
+        }
+      ]
+    },
+    {
+      "id": "yomtovgh",
+      "name": "יום־טוב גוטמן־הלר",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "sarahseg"
+      ],
+      "bio": "אביה של שרה רבקה סגל לבית גוטמן־הלר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, יום־טוב גוטמן־הלר",
+          "url": "https://www.geni.com/people/x/6000000036743544119"
+        },
+        {
+          "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+          "url": "https://www.geni.com/people/x/6000000065224514975"
+        }
+      ]
+    },
+    {
+      "id": "yehudaseg",
+      "name": "יהודה יום־טוב הלוי סגל (״רבי יהודה דער רייסישער״)",
+      "sex": "m",
+      "living": false,
+      "birth": null,
+      "death": "1916-12-16",
+      "deathHebrew": null,
+      "married": null,
+      "burial": "ירושלים",
+      "parents": [
+        "eliyahuseganc"
+      ],
+      "spouses": [
+        "sarahseg"
+      ],
+      "children": [
+        "ahseg"
+      ],
+      "bio": "אביו של חיים אהרן סגל. מכונה ״רבי יהודה דער רייסישער״. בנו של אליהו סגל.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, יהודה יום־טוב הלוי סגל",
+          "url": "https://www.geni.com/people/x/6000000036640237978"
+        },
+        {
+          "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+          "url": "https://www.geni.com/people/x/6000000036641156863"
+        },
+        {
+          "title": "Geni, חיים אהרן סגל",
+          "url": "https://www.geni.com/people/Chaim-Segal/6000000134131949821"
+        }
+      ]
+    },
+    {
+      "id": "sarahseg",
+      "name": "שרה רבקה סגל לבית גוטמן־הלר",
+      "sex": "f",
+      "living": false,
+      "birth": null,
+      "death": null,
+      "deathHebrew": null,
+      "married": null,
+      "burial": null,
+      "parents": [
+        "yomtovgh"
+      ],
+      "spouses": [
+        "yehudaseg"
+      ],
+      "children": [
+        "ahseg"
+      ],
+      "bio": "אמו של חיים אהרן סגל ואשת יהודה יום־טוב. בת יום־טוב גוטמן־הלר.",
+      "note": null,
+      "unprovenGuess": null,
+      "stories": [],
+      "sources": [
+        {
+          "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+          "url": "https://www.geni.com/people/x/6000000065224514975"
+        },
+        {
+          "title": "Geni, יום־טוב גוטמן־הלר",
+          "url": "https://www.geni.com/people/x/6000000036743544119"
+        },
+        {
+          "title": "Geni, יהודה יום־טוב הלוי סגל",
+          "url": "https://www.geni.com/people/x/6000000036640237978"
         }
       ]
     },
@@ -375,11 +711,14 @@
       "sex": "m",
       "living": false,
       "birth": null,
-      "death": "1915",
+      "death": "1915-12-23",
       "deathHebrew": null,
       "married": null,
-      "burial": null,
-      "parents": [],
+      "burial": "ירושלים",
+      "parents": [
+        "yehudaseg",
+        "sarahseg"
+      ],
       "spouses": [
         "vitaseg"
       ],
@@ -387,7 +726,7 @@
         "elkazlot",
         "hrivka"
       ],
-      "bio": "אביהן של חיה רבקה קוקר ושל אלקה זלוטניק. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. נפטר ב־1915.",
+      "bio": "אביהן של חיה רבקה קוקר ושל אלקה זלוטניק. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. בנם של יהודה יום־טוב הלוי סגל ושרה רבקה לבית גוטמן־הלר. נפטר ב־23 בדצמבר 1915 בירושלים.",
       "note": null,
       "unprovenGuess": null,
       "stories": [],
@@ -407,6 +746,14 @@
         {
           "title": "GraveZ, מצבת חיה רבקה קוקר, הר המנוחות",
           "url": "https://gravez.me/en/deceased/CC63164A-9B3C-4B35-8030-2091354D550A"
+        },
+        {
+          "title": "Geni, יהודה יום־טוב הלוי סגל",
+          "url": "https://www.geni.com/people/x/6000000036640237978"
+        },
+        {
+          "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+          "url": "https://www.geni.com/people/x/6000000065224514975"
         }
       ]
     },
@@ -443,7 +790,7 @@
     },
     {
       "id": "vitaseg",
-      "name": "ויטא רחל סגל",
+      "name": "וידה רחל סגל",
       "sex": "f",
       "living": false,
       "birth": null,
@@ -461,7 +808,7 @@
         "elkazlot",
         "hrivka"
       ],
-      "bio": "אמה של חיה רבקה. בדוח שמה ויטה רחל. על המצבה בהר הזיתים נכתב ויטא רחל בת יוסף.",
+      "bio": "אמה של חיה רבקה. בדוח שמה ויטה רחל. על המצבה בהר הזיתים נכתב ויטא רחל בת יוסף. נפטרה ב־4 בדצמבר 1939 בירושלים.",
       "note": null,
       "unprovenGuess": null,
       "stories": [],
@@ -477,6 +824,10 @@
         {
           "title": "מצבת ויטא רחל סגל, הר הזיתים",
           "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+        },
+        {
+          "title": "Geni, וידה רחל סגל",
+          "url": "https://www.geni.com/people/x/6000000134143985821"
         }
       ]
     },
@@ -945,8 +1296,7 @@
       "married": null,
       "burial": "הר הזיתים",
       "parents": [
-        "simdisk",
-        "dinadisk"
+        "simdisk"
       ],
       "spouses": [
         "shlomo"
@@ -959,7 +1309,7 @@
         "nisan",
         "aliza"
       ],
-      "bio": "בתם של שמחה שלמה יאנובר דיסקין וחיה דינה לבית מוהליבר. אביה היה חרש אבן בירושלים, ומופיע בספרו של מרדכי אליאב על היישוב במאה ה־19 ברשימת חלוצי המלאכה, בתור מפתח פיתוחי אבן. בדואר היום מ־1935 פורסמה ברכה לחתונת הזהב שלה ושל שלמה.",
+      "bio": "בתם של שמחה שלמה יאנובר דיסקין וחיה דינה לבית מוהליבר. אביה היה חרש אבן בירושלים, ומופיע בספרו של מרדכי אליאב על היישוב במאה ה־19 ברשימת חלוצי המלאכה, בתור מפתח פיתוחי אבן. אמה החורגת הייתה חנה פייגה, בת דודה משה יהושע. בדואר היום מ־1935 פורסמה ברכה לחתונת הזהב שלה ושל שלמה.",
       "note": null,
       "unprovenGuess": null,
       "stories": [
@@ -5715,8 +6065,56 @@
       "url": "https://www.geni.com/people/Sara-Stasha-%D7%93%D7%99%D7%A1%D7%A7%D7%99%D7%9F-%D7%99%D7%90%D7%A0%D7%95%D7%91%D7%A8/6000000024757480890"
     },
     {
+      "title": "Geni, יעקב דיסקין",
+      "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
+    },
+    {
       "title": "Geni, חיים אהרן סגל",
       "url": "https://www.geni.com/people/Chaim-Segal/6000000134131949821"
+    },
+    {
+      "title": "Geni, וידה רחל סגל",
+      "url": "https://www.geni.com/people/x/6000000134143985821"
+    },
+    {
+      "title": "Geni, יהודה יום־טוב הלוי סגל",
+      "url": "https://www.geni.com/people/x/6000000036640237978"
+    },
+    {
+      "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
+      "url": "https://www.geni.com/people/x/6000000065224514975"
+    },
+    {
+      "title": "Geni, יום־טוב גוטמן־הלר",
+      "url": "https://www.geni.com/people/x/6000000036743544119"
+    },
+    {
+      "title": "Geni, אליהו סגל (אב יהודה יום־טוב)",
+      "url": "https://www.geni.com/people/x/6000000036641156863"
+    },
+    {
+      "title": "Geni, אברהם סגל",
+      "url": "https://www.geni.com/people/x/6000000050882104598"
+    },
+    {
+      "title": "Geni, גיטל קרמר",
+      "url": "https://www.geni.com/people/x/6000000050882556034"
+    },
+    {
+      "title": "Geni, חנה וילנר",
+      "url": "https://www.geni.com/people/x/6000000050882076453"
+    },
+    {
+      "title": "מפקד מונטיפיורי 1875, רשומה 9141: שמחה ייאניווער, גבאי בית מדרש אור תורה במנחם ציון",
+      "url": "https://www.montefioreendowment.org.uk/census-search/?view=9141"
+    },
+    {
+      "title": "מפקד מונטיפיורי 1875, משק בית 4260: שמחה בן 35 מיאנובה, שניצער, אשה ביילה וילדים",
+      "url": "https://www.montefioreendowment.org.uk/census-search/?view=4260"
+    },
+    {
+      "title": "מוזיאון ישראל, תצלום שמחה שלמה דיסקין יאנובר",
+      "url": null
     },
     {
       "title": "מצבת יצחק יעקב יאניווער דיסקין, הר הזיתים",
