@@ -49,6 +49,122 @@
   ],
   "updates": [
     {
+      "id": "2026-12-28-gravestone-epitaph-batch",
+      "discoveredAt": "2026-12-28T10:32:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 10:32 (שעון ישראל)",
+      "title": "סבב מצבות: ברומברג ברחובות ובסנהדריה, קוקר בקריית שאול, וחלקות בהר הזיתים",
+      "summary": "אומתו מצבות ב־BillionGraves לאברהם ברומברג, להרב אברהם יצחק ברומברג וליוסף וחיה דבורה קוקר; נוספו תאריך פטירה מדויק, מקומות קבורה, כיתובי מצבה ותצלומים. עודכנו פרטי חלקה ממאגר עיר דוד לכרטיסים שכבר צוטטו בעץ, ובשלמה וחיים שמעון קוקר נשמרה חלקת קוסוב מהדוח עם הערת פער מול עיר דוד.",
+      "branches": [
+        "ברומברג־חלפין",
+        "קוקר",
+        "דיסקין־יאנובר",
+        "סגל"
+      ],
+      "items": [
+        {
+          "what": "הועשר אברהם ברומברג: פטירה 19 במאי 2019 (י״ד באייר תשע״ט), קבורה בבית העלמין רחובות מזרח (Riverside), כיתוב המצבה (כימאי) ושני תצלומים",
+          "person": "אברהם ברומברג",
+          "branch": "ברומברג־חלפין",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "BillionGraves, מצבת אברהם ברומברג, רחובות",
+              "url": "https://billiongraves.com/grave/%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%91%D7%A8%D7%95%D7%9E%D7%91%D7%A8%D7%92/85079025"
+            }
+          ]
+        },
+        {
+          "what": "הועשרו יוסף קוקר וחיה דבורה קוקר לבית שטרן: תצלומי מצבה בקריית שאול, כיתובי מצבה ותאריכי לידה עבריים ו׳ באב תרע״א וכ״ו בסיוון תרע״ו (התאריכים האזרחיים נשמרו); התצלום נוסף גם לעץ ברומברג־חלפין (kysk)",
+          "person": "יוסף קוקר / חיה דבורה קוקר",
+          "branch": "קוקר",
+          "kind": "photo",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "BillionGraves, מצבת יוסף קוקר, קריית שאול",
+              "url": "https://billiongraves.com/grave/%D7%99%D7%95%D7%A1%D7%A3-%D7%A7%D7%95%D7%A7%D7%A8/17226327"
+            },
+            {
+              "title": "BillionGraves, מצבת חיה דבורה קוקר, קריית שאול",
+              "url": "https://billiongraves.com/grave/%D7%97%D7%99%D7%94-%D7%93%D7%91%D7%95%D7%A8%D7%94-%D7%A7%D7%95%D7%A7%D7%A8/17226326"
+            }
+          ]
+        },
+        {
+          "what": "אומתה מצבת הרב אברהם יצחק ברומברג בסנהדריה: קבורה בבית העלמין סנהדריה, ירושלים, ותצלום; התאריך בעץ נשמר (13 בפברואר 1975 / ב׳ באדר תשל״ה) עם הערה שעל האבן נרשם שבט תשל״ה",
+          "person": "הרב אברהם יצחק ברומברג",
+          "branch": "ברומברג־חלפין",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "BillionGraves, מצבת הרב אברהם יצחק ברומברג, סנהדריה",
+              "url": "https://billiongraves.com/grave/%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%99%D7%A6%D7%97%D7%A7-%D7%91%D7%A8%D7%95%D7%9E%D7%91%D7%A8%D7%92/23247787"
+            }
+          ]
+        },
+        {
+          "what": "נוספו פרטי חלקה ממאגר עיר דוד לכרטיסים שכבר צוטטו: שמחה שלמה (73367), משה יהושע (73369), ויטא רחל (101935) וחנה בריינה (35956)",
+          "person": "שמחה שלמה / משה יהושע / ויטא רחל / חנה בריינה",
+          "branch": "דיסקין־יאנובר",
+          "kind": "fact",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: ויטא רחל סגל",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=101935"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: חנה בריינה קוקר",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+            }
+          ]
+        },
+        {
+          "what": "בשלמה קוקר וחיים שמעון קוקר נשמרה חלקת קוסוב מהדוח המשפחתי, ונוספה הערת פער מול מיקום עיר דוד (כרטיסים 35978 ו־35981)",
+          "person": "שלמה קוקר / חיים שמעון קוקר",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים: שלמה קוקר",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35978"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: חיים שמעון קוקר",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35981"
+            },
+            {
+              "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-brisk-memorial-finding",
       "discoveredAt": "2026-12-28T10:22:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 10:22 (שעון ישראל)",
