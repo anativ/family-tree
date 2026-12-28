@@ -1176,13 +1176,16 @@
    "name": "בתיה כספי לבית מדליה",
    "sex": "f",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
+   "birth": "1891-10-13",
+   "birthHebrew": "מוצאי יום כיפור תרנ״ב",
    "death": null,
    "deathHebrew": null,
    "married": "1911",
    "burial": null,
-   "parents": [],
+   "parents": [
+    "mordechaimeedia",
+    "libamedalia"
+   ],
    "spouses": [
     "meircaspi"
    ],
@@ -1192,7 +1195,7 @@
     "segulameirson",
     "belforagazit"
    ],
-   "bio": "אשתו של יצחק מאיר כספי. בת מרדכי (שנקרא ״מרדכי לידער״) וליבה מדליה; נישאו ב־1911, לפי תדהר. שמה אומת גם על מצבת בנם מרדכי (מוכה) בחדרה.",
+   "bio": "אשתו של יצחק מאיר כספי. נולדה בטומסק שבסיביר במוצאי יום כיפור תרנ״ב (13 באוקטובר 1891), בת ר׳ מרדכי מדליה (שנקרא גם ״מרדכי לידער״) וליבה בת שרגא וריזה שעפרן. נישאו ב־1911, לפי תדהר. שמה אומת גם על מצבת בנם מרדכי (מוכה) בחדרה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1204,6 +1207,10 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
     },
     {
      "title": "GraveZ, מצבת מרדכי (מוכה) כספי, בית הקברות החדש בחדרה",
@@ -1226,9 +1233,11 @@
     "meircaspi",
     "batyacaspi"
    ],
-   "spouses": [],
+   "spouses": [
+    "yehuditshapiracaspi"
+   ],
    "children": [],
-   "bio": "בנם של יצחק מאיר ובתיה כספי. חבר ״אגד״, ממתנדבי הבריגדה היהודית ומפעילי ההגנה, לפי תדהר. על מצבתו בחדרה: ״כספי / מרדכי (מוכה) / בן מאיר ובתיה / מיוחסי חדרה / נפטר י״ט טבת תש״ע / 1911 – 2010״. נפטר ב־5 בינואר 2010 ונקבר למחרת.",
+   "bio": "בנם של יצחק מאיר ובתיה כספי. חבר ״אגד״, ממתנדבי הבריגדה היהודית ומפעילי ההגנה, לפי תדהר. נישא ליהודית לבית שפירא. על מצבתו בחדרה: ״כספי / מרדכי (מוכה) / בן מאיר ובתיה / מיוחסי חדרה / נפטר י״ט טבת תש״ע / 1911 – 2010״. נפטר ב־5 בינואר 2010 ונקבר למחרת.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1236,6 +1245,10 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
     },
     {
      "title": "GraveZ, מצבת מרדכי (מוכה) כספי, בית הקברות החדש בחדרה",
@@ -1253,29 +1266,51 @@
   },
   {
    "id": "avshalomcaspi",
-   "name": "אבשלום כספי",
+   "name": "אבשלום (אבי) כספי",
    "sex": "m",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "birth": "1915-10-24",
+   "birthHebrew": "כ״ד בתשרי / ט״ז בחשוון תרע״ו",
+   "death": "1988-09-06",
+   "deathHebrew": "כ״ד באלול תשמ״ח",
    "married": null,
-   "burial": null,
+   "burial": "הר המנוחות, ירושלים",
    "parents": [
     "meircaspi",
     "batyacaspi"
    ],
-   "spouses": [],
+   "spouses": [
+    "rachelkropman"
+   ],
    "children": [],
-   "bio": "בנם של יצחק מאיר ובתיה כספי. לפי תדהר שימש קצין מחוז בתל אביב.",
-   "note": null,
+   "bio": "בנם של יצחק מאיר ובתיה כספי. נולד בירושלים ב־24 באוקטובר 1915 (במצבה: כ״ד בתשרי תרע״ו; במשרד החוץ: ט״ז בחשוון תרע״ו). נישא לרחל לבית קרופמן. שימש קונסול ישראל באמסטרדם ושגריר ישראל בנפאל (1971–1975); קודם לכן, לפי תדהר, קצין מחוז בתל אביב. נפטר בכ״ד באלול תשמ״ח (6 בספטמבר 1988) ונקבר בהר המנוחות.",
+   "note": "תאריך הלידה העברי שונה בין המצבה (כ״ד בתשרי) לבין רשומת משרד החוץ (ט״ז בחשוון); התאריך הלועזי 24.10.1915 מאומת בשני המקורות.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+    },
+    {
+     "title": "משרד החוץ / רשימות שגרירי ישראל — אבשלום כספי, שגריר בנפאל 1971–1975",
+     "url": null
+    },
+    {
+     "title": "GraveZ, מצבת אבשלום כספי, הר המנוחות",
+     "url": "https://gravez.me/en/deceased/EA59867F-7C54-48DF-A14B-3826D068575B"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avshalom_caspi_grave.jpg",
+     "caption": "מצבת אבשלום כספי בהר המנוחות",
+     "credit": "צילום מ־GraveZ. על האבן: בן יצחק מאיר ובתיה, נולד כ״ד תשרי תרע״ו, נפטר כ״ד אלול תשמ״ח.",
+     "source": "https://gravez.me/en/deceased/EA59867F-7C54-48DF-A14B-3826D068575B"
     }
    ]
   },
@@ -1312,19 +1347,23 @@
    "name": "בלפורה גזית (אפשטיין) לבית כספי",
    "sex": "f",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
-   "married": null,
-   "burial": null,
+   "birth": "1925-03-22",
+   "birthHebrew": "כ״ו באדר תרפ״ה",
+   "death": "1952-09-16",
+   "deathHebrew": "כ״ו באלול תשי״ב",
+   "married": "5707",
+   "burial": "חדרה",
    "parents": [
     "meircaspi",
     "batyacaspi"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בתם של יצחק מאיר ובתיה כספי. שירתה בח״ן במלחמת העצמאות; אשת גרשון גזית (אפשטיין), נכד הרב משה אפשטיין מירושלים, לפי תדהר.",
+   "spouses": [
+    "gershongazit"
+   ],
+   "children": [
+    "nogagazit"
+   ],
+   "bio": "בתם של יצחק מאיר ובתיה כספי. נולדה בתל אביב בכ״ו באדר תרפ״ה (22 במרץ 1925; בתדהר נדפס גם 29.03.1925), ונקראה בלפורה בהצעת איתמר בן־אב״י בשבוע ביקורו של לורד בלפור. שירתה ברדאר של חיל האוויר המלכותי (RAF) ובמלחמת העצמאות כקצינה בדרגת סרן ביחידה 203 ח״ן. נישאה בתש״ז (1946/47) לסא״ל גרשון גזית (אפשטיין), נכד הרב משה אפשטיין מירושלים; בתם נגה. נפטרה בטרגדיה מהתחשמלות בביתה בצהלה בגיל 27, ונקברה בחדרה בכ״ו באלול תשי״ב (16 בספטמבר 1952).",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1332,6 +1371,409 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2643–2644 — בלפורה גזית",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2643"
+    }
+   ]
+  },
+  {
+   "id": "yaakovglikberg",
+   "name": "ר׳ יעקב גליקברג",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "miriamglikberg"
+   ],
+   "children": [
+    "adaglikberg"
+   ],
+   "bio": "אביה של עדה כספי לבית גליקברג. שמו נחקק על מצבת בתו בחוף הכרמל: ״בת ר׳ יעקב ומרים״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+     "url": null
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ח׳, עמ׳ 3099 — יעקב כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3099"
+    }
+   ]
+  },
+  {
+   "id": "miriamglikberg",
+   "name": "מרים גליקברג",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yaakovglikberg"
+   ],
+   "children": [
+    "adaglikberg"
+   ],
+   "bio": "אמה של עדה כספי לבית גליקברג. שמה נחקק על מצבת בתה בחוף הכרמל: ״בת ר׳ יעקב ומרים״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "mordechaimeedia",
+   "name": "ר׳ מרדכי מדליה (״מרדכי לידער״)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "libamedalia"
+   ],
+   "children": [
+    "batyacaspi"
+   ],
+   "bio": "אביה של בתיה כספי לבית מדליה. לפי תדהר נקרא גם ״מרדכי לידער״. אשת ליבה בת שרגא וריזה שעפרן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+    }
+   ]
+  },
+  {
+   "id": "libamedalia",
+   "name": "ליבה מדליה לבית שעפרן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mordechaimeedia"
+   ],
+   "children": [
+    "batyacaspi"
+   ],
+   "bio": "אמה של בתיה כספי לבית מדליה. בת שרגא וריזה שעפרן, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+    }
+   ]
+  },
+  {
+   "id": "yehudaleibschechter",
+   "name": "יהודה לייב שכטר",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chayasaraschechter"
+   ],
+   "children": [
+    "gittacaspi"
+   ],
+   "bio": "אביה של גיטה כספי לבית שכטר. שמו נחקק על מצבת בתו בסנהדריה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    },
+    {
+     "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
+     "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+    }
+   ]
+  },
+  {
+   "id": "chayasaraschechter",
+   "name": "חיה שרה שכטר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yehudaleibschechter"
+   ],
+   "children": [
+    "gittacaspi"
+   ],
+   "bio": "אמה של גיטה כספי לבית שכטר. שמה נחקק על מצבת בתה בסנהדריה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
+     "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+    }
+   ]
+  },
+  {
+   "id": "rachelkropman",
+   "name": "רחל כספי לבית קרופמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "avshalomcaspi"
+   ],
+   "children": [],
+   "bio": "אשתו של השגריר אבשלום כספי. נזכרת על מצבתו בהר המנוחות ובתדהר כרחל לבית קרופמן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת אבשלום כספי, הר המנוחות",
+     "url": "https://gravez.me/en/deceased/EA59867F-7C54-48DF-A14B-3826D068575B"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+    }
+   ]
+  },
+  {
+   "id": "yehuditshapiracaspi",
+   "name": "יהודית כספי לבית שפירא",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mordechaimeirc"
+   ],
+   "children": [],
+   "bio": "אשתו של מרדכי (מוכה) כספי. לפי תדהר נישאה ליהודית לבית שפירא.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+    }
+   ]
+  },
+  {
+   "id": "nogagazit",
+   "name": "נגה גזית",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "gershongazit",
+    "belforagazit"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של גרשון ובלפורה גזית לבית כספי, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2643–2644 — בלפורה גזית",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2643"
+    }
+   ]
+  },
+  {
+   "id": "gershongazit",
+   "name": "סא״ל גרשון גזית (אפשטיין)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "belforagazit"
+   ],
+   "children": [
+    "nogagazit"
+   ],
+   "bio": "בעלה של בלפורה גזית לבית כספי. נכד הרב משה אפשטיין מירושלים; נישאו בתש״ז (1946/47), לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2643–2644 — בלפורה גזית",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2643"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1672 — (יצחק) מאיר כספי, המשך",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1672"
+    }
+   ]
+  },
+  {
+   "id": "philipgoodman",
+   "name": "הרב שרגא פיבל (פיליפ) גודמן",
+   "sex": "m",
+   "living": false,
+   "birth": "1911-09-06",
+   "birthHebrew": null,
+   "death": "2006",
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chanagoodman"
+   ],
+   "children": [
+    "abrahamgoodman",
+    "judithgoodman"
+   ],
+   "bio": "בעלה של חנה גודמן לבית זילברמן. נולד ב־6 בספטמבר 1911 בניו־יורק, בנם של הארי ד׳ גודמן ומולי אפשטיין. נישאו ב־14 באוגוסט 1932; ילדיהם אברהם ויהודית. אוסף המסמכים שלו שמור במרכז להיסטוריה יהודית (P-862). נפטר ב־2006.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+     "url": "https://archives.cjh.org/repositories/3/resources/1462"
+    },
+    {
+     "title": "Jewish Publication Society / ביוגרפיה של הרב פיליפ גודמן",
+     "url": null
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "abrahamgoodman",
+   "name": "אברהם גודמן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "philipgoodman",
+    "chanagoodman"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של הרב פיליפ וחנה גודמן, לפי אוסף המרכז להיסטוריה יהודית (P-862).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+     "url": "https://archives.cjh.org/repositories/3/resources/1462"
+    }
+   ]
+  },
+  {
+   "id": "judithgoodman",
+   "name": "יהודית גודמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "philipgoodman",
+    "chanagoodman"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של הרב פיליפ וחנה גודמן, לפי אוסף המרכז להיסטוריה יהודית (P-862).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+     "url": "https://archives.cjh.org/repositories/3/resources/1462"
     }
    ]
   },
@@ -1340,12 +1782,12 @@
    "name": "יעקב כספי (זילברמן)",
    "sex": "m",
    "living": false,
-   "birth": "1889",
-   "birthHebrew": "ט״ז באדר תרמ״ט",
-   "death": null,
-   "deathHebrew": null,
+   "birth": "1889-02-17",
+   "birthHebrew": "ט״ז באדר א׳ תרמ״ט",
+   "death": "1964-10-05",
+   "deathHebrew": "כ״ט בתשרי תשכ״ה",
    "married": "1913",
-   "burial": null,
+   "burial": "בית העלמין היהודי חוף הכרמל, חיפה",
    "parents": [
     "avrahamchaimz",
     "nechamarivka"
@@ -1358,7 +1800,7 @@
     "atararaznakov",
     "urielcaspi"
    ],
-   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בט״ז באדר תרמ״ט (1889) בירושלים. ב־1913 נישא לעדה בת יעקב גליקברג. ממייסדי סניף חיפה של ״כספי, דיסקין וקפלן״; משנת 1939 בעל הפירמה בצפון, שאחר כך נוהלה בידי בנו אוריאל. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל.",
+   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בעיר העתיקה בירושלים בט״ז באדר א׳ תרמ״ט (17 בפברואר 1889). ב־1913 נישא לעדה בת יעקב ומרים גליקברג. ממייסדי סניף חיפה של ״כספי, דיסקין וקפלן״; משנת 1939 בעל הפירמה בצפון, שאחר כך נוהלה בידי בנו אוריאל. ילדיהם: אביה ארנון, עטרה רזנקוב ואוריאל. נפטר בכ״ט בתשרי תשכ״ה (5 באוקטובר 1964) בבת גלים, חיפה, ונקבר בבית העלמין היהודי חוף הכרמל.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1374,6 +1816,10 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+     "url": null
     }
    ],
    "images": [
@@ -1382,6 +1828,11 @@
      "caption": "יעקב כספי",
      "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ח׳, עמ׳ 3100.",
      "source": "https://www.tidhar.tourolib.org/tidhar/view/8/3100"
+    },
+    {
+     "file": "img/yaakov_ada_caspi_grave.jpg",
+     "caption": "מצבת יעקב ועדה כספי בבית העלמין חוף הכרמל, חיפה",
+     "credit": "ויקימדיה קומונס, CC BY-SA 4.0. על האבן: ט״ז באדר א׳ תרמ״ט – כ״ט בתשרי תשכ״ה."
     }
    ]
   },
@@ -1390,13 +1841,16 @@
    "name": "עדה כספי לבית גליקברג",
    "sex": "f",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "birth": "1892-04-04",
+   "birthHebrew": "ז׳ בניסן תרנ״ב",
+   "death": "1965-09-05",
+   "deathHebrew": "ח׳ באלול תשכ״ה",
    "married": "1913",
-   "burial": null,
-   "parents": [],
+   "burial": "בית העלמין היהודי חוף הכרמל, חיפה",
+   "parents": [
+    "yaakovglikberg",
+    "miriamglikberg"
+   ],
    "spouses": [
     "yaakovcaspi"
    ],
@@ -1405,7 +1859,7 @@
     "atararaznakov",
     "urielcaspi"
    ],
-   "bio": "אשתו של יעקב כספי. בת יעקב גליקברג; נישאו ב־1913, לפי תדהר.",
+   "bio": "אשתו של יעקב כספי. בת ר׳ יעקב ומרים גליקברג; נולדה בחיפה בז׳ בניסן תרנ״ב (4 באפריל 1892). נישאו ב־1913, לפי תדהר. נפטרה בח׳ באלול תשכ״ה (5 בספטמבר 1965) ונקברה לצד בעלה בבית העלמין היהודי חוף הכרמל.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1413,6 +1867,17 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ח׳, עמ׳ 3099 — יעקב כספי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3099"
+    },
+    {
+     "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+     "url": null
+    }
+   ],
+   "images": [
+    {
+     "file": "img/yaakov_ada_caspi_grave.jpg",
+     "caption": "מצבת יעקב ועדה כספי בבית העלמין חוף הכרמל, חיפה",
+     "credit": "ויקימדיה קומונס, CC BY-SA 4.0. על האבן: בת ר׳ יעקב ומרים, ז׳ בניסן תרנ״ב – ח׳ באלול תשכ״ה."
     }
    ]
   },
@@ -1607,7 +2072,7 @@
     "huldacaspi",
     "ilanacaspi"
    ],
-   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב שכטר; בנותיהם עפרה, חולדה ואילנה ברכה. על מצבתו בסנהדריה נחקקו שני ההורים: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.",
+   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב וחיה שרה שכטר; בנותיהם עפרה, חולדה ואילנה ברכה (שבעה נכדים: אורנה וטליה תמיר; יורם חי ואמיר רוזנטל; אורלי וטליה אבן־עזרא). על מצבתו בסנהדריה נחקקו שני ההורים: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1645,13 +2110,16 @@
    "name": "גיטה כספי לבית שכטר",
    "sex": "f",
    "living": false,
-   "birth": null,
+   "birth": "1905",
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1991-12-17",
+   "deathHebrew": "י׳ בטבת תשנ״ב",
    "married": null,
-   "burial": null,
-   "parents": [],
+   "burial": "סנהדריה, ירושלים",
+   "parents": [
+    "yehudaleibschechter",
+    "chayasaraschechter"
+   ],
    "spouses": [
     "zvuluncaspi"
    ],
@@ -1660,7 +2128,7 @@
     "huldacaspi",
     "ilanacaspi"
    ],
-   "bio": "אשתו של זבולון כספי. בת יהודה לייב שכטר; נישאו ב־1924, לפי תדהר.",
+   "bio": "אשתו של זבולון כספי. בת יהודה לייב וחיה שרה שכטר ז״ל; נישאו ב־1924, לפי תדהר. נולדה בירושלים בסביבות 1905. נפטרה בי׳ בטבת תשנ״ב (17 בדצמבר 1991) בשנת פ״ז לחייה, ונקברה בסנהדריה. בנותיהן עפרה, חולדה ואילנה ברכה — ולהן שבעה נכדים, לפי תדהר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1668,12 +2136,24 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    },
+    {
+     "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
+     "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/gitta_caspi_grave.jpg",
+     "caption": "מצבת גיטה כספי בסנהדריה, ירושלים",
+     "credit": "צילום מ־BillionGraves (#23167386). על האבן: בת יהודה לייב וחיה שרה, י׳ בטבת תשנ״ב, בשנת פ״ז לחייה.",
+     "source": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
     }
    ]
   },
   {
    "id": "ofracaspi",
-   "name": "עפרה כספי",
+   "name": "עפרה תמיר (טרינין) לבית כספי",
    "sex": "f",
    "living": false,
    "birth": null,
@@ -1688,7 +2168,7 @@
    ],
    "spouses": [],
    "children": [],
-   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "bio": "בתם של זבולון וגיטה כספי. אשת עו״ד זאב תמיר (טרינין); בנותיהן אורנה וטליה, לפי תדהר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1701,7 +2181,7 @@
   },
   {
    "id": "huldacaspi",
-   "name": "חולדה כספי",
+   "name": "חולדה רוזנטל לבית כספי",
    "sex": "f",
    "living": false,
    "birth": null,
@@ -1716,7 +2196,7 @@
    ],
    "spouses": [],
    "children": [],
-   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "bio": "בתם של זבולון וגיטה כספי. אשת רב־סרן גבריאל רוזנטל; בניהם יורם חי ואמיר, לפי תדהר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1729,7 +2209,7 @@
   },
   {
    "id": "ilanacaspi",
-   "name": "אילנה ברכה כספי",
+   "name": "אילנה ברכה אבן־עזרא לבית כספי",
    "sex": "f",
    "living": false,
    "birth": null,
@@ -1744,7 +2224,7 @@
    ],
    "spouses": [],
    "children": [],
-   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "bio": "בתם של זבולון וגיטה כספי. אשת יעקב אבן־עזרא; בנותיהן אורלי וטליה, לפי תדהר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1813,22 +2293,27 @@
   },
   {
    "id": "chanagoodman",
-   "name": "חנה גודמן לבית זילברמן",
+   "name": "חנה גודמן לבית זילברמן/כספי",
    "sex": "f",
    "living": false,
    "birth": null,
    "birthHebrew": null,
    "death": null,
    "deathHebrew": null,
-   "married": null,
+   "married": "1932-08-14",
    "burial": null,
    "parents": [
     "avrahamchaimz",
     "nechamarivka"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בתם של אברהם חיים ונחמה רבקה. אשת הרב שרגא פיבל (פיליפ) גודמן בניו־יורק, לפי תדהר.",
+   "spouses": [
+    "philipgoodman"
+   ],
+   "children": [
+    "abrahamgoodman",
+    "judithgoodman"
+   ],
+   "bio": "בתם של אברהם חיים ונחמה רבקה. נישאה ב־14 באוגוסט 1932 להרב שרגא פיבל (פיליפ) גודמן בניו־יורק; ילדיהם אברהם ויהודית. לפי תדהר ולאוסף המרכז להיסטוריה יהודית (P-862).",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1836,6 +2321,14 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+     "url": "https://archives.cjh.org/repositories/3/resources/1462"
+    },
+    {
+     "title": "Jewish Publication Society / ביוגרפיה של הרב פיליפ גודמן",
+     "url": null
     }
    ]
   },
@@ -9638,6 +10131,38 @@
   {
    "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
    "url": "http://toladot.blogspot.com/2009/06/blog-post_27.html"
+  },
+  {
+   "title": "ויקימדיה קומונס, מצבת יעקב ועדה כספי בחוף הכרמל (CC BY-SA 4.0)",
+   "url": null
+  },
+  {
+   "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
+   "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+  },
+  {
+   "title": "GraveZ, מצבת אבשלום כספי, הר המנוחות",
+   "url": "https://gravez.me/en/deceased/EA59867F-7C54-48DF-A14B-3826D068575B"
+  },
+  {
+   "title": "משרד החוץ / רשימות שגרירי ישראל — אבשלום כספי, שגריר בנפאל 1971–1975",
+   "url": null
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2643–2644 — בלפורה גזית",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2643"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
+  },
+  {
+   "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",
+   "url": "https://archives.cjh.org/repositories/3/resources/1462"
+  },
+  {
+   "title": "Jewish Publication Society / ביוגרפיה של הרב פיליפ גודמן",
+   "url": null
   }
  ]
 }
