@@ -104,9 +104,25 @@
       else (e.target.previousElementSibling || field).focus();
     }
   });
+  const updatesMeta = document.getElementById('home-updates-meta');
+  if (updatesMeta && location.protocol !== 'file:') {
+    fetch('updates/updates.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        const latest = data?.updates?.[0];
+        if (!latest) return;
+        const count = data.updates.length;
+        updatesMeta.textContent = count === 1
+          ? `עדכון אחרון: ${latest.discoveredAtDisplay}`
+          : `${count} עדכונים · אחרון: ${latest.discoveredAtDisplay}`;
+      })
+      .catch(() => { updatesMeta.textContent = 'יומן הממצאים המאומתים'; });
+  }
+
   if (location.protocol === 'file:') {
     // Local files cannot fetch JSON in most browsers. Each tree still works offline.
     search.hidden = true;
+    if (updatesMeta) updatesMeta.textContent = 'יומן הממצאים המאומתים';
   } else {
     load().then(() => { loading = false; render(); });
   }
