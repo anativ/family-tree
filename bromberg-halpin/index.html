@@ -202,7 +202,7 @@ dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decor
 </main>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
-<script src="people.js?v=photos1"></script><script src="stories.js?v=photos1"></script><script src="docs.js"></script><script src="export.js?v=photos1"></script>
+<script src="people.js?v=sprint4"></script><script src="stories.js?v=sprint4"></script><script src="docs.js"></script><script src="export.js?v=sprint4"></script>
 <script>
 {
 const $=i=>document.getElementById(i),P={};
@@ -347,7 +347,8 @@ for (const id of ids) {
  if (paragraphs.length) stories.push({t:n.name,h:paragraphs,p:[id]});
  people[id]={n:n.name,short:SHORT[id],y:yr(n).replace(/<[^>]+>/g,''),f:n.g==='f',group:!!n.n,neutral:!!n.n,
    added:!n.o,bio:n.bio||paragraphs[0],guess:n.guess,facts,source:srcs(n),
-   document:id==='yisco',groupPhoto:['fela','gut','edk','yisco'].includes(id),pics:PIC[id],links:id==='rabai'?PHOTO[id]:null};
+   document:id==='yisco',groupPhoto:['fela','gut','edk','yisco'].includes(id),pics:PIC[id],
+   links:id==='rabai'?PHOTO[id]:id==='avr'?[['התמונה מאזכרת בריסק שציין בזיכרונותיו אותרה (אינה דיוקן שלו) — לממצא הכללי','../findings/index.html#brisk-memorial-1947']]:null};
 }
 for(const [key,layout] of Object.entries(lay)){
  layout.title=CH[key][0];
