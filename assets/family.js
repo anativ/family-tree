@@ -234,6 +234,45 @@ function FamilyTree(DATA,options) {
   });
 
   let chartKey = 'main', displayed, rowStep;
+  // One missing x/r used to turn every card's left into NaN and stack the full tree.
+  // Only the default chart path reads people.x/r; supplied charts already have nodes.
+  if (!options.charts) {
+    const lacking = () => ids.filter(id => !Number.isFinite(+people[id].x) || !Number.isFinite(+people[id].r));
+    const taken = r => ids.filter(id => people[id].r === r && Number.isFinite(+people[id].x)).map(id => +people[id].x);
+    const freeX = (r, prefer) => {
+      const spots = taken(r);
+      for (let i = 0; i < 200; i++) {
+        const trial = prefer + (i % 2 ? 1 : -1) * Math.ceil(i / 2);
+        if (!spots.some(x => Math.abs(x - trial) < 1)) return trial;
+      }
+      return prefer + 4;
+    };
+    for (let pass = 0; pass < 12 && lacking().length; pass++) {
+      for (const id of lacking()) {
+        let ref, as = '';
+        for (const [pair, kids] of families) {
+          if (pair.includes(id)) {
+            const spouse = pair.find(p => p !== id && Number.isFinite(+people[p].x) && Number.isFinite(+people[p].r));
+            if (spouse) { ref = spouse; as = 'spouse'; break; }
+            const child = kids.find(k => Number.isFinite(+people[k].x) && Number.isFinite(+people[k].r));
+            if (child) { ref = child; as = 'parent'; break; }
+          }
+          if (kids.includes(id)) {
+            const parent = pair.find(p => Number.isFinite(+people[p].x) && Number.isFinite(+people[p].r));
+            if (parent) { ref = parent; as = 'child'; break; }
+          }
+        }
+        if (!ref) continue;
+        const r = as === 'spouse' ? people[ref].r : as === 'parent' ? people[ref].r - 1 : people[ref].r + 1;
+        people[id].r = r;
+        people[id].x = freeX(r, people[ref].x + 1);
+      }
+    }
+    for (const id of lacking()) {
+      people[id].x = Number.isFinite(+people[id].x) ? +people[id].x : 0;
+      people[id].r = Number.isFinite(+people[id].r) ? +people[id].r : 0;
+    }
+  }
   const charts = options.charts || {main:{
     N:ids.map(id=>({id,g:people[id].r,x:people[id].x})),
     E:families.map(([pair,kids,off=0])=>({
@@ -246,23 +285,36 @@ function FamilyTree(DATA,options) {
     const contains = key => charts[key].N.some(n=>n.id===current);
     if (!contains(chartKey)) chartKey = Object.keys(charts).find(contains) || 'main';
     if (displayed===chartKey) return;
-    const {N,E} = charts[chartKey];
+    const source = charts[chartKey];
+    // Skip people without chart coordinates — one NaN x would collapse the whole layout.
+    const N = source.N.filter(n => Number.isFinite(+n.x) && Number.isFinite(+n.g));
+    const E = source.E.filter(e =>
+      Number.isFinite(+e.g) && e.xs.every(Number.isFinite) && e.ks.every(Number.isFinite));
+    if (!N.length) return;
     const narrow = phone.matches;
     const width = narrow ? 108 : 188;
     const unit = narrow ? 124 : 210;
     const height = (narrow ? 126 : 96) + (options.showRoles && me.value ? 28 : 0);
     const step = Math.max(162,height+34);
     rowStep = step;
-    const inset = narrow ? 16 : 32;
+    // Room around the diagram so edge cards can sit in the middle of the viewport.
+    const padX = narrow ? 72 : 120;
+    const padY = narrow ? 72 : 120;
     tree.style.setProperty('--full-width',width+'px');
     tree.style.setProperty('--full-height',height+'px');
     displayed = chartKey;
     const xs = N.map(n=>n.x);
+    const gs = N.map(n=>n.g);
     const max = Math.max(...xs);
-    const cx = x => inset + (max-x)*unit + width/2;
-    const top = g => inset + g*step;
-    tree.style.width = ((max-Math.min(...xs))*unit + width + 2*inset)+'px';
-    tree.style.height = (Math.max(...N.map(n=>top(n.g))) + height + inset)+'px';
+    const min = Math.min(...xs);
+    const minG = Math.min(...gs);
+    const maxG = Math.max(...gs);
+    const cx = x => padX + (max-x)*unit + width/2;
+    // Negative generation indexes (ancestors above the root) used to render above y=0
+    // and stay unreachable by scrolling. Shift so the topmost generation starts at padY.
+    const top = g => padY + (g-minG)*step;
+    tree.style.width = ((max-min)*unit + width + 2*padX)+'px';
+    tree.style.height = ((maxG-minG)*step + height + 2*padY)+'px';
     const paths = [];
     function edge(d,highlight,guess) {
       paths.push(`<path d="${d}" ${highlight?'class="direct"':''} ${guess?'stroke-dasharray="5 5"':''}/>`);
@@ -278,11 +330,78 @@ function FamilyTree(DATA,options) {
     tree.innerHTML = `<svg class="links" aria-hidden="true">${paths.join('')}</svg>` +
       [...N].sort((a,b)=>a.g-b.g || a.x-b.x)
         .map(n=>person(n.id,`style="left:${cx(n.x)-width/2}px;top:${top(n.g)}px"`)).join('');
+    // Measure real card boxes and grow/shift the canvas so every side is reachable.
+    const outside = encloseCards(padX, padY);
+    tree.dataset.unreachable = outside.join(' ');
+    if (outside.length) console.warn('Family tree cards outside the scrollable canvas:', outside.join(', '));
     if (options.charts) one('.key').textContent = options.charts[chartKey].title;
+    refreshNavigatorMap(width, height);
+  }
+  // Keep the scrollable canvas large enough for every card, with padding on all sides.
+  // Read style.left/top — not offset* — because ensureLayout often runs while #overview
+  // is hidden, and offsetLeft/Width are 0 under display:none.
+  function cardBox(c, nodeW, nodeH) {
+    const left = parseFloat(c.style.left);
+    const top = parseFloat(c.style.top);
+    const w = nodeW || parseFloat(tree.style.getPropertyValue('--full-width')) || 188;
+    const h = nodeH || parseFloat(tree.style.getPropertyValue('--full-height')) || 96;
+    return {left, top, w, h, right: left + w, bottom: top + h, ok: Number.isFinite(left) && Number.isFinite(top)};
+  }
+  function encloseCards(padX, padY) {
+    const nodeW = parseFloat(tree.style.getPropertyValue('--full-width')) || 188;
+    const nodeH = parseFloat(tree.style.getPropertyValue('--full-height')) || 96;
+    const cards = [...tree.querySelectorAll('.person')];
+    const boxes = cards.map(c => cardBox(c, nodeW, nodeH)).filter(b => b.ok);
+    if (!boxes.length) return cards.map(c => c.dataset.p);
+    let minL = Math.min(...boxes.map(b => b.left));
+    let minT = Math.min(...boxes.map(b => b.top));
+    const dx = minL < 0 ? padX - minL : 0;
+    const dy = minT < 0 ? padY - minT : 0;
+    // Only shift when cards sit in negative space (unreachable by scrolling).
+    if (dx || dy) {
+      cards.forEach((c, i) => {
+        const b = cardBox(c, nodeW, nodeH);
+        if (!b.ok) return;
+        c.style.left = `${b.left + dx}px`;
+        c.style.top = `${b.top + dy}px`;
+      });
+      const links = tree.querySelector('svg.links');
+      if (links) {
+        const prev = links.getAttribute('transform') || '';
+        const match = /translate\(([-\d.]+),\s*([-\d.]+)\)/.exec(prev);
+        const ox = match ? +match[1] : 0, oy = match ? +match[2] : 0;
+        links.setAttribute('transform', `translate(${ox + dx},${oy + dy})`);
+      }
+      minL += dx; minT += dy;
+    }
+    const shifted = cards.map(c => cardBox(c, nodeW, nodeH)).filter(b => b.ok);
+    const maxR = Math.max(...shifted.map(b => b.right));
+    const maxB = Math.max(...shifted.map(b => b.bottom));
+    tree.style.width = `${Math.ceil(Math.max(maxR + padX, parseFloat(tree.style.width) || 0))}px`;
+    tree.style.height = `${Math.ceil(Math.max(maxB + padY, parseFloat(tree.style.height) || 0))}px`;
+    return cardsOutsideCanvas(nodeW, nodeH);
+  }
+  function cardsOutsideCanvas(nodeW, nodeH) {
+    const tw = parseFloat(tree.style.width) || 0;
+    const th = parseFloat(tree.style.height) || 0;
+    return [...tree.querySelectorAll('.person')].filter(c => {
+      const b = cardBox(c, nodeW, nodeH);
+      return !b.ok || b.left < -0.5 || b.top < -0.5 || b.right > tw + 0.5 || b.bottom > th + 0.5;
+    }).map(c => c.dataset.p);
+  }
+  function refreshNavigatorMap(width, height) {
     const map = one('#navigator svg');
-    map.setAttribute('viewBox',`0 0 ${parseFloat(tree.style.width)} ${parseFloat(tree.style.height)}`);
-    map.innerHTML = N.map(n=>`<rect x="${cx(n.x)-width/2}" y="${top(n.g)}" width="${width}" height="${height}" rx="15"/>`).join('')+
-      `<rect id="window-marker"/><rect id="current-marker" width="${width}" height="${height}"/>`;
+    if (!map) return;
+    const w = parseFloat(tree.style.width) || tree.offsetWidth;
+    const h = parseFloat(tree.style.height) || tree.offsetHeight;
+    map.setAttribute('viewBox', `0 0 ${w} ${h}`);
+    const nodeW = width || parseFloat(tree.style.getPropertyValue('--full-width')) || 188;
+    const nodeH = height || parseFloat(tree.style.getPropertyValue('--full-height')) || 96;
+    map.innerHTML = [...tree.querySelectorAll('.person')].map(c => {
+      const b = cardBox(c, nodeW, nodeH);
+      if (!b.ok) return '';
+      return `<rect x="${b.left}" y="${b.top}" width="${b.w}" height="${b.h}" rx="15"/>`;
+    }).join('') + `<rect id="window-marker"/><rect id="current-marker" width="${nodeW}" height="${nodeH}"/>`;
   }
   function updateNavigator() {
     if (!whole) return;
@@ -342,7 +461,9 @@ function FamilyTree(DATA,options) {
   }).observe(wrap);
   function centerAll(behavior = 'instant') {
     if (!whole) return;
-    const target = tree.querySelector('[aria-pressed=true]').getBoundingClientRect();
+    const selected = tree.querySelector('[aria-pressed=true]');
+    if (!selected) return;
+    const target = selected.getBoundingClientRect();
     const viewport = wrap.getBoundingClientRect();
     // Keep whole generations in view when a centered card would cut off two rows.
     const step = rowStep*scale;
@@ -350,6 +471,16 @@ function FamilyTree(DATA,options) {
     const inset = (viewport.height-target.height-(rows-1)*step)/2;
     const top = target.top-viewport.top-inset-Math.floor((rows-1)/2)*step;
     wrap.scrollBy({left:target.left+target.width/2-viewport.left-viewport.width/2,top,behavior});
+  }
+  function fitTree() {
+    if (!whole || !tree.offsetWidth || !tree.offsetHeight) return;
+    const next = Math.min(1, wrap.clientWidth/tree.offsetWidth, wrap.clientHeight/tree.offsetHeight);
+    resize(Math.max(0.08, next));
+    wrap.scrollTo({
+      left: Math.max(0,(wrap.scrollWidth-wrap.clientWidth)/2),
+      top: Math.max(0,(wrap.scrollHeight-wrap.clientHeight)/2)
+    });
+    updateNavigator();
   }
   function switchMode(full) {
     whole = full;
@@ -383,7 +514,7 @@ function FamilyTree(DATA,options) {
     original.textContent = Math.round(scale*100)+'%';
     original.setAttribute('aria-label',original.textContent+' · '+original.title);
     plus.disabled = scale >= 1.6;
-    minus.disabled = scale <= .25;
+    minus.disabled = scale <= .08;
     if (point && whole) {
       const newBounds = tree.getBoundingClientRect();
       const ratio = scale/previous;
@@ -393,7 +524,7 @@ function FamilyTree(DATA,options) {
     updateNavigator();
   }
   function zoomStep(value,point) {
-    resize(Math.max(.25,Math.min(1.6,value)),point);
+    resize(Math.max(.08,Math.min(1.6,value)),point);
   }
   const middle = () => {
     const r = wrap.getBoundingClientRect();
@@ -406,8 +537,8 @@ function FamilyTree(DATA,options) {
     e.preventDefault();
     zoomStep(scale*Math.exp(-e.deltaY*.008),e);
   },{passive:false});
-  original.onclick = () => resize(1);
-  fit.onclick = () => resize(Math.min(1,wrap.clientWidth/tree.offsetWidth,wrap.clientHeight/tree.offsetHeight));
+  original.onclick = () => { resize(1); wrap.focus({preventScroll:true}); };
+  fit.onclick = () => { fitTree(); wrap.focus({preventScroll:true}); };
   let pinch = null;
   const distance = ([a,b])=>Math.hypot(b.clientX-a.clientX,b.clientY-a.clientY);
   wrap.addEventListener('touchstart',event=>{
@@ -625,6 +756,8 @@ function FamilyTree(DATA,options) {
     select(first);
     switchMode(false);
     resize(1);
+    near.scrollTop = 0;
+    wrap.scrollTo(0,0);
   };
   document.addEventListener('click',event=>{
     const button = event.target.closest('[data-p]');
@@ -657,7 +790,16 @@ function FamilyTree(DATA,options) {
   };
   TreeUI.search(ids.map(id=>({
     id,name:people[id].n,detail:options.searchHint?.(id)||people[id].y||''
-  })), id=>{select(id); details()});
+  })), id=>{
+    select(id);
+    if (whole) {
+      ensureLayout();
+      if (scale < .45) resize(.9);
+      centerAll(motion());
+      wrap.focus({preventScroll:true});
+    }
+    details();
+  });
   $('browse').onclick = () => {
     board.scrollIntoView({block:'start'});
     $('find').focus({preventScroll:true});
