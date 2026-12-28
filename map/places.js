@@ -50,6 +50,8 @@ const PLACES = {
  kharkov: ['חרקוב', 49.99, 36.23, 'אוקראינה'],
  balti: ['בלצי', 47.76, 27.93, 'מולדובה'],
  chisinau: ['קישינב', 47.01, 28.86, 'מולדובה'],
+ vertiujeni: ['ורטיוז׳ן', 47.93, 28.33, 'מולדובה'],
+ floresti: ['פלורשט', 47.89, 28.30, 'מולדובה'],
  // אירופה
  bucharest: ['בוקרשט', 44.43, 26.10, 'רומניה'],
  constanta: ['קונסטנצה', 44.17, 28.65, 'רומניה'],
@@ -198,9 +200,14 @@ const ROUTES = {
  },
  'dain-kogan': {
   yudko: 'balti *?1850', itsko: 'balti *?1850', koppel: 'balti *?1855', chayat: 'balti *?1860',
+  chaskelk: 'balti *?1855',
   haim: 'balti *?1860', meir: 'balti 1882, kokand 1942, chisinau *?1950', hava: 'balti 1884, chisinau *?1950', boris: 'balti *?1915',
-  oscar: 'balti 1912, chisinau 1925, bucharest 1930, brussels 1931, prague 1932, paris 1937, kokand 1941, chisinau 1944',
+  jefim_charats: 'balti *?1910', nastia_charats: 'balti *?1910',
+  oscar: 'balti 1912, chisinau 1925, bucharest 1930, brussels 1931, prague 1932, paris 1937, kokand 1941, chisinau 1944, chisinau 1984',
   feiga: 'balti 1912, berlin 1945, chisinau 1950, chisinau 1992',
+  natalia_dain: 'chisinau 1950',
+  leahd: 'chisinau 1955, floresti 1981',
+  shulp: 'vertiujeni 1948, floresti 1981',
  },
  'kuker': {
   moshe: 'delatyn *?1815', heifetz: 'slutsk ?1835',
