@@ -2,6 +2,61 @@
   "timezone": "Asia/Jerusalem",
   "findings": [
     {
+      "id": "halpin-masalszczyner-migration-ckzp-1946",
+      "discoveredAt": "2026-12-28T23:02:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 23:02 (שעון ישראל)",
+      "title": "נדידת חלפין־משלשצ׳ינר לאורך 800 ק״מ וכרטיסי CKŻP משצ׳צ׳ין 1946",
+      "description": "חבילת ארכיון מאומתת של המכון ההיסטורי היהודי (ŻIH, 2019) וכרטיסי CKŻP משצ׳צ׳ין–סטוצ׳ין מ־29.07.1946 חושפים את מסלול משפחת חלפין־משלשצ׳ינר ממוגילב דרך אוגוסטוב, צ׳קסין, גושצ׳ימין ופלוצק עד ורשה, ואת שיבת אהרון, שרה, אברהם וזהבה לשצ׳צ׳ין אחרי המלחמה. אומתו הוריו וילדיו של אליעזר (לייזר) בן אייזיק, שתי נשותיו (פייגה מרגולין ורשה רטנר), תיקון גיל שמואל ל־33 ב־1904, לידת זהבה באלמה־אטה, וכתובות טרום־מלחמה ואחריה של שרה (Nowolipie 40a; Studzienna 20; Kościelna 53).",
+      "image": {
+        "file": "../bromberg-halpin/img/plock-residents-book-halfin.png",
+        "alt": "ספר התושבים של פלוצק — משפחת חלפין־משלשצ׳ינר",
+        "caption": "אינדקס JRI-Poland לספר התושבים של פלוצק (Fond 1, Sygn. 27872 ו־28119)"
+      },
+      "source": {
+        "title": "מכתב מחקר ŻIH 2019 וכרטיסי CKŻP / ספר תושבים פלוצק",
+        "url": "https://jri-poland.org/town/plock/"
+      },
+      "foundHow": {
+        "text": "המסמכים הגיעו מחבילת ארכיון מאומתת של המכון ההיסטורי היהודי ומכרטיסי הוועד המרכזי של יהודי פולין (CKŻP) משצ׳צ׳ין 1946.",
+        "note": "חתימת אליעזר ברוסית ברישום לידת גרשון־משה (1889) מאשרת את הפטרונים בן־אייזיק ואת הכינוי מסלשצ׳ינר."
+      },
+      "related": [
+        {
+          "label": "אליעזר חלפין־משלשצ׳ינר",
+          "url": "../bromberg-halpin/index.html#elh"
+        },
+        {
+          "label": "שמואל חלפין",
+          "url": "../bromberg-halpin/index.html#shm"
+        },
+        {
+          "label": "שרה ברומברג לבית חלפין",
+          "url": "../bromberg-halpin/index.html#sarh"
+        },
+        {
+          "label": "אהרון לייב ברומברג",
+          "url": "../bromberg-halpin/index.html#al"
+        },
+        {
+          "label": "זהבה נתיב",
+          "url": "../bromberg-halpin/index.html#zah"
+        },
+        {
+          "label": "אברהם ברומברג",
+          "url": "../bromberg-halpin/index.html#avr"
+        }
+      ],
+      "tags": [
+        "חלפין",
+        "משלשצ׳ינר",
+        "פלוצק",
+        "מוגילב",
+        "CKŻP",
+        "שצ׳צ׳ין",
+        "ŻIH"
+      ]
+    },
+    {
       "id": "reinzylber-lukow-cousins",
       "discoveredAt": "2026-12-28T14:25:07+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 14:25 (שעון ישראל)",
