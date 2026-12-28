@@ -124,6 +124,8 @@ kbd { font: 16px/24px var(--sans); min-width: 25px; text-align: center; border-r
 .unified > div { padding: clamp(20px, 3vw, 48px) }
 .unified h2 { font-size: clamp(30px, 3.3vw, 46px); font-weight: 780; text-wrap: balance }
 .unified p { margin: 10px 0 20px; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.45; text-wrap: pretty }
+.atlas-card { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr) }
+.atlas-card img { order: 0; object-fit: cover; padding: 0 }
 .start { display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 0 22px; border-radius: 26px; background: var(--forest); color: var(--paper); font-weight: 680 }
 .unified:hover { box-shadow: 0 12px 26px #263c261a, 0 0 0 2px var(--accent) }
 .collection { margin-block: clamp(28px, 3vw, 48px) 60px }
@@ -242,8 +244,9 @@ h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
   .query { padding: 0 16px; gap: 10px }
   #search { height: 50px; font-size: 17px }
   .query .symbol { width: 21px }
-  .unified { grid-template-columns: 1fr; border-radius: 18px; margin-top: 20px }
+  .unified, .atlas-card { grid-template-columns: 1fr; border-radius: 18px; margin-top: 20px }
   .unified img { height: 190px; padding: 8px }
+  .atlas-card img { padding: 0 }
   .unified > div { order: 3; padding: 18px 18px 20px }
   .unified p { margin: 6px 0 14px }
   .collection { margin-block: 22px 36px }

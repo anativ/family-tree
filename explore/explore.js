@@ -446,6 +446,7 @@ function profile(p) {
     slot.append(box);
     picker(box, id => { if (id !== p.id && connect(p.id, id) === false) slot.replaceChildren(el('p', {className: 'doubt', textContent: `לא נמצא בעץ קשר בין ${p.short} לבין ${get(id).short}.`})); }).focus();
   }));
+  acts.append(button('world', 'מאיפה באו האבות', () => { location.href = `../map/index.html#${p.id}`; }));
   acts.append(p.id === me ? button('close', 'זה לא אני', () => setMe(null)) : button('me', 'זה אני', () => setMe(p.id)));
 
   const pics = p.photos.filter(x => x.src), away = p.photos.filter(x => !x.src);
