@@ -19,6 +19,56 @@ h1 { font-size: clamp(60px, 6.1vw, 96px); font-weight: 790; line-height: 1 }
   background-image: linear-gradient(265deg, #0f241efc 3%, #162e24ed 38%, #18291d30 75%), url(oak.webp);
 }
 .lookup { position: relative; width: min(100%, 490px); z-index: 2 }
+.updates-launch {
+  margin-top: 18px;
+  width: min(100%, 490px);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  align-items: center;
+  padding: 14px 18px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--card) 88%, #fff);
+  border: 1px solid #6b5c3d38;
+  box-shadow: 0 4px 16px #543b1914, 0 2px 3px #543b1909;
+  text-decoration: none;
+  color: var(--forest);
+  transition: border-color .2s, box-shadow .2s;
+}
+.updates-launch:hover,
+.updates-launch:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.updates-launch-label {
+  grid-column: 1;
+  font: 750 20px/1.2 var(--serif);
+}
+.updates-launch-meta {
+  grid-column: 1;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.35;
+}
+.updates-launch-go {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--forest);
+  color: var(--paper);
+  font-size: 22px;
+  line-height: 1;
+}
+[data-theme=dark] .updates-launch {
+  background: color-mix(in srgb, var(--card) 92%, #000);
+  border-color: var(--edge);
+}
 .query {
   display: flex;
   align-items: center;
@@ -188,6 +238,7 @@ h3 { font-size: clamp(27px,2.1vw,33px); font-weight: 750 }
   h1 { font-size: clamp(46px, 12vw, 64px) }
   .intro p { font-size: clamp(16px,4.35vw,20px); margin: 7px auto 18px; max-width: none }
   .lookup { margin: auto; width: min(100%,430px); text-align: start }
+  .updates-launch { margin-inline: auto; width: min(100%,430px); text-align: start }
   .query { padding: 0 16px; gap: 10px }
   #search { height: 50px; font-size: 17px }
   .query .symbol { width: 21px }

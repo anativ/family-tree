@@ -40,11 +40,16 @@ const SAME = [
  ['kuker/shulamit', 'bromberg-halpin/kshl'],
  // דיסקין וסגל
  ['bromberg-halpin/kavs', 'kuker/abdisk'],
+ ['bromberg-halpin/ksst', 'kuker/saradisk'],
  ['bromberg-halpin/kmyd', 'kuker/mosdisk'],
  ['bromberg-halpin/kssd', 'kuker/simdisk'],
+ ['bromberg-halpin/kyak', 'kuker/yaakovdisk'],
+ ['bromberg-halpin/kyyd', 'kuker/yitzhakyaakov'],
+ ['bromberg-halpin/kalt', 'kuker/alterdisk'],
  ['bromberg-halpin/kcdn', 'kuker/dinadisk'],
  ['bromberg-halpin/kyss', 'kuker/yosefseg'],
  ['bromberg-halpin/kacs', 'kuker/ahseg', 'nativ-halevi/fatherCrv'],
+ ['bromberg-halpin/kelk', 'kuker/elkazlot'],
  ['bromberg-halpin/kvtr', 'kuker/vitaseg', 'nativ-halevi/motherCrv'],
 ];
 
