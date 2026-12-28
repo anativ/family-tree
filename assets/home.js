@@ -105,6 +105,7 @@
     }
   });
   const updatesMeta = document.getElementById('home-updates-meta');
+  const findingsMeta = document.getElementById('home-findings-meta');
   if (updatesMeta && location.protocol !== 'file:') {
     fetch('updates/updates.json', { cache: 'no-cache' })
       .then(r => r.ok ? r.json() : null)
@@ -118,11 +119,25 @@
       })
       .catch(() => { updatesMeta.textContent = 'יומן הממצאים המאומתים'; });
   }
+  if (findingsMeta && location.protocol !== 'file:') {
+    fetch('findings/findings.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        const findings = data?.findings || [];
+        const latest = findings[0];
+        if (!latest) return;
+        findingsMeta.textContent = findings.length === 1
+          ? `ממצא אחרון: ${latest.title}`
+          : `${findings.length} ממצאים · אחרון: ${latest.title}`;
+      })
+      .catch(() => {});
+  }
 
   if (location.protocol === 'file:') {
     // Local files cannot fetch JSON in most browsers. Each tree still works offline.
     search.hidden = true;
     if (updatesMeta) updatesMeta.textContent = 'יומן הממצאים המאומתים';
+    if (findingsMeta) findingsMeta.textContent = 'מסמכים, תצלומים וקישורים שלא שייכים לאדם אחד';
   } else {
     load().then(() => { loading = false; render(); });
   }
