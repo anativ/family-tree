@@ -295,12 +295,16 @@
     "abdisk",
     "saradisk"
    ],
-   "spouses": [],
+   "spouses": [
+    "chayasara"
+   ],
    "children": [
     "alterdisk",
-    "hannafeiga"
+    "hannafeiga",
+    "nechamarivka",
+    "fridadiskin"
    ],
-   "bio": "אחיו של שמחה שלמה, נולד ב־1834 בקירוב. לפי גריבסקי היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה. ליד חזק ממפקד 1855 (רשומה 1533 / 11800017.pdf): ״מו״ה משה כורך״ מיאנוב, בן ~25, עלייה תרי״ב, אשה חיה שרה. על מצבתו (כרטיס עיר דוד 73369): ״פנ ר׳ משה יהושע ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג נפטר י״ז חשון תרס״ג תנצב״ה״. נקבר ליד אחיו שמחה שלמה (קבר 42). בנו אלתר אברהם חיים נקבר בהר הזיתים; בתו חנה פייגה נישאה לדודה שמחה שלמה.",
+   "bio": "אחיו של שמחה שלמה, נולד ב־1834 בקירוב. לפי גריבסקי היה מלמד וחבר בהנהלת בית הכנסת בית יעקב בחורבה; תדהר מוסיף שהעמיד תלמידים רבים, ובהם דוד ילין וישעיהו פרס. ליד חזק ממפקד 1855 (רשומה 1533 / 11800017.pdf): ״מו״ה משה כורך״ מיאנוב, בן ~25, עלייה תרי״ב, אשה חיה שרה. על מצבתו (כרטיס עיר דוד 73369): ״פנ ר׳ משה יהושע ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג נפטר י״ז חשון תרס״ג תנצב״ה״. נקבר ליד אחיו שמחה שלמה (קבר 42). ילדיו המאומתים: אלתר אברהם חיים; חנה פייגה (נישאה לדודה שמחה שלמה); נחמה רבקה (אשת אברהם חיים זילברמן); ופרידה (1869–1954).",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -324,6 +328,62 @@
     {
      "title": "סריקת מונטיפיורי 1855, 11800017.pdf",
      "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800017.pdf"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    },
+    {
+     "title": "GraveZ, מצבת פרידה דיסקין, סנהדריה",
+     "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
+    }
+   ]
+  },
+  {
+   "id": "chayasara",
+   "name": "חיה שרה דיסקין יאנובר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mosdisk"
+   ],
+   "children": [
+    "alterdisk",
+    "hannafeiga",
+    "nechamarivka",
+    "fridadiskin"
+   ],
+   "bio": "אשתו של משה יהושע ואמם של אלתר, חנה פייגה, נחמה רבקה ופרידה. במפקד מונטיפיורי 1855 נרשמה ״חיה שרה״ לצד משה הכורך מיאנוב. תדהר (כרך י״א, עמ׳ 3793) מציין שאלתר נולד ״לאמו שרה״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מפקד מונטיפיורי 1855, רשומה 1533: משה כורך מיאנוב",
+     "url": "https://www.montefioreendowment.org.uk/census-search/?view=1533"
+    },
+    {
+     "title": "סריקת מונטיפיורי 1855, 11800017.pdf",
+     "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800017.pdf"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
     }
    ]
   },
@@ -403,18 +463,25 @@
    "name": "אלתר אברהם חיים דיסקין",
    "sex": "m",
    "living": false,
-   "birth": null,
+   "birth": "1884",
    "birthHebrew": null,
    "death": "1939-08-24",
    "deathHebrew": "ט׳ באלול תרצ״ט",
    "married": null,
    "burial": "הר הזיתים, גוש חדש, חלקה ג׳, שורה י״ד, קבר 46",
    "parents": [
-    "mosdisk"
+    "mosdisk",
+    "chayasara"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בנו של משה יהושע ואחיינו של שמחה שלמה. על מצבתו (כרטיס עיר דוד 73379): ״פנ אבינו היקר הר׳ אלתר אברהם חיים ב״ר משה יהושע דיסקין נפטר ט׳ אלול תרצ״ט ת׳נ׳צ׳ב׳ה׳״. גריבסקי מזכיר אותו כאחד מבעלי הפירמה כספי־דיסקין־וקפלן.",
+   "spouses": [
+    "frumareizel"
+   ],
+   "children": [
+    "shimondiskin",
+    "moshediskin",
+    "sarahsanpiri"
+   ],
+   "bio": "בנו של משה יהושע ושרה, ואחיינו של שמחה שלמה. נולד בירושלים בשנת תרמ״ד (1884). נישא לפרומה רייזל (פאני) בת שמעון נצלר; ילדיהם שמעון, משה, ושרה אשת נחום סנפירי. ממייסדי הפירמה ״כספי, דיסקין וקפלן״ עם מרדכי כספי ושמעון קפלן. על מצבתו (כרטיס עיר דוד 73379): ״פנ אבינו היקר הר׳ אלתר אברהם חיים ב״ר משה יהושע דיסקין נפטר ט׳ אלול תרצ״ט ת׳נ׳צ׳ב׳ה׳״.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -426,6 +493,125 @@
     {
      "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
      "url": "https://benyehuda.org/read/33076"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    }
+   ]
+  },
+  {
+   "id": "frumareizel",
+   "name": "פרומה רייזל (פאני) דיסקין לבית נצלר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "alterdisk"
+   ],
+   "children": [
+    "shimondiskin",
+    "moshediskin",
+    "sarahsanpiri"
+   ],
+   "bio": "אשתו של אלתר אברהם חיים דיסקין. בת שמעון נצלר, לפי תדהר כרך י״א עמ׳ 3793.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    }
+   ]
+  },
+  {
+   "id": "shimondiskin",
+   "name": "שמעון דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "alterdisk",
+    "frumareizel"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אלתר אברהם חיים ופרומה רייזל דיסקין, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    }
+   ]
+  },
+  {
+   "id": "moshediskin",
+   "name": "משה דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "alterdisk",
+    "frumareizel"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אלתר אברהם חיים ופרומה רייזל דיסקין, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    }
+   ]
+  },
+  {
+   "id": "sarahsanpiri",
+   "name": "שרה סנפירי לבית דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "alterdisk",
+    "frumareizel"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אלתר אברהם חיים ופרומה רייזל דיסקין. אשת נחום סנפירי בירושלים, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
     }
    ]
   },
@@ -441,13 +627,14 @@
    "married": null,
    "burial": null,
    "parents": [
-    "mosdisk"
+    "mosdisk",
+    "chayasara"
    ],
    "spouses": [
     "simdisk"
    ],
    "children": [],
-   "bio": "בת משה יהושע דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר.",
+   "bio": "בת משה יהושע וחיה שרה דיסקין יאנובר, ואשתו השנייה של דודה שמחה שלמה. אם חורגת של חנה בריינה קוקר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -455,6 +642,10 @@
     {
      "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
      "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
     }
    ],
    "images": [
@@ -462,6 +653,620 @@
      "file": "img/hanna-feiga-diskin.jpg",
      "caption": "חנה פייגה דיסקין יאנובר",
      "credit": "דיוקן היסטורי. נולדה ~1862 בירושלים."
+    }
+   ]
+  },
+  {
+   "id": "nechamarivka",
+   "name": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosdisk",
+    "chayasara"
+   ],
+   "spouses": [
+    "avrahamchaimz"
+   ],
+   "children": [
+    "mordechaicaspi",
+    "meircaspi",
+    "yaakovcaspi",
+    "israelcaspi",
+    "tzviacaspi",
+    "aryehcaspi",
+    "zvuluncaspi",
+    "moshecaspi",
+    "elchanancaspi",
+    "chanagoodman",
+    "chayasarag"
+   ],
+   "bio": "בת ר׳ משה יהושע יאנובר (דיסקין), ממיסדי מאה שערים וממשפחת בעל ״משכיל לאיתן״. נישאה לאברהם חיים זילברמן; מצאצאיהם משפחת כספי. אומתה בארבעה ערכים בתדהר (כרך ב׳ עמ׳ 714, כרך א׳ עמ׳ 472, כרך ד׳ עמ׳ 1671, כרך ט״ו עמ׳ 4701).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    },
+    {
+     "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+     "url": "http://toladot.blogspot.com/2009/06/blog-post_27.html"
+    }
+   ]
+  },
+  {
+   "id": "avrahamchaimz",
+   "name": "אברהם חיים זילברמן",
+   "sex": "m",
+   "living": false,
+   "birth": "1862",
+   "birthHebrew": "ג׳ בתמוז תרכ״ב",
+   "death": "1927-05-20",
+   "deathHebrew": "י״ח באייר תרפ״ז",
+   "married": null,
+   "burial": "ירושלים",
+   "parents": [],
+   "spouses": [
+    "nechamarivka"
+   ],
+   "children": [
+    "mordechaicaspi",
+    "meircaspi",
+    "yaakovcaspi",
+    "israelcaspi",
+    "tzviacaspi",
+    "aryehcaspi",
+    "zvuluncaspi",
+    "moshecaspi",
+    "elchanancaspi",
+    "chanagoodman",
+    "chayasarag"
+   ],
+   "bio": "נולד ב־3 בתמוז תרכ״ב (1862) בדרך מליטא לארץ ישראל, בנו של ר׳ צבי אריה (״הסופר מצייקיץ״). הדפיס את ״התקווה״ לנפתלי הרץ אימבר, ואחר כך היה חנווני. נישא לנחמה רבקה בת ר׳ משה יהושע יאנובר־דיסקין. נפטר בירושלים בי״ח באייר תרפ״ז. ילדיו: מרדכי כספי, יצחק מאיר, יעקב, ישראל, צביה, אריה, זבולון, משה יהושע, אלחנן, חנה (אשת הרב שרגא פיבל גודמן) וחיה שרה (אשת אורי גודשטין).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    }
+   ]
+  },
+  {
+   "id": "mordechaicaspi",
+   "name": "מרדכי כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": "1885-03-27",
+   "birthHebrew": "י״א בניסן תרמ״ה",
+   "death": "1947-08-23",
+   "deathHebrew": "ז׳ באלול תש״ז",
+   "married": null,
+   "burial": "הר הזיתים, ירושלים, גוש ט, חלקה ט, שורה ב, מקום 1",
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה זילברמן. נולד בירושלים בי״א בניסן תרמ״ה (1885). ממייסדי הפירמה ״כספי, דיסקין וקפלן״. על מצבתו בהר הזיתים: ״פ״נ / איש ירושלים / מורדכי כספי / בן ר׳ אברהם חיים ז״ל / י״א ניסן התרמ״ה / ז׳ אלול התש״ז / תנצב״ה״. ב־GraveZ נרשם פטירה ב־22 באוגוסט 1947.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    },
+    {
+     "title": "GraveZ, מצבת מרדכי כספי, הר הזיתים",
+     "url": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/mordechai-caspi-gravestone-gravez.jpg",
+     "caption": "מצבת מרדכי כספי בהר הזיתים",
+     "credit": "צילום מ־GraveZ. על האבן: בן ר׳ אברהם חיים, י״א ניסן תרמ״ה – ז׳ אלול תש״ז.",
+     "source": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F"
+    }
+   ]
+  },
+  {
+   "id": "meircaspi",
+   "name": "יצחק מאיר כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": "1887-04-03",
+   "birthHebrew": "ט׳ בניסן תרמ״ז",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בט׳ בניסן תרמ״ז (3 באפריל 1887). לפי תדהר שימש מנהל אפ״ק בחדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "yaakovcaspi",
+   "name": "יעקב כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה. לפי תדהר היה סוחר ועסקן בחיפה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "israelcaspi",
+   "name": "ישראל כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה. לפי תדהר חי בארצות הברית.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "tzviacaspi",
+   "name": "צביה כספי (זילברמן)",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אברהם חיים ונחמה רבקה, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "aryehcaspi",
+   "name": "אריה כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "zvuluncaspi",
+   "name": "זבולון כספי",
+   "sex": "m",
+   "living": false,
+   "birth": "1900-10-21",
+   "birthHebrew": "כ״ח בתשרי תרס״א",
+   "death": "1992-09-10",
+   "deathHebrew": "י״ב באלול תשנ״ב",
+   "married": null,
+   "burial": "סנהדריה, ירושלים, גוש טו, חלקה טו, שורה ה, מקום 1",
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [
+    "gittacaspi"
+   ],
+   "children": [
+    "ofracaspi",
+    "huldacaspi",
+    "ilanacaspi"
+   ],
+   "bio": "בנם של אברהם חיים ונחמה רבקה. נולד בירושלים בכ״ח בתשרי תרס״א (21 באוקטובר 1900). נישא ב־1924 לגיטה בת יהודה לייב שכטר; בנותיהם עפרה, חולדה ואילנה ברכה. על מצבתו בסנהדריה נחקקו שני ההורים: ״זבולון כספי / בן אברהם חיים / ונחמה רבקה ז״ל … נפטר י״ב אלול תשנ״ב / בשנת צ״ב לחייו״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    },
+    {
+     "title": "GraveZ, מצבת זבולון כספי, סנהדריה",
+     "url": "https://gravez.me/en/deceased/06DC5AF8-772B-4BCD-ABF7-8ED14B33D4D0"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/zvulun-caspi-gravestone-gravez.jpg",
+     "caption": "מצבת זבולון כספי בסנהדריה, ירושלים",
+     "credit": "צילום מ־GraveZ. על האבן: בן אברהם חיים ונחמה רבקה, י״ב אלול תשנ״ב, בשנת צ״ב לחייו.",
+     "source": "https://gravez.me/en/deceased/06DC5AF8-772B-4BCD-ABF7-8ED14B33D4D0"
+    }
+   ]
+  },
+  {
+   "id": "gittacaspi",
+   "name": "גיטה כספי לבית שכטר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "zvuluncaspi"
+   ],
+   "children": [
+    "ofracaspi",
+    "huldacaspi",
+    "ilanacaspi"
+   ],
+   "bio": "אשתו של זבולון כספי. בת יהודה לייב שכטר; נישאו ב־1924, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    }
+   ]
+  },
+  {
+   "id": "ofracaspi",
+   "name": "עפרה כספי",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "zvuluncaspi",
+    "gittacaspi"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    }
+   ]
+  },
+  {
+   "id": "huldacaspi",
+   "name": "חולדה כספי",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "zvuluncaspi",
+    "gittacaspi"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    }
+   ]
+  },
+  {
+   "id": "ilanacaspi",
+   "name": "אילנה ברכה כספי",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "zvuluncaspi",
+    "gittacaspi"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של זבולון וגיטה כספי, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+    }
+   ]
+  },
+  {
+   "id": "moshecaspi",
+   "name": "משה יהושע כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה, לפי תדהר. נקרא על שם סבו משה יהושע דיסקין.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "elchanancaspi",
+   "name": "אלחנן כספי (זילברמן)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אברהם חיים ונחמה רבקה, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "chanagoodman",
+   "name": "חנה גודמן לבית זילברמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אברהם חיים ונחמה רבקה. אשת הרב שרגא פיבל (פיליפ) גודמן בניו־יורק, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "chayasarag",
+   "name": "חיה שרה גודשטין לבית זילברמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamchaimz",
+    "nechamarivka"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אברהם חיים ונחמה רבקה. אשת אורי גודשטין; נפטרה בחיי אביה, לפי תדהר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+    }
+   ]
+  },
+  {
+   "id": "fridadiskin",
+   "name": "פרידה דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": "1869-12-14",
+   "birthHebrew": "י׳ בטבת תר״ל",
+   "death": "1954-03-06",
+   "deathHebrew": "א׳ באדר ב׳ תשי״ד",
+   "married": null,
+   "burial": "סנהדריה, ירושלים, גוש יט, חלקה יט, שורה י, מקום 1",
+   "parents": [
+    "mosdisk",
+    "chayasara"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בת משה יהושע דיסקין. נולדה בי׳ בטבת תר״ל (14 בדצמבר 1869) ונפטרה בא׳ באדר ב׳ תשי״ד (6 במרץ 1954). ב־GraveZ נרשמה כבת משה יהושע; על המצבה בסנהדריה (לוח השם העליון שחוק): ״אמנו היקרה / אצילת הרוח / ועדינת הנפש / נולדה / בעשרה בטבת תר״ל / נפטרה / א׳ אדר ב׳ תשי״ד / ת.נ.צ.ב.ה״. המילה ״אמנו״ מעידה שהיו לה ילדים; שם נישואיה אינו על האבן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת פרידה דיסקין, סנהדריה",
+     "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/frida-diskin-gravestone-gravez.jpg",
+     "caption": "מצבת פרידה דיסקין בסנהדריה, ירושלים",
+     "credit": "צילום מ־GraveZ. לוח השם העליון שחוק; התאריכים י׳ בטבת תר״ל – א׳ אדר ב׳ תשי״ד קריאים. ב־GraveZ: בת משה יהושע.",
+     "source": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
     }
    ]
   },
@@ -7678,6 +8483,10 @@
   {
    "question": "מה הקשר של נחמה לבית בור לרב קוק?",
    "details": "הדוח מציין שהייתה בת דודתו. הקשר לא נבדק במקור אחר."
+  },
+  {
+   "question": "האם פרידה דיסקין, בת משה יהושע, היא אם אברהם דיסקין (1894–1980)?",
+   "details": "תדהר מציין שאברהם דיסקין נולד ליעקב (בן ר׳ שמחה יאנובר) ולפרידה בת ר׳ משה יאנובר. מצבת פרידה בסנהדריה מאשרת שהייתה בת משה יהושע, אך אינה מציינת בעל או ילדים בשם. השערה לא מבוססת: ייתכן שפרידה נישאה ליצחק יעקב או ליעקב אחר במשפחה, אך אין עדיין מקור שמחבר במפורש."
   }
  ],
  "sources": [
@@ -8104,6 +8913,42 @@
   {
    "title": "GraveZ, מצבת אברהם דוד גרינגלס, הר המנוחות",
    "url": "https://gravez.me/en/deceased/44441651-C379-459E-A2F8-3086E7B8055D"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+  },
+  {
+   "title": "GraveZ, מצבת מרדכי כספי, הר הזיתים",
+   "url": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F"
+  },
+  {
+   "title": "GraveZ, מצבת זבולון כספי, סנהדריה",
+   "url": "https://gravez.me/en/deceased/06DC5AF8-772B-4BCD-ABF7-8ED14B33D4D0"
+  },
+  {
+   "title": "GraveZ, מצבת פרידה דיסקין, סנהדריה",
+   "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
+  },
+  {
+   "title": "הבלוג תולדות ושורשים, משפחת דיסקין",
+   "url": "http://toladot.blogspot.com/2009/06/blog-post_27.html"
   }
  ]
 }
