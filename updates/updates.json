@@ -49,6 +49,183 @@
   ],
   "updates": [
     {
+      "id": "2026-12-28-caspi-portraits-graves-next-generation",
+      "discoveredAt": "2026-12-28T21:48:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 21:48 (שעון ישראל)",
+      "title": "דיוקנאות כספי, מצבות בחדרה ובהר הזיתים, ודור הילדים של מרדכי, מאיר ויעקב",
+      "summary": "נוספו דיוקנאות ארכיוניים מתדהר לאברהם חיים, מרדכי, יצחק מאיר, יעקב וזבולון כספי; אומתו מצבות וקבורה בהר הזיתים ובחדרה; נוספו אבות ואמהות וילדי הדור הבא לפי תדהר וכרטיסי עיר דוד.",
+      "branches": [
+        "קוקר",
+        "ברומברג־חלפין"
+      ],
+      "items": [
+        {
+          "what": "אומתה מצבת אברהם חיים זילברמן בהר הזיתים תחת השם כספי (כרטיס עיר דוד 73363): קבר 41 בשורת דיסקין־יאנובר, ליד קברים 42 ו־43. על האבן: ״ר׳ אברהם חיים ב״ר צבי אריה סופר זצ״ל למשפחת כספי… נפטר ל״ג בעמר תרפ״ז״.",
+          "person": "אברהם חיים זילברמן",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים: אברהם חיים כספי",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73363"
+            }
+          ]
+        },
+        {
+          "what": "נוסף ר׳ צבי אריה סופר, אביו של אברהם חיים — אומת מתדהר ומהכיתוב על מצבת בנו בהר הזיתים.",
+          "person": "ר׳ צבי אריה סופר",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: אברהם חיים כספי",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73363"
+            }
+          ]
+        },
+        {
+          "what": "נוסף דיוקן ארכיוני של אברהם חיים זילברמן מתדהר כרך ב׳ עמ׳ 714.",
+          "person": "אברהם חיים זילברמן",
+          "branch": "קוקר",
+          "kind": "photo",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך ב׳, עמ׳ 714 — אברהם חיים זילברמן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+            }
+          ]
+        },
+        {
+          "what": "אומתו פטירת יצחק מאיר כספי ב־6 בינואר 1972 (י״ט טבת תשל״ב) וקבורתו בבית הקברות הישן בחדרה (חלקה א, שורה 13, מקום 29), עם צילום מצבה מאומת ודיוקן מתדהר.",
+          "person": "יצחק מאיר כספי",
+          "branch": "קוקר",
+          "kind": "photo",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מאגר המצבות Gravez: יצחק מאיר כספי",
+              "url": "https://gravez.me/en/deceased/4F07E558-196C-432C-9818-637EDA1FD9AB"
+            },
+            {
+              "title": "תדהר, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+            }
+          ]
+        },
+        {
+          "what": "נוספו אשתו של יצחק מאיר — בתיה לבית מדליה (נישאו ב־1911) — וילדיהם מרדכי (מוכה), אבשלום, סגולה מאירסון ובלפורה גזית, לפי תדהר. למרדכי (מוכה) נוספה מצבה מאומתת בבית הקברות החדש בחדרה (1911–2010).",
+          "person": "משפחת יצחק מאיר כספי",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך ד׳, עמ׳ 1671–1672 — (יצחק) מאיר כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
+            },
+            {
+              "title": "מאגר המצבות Gravez: מרדכי (מוכה) כספי",
+              "url": "https://gravez.me/en/deceased/35089911-FF06-4A27-8EE7-617C46FBB683"
+            }
+          ]
+        },
+        {
+          "what": "נוספו ליעקב כספי תאריך לידה מדויק (ט״ז באדר תרמ״ט, 1889, ירושלים), דיוקן מתדהר, אשתו עדה לבית גליקברג (נישאו ב־1913) וילדיהם אביה ארנון, עטרה רזנקוב ואוריאל. תאריך פטירה לא נרשם — המקורות סותרים זה את זה.",
+          "person": "יעקב כספי",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך ח׳, עמ׳ 3099–3100 — יעקב כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3099"
+            }
+          ]
+        },
+        {
+          "what": "נוספו למרדכי כספי דיוקן מתדהר (לפני המצבה), אשתו רבקה לבית כהן (1892–1974, כרטיס עיר דוד 32214) וילדיהם יגאל חי (1913–1976), עו״ד מיכאל (1914–2006) עם אשתו עדה לבית תמרי (1914–2002), חיה, אראלה ודליה. נשמר תאריך הפטירה ז׳ באלול מהמצבה, עם הערה על ו׳ באלול בכרטיס עיר דוד ובוויקיפדיה.",
+          "person": "מרדכי כספי",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך א׳, עמ׳ 472–473 — מרדכי כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים: רבקה כספי",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32214"
+            }
+          ]
+        },
+        {
+          "what": "נוסף דיוקן ארכיוני של זבולון כספי מתדהר כרך ט״ו עמ׳ 4701, לפני צילום מצבתו בסנהדריה.",
+          "person": "זבולון כספי",
+          "branch": "קוקר",
+          "kind": "photo",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, כרך ט״ו, עמ׳ 4701 — זבולון כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/15/4701"
+            }
+          ]
+        },
+        {
+          "what": "אומתה קבורת פרומה רייזל (פאני) דיסקין לבית נצלר בהר הזיתים (כרטיס עיר דוד 50620): נפטרה בי״ט בטבת תרפ״ז ונקברה ב־24 בדצמבר 1926, בת שמעון.",
+          "person": "פרומה רייזל דיסקין",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים: פרומה ריזיל דיסקין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50620"
+            },
+            {
+              "title": "תדהר, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-diskin-janower-zilberman-caspi",
       "discoveredAt": "2026-12-28T21:28:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 21:28 (שעון ישראל)",
