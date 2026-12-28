@@ -9,7 +9,9 @@
       "contact": "kancelaria@siedlce.archiwa.gov.pl",
       "contactKind": "email",
       "branch": "לוי־גולדבלום",
-      "trees": ["nativ-halevi"],
+      "trees": [
+        "nativ-halevi"
+      ],
       "why": "בקשה לסריקות/תמציות מרישומי האוכלוסין היהודיים של לוקוב (Łuków), חטיבה 62/602/0, תיק 62 (נישואין 1918–1919) ותיק 55 (לידות 1890–1893), כדי לחשוף את הוריהם של יצחק שלמה גולדבלום, ברכה נטרמן, חיים נתן לוי וצילה לוי.",
       "status": "נשלח — ממתין לתשובה",
       "statusKind": "pending"
@@ -22,7 +24,9 @@
       "contact": "tsdial@arch.gov.ua",
       "contactKind": "email",
       "branch": "קוקר",
-      "trees": ["kuker"],
+      "trees": [
+        "kuker"
+      ],
       "why": "בקשה לרישומי חיים יהודיים (לידות ונישואין 1835–1874) של דלאטין (Delatyn) ונאדבירנה (Nadvirna) עבור אברהם צבי קוקר, רחל לב וישראל קוקר (נולד ינואר/פברואר 1866), כדי לעלות דור נוסף מעל אברהם צבי קוקר ורחל לב.",
       "status": "נשלח — ממתין לתשובה",
       "statusKind": "pending"
@@ -35,7 +39,9 @@
       "contact": "kwerendy@warszawa.archiwa.gov.pl",
       "contactKind": "email",
       "branch": "ברומברג",
-      "trees": ["bromberg-halpin"],
+      "trees": [
+        "bromberg-halpin"
+      ],
       "why": "בקשה לתעודת הפטירה היהודית מ־1930 של אליהו אליעזר הלוי ברומברג (נפטר 10 באוגוסט 1930 בוורשה, בן 79, יליד טרספול, קבור באוקופובה חלקה 4 שורה 18 קבר 11) כדי לאמת ברשומה ממשלתית ראשונית את שמות הוריו (אברהם יצחק ופייגה זיסל לבית ויינברג).",
       "status": "נשלח — ממתין לתשובה",
       "statusKind": "pending"
@@ -43,19 +49,258 @@
   ],
   "updates": [
     {
+      "id": "2026-12-28-wave3",
+      "discoveredAt": "2026-12-28T09:35:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 09:35 (שעון ישראל)",
+      "title": "סבב שלישי: זיכרונות אברהם, JewAge, לנדאו, שבדרון ומונטיפיורי 1855/1866",
+      "summary": "14 תמונות חדשות מזיכרונות ״שנים ראשונות״ (ועוד 5 דיוקנאות מ־JewAge; סה״כ 19), תיקון כיתוב m15, הוספת שמואל שנולד מת, תאריך לידת זהבה, העשרת ענף ברומברג/גולדברג, ר׳ דן לנדאו והוריו, ארבעה דורות שבדרון־מהרש״ם, וסריקות מונטיפיורי 1855/1866 לענף דיסקין־יאנובר.",
+      "branches": [
+        "ברומברג־חלפין",
+        "ברומברג־גולדברג",
+        "ויינברג־לנדאו",
+        "שבדרון־מהרש״ם",
+        "דיסקין־יאנובר"
+      ],
+      "items": [
+        {
+          "what": "נוסף שמואל ברומברג, בנם של אהרון לייב ושרה: נולד מת בז׳לכוב/שצ׳צ׳ין בתחילת 1949 (נקרא על שם אביה של שרה), נקבר בגולונצ׳ינו",
+          "person": "שמואל ברומברג",
+          "branch": "ברומברג־חלפין",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "נוסף תאריך לידה לזהבה נתיב: 15 במאי 1945; מקום לידה אלמטה, קזחסטן (לפי הקשר פרק הזיכרונות, לא כניסוח מפורש) — עודכן ב־bromberg-halpin, kuker ו־nativ-halevi",
+          "person": "זהבה נתיב",
+          "branch": "ברומברג־חלפין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin",
+            "kuker",
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "עודכנה אווה: שם נשוי לזר, נולדה בוורשה באפריל 1939, התגוררה ביסוד המעלה בזמן כתיבת הזיכרונות",
+          "person": "אווה לזר",
+          "branch": "ברומברג־חלפין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "הועשרו פרטים רפואיים וביוגרפיים: זלאטא נפטרה מסרטן ב־1937 בת 57; אהרון החלים משחפת שלוש שנים; שרה חלתה במלריה בברית המועצות ושוב בבאר יעקב (אשפוז 3 חודשים); כתובות חולון (דבורה הנביאה 19→8, ויצמן 68) ובית העולים באר יעקב מחנה ב׳ ביתן 39; בר מצווה של אברהם בפברואר 1954, בית ספר הס (מנהל שמעון טל) ותיכון קוגל קיץ 1958",
+          "person": "זלאטא / אהרון / שרה / אברהם",
+          "branch": "ברומברג־חלפין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "תוקן כיתוב m15.jpg: זהבה עם התרנגולות (לא אברהם עם העזים); נוספה m16.jpg — אברהם עם העזים",
+          "person": "זהבה / אברהם",
+          "branch": "ברומברג־חלפין",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "נוספו 14 תמונות חדשות מהזיכרונות (m08, m09, m10, m12–m14, m16–m23) עם הכיתובים המדויקים; m09 ו־m10 נשמרו כתמונות רקע משפחתיות בלבד בלי שיוך דיוקן לאדם מזוהה",
+          "person": "אברהם / זהבה / שרה / אהרון",
+          "branch": "ברומברג־חלפין",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+            }
+          ]
+        },
+        {
+          "what": "נוספו 5 דיוקנאות היסטוריים מ־JewAge: פייגה זיסל ויעקב (דיוקן זוגי), אסתר פרל, ר׳ נחמן גולדברג, והרב אברהם יצחק ברומברג (1898)",
+          "person": "פייגה זיסל / יעקב / אסתר פרל / נחמן / הרב אברהם יצחק",
+          "branch": "ברומברג־גולדברג",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "JewAge, פייגה זיסל ברומברג",
+              "url": "https://www.jewage.org/wiki/he/Profile:P1244165450"
+            },
+            {
+              "title": "JewAge, מאמר על פייגה זיסל",
+              "url": "https://www.jewage.org/wiki/he/Article:Fejga_Zisl_Bromberg_1"
+            },
+            {
+              "title": "JewAge, ר׳ נחמן גולדברג ואסתר פרל",
+              "url": "https://www.jewage.org/wiki/he/Article:Reb_Nachman_Goldberg_and_wife_Ester_Perl"
+            },
+            {
+              "title": "JewAge, הרב אברהם יצחק ברומברג",
+              "url": "https://www.jewage.org/wiki/he/Article:%D7%94%D7%A8%D7%91_%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%99%D7%A6%D7%97%D7%A7_%D7%91%D7%A8%D7%95%D7%9E%D7%91%D7%A8%D7%92"
+            }
+          ]
+        },
+        {
+          "what": "הועשרו שמונת ילדי פייגה זיסל ואברהם יצחק והנכד הרב אברהם יצחק: אסתר פרל (אם ל־16, נפטרה ורשה ט׳ באייר תרע״ז), נחמן גולדברג (~1857–1926), יעקב (נפטר ירושלים 1935), נתן × רוזה רייזל שידלובסקי, חיים מרדכי, דן, הירש גרשל, זאב, והבת × שלמה רייכמן; הרב אברהם יצחק (כ״ב ניסן תרנ״ח, גרודזיונדז 1930, עלייה 1941, מכון לחסידות 1949; ליבה משה וילדיה נספו בגטו; נישואין שניים לבתיה ב־1.9.1955)",
+          "person": "ילדי פייגה זיסל / הרב אברהם יצחק ברומברג",
+          "branch": "ברומברג־גולדברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "JewAge, מאמר על פייגה זיסל",
+              "url": "https://www.jewage.org/wiki/he/Article:Fejga_Zisl_Bromberg_1"
+            },
+            {
+              "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+              "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+            },
+            {
+              "title": "תדהר, כרך י״ז, עמ׳ 5152–5153",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5152"
+            }
+          ]
+        },
+        {
+          "what": "עודכן ר׳ דן לנדאו מפלוצק (~1768 אמשינוב – אפריל 1849 אוזרקוב) ונוספו הוריו חיים ויוטה; צוין הקשר ליוטה אשת האדמו״ר מצ׳כנוב ולהלוואת נפוליאון 1812; הערה מחקרית: שרשרת כץ→מהרש״א מועמדת בלבד",
+          "person": "ר׳ דן לנדאו / חיים / יוטה",
+          "branch": "ויינברג־לנדאו",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "הבלוג תולדות ושורשים, ר׳ דן לנדא מפלוצק",
+              "url": "http://toladot.blogspot.com/2009/04/blog-post_23.html"
+            },
+            {
+              "title": "ספר הזיכרון של פלוצק",
+              "url": "http://www.zchor.org/plock/sefer1.htm"
+            },
+            {
+              "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37",
+              "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+            }
+          ]
+        },
+        {
+          "what": "נוספו ארבעה דורות מאומתים מעל נחמה סגל לבית שבדרון: ר׳ יצחק שבדרון (1856–1919) ואשתו חיה לאה; המהרש״ם מברז׳אן ר׳ שלום מרדכי הכהן שבדרון (1835–1911); משה כ״צ שבדרון (נולד 1803); ר׳ שלום אשר (מאיר). עודכן תאריך לידת נחמה: 24 באוקטובר 1895 / ו׳ בחשוון תרנ״ו",
+          "person": "נחמה סגל / שבדרון / המהרש״ם",
+          "branch": "שבדרון־מהרש״ם",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אהל שם לדורות משפחות שבדרון",
+              "url": "http://www.segal.co.il/SHVADRON.pdf"
+            },
+            {
+              "title": "אהל שם, מהדורה מורחבת",
+              "url": "http://www.segal.co.il/shvadron2.pdf"
+            },
+            {
+              "title": "ויקיפדיה, המהרש״ם",
+              "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%94%D7%9B%D7%94%D7%9F_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+            }
+          ]
+        },
+        {
+          "what": "הועשר ענף דיסקין־יאנובר מסריקות מונטיפיורי: 1855 רשומה 1503 (אברהם ש״ץ בן 50, שרה שטעשע, שמחה 10 ויעקב 6); 1855 רשומה 1533 (משה כורך ואשה חיה שרה — ליד חזק); 1866 רשומה 2133 (ר׳ שמחה גלף בן 22, אשה רוידא דינה); ועדות הקשר הרב־דורי על חזן החורבה",
+          "person": "אברהם שמואל / שרה סטאשה / שמחה שלמה / משה יהושע / יעקב",
+          "branch": "דיסקין־יאנובר",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "מפקד מונטיפיורי 1855, רשומה 1503",
+              "url": "https://www.montefioreendowment.org.uk/census-search/?view=1503"
+            },
+            {
+              "title": "סריקה 11800016.pdf",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800016.pdf"
+            },
+            {
+              "title": "מפקד מונטיפיורי 1855, רשומה 1533",
+              "url": "https://www.montefioreendowment.org.uk/census-search/?view=1533"
+            },
+            {
+              "title": "מפקד מונטיפיורי 1866, רשומה 2133",
+              "url": "https://www.montefioreendowment.org.uk/census-search/?view=2133"
+            },
+            {
+              "title": "הקשר הרב־דורי",
+              "url": "https://www.ravdori.co.il/stories/%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%95-%D7%A9%D7%9C-%D7%92%D7%91%D7%99%D7%A2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-wave2",
       "discoveredAt": "2026-12-28T09:05:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 09:05 (שעון ישראל)",
       "title": "סבב שני: אבות עד המאה ה־18, מונטיפיורי 1875 ודיוקנאות",
       "summary": "יותר מ־18 אבות ישירים מאומתים עד המאה ה־18 (ברומברג, ויינברג, לנדאו, בוינוס, דיסקין, סגל, גוטמן־הלר, קרמר ווילנר), סריקות מונטיפיורי 1875 (9141 ו־4260), וארבעה דיוקנאות היסטוריים.",
-      "branches": ["ברומברג", "ויינברג־לנדאו", "שיין־פיזיץ", "חלפין־באומן", "דיסקין־יאנובר", "סגל"],
+      "branches": [
+        "ברומברג",
+        "ויינברג־לנדאו",
+        "שיין־פיזיץ",
+        "חלפין־באומן",
+        "דיסקין־יאנובר",
+        "סגל"
+      ],
       "items": [
         {
           "what": "אומתו הרב אברהם יצחק (Abram Icek) ברומברג: לידה 2/3 ביולי 1832 באוסטרוב (fond 79/94, מעשה 34) והוריו וולף ובלומה",
           "person": "הרב אברהם יצחק ברומברג",
           "branch": "ברומברג",
           "kind": "fact",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, הרב אברהם יצחק ברומברג",
@@ -68,7 +313,9 @@
           "person": "פייגה זיסל ברומברג",
           "branch": "ברומברג",
           "kind": "photo",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, פייגה זיסל ברומברג",
@@ -89,7 +336,9 @@
           "person": "וולף, בלומה, הרשק, חיים בוינוס, דניאל לנדאו",
           "branch": "ברומברג",
           "kind": "person",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, וולף ברומברג",
@@ -114,7 +363,9 @@
           "person": "רבקה ראדל / חנוך ורחל רובינשטיין",
           "branch": "ברומברג",
           "kind": "fact",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, רבקה ראדל ברומברג",
@@ -135,7 +386,9 @@
           "person": "זלאטא ברומברג לבית שיין",
           "branch": "שיין־פיזיץ",
           "kind": "fact",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, זלאטא ברומברג לבית שיין",
@@ -156,7 +409,9 @@
           "person": "שרה ברומברג לבית חלפין",
           "branch": "חלפין־באומן",
           "kind": "fact",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, שרה ברומברג לבית חלפין",
@@ -177,7 +432,10 @@
           "person": "יעקב דיסקין / אברהם שמואל דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, יעקב דיסקין",
@@ -194,7 +452,10 @@
           "person": "שמחה שלמה דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "photo",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "מפקד מונטיפיורי 1875, רשומה 9141",
@@ -215,7 +476,10 @@
           "person": "חנה פייגה דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "photo",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ (ענף)",
@@ -228,7 +492,10 @@
           "person": "חיים אהרן סגל ושושלת סגל–גוטמן־הלר",
           "branch": "סגל",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, חיים אהרן סגל",
@@ -256,14 +523,23 @@
       "discoveredAtDisplay": "28 בדצמבר 2026, 08:53 (שעון ישראל)",
       "title": "סבב ראשון של ממצאים מאומתים",
       "summary": "הוספת אבות בדיסקין־יאנובר, העשרת קוקר וסגל עם מצבות ו־JPress, אימות הורי ברומברג ב־Geni, וציון יצחק שלמה בספר לוקוב.",
-      "branches": ["דיסקין־יאנובר", "קוקר", "סגל", "ברומברג", "לוי־גולדבלום"],
+      "branches": [
+        "דיסקין־יאנובר",
+        "קוקר",
+        "סגל",
+        "ברומברג",
+        "לוי־גולדבלום"
+      ],
       "items": [
         {
           "what": "נוסף אב ישיר: אברהם שמואל דיסקין יאנובר (ש״ץ), נולד ~1805 ביאנוב, עלה 1852, נפטר 1862 בירושלים",
           "person": "אברהם שמואל דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
@@ -284,7 +560,10 @@
           "person": "שרה סטאשה דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, שרה סטאשה דיסקין יאנובר",
@@ -297,7 +576,10 @@
           "person": "שמחה שלמה דיסקין יאנובר",
           "branch": "דיסקין־יאנובר",
           "kind": "fact",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד",
@@ -314,7 +596,10 @@
           "person": "אלתר אברהם חיים דיסקין",
           "branch": "דיסקין־יאנובר",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "מצבת אלתר אברהם חיים דיסקין, הר הזיתים",
@@ -327,7 +612,10 @@
           "person": "אברהם צבי קוקר",
           "branch": "קוקר",
           "kind": "fact",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "דואר היום, 24 בינואר 1935",
@@ -340,7 +628,10 @@
           "person": "ישראל קוקר",
           "branch": "קוקר",
           "kind": "photo",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "GraveZ, מצבת ישראל קוקר",
@@ -357,7 +648,9 @@
           "person": "חנה רחל קוקר",
           "branch": "קוקר",
           "kind": "fact",
-          "trees": ["kuker"],
+          "trees": [
+            "kuker"
+          ],
           "sources": [
             {
               "title": "GraveZ, מצבת ישראל קוקר (הנצחת הזוג)",
@@ -370,7 +663,10 @@
           "person": "חיה רבקה קוקר",
           "branch": "סגל",
           "kind": "photo",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "GraveZ, מצבת חיה רבקה קוקר",
@@ -383,7 +679,10 @@
           "person": "חיים אהרן סגל / אלקה זלוטניק",
           "branch": "סגל",
           "kind": "person",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Geni, חיים אהרן סגל",
@@ -400,7 +699,10 @@
           "person": "שלמה וחנה בריינה קוקר",
           "branch": "קוקר",
           "kind": "source",
-          "trees": ["kuker", "bromberg-halpin"],
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "דואר היום, 22 בדצמבר 1931",
@@ -417,7 +719,9 @@
           "person": "אליהו אליעזר ברומברג",
           "branch": "ברומברג",
           "kind": "fact",
-          "trees": ["bromberg-halpin"],
+          "trees": [
+            "bromberg-halpin"
+          ],
           "sources": [
             {
               "title": "Find a Grave, אליהו אליעזר הלוי ברומברג",
@@ -438,7 +742,9 @@
           "person": "איזיק (יצחק שלמה) גולדבלום",
           "branch": "לוי־גולדבלום",
           "kind": "source",
-          "trees": ["nativ-halevi"],
+          "trees": [
+            "nativ-halevi"
+          ],
           "sources": [
             {
               "title": "ספר לוקוב, רשימת הקדושים, עמ׳ 631",
