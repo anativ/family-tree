@@ -19,9 +19,14 @@ h1 { font-size: clamp(60px, 6.1vw, 96px); font-weight: 790; line-height: 1 }
   background-image: linear-gradient(265deg, #0f241efc 3%, #162e24ed 38%, #18291d30 75%), url(oak.webp);
 }
 .lookup { position: relative; width: min(100%, 490px); z-index: 2 }
-.updates-launch {
+.home-launches {
   margin-top: 18px;
   width: min(100%, 490px);
+  display: grid;
+  gap: 10px;
+}
+.updates-launch {
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr auto;
   grid-template-rows: auto auto;
