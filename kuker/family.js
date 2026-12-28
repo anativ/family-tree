@@ -56,8 +56,14 @@
   ancestors('hanarachel');
   ancestors('breina');
   ancestors('simdisk',1);
+  ancestors('abdisk');
   ancestors('hrivka',-1);
   ancestors('vitaseg');
+  ancestors('ahseg',-1);
+  ancestors('yehudaseg');
+  ancestors('sarahseg');
+  ancestors('eliyahuseganc');
+  ancestors('gitelkramer');
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],

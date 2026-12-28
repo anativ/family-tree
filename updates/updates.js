@@ -40,6 +40,37 @@
       <ul class="items">${(update.items || []).map(itemHtml).join('')}</ul>
     </article>`;
 
+  const contactHtml = item => {
+    if (!item.contact) return '';
+    if (item.contactKind === 'email') {
+      return `<a class="outreach-contact" href="mailto:${escape(item.contact)}">${escape(item.contact)}</a>`;
+    }
+    if (item.contactKind === 'url' || /^https?:\/\//i.test(item.contact)) {
+      return `<a class="outreach-contact" href="${escape(item.contact)}" target="_blank" rel="noopener">${escape(item.contact)}</a>`;
+    }
+    return `<span class="outreach-contact">${escape(item.contact)}</span>`;
+  };
+
+  const outreachHtml = item => `
+    <article class="outreach-card" id="${escape(item.id)}">
+      <header>
+        <div class="outreach-top">
+          <span class="status status-${escape(item.statusKind || 'pending')}">${escape(item.status)}</span>
+          ${item.branch ? `<span class="branch">${escape(item.branch)}</span>` : ''}
+        </div>
+        <h3>${escape(item.archive)}</h3>
+        <div class="outreach-contact-row">
+          <span class="label">ארכיון / מקור</span>
+          ${contactHtml(item)}
+        </div>
+        <time datetime="${escape(item.sentAt)}">${escape(item.sentAtDisplay)}</time>
+      </header>
+      <div class="outreach-body">
+        <h4>למה פנינו / מה ביקשנו</h4>
+        <p>${escape(item.why)}</p>
+      </div>
+    </article>`;
+
   fetch('updates.json', { cache: 'no-cache' })
     .then(r => {
       if (!r.ok) throw new Error('updates.json missing');
@@ -47,22 +78,49 @@
     })
     .then(data => {
       const list = document.getElementById('updates');
+      const outreachList = document.getElementById('outreach-list');
       const count = document.getElementById('update-count');
+      const outreachCount = document.getElementById('outreach-count');
       const latest = document.getElementById('latest-stamp');
       const updates = data.updates || [];
+      const outreach = data.outreach || [];
+
+      if (outreachList) {
+        outreachList.innerHTML = outreach.length
+          ? outreach.map(outreachHtml).join('')
+          : '<p class="empty">עדיין אין פניות לארכיונים.</p>';
+      }
+
       if (!updates.length) {
         list.innerHTML = '<p class="empty">עדיין אין עדכונים.</p>';
-        return;
+      } else {
+        list.innerHTML = updates.map(cardHtml).join('');
       }
-      list.innerHTML = updates.map(cardHtml).join('');
+
       if (count) {
         const n = updates.length;
         count.textContent = n === 1 ? 'רשומת עדכון אחת' : `${n} רשומות עדכון`;
       }
-      if (latest) latest.textContent = updates[0].discoveredAtDisplay;
+      if (outreachCount) {
+        const n = outreach.length;
+        outreachCount.textContent = n === 0 ? 'אין פניות פתוחות'
+          : n === 1 ? 'פנייה אחת לארכיון'
+          : `${n} פניות לארכיונים`;
+      }
+      if (latest) {
+        const stamps = [
+          updates[0]?.discoveredAtDisplay,
+          outreach[0]?.sentAtDisplay
+        ].filter(Boolean);
+        latest.textContent = updates[0]?.discoveredAtDisplay || stamps[0] || '—';
+      }
     })
     .catch(() => {
       document.getElementById('updates').innerHTML =
         '<p class="empty">לא ניתן לטעון את קובץ העדכונים כרגע.</p>';
+      const outreachList = document.getElementById('outreach-list');
+      if (outreachList) {
+        outreachList.innerHTML = '<p class="empty">לא ניתן לטעון את הפניות כרגע.</p>';
+      }
     });
 })();
