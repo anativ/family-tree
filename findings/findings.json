@@ -2,6 +2,49 @@
   "timezone": "Asia/Jerusalem",
   "findings": [
     {
+      "id": "reinzylber-lukow-cousins",
+      "discoveredAt": "2026-12-28T14:25:07+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 14:25 (שעון ישראל)",
+      "title": "שלושה בני דודים ריינזילבר מלוקוב — דפי עד של רוחל רוזן",
+      "description": "רוחל רוזן מסרה ב־28 ביוני 1956 דפי עד על שלושה בני דודים מלוקוב: צבי (הרש), מרדכי וברוך ריינזילבר. שלושתם היו סוחרים ונרצחו בשואה. צבי וברוך היו נשואים. רוחל תיארה את עצמה כבת דודתם, ולפי שם הנעורים של אמה מלה, ריינזילבר, הם כנראה קרובים מצד אמה.",
+      "source": {
+        "title": "יד ושם, דפי העד שמסרה רוחל גולדבלום רוזן",
+        "url": "https://collections.yadvashem.org/he/names/489950"
+      },
+      "foundHow": {
+        "text": "הדפים נמצאו במאגר השמות של יד ושם, בין דפי העד שמסרה רוחל רוזן על בני משפחתה.",
+        "note": "הקשר מבוסס על שם הנעורים של מלה ועל כך שרוחל תיארה את עצמה כבת דודתם."
+      },
+      "related": [
+        {
+          "label": "מלה גולדבלום (אמה של רוחל, לבית ריינזילבר)",
+          "url": "../nativ-halevi/index.html#mela"
+        },
+        {
+          "label": "רוחל רוזן (מגישת דפי העד)",
+          "url": "../nativ-halevi/index.html#ruchel"
+        },
+        {
+          "label": "צבי (הרש) ריינזילבר — דף עד",
+          "url": "https://collections.yadvashem.org/he/names/489950"
+        },
+        {
+          "label": "מרדכי ריינזילבר — דף עד",
+          "url": "https://collections.yadvashem.org/he/names/489947"
+        },
+        {
+          "label": "ברוך ריינזילבר — דף עד",
+          "url": "https://collections.yadvashem.org/he/names/1988096"
+        }
+      ],
+      "tags": [
+        "לוקוב",
+        "ריינזילבר",
+        "יד ושם",
+        "גולדבלום"
+      ]
+    },
+    {
       "id": "brisk-memorial-1947",
       "discoveredAt": "2026-12-28T10:22:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 10:22 (שעון ישראל)",
