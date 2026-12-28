@@ -46,7 +46,7 @@ function readRoutes() {
     const vanished = !p.death && !lost && stops[0].year > 1865 && ['פולין', 'בלארוס'].includes(stops.at(-1).place.country);
     const end = +yearOf(p.death) || (lost ? 1942 : vanished ? 1939 : Math.max(stops.at(-1).year + 25, (+yearOf(p.birth) || stops[0].year) + 70));
     // ענפי קוקר, דיסקין וסגל רשומים גם בעץ ברומברג, אבל אלה אבות של משפחת קוקר
-    const tone = p.trees.includes('kuker') && p.tone === 'bromberg-halpin' || /^bromberg-halpin\/(kels|knch|kydk)$/.test(p.id) ? 'kuker' : p.tone;
+    const tone = p.trees.includes('kuker') && p.tone === 'bromberg-halpin' || /^bromberg-halpin\/(kels|knch|kydk|ksha|kmos|kmh|kish)$/.test(p.id) ? 'kuker' : p.tone;
     trips.set(p.id, {p, stops, end: Math.min(end, LAST), lost, tone});
   }
 }
