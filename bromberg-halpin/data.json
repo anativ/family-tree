@@ -1319,9 +1319,27 @@
     "ay0",
     "fz"
    ],
+   "spouses": [
+    "mirjak",
+    "sarjak"
+   ],
+   "children": [
+    "elwolf",
+    "haimjak",
+    "josjak",
+    "gusjak",
+    "liljak",
+    "guljak",
+    "avrjak",
+    "mosjak",
+    "chajak",
+    "leajak",
+    "yehbav"
+   ],
    "stories": [
     "למדן ובנקאי. נשא את בתו של ר׳ יהודה מאיר ליפסקר, חסיד מקוטנו. עלה לארץ, חי בירושלים ונפטר בה ב־30 במרץ 1935. בהודעת פטירה בעיתון Nasz Przegląd מ־7 באפריל 1935 נכתב שהיה בן 71 ותושב קוטנו.",
-    "הוא האח היחיד שיש ממנו תצלום: הוא מצולם לצד אמו פייגה זיסל בספר הזיכרון."
+    "הוא האח היחיד שיש ממנו תצלום: הוא מצולם לצד אמו פייגה זיסל בספר הזיכרון.",
+    "מדפי העד שמסרה בתו לאה טורבוביץ בחיפה במאי 1986 עולה שיעקב היה נשוי פעמיים: מאשתו הראשונה מרים נולדו אליהו וולף (1885) וחיים (1886), ומאשתו השנייה שרה נולדו יוסף, גוסטבה, לילי (לובה), גולה (גולדה), אברהם, משה, חנקה ולאה — וככל הנראה גם ד״ר יהודה מאיר ברומברג־בבלי, שעלה לארץ ב־1920. ילדיו שנותרו בפולין נרצחו בשואה."
    ],
    "sources": [
     {
@@ -1347,6 +1365,34 @@
     {
      "title": "JRI-Poland, הודעות פטירה ב־Nasz Przegląd, 7 באפריל 1935, עמ׳ 12",
      "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    },
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 264",
+     "url": "https://www.jewishgen.org/yizkor/kutno/kut255.html#Page259a"
+    },
+    {
+     "title": "JRI-Poland, אינדקס הודעות פטירה ב־Nasz Przegląd, 5–6 באוגוסט 1928 (עמ׳ 9 ו־7)",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    },
+    {
+     "title": "יד ושם: דף העד של אליהו וולף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911296"
+    },
+    {
+     "title": "יד ושם: דף העד של חיים ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940073"
+    },
+    {
+     "title": "יד ושם: דף העד של יוסף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940083"
+    },
+    {
+     "title": "יד ושם: דף העד של משה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897283"
+    },
+    {
+     "title": "יד ושם: הרשומה של לאה טורבוביץ",
+     "url": "https://collections.yadvashem.org/he/names/16904231"
     }
    ],
    "photos": [
@@ -9624,6 +9670,962 @@
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=47379"
     }
    ]
+  },
+  {
+   "id": "mirjak",
+   "name": "מרים ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "jak"
+   ],
+   "children": [
+    "elwolf",
+    "haimjak"
+   ],
+   "stories": [
+    "אשתו הראשונה של יעקב ברומברג ואמם של אליהו וולף (נולד 1885) וחיים (נולד 1886), לפי דפי העד שמסרה בתו של יעקב, לאה טורבוביץ."
+   ],
+   "unverified": [
+    "ספר קוטנו מכנה את יעקב ״חתן רבי יעקב מאיר ליפסקי״, וספר אוסטרוב מכנה אותו ״חתנו של החסיד המפורסם, יהודה מאיר ליפסקר מקוטנה״. סביר שמרים הייתה בתו, אך זו השערה: אין רישום ישיר המציין את שם נעוריה, ושמו הפרטי של האב שונה בין שני הספרים."
+   ],
+   "sources": [
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 264",
+     "url": "https://www.jewishgen.org/yizkor/kutno/kut255.html#Page259a"
+    },
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "יד ושם: דף העד של אליהו וולף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911296"
+    },
+    {
+     "title": "יד ושם: דף העד של חיים ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940073"
+    }
+   ]
+  },
+  {
+   "id": "sarjak",
+   "name": "שרה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "jak"
+   ],
+   "children": [
+    "josjak",
+    "gusjak",
+    "liljak",
+    "guljak",
+    "avrjak",
+    "mosjak",
+    "chajak",
+    "leajak",
+    "yehbav"
+   ],
+   "stories": [
+    "אשתו השנייה של יעקב ברומברג ואמם של יוסף, גוסטבה, לילי (לובה), גולה (גולדה), אברהם, משה, חנקה ולאה, לפי דפי העד שמסרה בתה לאה טורבוביץ, וככל הנראה גם של ד״ר יהודה מאיר ברומברג־בבלי."
+   ],
+   "unverified": [
+    "סביר ששם נעוריה היה נובימיאסט: ספר קוטנו מכנה את יעקב ״חתן רבי איצל נובימיאסט״.",
+    "ייתכן שנפטרה באוגוסט 1928: באינדקס הודעות הפטירה של העיתון Nasz Przegląd מופיעות שתי מודעות סמוכות, ככל הנראה על אותה אישה — בגיליון 5 באוגוסט 1928 (עמ׳ 9) על שרה ברומברג, בן הזוג יעקב, ובגיליון 6 באוגוסט 1928 (עמ׳ 7) על שרה ברומברג לבית NOWOMIASTOW, בת 69, שנפטרה בקוטנו."
+   ],
+   "sources": [
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 264",
+     "url": "https://www.jewishgen.org/yizkor/kutno/kut255.html#Page259a"
+    },
+    {
+     "title": "JRI-Poland, אינדקס הודעות פטירה ב־Nasz Przegląd, 5–6 באוגוסט 1928 (עמ׳ 9 ו־7)",
+     "url": "https://legacy.jri-poland.org/jriplweb-legacy.htm"
+    },
+    {
+     "title": "יד ושם: דף העד של יוסף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940083"
+    },
+    {
+     "title": "יד ושם: דף העד של גוסטבה מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709708"
+    },
+    {
+     "title": "יד ושם: דף העד של לילי (לובה) מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709736"
+    },
+    {
+     "title": "יד ושם: דף העד של גולה אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1920185"
+    },
+    {
+     "title": "יד ושם: דף העד של אברהם ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1387199"
+    },
+    {
+     "title": "יד ושם: דף העד של משה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897283"
+    },
+    {
+     "title": "יד ושם: דף העד של חנקה מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1404828"
+    },
+    {
+     "title": "יד ושם: הרשומה של לאה טורבוביץ",
+     "url": "https://collections.yadvashem.org/he/names/16904231"
+    }
+   ]
+  },
+  {
+   "id": "elwolf",
+   "name": "אליהו וולף ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1885",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "mirjak"
+   ],
+   "spouses": [
+    "guselw"
+   ],
+   "children": [
+    "mirelw",
+    "yehelw",
+    "felelw"
+   ],
+   "stories": [
+    "בנם של יעקב ומרים ברומברג. נולד בקוטנו ב־1885, היה סוחר וגר בקאליש. נישא לגוסטבה לבית ליכטנברג; להם נולדו מרים, יהודה מאיר ופלה. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אליהו וולף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911296"
+    },
+    {
+     "title": "יד ושם: דף העד של מרים מנדלוביץ",
+     "url": "https://collections.yadvashem.org/he/names/1709681"
+    },
+    {
+     "title": "יד ושם: דף העד של יהודה מאיר ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881820"
+    },
+    {
+     "title": "יד ושם: דף העד של פלה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897251"
+    }
+   ]
+  },
+  {
+   "id": "guselw",
+   "name": "גוסטבה ברומברג לבית ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "elwolf"
+   ],
+   "children": [
+    "mirelw",
+    "yehelw",
+    "felelw"
+   ],
+   "stories": [
+    "אשתו של אליהו וולף ברומברג ואמם של מרים, יהודה מאיר ופלה מקאליש. שם נעוריה ליכטנברג נרשם בדפי העד על ילדיה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של מרים מנדלוביץ",
+     "url": "https://collections.yadvashem.org/he/names/1709681"
+    },
+    {
+     "title": "יד ושם: דף העד של יהודה מאיר ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881820"
+    },
+    {
+     "title": "יד ושם: דף העד של פלה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897251"
+    }
+   ]
+  },
+  {
+   "id": "mirelw",
+   "name": "מרים מנדלוביץ לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1904",
+   "birthPlace": "קאליש",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "elwolf",
+    "guselw"
+   ],
+   "stories": [
+    "בתם של אליהו וולף וגוסטבה ברומברג. נולדה בקאליש ב־1904 וגרה בה; הייתה נשואה, ושם משפחתה מנדלוביץ. בזמן המלחמה שהתה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של מרים מנדלוביץ",
+     "url": "https://collections.yadvashem.org/he/names/1709681"
+    }
+   ]
+  },
+  {
+   "id": "yehelw",
+   "name": "יהודה מאיר ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1908",
+   "birthPlace": "קאליש",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "elwolf",
+    "guselw"
+   ],
+   "stories": [
+    "בנם של אליהו וולף וגוסטבה ברומברג לבית ליכטנברג. נולד בקאליש ב־1908 וגר באלכסנדר שליד לודז׳ (ככל הנראה אלכסנדרוב לודזקי). בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של יהודה מאיר ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881820"
+    }
+   ]
+  },
+  {
+   "id": "felelw",
+   "name": "פלה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1914",
+   "birthPlace": "קאליש",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "elwolf",
+    "guselw"
+   ],
+   "stories": [
+    "בתם של אליהו וולף וגוסטבה ברומברג לבית ליכטנברג. נולדה בקאליש ב־1914 וגרה בה. בזמן המלחמה שהתה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של פלה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897251"
+    }
+   ]
+  },
+  {
+   "id": "haimjak",
+   "name": "חיים ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1886",
+   "birthPlace": "קוטנו",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "mirjak"
+   ],
+   "stories": [
+    "בנם של יעקב ומרים ברומברג. נולד בקוטנו ב־1886 וגר בוורשה. נרצח בשואה בוורשה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של חיים ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940073"
+    }
+   ]
+  },
+  {
+   "id": "josjak",
+   "name": "יוסף ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1892",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "franjos"
+   ],
+   "children": [
+    "elajos"
+   ],
+   "stories": [
+    "בנם של יעקב ושרה ברומברג. נולד בקוטנו ב־1892 וגר בוורשה. נישא לפרניה לבית ביאלר; בתם הייתה אלה. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של יוסף ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1940083"
+    }
+   ]
+  },
+  {
+   "id": "franjos",
+   "name": "פרניה ברומברג לבית ביאלר",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1893",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "josjak"
+   ],
+   "children": [
+    "elajos"
+   ],
+   "stories": [
+    "בת חיים ביאלר, ילידת ורשה (1893), אשתו של יוסף ברומברג ואמה של אלה. גרה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של פרניה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897249"
+    }
+   ]
+  },
+  {
+   "id": "elajos",
+   "name": "אלה ראוכוורג לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1910",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "josjak",
+    "franjos"
+   ],
+   "spouses": [
+    "karolr"
+   ],
+   "stories": [
+    "בתם של יוסף ופרניה ברומברג. נולדה בוורשה (1910 לפי דף העד), עבדה כמנהלת חשבונות ונישאה לקרול ראוכוורג. גרה בוורשה ונרצחה בשואה."
+   ],
+   "unverified": [
+    "בדף העד נרשמה שנת הלידה 1910. השנה נראית מוקדמת ביחס לשנות הלידה של הוריה, יוסף (1892) ופרניה (1893)."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אלה ראוכוורג",
+     "url": "https://collections.yadvashem.org/he/names/1253842"
+    }
+   ]
+  },
+  {
+   "id": "karolr",
+   "name": "קרול ראוכוורג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "elajos"
+   ],
+   "stories": [
+    "בעלה של אלה ראוכוורג לבית ברומברג, לפי דף העד שמסרה לאה טורבוביץ."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אלה ראוכוורג",
+     "url": "https://collections.yadvashem.org/he/names/1253842"
+    }
+   ]
+  },
+  {
+   "id": "gusjak",
+   "name": "גוסטבה מנדלסון לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1893",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "benmend"
+   ],
+   "children": [
+    "jurmend"
+   ],
+   "stories": [
+    "בתם של יעקב ושרה ברומברג. נולדה בקוטנו ב־1893 וגרה בה. נישאה למהנדס בנימין מנדלסון; בנם היה יורק. בזמן המלחמה שהתה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של גוסטבה מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709708"
+    }
+   ]
+  },
+  {
+   "id": "benmend",
+   "name": "בנימין מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1891",
+   "birthPlace": "חרקוב",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "gusjak"
+   ],
+   "children": [
+    "jurmend"
+   ],
+   "stories": [
+    "בנם של אברהם ולובה מנדלסון, יליד חרקוב (1891). הוא ואחיו נחום ופוול ואחותו אלכסנדרה — שלושה אחים ואחות אחת — נישאו לארבעה מילדי יעקב ושרה ברומברג. היה מהנדס, נישא לגוסטבה ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של בנימין מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709703"
+    }
+   ]
+  },
+  {
+   "id": "jurmend",
+   "name": "יורק מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1925",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "benmend",
+    "gusjak"
+   ],
+   "stories": [
+    "בנם של בנימין וגוסטבה מנדלסון לבית ברומברג. נולד בקוטנו ב־1925 וגר בה. בזמן המלחמה שהה בוורשה ונרצח בשואה כילד."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של יורק מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1695823"
+    }
+   ]
+  },
+  {
+   "id": "liljak",
+   "name": "לילי (לובה) מנדלסון לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1894",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "nachmend"
+   ],
+   "children": [
+    "yankmend"
+   ],
+   "stories": [
+    "בתם של יעקב ושרה ברומברג. נולדה בקוטנו ב־1894 וגרה בה. נישאה לרופא ד״ר נחום מנדלסון; בתם הייתה ינקה. בזמן המלחמה שהתה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של לילי (לובה) מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709736"
+    }
+   ]
+  },
+  {
+   "id": "nachmend",
+   "name": "נחום מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1892",
+   "birthPlace": "חרקוב",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "liljak"
+   ],
+   "children": [
+    "yankmend"
+   ],
+   "stories": [
+    "בנם של אברהם ולובה מנדלסון, יליד חרקוב (1892), אחיהם של בנימין, אלכסנדרה ופוול מנדלסון. היה רופא, נישא ללילי (לובה) ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של נחום מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1729022"
+    }
+   ]
+  },
+  {
+   "id": "yankmend",
+   "name": "ינקה מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1928",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "nachmend",
+    "liljak"
+   ],
+   "stories": [
+    "בתם של נחום ולילי מנדלסון. נולדה בקוטנו ב־1928 וגרה בה. בזמן המלחמה שהתה בוורשה ונרצחה בשואה כילדה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של ינקה מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1695822"
+    }
+   ]
+  },
+  {
+   "id": "guljak",
+   "name": "גולה (גולדה) אייזמן לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1895",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "shmeis"
+   ],
+   "children": [
+    "sareis"
+   ],
+   "stories": [
+    "בתם של יעקב ושרה ברומברג. נולדה בקוטנו ב־1895 (בדף עד נוסף שמסרה אחייניתה ברוניסלבה פנסטר נרשמה כגולדה, ילידת 1896), וגרה בקוטנו. נישאה לשמואל אייזמן; בתם הייתה שרה. בדף העד של אחותה לאה רשומה כסוחרת ששהתה בוורשה בזמן המלחמה, ובדף של אחייניתה כעקרת בית שנרצחה בקוטנו ב־1944 בגיל 48."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של גולה אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1920185"
+    },
+    {
+     "title": "יד ושם: דף העד של גולדה אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1288114"
+    }
+   ]
+  },
+  {
+   "id": "shmeis",
+   "name": "שמואל אייזמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1893",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "guljak"
+   ],
+   "children": [
+    "sareis"
+   ],
+   "stories": [
+    "בן אברהם אייזמן, יליד קוטנו (1893). היה סוחר, נישא לגולה (גולדה) ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של שמואל אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1856183"
+    }
+   ]
+  },
+  {
+   "id": "sareis",
+   "name": "שרה אייזמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1930",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "shmeis",
+    "guljak"
+   ],
+   "stories": [
+    "בתם של שמואל וגולה אייזמן לבית ברומברג. נולדה בקוטנו ב־1930 וגרה בה. בזמן המלחמה שהתה בוורשה ונרצחה בשואה כילדה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של שרה אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1886429"
+    }
+   ]
+  },
+  {
+   "id": "avrjak",
+   "name": "אברהם ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1896",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "idaavr"
+   ],
+   "children": [
+    "anaavr"
+   ],
+   "stories": [
+    "בנם של יעקב ושרה ברומברג. נולד בקוטנו ב־1896, היה סוחר וגר בוורשה. נישא לאידה לבית ליכטנברג; בתם הייתה אנה (אנקה). גר בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אברהם ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1387199"
+    }
+   ]
+  },
+  {
+   "id": "idaavr",
+   "name": "אידה ברומברג לבית ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1899",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "avrjak"
+   ],
+   "children": [
+    "anaavr"
+   ],
+   "stories": [
+    "בתם של ברכיהו וחנה ליכטנברג, ילידת ורשה (1899). הייתה סוחרת, נישאה לאברהם ברומברג וגרה בוורשה. נרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אידה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911271"
+    }
+   ]
+  },
+  {
+   "id": "anaavr",
+   "name": "אנה (אנקה) ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1927",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "avrjak",
+    "idaavr"
+   ],
+   "stories": [
+    "בתם של אברהם ואידה ברומברג לבית ליכטנברג. נולדה בוורשה ב־1927 וגרה בה. נרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אנה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897188"
+    }
+   ]
+  },
+  {
+   "id": "mosjak",
+   "name": "משה ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1898",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "alekmos"
+   ],
+   "children": [
+    "bronmos"
+   ],
+   "stories": [
+    "בנם של יעקב ושרה ברומברג. נולד בקוטנו ב־1898, היה בנקאי וגר בקוטנו. נישא לאלכסנדרה לבית מנדלסון; בנם היה ברונק. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של משה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897283"
+    }
+   ]
+  },
+  {
+   "id": "alekmos",
+   "name": "אלכסנדרה ברומברג לבית מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1898",
+   "birthPlace": "חרקוב",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "mosjak"
+   ],
+   "children": [
+    "bronmos"
+   ],
+   "stories": [
+    "בתם של אברהם ולובה מנדלסון לבית אדם, ילידת חרקוב (1898), אחותם של בנימין, נחום ופוול מנדלסון. נישאה למשה ברומברג וגרה בקוטנו. בזמן המלחמה שהתה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אלכסנדרה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881809"
+    }
+   ]
+  },
+  {
+   "id": "bronmos",
+   "name": "ברונק ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1928",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "mosjak",
+    "alekmos"
+   ],
+   "stories": [
+    "בנם של משה ואלכסנדרה ברומברג לבית מנדלסון. נולד בקוטנו ב־1928 וגר בה. בזמן המלחמה שהה בוורשה ונרצח בשואה כילד."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של ברונק ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897203"
+    }
+   ]
+  },
+  {
+   "id": "chajak",
+   "name": "חנקה מנדלסון לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1899",
+   "birthPlace": "קוטנו",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "pawmend"
+   ],
+   "children": [
+    "alekmend"
+   ],
+   "stories": [
+    "בתם של יעקב ושרה ברומברג. נולדה בקוטנו ב־1899, הייתה מהנדסת וגרה בוורשה. נישאה למהנדס פוול מנדלסון; בנם היה אלכסנדר. נרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של חנקה מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1404828"
+    }
+   ]
+  },
+  {
+   "id": "pawmend",
+   "name": "פוול מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1900",
+   "birthPlace": "חרקוב",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "chajak"
+   ],
+   "children": [
+    "alekmend"
+   ],
+   "stories": [
+    "בנם של אברהם וליבה מנדלסון, יליד חרקוב (1900), אחיהם של בנימין, נחום ואלכסנדרה מנדלסון. היה מהנדס, נישא לחנקה ברומברג וגר בוורשה. נרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של פוול מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1739615"
+    }
+   ]
+  },
+  {
+   "id": "alekmend",
+   "name": "אלכסנדר מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1931",
+   "birthPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "pawmend",
+    "chajak"
+   ],
+   "stories": [
+    "בנם של פוול וחנקה מנדלסון לבית ברומברג. נולד בוורשה ב־1931 וגר בה. נרצח בשואה כילד."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אלכסנדר מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1739569"
+    }
+   ]
+  },
+  {
+   "id": "leajak",
+   "name": "לאה טורבוביץ לבית ברומברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "stories": [
+    "בתם של יעקב ושרה ברומברג מקוטנו. שרדה את השואה וחיה בחיפה. סביר שהיא הבת שספר אוסטרוב מזכיר כמי שחיה בחיפה. בספר קוטנו נזכרת הגב׳ טורבוביץ׳, אחותו של ד״ר יהודה מאיר ברומברג־בבלי, עם בעלה. במאי 1986 מסרה מחיפה ליד ושם דפי עד על אחיה, אחיותיה, גיסיה, גיסותיה ואחייניה שנספו בשואה."
+   ],
+   "sources": [
+    {
+     "title": "ספר הזיכרון של אוסטרוב, עמ׳ 37–52",
+     "url": "https://www.jewishgen.org/yizkor/ostrow/ost037.html"
+    },
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 274",
+     "url": "https://www.jewishgen.org/Yizkor/kutno/kut266.html#Page273b"
+    },
+    {
+     "title": "יד ושם: הרשומה של לאה טורבוביץ",
+     "url": "https://collections.yadvashem.org/he/names/16904231"
+    },
+    {
+     "title": "יד ושם: הרשומה של לאה טורבוביץ",
+     "url": "https://collections.yadvashem.org/he/names/16819307"
+    },
+    {
+     "title": "יד ושם: הרשומה של לאה טורבוביץ",
+     "url": "https://collections.yadvashem.org/he/names/16084259"
+    },
+    {
+     "title": "יד ושם: דף העד של משה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897283"
+    }
+   ]
+  },
+  {
+   "id": "yehbav",
+   "name": "ד״ר יהודה מאיר ברומברג־בבלי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "ינואר 1902",
+   "birthPlace": "קוטנו",
+   "death": "1943",
+   "inOriginalTree": false,
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "spouses": [
+    "sarabav"
+   ],
+   "stories": [
+    "נולד בקוטנו בינואר 1902. ב־1919 סיים את הגימנסיה בפולין, והיה ממייסדי תנועת ״השומר״ ומן הפעילים בתנועה הציונית בעירו. ביולי 1920 עלה לארץ ישראל. בשנים 1920–1921 היה אסיסטנט במכון פסטר בירושלים. ב־1922 עבר קורס לסניטריה בארגון הדסה בירושלים ושימש מפקח סניטרי בהדסה, ובשנים 1922–1924 היה אסיסטנט במעבדה לחקר המלריה בחיפה. מינואר 1925 עד דצמבר 1926, ושוב מאוקטובר 1927 עד יוני 1929, היה אסיסטנט של עורך דין בנפולי שבאיטליה, ובשנים 1926–1927 אסיסטנט במחלקת ההיגיינה באוניברסיטה העברית בירושלים. קיבל תואר דוקטור על מחקר על המנדט בפלשתינה, וב־1929 הוכתר בפולין בתואר דוקטור למדעי החברה על מחקר על חיי המיעוט היהודי בפולין. שימש מזכיר הוועד הפועל של ארגון הדסה, והיה החשב הכללי וסמנכ״ל הסתדרות מדיצינית הדסה. שלט בעברית, אנגלית, גרמנית, איטלקית, רוסית, פולנית וצרפתית. באפריל 1930 נישא לשרה בבלי, ולזוג נולדו בן ובת. נפטר ב־1943, ונשיא האוניברסיטה העברית ד״ר יהודה לייב מאגנס הספיד אותו."
+   ],
+   "unverified": [
+    "אין רישום ישיר המציין את שמות הוריו. הקשר ליעקב ושרה ברומברג הוא השערה, המבוססת על ספר קוטנו, שבו נזכרת הגב׳ טורבוביץ׳ כאחותו, ועל כך שנולד בקוטנו ב־1902."
+   ],
+   "sources": [
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 304 — ד״ר יהודה מאיר ברומברג־בבלי",
+     "url": "https://www.jewishgen.org/Yizkor/kutno/kut300.html#Page304b"
+    },
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 274",
+     "url": "https://www.jewishgen.org/Yizkor/kutno/kut266.html#Page273b"
+    },
+    {
+     "title": "ויקיפדיה העברית — שרה בבלי",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%94_%D7%91%D7%91%D7%9C%D7%99"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/yehuda-meir-bromberg-bavly.jpg",
+     "caption": "ד״ר יהודה מאיר ברומברג־בבלי",
+     "credit": "ספר קוטנו והסביבה, עמ׳ 304.",
+     "source": "https://www.jewishgen.org/Yizkor/kutno/kut300.html#Page304b"
+    }
+   ]
+  },
+  {
+   "id": "sarabav",
+   "name": "ד״ר שרה בבלי",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "18 באוקטובר 1900",
+   "birthPlace": "אמסטרדם",
+   "death": "1993",
+   "deathPlace": "ירושלים",
+   "inOriginalTree": false,
+   "spouses": [
+    "yehbav"
+   ],
+   "stories": [
+    "תזונאית, מחנכת, חוקרת וסופרת הולנדית־ישראלית, בתם של נתן ולינה־לאה בבלי. נולדה באמסטרדם ב־18 באוקטובר 1900, השלימה תואר שני בכימיה באוניברסיטת אמסטרדם (1925) ועלתה לארץ ישראל ב־1926. הייתה הדיאטנית הראשית של בתי החולים של הדסה ומנהלת מפעל ההזנה בבתי הספר של הדסה, וחיברה את ספר הלימוד ״תזונתנו״ (1939). השלימה דוקטורט בתזונה באוניברסיטת קולומביה (1947), ייסדה את המכון לחינוך תזונתי וסייעה לייסד את המכללה לתזונה וכלכלת הבית בירושלים, שבה כיהנה כדיקנית עד 1965. זכתה בתואר יקיר ירושלים (1984). באפריל 1930 נישאה לד״ר יהודה מאיר ברומברג־בבלי; לזוג נולדו בן ובת. נפטרה בירושלים ב־1993."
+   ],
+   "sources": [
+    {
+     "title": "ויקיפדיה העברית — שרה בבלי",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A8%D7%94_%D7%91%D7%91%D7%9C%D7%99"
+    },
+    {
+     "title": "ספר קוטנו והסביבה, עמ׳ 304 — ד״ר יהודה מאיר ברומברג־בבלי",
+     "url": "https://www.jewishgen.org/Yizkor/kutno/kut300.html#Page304b"
+    }
+   ]
   }
  ],
  "families": [
@@ -10875,6 +11877,121 @@
    "children": [
     "hag"
    ]
+  },
+  {
+   "parents": [
+    "jak",
+    "mirjak"
+   ],
+   "children": [
+    "elwolf",
+    "haimjak"
+   ]
+  },
+  {
+   "parents": [
+    "jak",
+    "sarjak"
+   ],
+   "children": [
+    "josjak",
+    "gusjak",
+    "liljak",
+    "guljak",
+    "avrjak",
+    "mosjak",
+    "chajak",
+    "leajak",
+    "yehbav"
+   ]
+  },
+  {
+   "parents": [
+    "elwolf",
+    "guselw"
+   ],
+   "children": [
+    "mirelw",
+    "yehelw",
+    "felelw"
+   ]
+  },
+  {
+   "parents": [
+    "josjak",
+    "franjos"
+   ],
+   "children": [
+    "elajos"
+   ]
+  },
+  {
+   "parents": [
+    "elajos",
+    "karolr"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "benmend",
+    "gusjak"
+   ],
+   "children": [
+    "jurmend"
+   ]
+  },
+  {
+   "parents": [
+    "nachmend",
+    "liljak"
+   ],
+   "children": [
+    "yankmend"
+   ]
+  },
+  {
+   "parents": [
+    "shmeis",
+    "guljak"
+   ],
+   "children": [
+    "sareis"
+   ]
+  },
+  {
+   "parents": [
+    "avrjak",
+    "idaavr"
+   ],
+   "children": [
+    "anaavr"
+   ]
+  },
+  {
+   "parents": [
+    "mosjak",
+    "alekmos"
+   ],
+   "children": [
+    "bronmos"
+   ]
+  },
+  {
+   "parents": [
+    "pawmend",
+    "chajak"
+   ],
+   "children": [
+    "alekmend"
+   ]
+  },
+  {
+   "parents": [
+    "yehbav",
+    "sarabav"
+   ],
+   "children": []
   }
  ]
 }
