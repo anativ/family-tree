@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>מפת הדורות | שורשים</title>
+  <meta name="description" content="מפה אינטראקטיבית של ארבע המשפחות: מאיפה הגיעו הדורות, באילו דרכים, ולאן.">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <link rel="icon" href="../assets/tree.svg">
+  <link rel="stylesheet" href="../assets/archive.css">
+  <link rel="stylesheet" href="../explore/explore.css?v=photos1">
+  <link rel="stylesheet" href="map.css?v=1">
+  <script src="../assets/archive.js"></script>
+  <script defer src="../explore/links.js?v=photos1"></script>
+  <script defer src="../explore/family.js?v=photos1"></script>
+  <script defer src="world.js?v=1"></script>
+  <script defer src="places.js?v=1"></script>
+  <script defer src="chapters.js?v=1"></script>
+  <script defer src="map.js?v=1"></script>
+</head>
+<body class="explore atlas">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.2"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5" r="2"/><circle cx="19.5" cy="5" r="2"/><circle cx="4.5" cy="19" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="m6 6.5 3.8 3.4M18 6.5l-3.8 3.4M6 17.5l3.8-3.4m8.2 3.4-3.8-3.4"/></symbol>
+    <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c-6 5.2-6 13.2 0 18.4 6-5.2 6-13.2 0-18.4Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10 12 2.5 21 10v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="i-me" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1c0-7 16-7 16 0v1"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 14.3A9 9 0 0 1 9.7 3.1 9.1 9.1 0 1 0 20.7 14.3Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="cameo-m" viewBox="0 0 64 64">
+      <path fill="currentColor" d="M6 66c1-7 5-9 10-12l7-4 3-8-6-1c-2 0-3-1-2.5-4l-1-2 .6-1.6-1.3-.6.2-2.2-3-.8c-1-.3-1.1-1.2-.4-2l4.8-6c-.8-3-.2-5 1.4-8-2.5 0-3.8-2.2-3.8-5.6 2.8 1.6 5.6-2.6 10-3.5C35 2 39 6 41 8c6 0 9 6 8 13-1 8-8 13-7 19l2 4 3 1c6 6 14 8 16 21Z"/>
+      <path fill="var(--avatar-bg)" d="m23 49 1-4 4 6 13-9 2 3-12 15-3-7-3 8-1-8Z"/>
+    </symbol>
+    <symbol id="cameo-f" viewBox="0 0 64 64">
+      <path fill="currentColor" d="M4 65c0-7 9-10 15-15 3-3 5-7 4-13-8 5-17 0-16-8 0-4 2-7 6-8-1-9 7-16 17-16s16 4 18 11l1 6-1 2 4 6c.6.8.3 1.8-1 2l-2.7.5.4 2.1-1.4 1.2 1 1-1.2 2c.2 2.9-1.1 4.2-3.2 4.2l-6-.3c-1 3 .6 7.5 3.4 9 7 3 11 5 14 13Z"/>
+      <path fill="var(--avatar-bg)" d="M21 48c5 5 15 8 21 4-5 8-18 3-22-2Zm-6-23c7-6 16-5 22-13-3 9-14 8-22 13Z"/>
+    </symbol>
+  </svg>
+
+  <header id="bar">
+    <a class="brand" href="../index.html" aria-label="שורשים, עמוד הבית"><img src="../assets/tree.svg" width="40" height="40" alt=""><span>שורשים</span></a>
+    <div class="picker" id="search">
+      <svg class="symbol" aria-hidden="true"><use href="#i-search"/></svg>
+      <input type="search" autocomplete="off" placeholder="מאיפה באו האבות של…" aria-label="חיפוש אדם. המפה תראה מאיפה באו אבותיו" enterkeyhint="search">
+      <div class="hits" hidden></div>
+    </div>
+    <nav aria-label="עמודים">
+      <button id="mine" hidden><svg class="symbol" aria-hidden="true"><use href="#i-me"/></svg><span>האבות שלי</span></button>
+      <a href="../explore/index.html" id="to-tree"><svg class="symbol" aria-hidden="true"><use href="#i-tree"/></svg><span>העץ המאוחד</span></a>
+    </nav>
+    <button id="theme"><svg class="symbol moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="symbol sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+  </header>
+
+  <main id="stage" aria-label="מפת המקומות של המשפחה">
+    <canvas id="sea" aria-hidden="true"></canvas>
+    <div id="marks"></div>
+    <p id="wait" role="status">טוענים את המפה…</p>
+  </main>
+
+  <div id="tones" role="group" aria-label="סינון לפי משפחה"></div>
+
+  <div id="zoom" role="group" aria-label="גודל המפה">
+    <button data-zoom="1.6" aria-label="הגדלה"><svg class="symbol" aria-hidden="true"><use href="#i-plus"/></svg></button>
+    <button data-zoom=".62" aria-label="הקטנה"><svg class="symbol" aria-hidden="true"><use href="#i-minus"/></svg></button>
+    <button id="whole" aria-label="כל העולם" title="כל העולם"><svg class="symbol" aria-hidden="true"><use href="#i-world"/></svg></button>
+  </div>
+
+  <aside id="panel" aria-label="פרטים">
+    <button class="round" id="panel-close" aria-label="סגירה"><svg class="symbol" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div id="card" tabindex="-1"></div>
+  </aside>
+
+  <div id="dock">
+    <div class="modes" role="group" aria-label="מה מראים">
+      <button id="m-all">כל הדרכים</button>
+      <button id="m-time">הסיפור לפי שנים</button>
+    </div>
+    <div id="time" hidden>
+      <button id="play" aria-label="הפעלה"><svg class="symbol" aria-hidden="true"><use href="#i-play"/></svg></button>
+      <button id="prev" aria-label="הפרק הקודם"><svg class="symbol" aria-hidden="true"><use href="#i-prev"/></svg></button>
+      <div class="track"><input type="range" id="year" aria-label="שנה"><div id="ticks" aria-hidden="true"></div></div>
+      <button id="next" aria-label="הפרק הבא"><svg class="symbol" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <output id="now" for="year"></output>
+    </div>
+  </div>
+  <div id="live" role="status" class="hush"></div>
+</body>
+</html>
