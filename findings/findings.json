@@ -2,6 +2,62 @@
   "timezone": "Asia/Jerusalem",
   "findings": [
     {
+      "id": "hava-dain-charats-gravestone-holocaust",
+      "discoveredAt": "2026-12-28T23:25:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 23:25 (שעון ישראל)",
+      "title": "מצבת חווה דאין לבית חרץ ושמונה קרובים שנרצחו בשואה",
+      "description": "תמליל מצבת אווה חריטונובנה דאין לבית חרץ מאשר תאריכים מדויקים: 15 בספטמבר 1884 – 13 ביולי 1961. על המצבה נכתב זיכרון נצחי לשמונה קרובים שנרצחו על ידי הנאצים: האחים יפים ונסטיה חרץ, והאחיינים והאחייניות סיומה, מירון ואוסיה חרץ, ואידה, מירון וקלריסה קרז׳. נוסח האבל מאשר שב־יולי 1961 היו לחווה בנים נשואים ונכדים. יפים ונסטיה נוספו לעץ כילדי חסקל חרץ; ששת האחיינים והאחייניות נרשמו בביוגרפיות בלי ניחוש מי מהאחים הורה לכל אחד מהם.",
+      "image": {
+        "file": "../dain-kogan/img/eva-dain-charats-gravestone-inscription.jpg",
+        "alt": "תמליל מצבת אווה חריטונובנה דאין לבית חרץ",
+        "caption": "תמליל מצבה מודפס: Eva Charitonovna Dain, born Charats, וזיכרון לשמונה קרובים שנרצחו בשואה"
+      },
+      "source": {
+        "title": "תמליל מצבת חווה (אווה) דאין לבית חרץ",
+        "url": null
+      },
+      "foundHow": {
+        "text": "התמליל המודפס בא מהאוסף המשפחתי וצורף לעץ דאין־קוגן.",
+        "note": "הפטרונים Charitonovna (חריטון) על המצבה מצטרף לרישומי חסקל / חיים / יצחק כעדות נוספת לשם אביה של חווה."
+      },
+      "related": [
+        {
+          "label": "חווה דאין לבית חרץ",
+          "url": "../dain-kogan/index.html#hava"
+        },
+        {
+          "label": "חסקל (יחזקאל) חרץ",
+          "url": "../dain-kogan/index.html#haim"
+        },
+        {
+          "label": "יפים חרץ",
+          "url": "../dain-kogan/index.html#jefim_charats"
+        },
+        {
+          "label": "נסטיה חרץ",
+          "url": "../dain-kogan/index.html#nastia_charats"
+        },
+        {
+          "label": "בוריס דאין",
+          "url": "../dain-kogan/index.html#boris"
+        },
+        {
+          "label": "מאיר דאין",
+          "url": "../dain-kogan/index.html#meir"
+        }
+      ],
+      "tags": [
+        "דאין",
+        "חרץ",
+        "שואה",
+        "מצבה",
+        "קישינב",
+        "יפים",
+        "נסטיה",
+        "קרז׳"
+      ]
+    },
+    {
       "id": "halpin-masalszczyner-migration-ckzp-1946",
       "discoveredAt": "2026-12-28T23:02:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 23:02 (שעון ישראל)",
