@@ -30,7 +30,7 @@ const Family = (() => {
    else add(/^קבור/.test(name) ? 'burial' : name, value);
   }
   if (range) { birth ??= range[1]; if (range[2] !== '?') death ??= range[2]; }
-  add('birth', birth); add('birthPlace', raw.birthPlace);
+  add('birth', raw.birthHebrew && birth ? `${date(birth)}, ${raw.birthHebrew}` : birth); add('birthPlace', raw.birthPlace);
   add('death', raw.deathHebrew && death ? `${date(death)}, ${raw.deathHebrew}` : death);
   add('deathPlace', raw.deathPlace); add('married', raw.married); add('burial', raw.burial); add('lived', raw.lived);
   const link = s => ({title: s.title || s.name, url: s.url});

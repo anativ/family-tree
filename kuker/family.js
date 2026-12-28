@@ -12,7 +12,7 @@
   const stories = ST.map(([t,p,paragraphs,s])=>({t,p,h:paragraphs.map(text),s}));
   for (const p of file.people) {
     const facts = [];
-    if (p.birth) facts.push(['לידה',date(p.birth)]);
+    if (p.birth) facts.push(['לידה',[date(p.birth),text(p.birthHebrew)].filter(Boolean).join('<br>')]);
     if (p.death) facts.push(['פטירה',[date(p.death),text(p.deathHebrew)].filter(Boolean).join('<br>')]);
     if (p.married) facts.push(['נישואין',date(p.married)]);
     if (p.burial) facts.push(['קבורה',text(p.burial)]);
