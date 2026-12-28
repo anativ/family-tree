@@ -2919,11 +2919,11 @@
    "sex": "m",
    "living": false,
    "birth": "1914-01-16",
-   "birthHebrew": null,
+   "birthHebrew": "י״ט בטבת תרע״ד",
    "death": "1985-11-05",
-   "deathHebrew": "כ״א בחשוון תשמ״ו",
+   "deathHebrew": "כ״ב בחשוון תשמ״ו",
    "married": "1937-09-16",
-   "burial": "באר שבע, חלקה 37, גוש 4, קבר 20 או 21, ליד פנינה",
+   "burial": "בית הקברות הישן בבאר שבע, גוש י, חלקה 37, שורה 4, מקום 23",
    "parents": [
     "hd",
     "hrivka"
@@ -2936,7 +2936,7 @@
     "hagi",
     "itzik"
    ],
-   "bio": "נולד בירושלים. עבד בחנות הצבעים שקולניק ברחוב לונץ, ושם הכיר את פנינה. החליף את השם קוקר לנתיב.",
+   "bio": "נולד בירושלים. עבד בחנות הצבעים שקולניק ברחוב לונץ, ושם הכיר את פנינה. החליף את השם קוקר לנתיב. על מצבתו: \"הולך תמים ופועל צדק… אברהם צבי נתיב ב״ר חיים דן קוקר ע״ה, נולד בירושלים בי״ט בטבת תרע״ד, נפטר בכ״ב בחשון תשמ״ו\".",
    "note": null,
    "unprovenGuess": "נקרא על שם אבי סבו, אברהם צבי, שנפטר פחות משנתיים לפני שנולד.",
    "stories": [
@@ -2951,6 +2951,18 @@
     {
      "title": "עבודת שורשים משפחת לוי, מאת איציק נתיב",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת אברהם צבי נתיב, בית הקברות הישן בבאר שבע",
+     "url": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-zvi-nativ-1985-gravestone-gravez.jpg",
+     "caption": "מצבת אברהם צבי נתיב בבית הקברות הישן בבאר שבע",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר חיים דן קוקר, י״ט בטבת תרע״ד – כ״ב בחשון תשמ״ו.",
+     "source": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
     }
    ]
   },
@@ -2960,11 +2972,11 @@
    "sex": "f",
    "living": false,
    "birth": "1919-08-05",
-   "birthHebrew": null,
+   "birthHebrew": "ט׳ באב תרע״ט",
    "death": "2007-02-16",
    "deathHebrew": "כ״ט בשבט תשס״ז, אחרי השקיעה",
    "married": "1937-09-16",
-   "burial": "באר שבע, חלקה 37, גוש 4, ליד אברהם צבי",
+   "burial": "בית הקברות הישן בבאר שבע, גוש י, חלקה 37, שורה 4, מקום 22",
    "parents": [],
    "spouses": [
     "azn"
@@ -2974,7 +2986,7 @@
     "hagi",
     "itzik"
    ],
-   "bio": "בתם הבכורה של חיים נתן וצילה לוי, מלוקוב שבפולין. קראו לה גם פרלה. עלתה באפריל 1935 בדרכון נפרד משל אמה ואחיה, ויצאה לעבוד כדי לעזור בפרנסת הבית ברוממה. כבכורה ניהלה את אחיותיה ביד רמה, ודרשה מהן סדר וניקיון.",
+   "bio": "בתם הבכורה של חיים נתן וצילה לוי, מלוקוב שבפולין. קראו לה גם פרלה. עלתה באפריל 1935 בדרכון נפרד משל אמה ואחיה, ויצאה לעבוד כדי לעזור בפרנסת הבית ברוממה. כבכורה ניהלה את אחיותיה ביד רמה, ודרשה מהן סדר וניקיון. על מצבתה: \"אשת חיל מי ימצא… פנינה טובה נתיב בת צילה וחיים נתן הלוי ע״ה, נולדה בט׳ באב תרע״ט, נפטרה ב כ״ט בשבט תשס״ז\".",
    "note": "ההפרש של יום בין המקורות בתאריך הפטירה מוסבר בכך שנפטרה בליל שבת, אחרי השקיעה.",
    "unprovenGuess": null,
    "stories": [
@@ -2997,6 +3009,18 @@
     {
      "title": "עץ נתיב הלוי",
      "url": "../nativ-halevi/index.html"
+    },
+    {
+     "title": "GraveZ, מצבת פנינה טובה נתיב, בית הקברות הישן בבאר שבע",
+     "url": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/pnina-nativ-2007-gravestone-gravez.jpg",
+     "caption": "מצבת פנינה טובה נתיב בבית הקברות הישן בבאר שבע",
+     "credit": "צילום מ־GraveZ. על האבן: בת צילה וחיים נתן הלוי, ט׳ באב תרע״ט – כ״ט בשבט תשס״ז.",
+     "source": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
     }
    ]
   },
@@ -3644,11 +3668,11 @@
    "sex": "m",
    "living": false,
    "birth": "1917-03-15",
-   "birthHebrew": null,
+   "birthHebrew": "כ״א באדר תרע״ז",
    "death": "2002-08-23",
    "deathHebrew": "ט״ו באלול תשס״ב",
    "married": "1946-11-14",
-   "burial": "בית העלמין ירקון, גוש 15, אזור 1, שורה 1",
+   "burial": "בית העלמין ירקון, גוש 15, אזור 1, שורה 1, חלקה 3",
    "parents": [
     "hd",
     "hrivka"
@@ -3661,7 +3685,7 @@
     "moshea",
     "shlomon"
    ],
-   "bio": "החליף את השם קוקר לנתיב, כמו אחיו אברהם צבי ומשה.",
+   "bio": "החליף את השם קוקר לנתיב, כמו אחיו אברהם צבי ומשה. מורה ומחנך, מייסד אולפנא. על המצבה הכפולה עם מרים: \"אהרן יהודה ב״ר חיים דן ומרת חיה רבקה ע״ה, יליד ירושלים… נ׳ כ״א אדר תרע״ז – נפ׳ ט״ו אלול תשס״ב\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [
@@ -3671,6 +3695,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת אהרן יהודה נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/aharon-miriam-nativ-gravestone-gravez.jpg",
+     "caption": "מצבת אהרן יהודה ומרים נתיב בבית העלמין ירקון",
+     "credit": "צילום מ־GraveZ. מצבה כפולה, גוש 15 אזור 1 שורה 1 חלקה 3.",
+     "source": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
     }
    ]
   },
@@ -3680,12 +3716,15 @@
    "sex": "f",
    "living": false,
    "birth": "1925-02-02",
-   "birthHebrew": null,
-   "death": "2008-12-07",
+   "birthHebrew": "ח׳ בשבט תרפ״ה",
+   "death": "2008-12-06",
    "deathHebrew": "י׳ בכסלו תשס״ט",
    "married": "1946-11-14",
-   "burial": "בית העלמין ירקון, ליד אהרון",
-   "parents": [],
+   "burial": "בית העלמין ירקון, גוש 15, אזור 1, שורה 1, חלקה 3",
+   "parents": [
+    "eliaus",
+    "leahaus"
+   ],
    "spouses": [
     "aharon"
    ],
@@ -3694,7 +3733,7 @@
     "moshea",
     "shlomon"
    ],
-   "bio": "בתם של אליהו ורחל. נולדה בצ׳כיה.",
+   "bio": "בתם של הרב אליהו ולאה אויסלנדר (אוסלנדר). נולדה בצ׳כיה. על המצבה הכפולה עם אהרן: \"מרים בת ר׳ אליהו ולאה לבית אוסלנדר, נ׳ ח׳ שבט תרפ״ה – נפ׳ י׳ כסלו תשס״ט\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -3702,6 +3741,76 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת מרים נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/aharon-miriam-nativ-gravestone-gravez.jpg",
+     "caption": "מצבת אהרן יהודה ומרים נתיב בבית העלמין ירקון",
+     "credit": "צילום מ־GraveZ. מצבה כפולה, גוש 15 אזור 1 שורה 1 חלקה 3.",
+     "source": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+    }
+   ]
+  },
+  {
+   "id": "eliaus",
+   "name": "הרב אליהו אויסלנדר",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "leahaus"
+   ],
+   "children": [
+    "miriam"
+   ],
+   "bio": "אביה של מרים נתיב לבית אוסלנדר. שמו נזכר על מצבתה בירקון יחד עם אמה לאה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת מרים נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+    }
+   ]
+  },
+  {
+   "id": "leahaus",
+   "name": "לאה אויסלנדר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "eliaus"
+   ],
+   "children": [
+    "miriam"
+   ],
+   "bio": "אמה של מרים נתיב לבית אוסלנדר. שמה נזכר על מצבתה בירקון יחד עם אביה הרב אליהו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת מרים נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
     }
    ]
   },
@@ -3879,11 +3988,13 @@
    "living": false,
    "birth": "1963-05-26",
    "birthHebrew": null,
-   "death": "2007-12-07",
-   "deathHebrew": "כ״ט בכסלו תשס״ח, אחרי השקיעה",
+   "death": "2007-12-08",
+   "deathHebrew": "כ״ט בכסלו תשס״ח",
    "married": null,
    "burial": "בית העלמין ירקון, גוש 1, אזור 4, שורה 3, מקום 24",
-   "parents": [],
+   "parents": [
+    "zvulun"
+   ],
    "spouses": [
     "shlomon"
    ],
@@ -3896,14 +4007,53 @@
     "simcha",
     "yehudit"
    ],
-   "bio": "נפטרה בגיל 44.",
-   "note": "בטבלה שבדוח תאריך הפטירה הוא 8 בדצמבר, היום שאחרי.",
+   "bio": "בת ר׳ זבולון שמוש (שמש). נפטרה בגיל 44, בנר החמישי של חנוכה. על מצבתה: \"האשה היקרה מרת דורית נתיב ע״ה בת ר׳ זבולון שמש ז״ל… נר ה׳ דחנוכה / כ״ט בכסלו תשס״ח\".",
+   "note": null,
    "unprovenGuess": null,
    "stories": [],
    "sources": [
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת דורית נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/dorit-nativ-2007-gravestone-gravez.jpg",
+     "caption": "מצבת דורית נתיב בבית העלמין ירקון",
+     "credit": "צילום מ־GraveZ. על האבן: בת ר׳ זבולון שמש, כ״ט בכסלו תשס״ח.",
+     "source": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+    }
+   ]
+  },
+  {
+   "id": "zvulun",
+   "name": "זבולון שמוש (שמש)",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "dorit"
+   ],
+   "bio": "אביה של דורית נתיב לבית שמוש. שמו נזכר על מצבתה בירקון: בת ר׳ זבולון שמש ז״ל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת דורית נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
     }
    ]
   },
@@ -4889,9 +5039,9 @@
    "name": "ישראל מרדכי קוקר",
    "sex": "m",
    "living": false,
-   "birth": "1898-03-18",
-   "birthHebrew": null,
-   "death": "1978",
+   "birth": "1904-02-23",
+   "birthHebrew": "ז׳ באדר תרס״ד",
+   "death": "1978-02-23",
    "deathHebrew": "ט״ז באדר א׳ תשל״ח",
    "married": null,
    "burial": "בית העלמין חולון בת ים, גוש 26, אזור 3, שורה 6, מקום 20",
@@ -4904,8 +5054,8 @@
     "esther"
    ],
    "children": [],
-   "bio": "יליד העיר העתיקה. שמש השטיבלך בבית ישראל, קורא בתורה עד יומו האחרון, מתקן ספרי תורה וסדר דפוס.",
-   "note": "בטבלה שבדוח תאריך הפטירה הוא 26 במרץ 1978. ט״ז באדר א׳ חל ב־23 בפברואר.",
+   "bio": "יליד העיר העתיקה, ב״ר שלמה. שמש השטיבלך בבית ישראל, קורא בתורה עד יומו האחרון, מתקן ספרי תורה וסדר דפוס. על מצבתו: \"בעלי אבינו וסבנו היקר ישראל מרדכי ב״ר שלמה, נולד ז׳ אדר תרס״ד, נפטר ט״ז אדר א׳ תשל״ח\".",
+   "note": null,
    "unprovenGuess": null,
    "stories": [
     "הסדר ששמר על העברית",
@@ -4915,6 +5065,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת ישראל מרדכי קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/A0ED01A3-57C7-4C9B-9FB9-C76208CCA515"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/israel-mordechai-kuker-1978-gravestone-gravez.jpg",
+     "caption": "מצבת ישראל מרדכי קוקר בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר שלמה, ז׳ אדר תרס״ד – ט״ז אדר א׳ תשל״ח.",
+     "source": "https://gravez.me/en/deceased/A0ED01A3-57C7-4C9B-9FB9-C76208CCA515"
     }
    ]
   },
@@ -4952,24 +5114,69 @@
    "name": "אסתר קוקר לבית אלתר",
    "sex": "f",
    "living": false,
-   "birth": "1910",
-   "birthHebrew": null,
+   "birth": "1909-12-13",
+   "birthHebrew": "א׳ בטבת תר״ע",
    "death": "1998-05-21",
    "deathHebrew": "כ״ה באייר תשנ״ח",
    "married": null,
-   "burial": "בית העלמין חולון בת ים, ליד ישראל מרדכי, מקום 21",
-   "parents": [],
+   "burial": "בית העלמין חולון בת ים, גוש 26, אזור 3, שורה 6, מקום 21",
+   "parents": [
+    "alterbz"
+   ],
    "spouses": [
     "im"
    ],
    "children": [],
-   "bio": "אחותה הצעירה של פרומה, ואשתו השנייה של ישראל מרדכי. היא מסרה את פרטי עבודתו.",
+   "bio": "אחותה הצעירה של פרומה, ואשתו השנייה של ישראל מרדכי. בת אלטר בן־ציון. היא מסרה את פרטי עבודתו. על מצבתה: \"אמנו וסבתנו היקרה אסתר בת אלטר בן-ציון, נולדה א׳ טבת תר״ע, נפטרה כ״ה אייר תשנ״ח\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [
     "שתי אחיות"
    ],
    "sources": [
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    },
+    {
+     "title": "GraveZ, מצבת אסתר קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/25952D24-5ADD-4F2F-8EAE-343CBBD532C2"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/esther-kuker-1998-gravestone-gravez.jpg",
+     "caption": "מצבת אסתר קוקר בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: בת אלטר בן-ציון, א׳ טבת תר״ע – כ״ה אייר תשנ״ח.",
+     "source": "https://gravez.me/en/deceased/25952D24-5ADD-4F2F-8EAE-343CBBD532C2"
+    }
+   ]
+  },
+  {
+   "id": "alterbz",
+   "name": "אלטר בן־ציון",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "esther"
+   ],
+   "bio": "אביהן של פרומה ואסתר קוקר לבית אלתר. על מצבת אסתר בחולון נחקק: בת אלטר בן-ציון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת אסתר קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/25952D24-5ADD-4F2F-8EAE-343CBBD532C2"
+    },
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
@@ -4982,7 +5189,7 @@
    "sex": "m",
    "living": false,
    "birth": "1907-03-16",
-   "birthHebrew": null,
+   "birthHebrew": "א׳ בניסן תרס״ז",
    "death": "1975-12-19",
    "deathHebrew": "ט״ו בטבת תשל״ו",
    "married": "1934-12-05",
@@ -4995,7 +5202,7 @@
     "nehamah"
    ],
    "children": [],
-   "bio": "נולד בשבת, א׳ בניסן תרס״ז.",
+   "bio": "נולד בשבת, א׳ בניסן תרס״ז, ב״ר שלמה. על מצבתו: \"בעלי אבינו סבנו וחמינו היקר ניסן קוקר ב״ר שלמה, נ׳ א׳ ניסן תרס״ז, נפ׳ ט״ו טבת תשל״ו\".",
    "note": null,
    "unprovenGuess": "השם ניסן ניתן לו בגלל החודש שבו נולד.",
    "stories": [],
@@ -5003,6 +5210,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת ניסן קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/3D8B6C07-12A6-4362-9B65-108A022E5564"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/nisan-kuker-1975-gravestone-gravez.jpg",
+     "caption": "מצבת ניסן קוקר בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר שלמה, א׳ ניסן תרס״ז – ט״ו טבת תשל״ו.",
+     "source": "https://gravez.me/en/deceased/3D8B6C07-12A6-4362-9B65-108A022E5564"
     }
    ]
   },
@@ -5016,17 +5235,62 @@
    "death": "1986-01-02",
    "deathHebrew": "כ״א בטבת תשמ״ו",
    "married": "1934-12-05",
-   "burial": "בית העלמין חולון בת ים, ליד ניסן, מקום 26",
-   "parents": [],
+   "burial": "בית העלמין חולון בת ים, גוש 26, אזור 1, שורה 12, מקום 26",
+   "parents": [
+    "shimonhor"
+   ],
    "spouses": [
     "nisan"
    ],
    "children": [],
-   "bio": "בתם של שמעון, ושל שרה לבית לוי מצפת. נולדה במצרים ועלתה ב־1932. בדוח שם נעוריה הוא (לוטפק) הורוביץ.",
+   "bio": "בת שמעון, ושל שרה לבית לוי מצפת. נולדה במצרים ועלתה ב־1932. בדוח שם נעוריה הוא (לוטפק) הורוביץ. על מצבתה: \"אמנו אחותנו וסבתנו היקרה חיה קוקר בת שמעון, נפ׳ כ״א טבת תשמ״ו, 1918 – 1986\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
    "sources": [
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    },
+    {
+     "title": "GraveZ, מצבת חיה נחמה קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/957871BB-4732-4E24-A697-1CEEA510AB16"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/chaya-nehama-kuker-1986-gravestone-gravez.jpg",
+     "caption": "מצבת חיה נחמה קוקר בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: בת שמעון, כ״א טבת תשמ״ו, 1918 – 1986.",
+     "source": "https://gravez.me/en/deceased/957871BB-4732-4E24-A697-1CEEA510AB16"
+    }
+   ]
+  },
+  {
+   "id": "shimonhor",
+   "name": "שמעון",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "nehamah"
+   ],
+   "bio": "אביה של חיה נחמה קוקר לבית הורוביץ. שמו נזכר על מצבתה בחולון: בת שמעון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת חיה נחמה קוקר, חולון",
+     "url": "https://gravez.me/en/deceased/957871BB-4732-4E24-A697-1CEEA510AB16"
+    },
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
@@ -5052,7 +5316,7 @@
     "ezri"
    ],
    "children": [],
-   "bio": "הייתה חברה בהגנה, כמו בעלה משה.",
+   "bio": "הייתה חברה בהגנה, כמו בעלה משה. על מצבתה: \"עליזה עזרי ב״ר שלמה ז״ל, צנועה ומסורה, טובת לב ויראת ד׳, נפ׳ י״ח בתשרי תשמ״ב\".",
    "note": "בטבלה שבדוח כתוב 17 בספטמבר 1981. התאריך העברי מתאים לאוקטובר.",
    "unprovenGuess": null,
    "stories": [],
@@ -5060,6 +5324,18 @@
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
+    },
+    {
+     "title": "GraveZ, מצבת עליזה עזרי, חולון",
+     "url": "https://gravez.me/en/deceased/4E822BC0-62A3-478B-9A01-494AD134958B"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/aliza-azri-kuker-1981-gravestone-gravez.jpg",
+     "caption": "מצבת עליזה עזרי בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר שלמה, י״ח בתשרי תשמ״ב.",
+     "source": "https://gravez.me/en/deceased/4E822BC0-62A3-478B-9A01-494AD134958B"
     }
    ]
   },
@@ -5071,19 +5347,64 @@
    "birth": "1904",
    "birthHebrew": null,
    "death": "1967-11-08",
-   "deathHebrew": "תשכ״ח",
+   "deathHebrew": "ה׳ במרחשון תשכ״ח",
    "married": null,
    "burial": "בית העלמין חולון בת ים, גוש 12, אזור 2, שורה 38, מקום 9",
-   "parents": [],
+   "parents": [
+    "nisimaz"
+   ],
    "spouses": [
     "aliza"
    ],
    "children": [],
-   "bio": "בנו של ניסים. רצען וחבר ההגנה.",
-   "note": "שנת הלידה משוערת.",
+   "bio": "בנו של ניסים. רצען וחבר ההגנה. נפטר בגיל ס״ג (~1904–1967). על מצבתו: \"ר׳ משה בר נסים עזרי ז״ל… נפ׳ ה׳ במרחשון תשכ״ח בגיל ס״ג\".",
+   "note": null,
    "unprovenGuess": null,
    "stories": [],
    "sources": [
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    },
+    {
+     "title": "GraveZ, מצבת משה עזרי, חולון",
+     "url": "https://gravez.me/en/deceased/42163528-15D9-4C91-A3B6-B522E2604A2E"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-azri-1967-gravestone-gravez.jpg",
+     "caption": "מצבת משה עזרי בבית העלמין חולון",
+     "credit": "צילום מ־GraveZ. על האבן: בר נסים, ה׳ במרחשון תשכ״ח, בגיל ס״ג.",
+     "source": "https://gravez.me/en/deceased/42163528-15D9-4C91-A3B6-B522E2604A2E"
+    }
+   ]
+  },
+  {
+   "id": "nisimaz",
+   "name": "ניסים עזרי",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "ezri"
+   ],
+   "bio": "אביו של משה עזרי. שמו נזכר על מצבת בנו בחולון: בר נסים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת משה עזרי, חולון",
+     "url": "https://gravez.me/en/deceased/42163528-15D9-4C91-A3B6-B522E2604A2E"
+    },
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
@@ -5227,25 +5548,70 @@
   },
   {
    "id": "adavid",
-   "name": "אברהם דוד גרינגלז",
+   "name": "אברהם דוד גרינגלס",
    "sex": "m",
    "living": false,
-   "birth": "1906-12-19",
-   "birthHebrew": null,
+   "birth": "1906-12-21",
+   "birthHebrew": "ד׳ בטבת תרס״ז",
    "death": "1985-04-10",
-   "deathHebrew": "י״ט בניסן תשמ״ה",
+   "deathHebrew": "כ׳ בניסן תשמ״ה",
    "married": null,
-   "burial": "חולון",
-   "parents": [],
+   "burial": "הר המנוחות, ירושלים, גוש מ, חלקה ח, שורה יד, מקום 3",
+   "parents": [
+    "yosefchaim"
+   ],
    "spouses": [
     "chava"
    ],
    "children": [],
-   "bio": "בנם של יוסף חיים ומינה.",
+   "bio": "בנם של הרב יוסף חיים הכהן ומינה; מיוחס לכהונה. על מצבתו: \"איש תם וישר ר׳ אברהם דוד ב״ר יוסף חיים הכהן ז״ל גרינגלס, נולד ד׳ טבת תרס״ז, נפטר כ׳ ניסן תשמ״ה\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
    "sources": [
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    },
+    {
+     "title": "GraveZ, מצבת אברהם דוד גרינגלס, הר המנוחות",
+     "url": "https://gravez.me/en/deceased/44441651-C379-459E-A2F8-3086E7B8055D"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-david-gringlas-1985-gravestone-gravez.jpg",
+     "caption": "מצבת אברהם דוד גרינגלס בהר המנוחות, ירושלים",
+     "credit": "צילום מ־GraveZ. על האבן: ב״ר יוסף חיים הכהן, ד׳ טבת תרס״ז – כ׳ ניסן תשמ״ה.",
+     "source": "https://gravez.me/en/deceased/44441651-C379-459E-A2F8-3086E7B8055D"
+    }
+   ]
+  },
+  {
+   "id": "yosefchaim",
+   "name": "הרב יוסף חיים הכהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "adavid"
+   ],
+   "bio": "אביו של אברהם דוד גרינגלס. שמו וכהונתו נזכרים על מצבת בנו בהר המנוחות: ב״ר יוסף חיים הכהן ז״ל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת אברהם דוד גרינגלס, הר המנוחות",
+     "url": "https://gravez.me/en/deceased/44441651-C379-459E-A2F8-3086E7B8055D"
+    },
     {
      "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
      "url": null
@@ -7690,6 +8056,54 @@
   {
    "title": "דבר, 5 בדצמבר 1945: הודעה על עיזבון המנוח שמעון קוקר מירושלים, המבקשת נחמה קוקר מתל אביב, תיק 230/45",
    "url": "https://www.nli.org.il/he/newspapers/dav/1945/12/05/01/article/36"
+  },
+  {
+   "title": "GraveZ, מצבת אברהם צבי נתיב, בית הקברות הישן בבאר שבע",
+   "url": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+  },
+  {
+   "title": "GraveZ, מצבת פנינה טובה נתיב, בית הקברות הישן בבאר שבע",
+   "url": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
+  },
+  {
+   "title": "GraveZ, מצבת אהרן יהודה נתיב, ירקון",
+   "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+  },
+  {
+   "title": "GraveZ, מצבת מרים נתיב, ירקון",
+   "url": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+  },
+  {
+   "title": "GraveZ, מצבת דורית נתיב, ירקון",
+   "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+  },
+  {
+   "title": "GraveZ, מצבת ישראל מרדכי קוקר, חולון",
+   "url": "https://gravez.me/en/deceased/A0ED01A3-57C7-4C9B-9FB9-C76208CCA515"
+  },
+  {
+   "title": "GraveZ, מצבת אסתר קוקר, חולון",
+   "url": "https://gravez.me/en/deceased/25952D24-5ADD-4F2F-8EAE-343CBBD532C2"
+  },
+  {
+   "title": "GraveZ, מצבת ניסן קוקר, חולון",
+   "url": "https://gravez.me/en/deceased/3D8B6C07-12A6-4362-9B65-108A022E5564"
+  },
+  {
+   "title": "GraveZ, מצבת חיה נחמה קוקר, חולון",
+   "url": "https://gravez.me/en/deceased/957871BB-4732-4E24-A697-1CEEA510AB16"
+  },
+  {
+   "title": "GraveZ, מצבת עליזה עזרי, חולון",
+   "url": "https://gravez.me/en/deceased/4E822BC0-62A3-478B-9A01-494AD134958B"
+  },
+  {
+   "title": "GraveZ, מצבת משה עזרי, חולון",
+   "url": "https://gravez.me/en/deceased/42163528-15D9-4C91-A3B6-B522E2604A2E"
+  },
+  {
+   "title": "GraveZ, מצבת אברהם דוד גרינגלס, הר המנוחות",
+   "url": "https://gravez.me/en/deceased/44441651-C379-459E-A2F8-3086E7B8055D"
   }
  ]
 }
