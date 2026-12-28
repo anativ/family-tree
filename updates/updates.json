@@ -1,6 +1,255 @@
 {
   "timezone": "Asia/Jerusalem",
+  "outreach": [
+    {
+      "id": "2026-12-28-siedlce-lukow",
+      "sentAt": "2026-12-28T08:56:00+02:00",
+      "sentAtDisplay": "28 בדצמבר 2026, 08:56 (שעון ישראל)",
+      "archive": "הארכיון הממלכתי בשדלץ, פולין (Archiwum Państwowe w Siedlcach)",
+      "contact": "kancelaria@siedlce.archiwa.gov.pl",
+      "contactKind": "email",
+      "branch": "לוי־גולדבלום",
+      "trees": ["nativ-halevi"],
+      "why": "בקשה לסריקות/תמציות מרישומי האוכלוסין היהודיים של לוקוב (Łuków), חטיבה 62/602/0, תיק 62 (נישואין 1918–1919) ותיק 55 (לידות 1890–1893), כדי לחשוף את הוריהם של יצחק שלמה גולדבלום, ברכה נטרמן, חיים נתן לוי וצילה לוי.",
+      "status": "נשלח — ממתין לתשובה",
+      "statusKind": "pending"
+    },
+    {
+      "id": "2026-12-28-tsdial-delatyn",
+      "sentAt": "2026-12-28T08:56:00+02:00",
+      "sentAtDisplay": "28 בדצמבר 2026, 08:56 (שעון ישראל)",
+      "archive": "הארכיון ההיסטורי המרכזי בלבוב, אוקראינה (TsDIAL — ЦДІАЛ України)",
+      "contact": "tsdial@arch.gov.ua",
+      "contactKind": "email",
+      "branch": "קוקר",
+      "trees": ["kuker"],
+      "why": "בקשה לרישומי חיים יהודיים (לידות ונישואין 1835–1874) של דלאטין (Delatyn) ונאדבירנה (Nadvirna) עבור אברהם צבי קוקר, רחל לב וישראל קוקר (נולד ינואר/פברואר 1866), כדי לעלות דור נוסף מעל אברהם צבי קוקר ורחל לב.",
+      "status": "נשלח — ממתין לתשובה",
+      "statusKind": "pending"
+    },
+    {
+      "id": "2026-12-28-warsaw-bromberg",
+      "sentAt": "2026-12-28T08:56:00+02:00",
+      "sentAtDisplay": "28 בדצמבר 2026, 08:56 (שעון ישראל)",
+      "archive": "הארכיון הממלכתי בוורשה, פולין (Archiwum Państwowe w Warszawie)",
+      "contact": "kwerendy@warszawa.archiwa.gov.pl",
+      "contactKind": "email",
+      "branch": "ברומברג",
+      "trees": ["bromberg-halpin"],
+      "why": "בקשה לתעודת הפטירה היהודית מ־1930 של אליהו אליעזר הלוי ברומברג (נפטר 10 באוגוסט 1930 בוורשה, בן 79, יליד טרספול, קבור באוקופובה חלקה 4 שורה 18 קבר 11) כדי לאמת ברשומה ממשלתית ראשונית את שמות הוריו (אברהם יצחק ופייגה זיסל לבית ויינברג).",
+      "status": "נשלח — ממתין לתשובה",
+      "statusKind": "pending"
+    }
+  ],
   "updates": [
+    {
+      "id": "2026-12-28-wave2",
+      "discoveredAt": "2026-12-28T09:05:00+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 09:05 (שעון ישראל)",
+      "title": "סבב שני: אבות עד המאה ה־18, מונטיפיורי 1875 ודיוקנאות",
+      "summary": "יותר מ־18 אבות ישירים מאומתים עד המאה ה־18 (ברומברג, ויינברג, לנדאו, בוינוס, דיסקין, סגל, גוטמן־הלר, קרמר ווילנר), סריקות מונטיפיורי 1875 (9141 ו־4260), וארבעה דיוקנאות היסטוריים.",
+      "branches": ["ברומברג", "ויינברג־לנדאו", "שיין־פיזיץ", "חלפין־באומן", "דיסקין־יאנובר", "סגל"],
+      "items": [
+        {
+          "what": "אומתו הרב אברהם יצחק (Abram Icek) ברומברג: לידה 2/3 ביולי 1832 באוסטרוב (fond 79/94, מעשה 34) והוריו וולף ובלומה",
+          "person": "הרב אברהם יצחק ברומברג",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, הרב אברהם יצחק ברומברג",
+              "url": "https://www.geni.com/people/Rav-Avraham-Itzchak-Bromberg/6000000006944597558"
+            }
+          ]
+        },
+        {
+          "what": "נוסף דיוקן היסטורי לפייגה (Paiga) זיסל ברומברג לבית ויינברג (~1827–1923, ורשה); אומתו הוריה זיסקינד זיסל ויינברג וגיטלה לנדאו",
+          "person": "פייגה זיסל ברומברג",
+          "branch": "ברומברג",
+          "kind": "photo",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, פייגה זיסל ברומברג",
+              "url": "https://www.geni.com/people/Feiga-Paiga-Bromberg/6000000006944689493"
+            },
+            {
+              "title": "Geni, זיסקינד זיסל ויינברג",
+              "url": "https://www.geni.com/people/Zyskind-Zissel-Wajnberg/6000000066579417824"
+            },
+            {
+              "title": "Geni, גיטלה ויינברג לבית לנדאו",
+              "url": "https://www.geni.com/people/Gitla-Wajnberg/6000000066580444889"
+            }
+          ]
+        },
+        {
+          "what": "הועשרו וולף (נחושתאי/חנווני/פונדקאי/ממונה בית כנסת, 5 מעשי רישום 1826–1834) ובלומה משניאדובה (נפטרה 1871); נוספו הסבים הרשק ברומברג (~1723–1783), חיים בוינוס (~1747–1807) ודניאל לנדאו",
+          "person": "וולף, בלומה, הרשק, חיים בוינוס, דניאל לנדאו",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, וולף ברומברג",
+              "url": "https://www.geni.com/people/Wulf-Wolf-Bromberg/6000000067095439867"
+            },
+            {
+              "title": "Geni, הרשק ברומברג",
+              "url": "https://www.geni.com/people/Herszek-Bromberg/6000000144169696822"
+            },
+            {
+              "title": "Geni, חיים בוינוס",
+              "url": "https://www.geni.com/people/Chaim-Boynos/6000000144163851994"
+            },
+            {
+              "title": "Geni, דניאל לנדאו",
+              "url": "https://www.geni.com/people/Daniel-Landau/6000000104933694997"
+            }
+          ]
+        },
+        {
+          "what": "אומתו הורי רבקה ראדל (1854 טרספול – 17.2.1930 ורשה): חנוך ורחל רובינשטיין",
+          "person": "רבקה ראדל / חנוך ורחל רובינשטיין",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, רבקה ראדל ברומברג",
+              "url": "https://www.geni.com/people/Rywka-Bromberg/6000000019268105624"
+            },
+            {
+              "title": "Geni, חנוך רובינשטיין",
+              "url": "https://www.geni.com/people/x/6000000041852742375"
+            },
+            {
+              "title": "Geni, רחל רובינשטיין",
+              "url": "https://www.geni.com/people/x/6000000041852974153"
+            }
+          ]
+        },
+        {
+          "what": "אומתו הורי זלאטא שיין (1880–8.11.1937): אליעזר שיין וחסיה לבית פיזיץ, בת אהרון לייב פיזיץ",
+          "person": "זלאטא ברומברג לבית שיין",
+          "branch": "שיין־פיזיץ",
+          "kind": "fact",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, זלאטא ברומברג לבית שיין",
+              "url": "https://www.geni.com/people/x/6000000019267863288"
+            },
+            {
+              "title": "Geni, אליעזר שיין",
+              "url": "https://www.geni.com/people/x/6000000019267146921"
+            },
+            {
+              "title": "Geni, חסיה שיין לבית פיזיץ",
+              "url": "https://www.geni.com/people/x/6000000041852763466"
+            }
+          ]
+        },
+        {
+          "what": "אומתו הורי שרה חלפין (20.6.1916–30.10.1996): שמואל חלפין (בן אליעזר ורחל) ורבקה לבית באומן (בת צבי ושושנה)",
+          "person": "שרה ברומברג לבית חלפין",
+          "branch": "חלפין־באומן",
+          "kind": "fact",
+          "trees": ["bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, שרה ברומברג לבית חלפין",
+              "url": "https://www.geni.com/people/x/6000000019267813472"
+            },
+            {
+              "title": "Geni, שמואל חלפין",
+              "url": "https://www.geni.com/people/x/6000000041852708525"
+            },
+            {
+              "title": "Geni, רבקה חלפין לבית באומן",
+              "url": "https://www.geni.com/people/x/6000000041853026002"
+            }
+          ]
+        },
+        {
+          "what": "נוסף אב ישיר: יעקב דיסקין (~1740–1800, ליטא → ירושלים), אבי אברהם שמואל; תאריך פטירה מדויק לאברהם שמואל: 11 באוקטובר 1862, חזן החורבה, הר הזיתים",
+          "person": "יעקב דיסקין / אברהם שמואל דיסקין יאנובר",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": ["kuker", "bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, יעקב דיסקין",
+              "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
+            },
+            {
+              "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
+              "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+            }
+          ]
+        },
+        {
+          "what": "נוספו שני דיוקנאות לשמחה שלמה (מוזיאון ישראל) וסריקות מונטיפיורי 1875: רשומה 9141 (גבאי אור תורה) ומשק בית 4260 (בן 35 מיאנובה, שניצער, אשה ביילה)",
+          "person": "שמחה שלמה דיסקין יאנובר",
+          "branch": "דיסקין־יאנובר",
+          "kind": "photo",
+          "trees": ["kuker", "bromberg-halpin"],
+          "sources": [
+            {
+              "title": "מפקד מונטיפיורי 1875, רשומה 9141",
+              "url": "https://www.montefioreendowment.org.uk/census-search/?view=9141"
+            },
+            {
+              "title": "מפקד מונטיפיורי 1875, משק בית 4260",
+              "url": "https://www.montefioreendowment.org.uk/census-search/?view=4260"
+            },
+            {
+              "title": "מצבת שמחה שלמה יאניווער, הר הזיתים",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+            }
+          ]
+        },
+        {
+          "what": "נוספה חנה פייגה דיסקין יאנובר (~1862 ירושלים), בת משה יהושע ואשתו השנייה של שמחה שלמה; דיוקן היסטורי",
+          "person": "חנה פייגה דיסקין יאנובר",
+          "branch": "דיסקין־יאנובר",
+          "kind": "photo",
+          "trees": ["kuker", "bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ (ענף)",
+              "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+            }
+          ]
+        },
+        {
+          "what": "הועשרו חיים אהרן סגל (נפטר 23.12.1915) ווידה רחל (נפטרה 4.12.1939); נוספו הוריו יהודה יום־טוב הלוי סגל (״דער רייסישער״, נפטר 16.12.1916) ושרה רבקה גוטמן־הלר, וסביו עד אברהם סגל, גיטל קרמר וחנה וילנר",
+          "person": "חיים אהרן סגל ושושלת סגל–גוטמן־הלר",
+          "branch": "סגל",
+          "kind": "person",
+          "trees": ["kuker", "bromberg-halpin"],
+          "sources": [
+            {
+              "title": "Geni, חיים אהרן סגל",
+              "url": "https://www.geni.com/people/Chaim-Segal/6000000134131949821"
+            },
+            {
+              "title": "Geni, יהודה יום־טוב הלוי סגל",
+              "url": "https://www.geni.com/people/x/6000000036640237978"
+            },
+            {
+              "title": "Geni, שרה רבקה גוטמן־הלר",
+              "url": "https://www.geni.com/people/x/6000000065224514975"
+            },
+            {
+              "title": "Geni, חנה וילנר",
+              "url": "https://www.geni.com/people/x/6000000050882076453"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-28-round1",
       "discoveredAt": "2026-12-28T08:53:00+02:00",

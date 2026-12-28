@@ -36,9 +36,172 @@
   font-weight: 700;
 }
 
+.updates-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.updates-jump a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--edge);
+  background: var(--card);
+  color: var(--forest);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.updates-jump a:hover {
+  background: var(--wash);
+  color: var(--accent);
+}
+
+.section-head {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.section-head h2 {
+  margin: 0;
+  font: 750 clamp(28px, 3vw, 40px)/1.15 var(--serif);
+  color: var(--forest);
+}
+
+.section-lead {
+  margin: 0;
+  max-width: 68ch;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.outreach-section,
+.changelog-section {
+  margin-top: 8px;
+}
+
+.outreach-section {
+  margin-bottom: 40px;
+  padding: clamp(18px, 2vw, 28px);
+  border-radius: 24px;
+  border: 1px solid color-mix(in srgb, var(--gold) 28%, var(--edge));
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--wash) 55%, transparent), transparent 48%),
+    var(--card);
+  box-shadow: var(--shade);
+}
+
+.outreach-list,
 .updates-list {
   display: grid;
   gap: 28px;
+}
+
+.outreach-list {
+  gap: 16px;
+}
+
+.outreach-card {
+  display: grid;
+  gap: 14px;
+  padding: clamp(16px, 2vw, 22px);
+  border-radius: 18px;
+  border: 1px solid var(--edge);
+  background: color-mix(in srgb, var(--card) 88%, var(--wash));
+}
+
+.outreach-card header {
+  display: grid;
+  gap: 10px;
+}
+
+.outreach-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.outreach-card h3 {
+  margin: 0;
+  font: 700 clamp(20px, 2vw, 26px)/1.25 var(--serif);
+  color: var(--forest);
+}
+
+.outreach-contact-row {
+  display: grid;
+  gap: 4px;
+}
+
+.outreach-contact-row .label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: .02em;
+}
+
+.outreach-contact {
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.outreach-contact:hover {
+  color: var(--forest);
+}
+
+.outreach-card time {
+  display: block;
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.outreach-body h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--accent);
+}
+
+.outreach-body p {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--body);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 750;
+  background: color-mix(in srgb, var(--gold) 18%, var(--wash));
+  color: var(--gold);
+}
+
+.status-pending {
+  background: color-mix(in srgb, #b7791f 16%, var(--wash));
+  color: #8a5a12;
+}
+
+.status-answered {
+  background: color-mix(in srgb, var(--accent) 18%, var(--wash));
+  color: var(--accent);
+}
+
+.status-closed {
+  background: var(--wash);
+  color: var(--muted);
 }
 
 .update-card {
@@ -163,4 +326,7 @@
 @media (max-width: 700px) {
   .updates-page main { padding-block: 18px 56px }
   .item { padding: 12px }
+  .outreach-section { margin-bottom: 28px; padding: 14px }
+  .outreach-card { padding: 14px }
+  .updates-jump a { min-height: 36px; padding: 0 12px; font-size: 14px }
 }

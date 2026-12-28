@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>עדכונים ושינויים בעץ | שורשים</title>
-  <meta name="description" content="יומן עדכונים מאומתים לעצי המשפחה: אנשים חדשים, תאריכים, מצבות ומקורות, עם חותמת זמן ישראל.">
+  <meta name="description" content="יומן עדכונים מאומתים לעצי המשפחה: אנשים חדשים, תאריכים, מצבות ומקורות, עם חותמת זמן ישראל; ופניות לארכיונים.">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <link rel="icon" href="../assets/tree.svg">
   <link rel="stylesheet" href="../assets/archive.css?v=2">
@@ -15,13 +15,33 @@
 <main class="shell">
   <section class="updates-hero" aria-labelledby="updates-title">
     <h1 id="updates-title">עדכונים ושינויים בעץ</h1>
-    <p class="lead">כל ממצא מאומת שנכנס לעצים מופיע כאן: מה נוסף, מאיזה מקור, ומתי התגלה לפי שעון ישראל.</p>
+    <p class="lead">כל ממצא מאומת שנכנס לעצים מופיע כאן: מה נוסף, מאיזה מקור, ומתי התגלה לפי שעון ישראל. מתחת ליומן — פניות לארכיונים ומקורות חיצוניים.</p>
     <div class="updates-meta" aria-live="polite">
       <span id="update-count">…</span>
+      <span id="outreach-count">…</span>
       <span>עדכון אחרון: <strong id="latest-stamp">…</strong></span>
     </div>
+    <nav class="updates-jump" aria-label="ניווט בעמוד">
+      <a href="#changelog">יומן העדכונים</a>
+      <a href="#outreach">פניות לארכיונים</a>
+    </nav>
   </section>
-  <div id="updates" class="updates-list" aria-live="polite"></div>
+
+  <section id="outreach" class="outreach-section" aria-labelledby="outreach-title">
+    <header class="section-head">
+      <h2 id="outreach-title">פניות לארכיונים ומקורות חיצוניים</h2>
+      <p class="section-lead">בקשות רשמיות שנשלחו לארכיונים ולמקורות חיצוניים, עם תאריך ישראל, ענף המשפחה, מה ביקשנו ומה הסטטוס.</p>
+    </header>
+    <div id="outreach-list" class="outreach-list" aria-live="polite"></div>
+  </section>
+
+  <section id="changelog" class="changelog-section" aria-labelledby="changelog-title">
+    <header class="section-head">
+      <h2 id="changelog-title">יומן העדכונים</h2>
+      <p class="section-lead">ממצאים מאומתים שנכנסו לעצים, מהחדש לישן.</p>
+    </header>
+    <div id="updates" class="updates-list" aria-live="polite"></div>
+  </section>
 </main>
 </body>
 </html>

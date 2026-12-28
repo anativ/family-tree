@@ -39,6 +39,7 @@ const SAME = [
  ['kuker/bilha', 'bromberg-halpin/kblh'],
  ['kuker/shulamit', 'bromberg-halpin/kshl'],
  // דיסקין וסגל
+ ['bromberg-halpin/kydk', 'kuker/yaacovdisk'],
  ['bromberg-halpin/kavs', 'kuker/abdisk'],
  ['bromberg-halpin/ksst', 'kuker/saradisk'],
  ['bromberg-halpin/kmyd', 'kuker/mosdisk'],
@@ -46,11 +47,19 @@ const SAME = [
  ['bromberg-halpin/kyak', 'kuker/yaakovdisk'],
  ['bromberg-halpin/kyyd', 'kuker/yitzhakyaakov'],
  ['bromberg-halpin/kalt', 'kuker/alterdisk'],
+ ['bromberg-halpin/khfe', 'kuker/hannafeiga'],
  ['bromberg-halpin/kcdn', 'kuker/dinadisk'],
  ['bromberg-halpin/kyss', 'kuker/yosefseg'],
  ['bromberg-halpin/kacs', 'kuker/ahseg', 'nativ-halevi/fatherCrv'],
  ['bromberg-halpin/kelk', 'kuker/elkazlot'],
  ['bromberg-halpin/kvtr', 'kuker/vitaseg', 'nativ-halevi/motherCrv'],
+ ['bromberg-halpin/kyyt', 'kuker/yehudaseg'],
+ ['bromberg-halpin/ksrg', 'kuker/sarahseg'],
+ ['bromberg-halpin/kytg', 'kuker/yomtovgh'],
+ ['bromberg-halpin/kesga', 'kuker/eliyahuseganc'],
+ ['bromberg-halpin/kasga', 'kuker/avrahamseg'],
+ ['bromberg-halpin/kgkr', 'kuker/gitelkramer'],
+ ['bromberg-halpin/khvl', 'kuker/chanavilner'],
 ];
 
 // הזוג שבו נפגשות המשפחות. הצאצאים מקבלים צבע משלהם.
@@ -59,8 +68,12 @@ const JOINT = 'kuker/hagi';
 // הפנים בתוך התצלומים: קובץ, מרכז הפנים באחוזים, והגדלה ביחס לרוחב התצלום.
 const FACES = {
  'bromberg-halpin/rabai': ['bromberg-halpin/img/rabbi-bromberg-tidhar-5152.png', 52, 55, 2.34],
- 'bromberg-halpin/fz': ['bromberg-halpin/img/feiga-yakov.jpg', 23, 32, 3.32],
+ 'bromberg-halpin/fz': ['bromberg-halpin/img/feiga-zissel-bromberg.jpg', 50, 40, 1.2],
  'bromberg-halpin/jak': ['bromberg-halpin/img/feiga-yakov.jpg', 66, 22, 3.23],
+ 'kuker/simdisk': ['kuker/img/simcha-shlomo-portrait.jpg', 50, 45, 1.1],
+ 'bromberg-halpin/kssd': ['bromberg-halpin/img/simcha-shlomo-portrait.jpg', 50, 45, 1.1],
+ 'kuker/hannafeiga': ['kuker/img/hanna-feiga-diskin.jpg', 50, 45, 1.1],
+ 'bromberg-halpin/khfe': ['bromberg-halpin/img/hanna-feiga-diskin.jpg', 50, 45, 1.1],
  'bromberg-halpin/ep': ['bromberg-halpin/img/esther-perel.jpg', 50, 49, 1],
  'bromberg-halpin/nach': ['bromberg-halpin/img/nachman.jpg', 45, 41, 1.28],
  'kuker/israel': ['kuker/israel-kuker.png', 50, 52, 1],
