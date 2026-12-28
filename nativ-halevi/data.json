@@ -1584,7 +1584,8 @@
     "crv"
    ],
    "children": [
-    "azvi"
+    "azvi",
+    "aharon"
    ],
    "stories": [
     "s31"
@@ -1643,7 +1644,8 @@
     "cnd"
    ],
    "children": [
-    "azvi"
+    "azvi",
+    "aharon"
    ],
    "stories": [
     "s30"
@@ -2580,7 +2582,7 @@
    "gender": "m",
    "label": "1914–1985",
    "generation": 3,
-   "about": "נולד בשם קוקר בירושלים. עבד בחנות הצבעים של שקולניק ברחוב לונץ, ושם הכיר את פנינה. הוא ושניים מאחיו החליפו את השם קוקר לנתיב.",
+   "about": "נולד בשם קוקר בירושלים. עבד בחנות הצבעים של שקולניק ברחוב לונץ, ושם הכיר את פנינה. הוא ושניים מאחיו החליפו את השם קוקר לנתיב. על מצבתו: \"אברהם צבי נתיב ב״ר חיים דן קוקר ע״ה, נולד בירושלים בי״ט בטבת תרע״ד, נפטר בכ״ב בחשון תשמ״ו\".",
    "facts": [
     {
      "name": "נולד",
@@ -2592,15 +2594,22 @@
     },
     {
      "name": "נפטר",
-     "value": "5 בנובמבר 1985, כ״א בחשוון תשמ״ו"
+     "value": "5 בנובמבר 1985, כ״ב בחשוון תשמ״ו"
     },
     {
      "name": "קבור",
-     "value": "באר שבע, חלקה 37 גוש 4"
+     "value": "בית הקברות הישן בבאר שבע — גוש י, חלקה 37, שורה 4, מקום 23"
     }
    ],
    "unverified": [],
-   "photos": [],
+   "photos": [
+    {
+     "file": "img/avraham-zvi-nativ-1985-gravestone-gravez.jpg",
+     "caption": "מצבת אברהם צבי נתיב בבית הקברות הישן בבאר שבע",
+     "credit": "Gravez",
+     "source": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+    }
+   ],
    "parents": [
     "cnd",
     "crv"
@@ -2618,7 +2627,12 @@
     "s21",
     "s23"
    ],
-   "links": [],
+   "links": [
+    {
+     "name": "מצבת אברהם צבי נתיב ב־Gravez",
+     "url": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+    }
+   ],
    "sources": [
     {
      "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
@@ -2633,6 +2647,14 @@
     {
      "name": "עץ משפחת קוקר",
      "url": "../kuker/"
+    },
+    {
+     "name": "מצבת אברהם צבי נתיב, באר שבע",
+     "url": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+    },
+    {
+     "name": "מאגר המצבות Gravez",
+     "url": "https://gravez.me/"
     }
    ]
   },
@@ -2642,7 +2664,7 @@
    "gender": "f",
    "label": "1919–2007",
    "generation": 3,
-   "about": "הבת הבכורה, שנקראה גם פרלה וגיטל. עלתה ב-1935 בדרכון משלה, יצאה לעבוד כדי לעזור בפרנסה וניהלה את אחיותיה ביד רמה. אמם של חדוה, חגי ויצחק.",
+   "about": "הבת הבכורה, שנקראה גם פרלה וגיטל. עלתה ב-1935 בדרכון משלה, יצאה לעבוד כדי לעזור בפרנסה וניהלה את אחיותיה ביד רמה. אמם של חדוה, חגי ויצחק. על מצבתה: \"פנינה טובה נתיב בת צילה וחיים נתן הלוי ע״ה, נולדה בט׳ באב תרע״ט, נפטרה ב כ״ט בשבט תשס״ז\".",
    "facts": [
     {
      "name": "נולדה",
@@ -2658,7 +2680,7 @@
     },
     {
      "name": "קבורה",
-     "value": "באר שבע, חלקה 37 גוש 4"
+     "value": "בית הקברות הישן בבאר שבע — גוש י, חלקה 37, שורה 4, מקום 22"
     },
     {
      "name": "שם נעורים",
@@ -2670,6 +2692,12 @@
     {
      "file": "img/pnina.jpg",
      "caption": "פנינה במימונה, מאלבום המשפחה"
+    },
+    {
+     "file": "img/pnina-nativ-2007-gravestone-gravez.jpg",
+     "caption": "מצבת פנינה טובה נתיב בבית הקברות הישן בבאר שבע",
+     "credit": "Gravez",
+     "source": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
     }
    ],
    "parents": [
@@ -2694,7 +2722,12 @@
     "s23",
     "s29"
    ],
-   "links": [],
+   "links": [
+    {
+     "name": "מצבת פנינה טובה נתיב ב־Gravez",
+     "url": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
+    }
+   ],
    "sources": [
     {
      "name": "עבודת שורשים משפחת לוי, איציק נתיב"
@@ -2706,8 +2739,213 @@
      "name": "מצבת פנינה טובה נתיב, באר שבע"
     },
     {
+     "name": "מצבת פנינה טובה נתיב, Gravez",
+     "url": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
+    },
+    {
      "name": "עץ משפחת ברומברג חלפין",
      "url": "../bromberg-halpin/"
+    },
+    {
+     "name": "מאגר המצבות Gravez",
+     "url": "https://gravez.me/"
+    }
+   ]
+  },
+  {
+   "id": "aharon",
+   "name": "אהרון יהודה נתיב",
+   "gender": "m",
+   "label": "1917–2002",
+   "generation": 3,
+   "about": "אחיו של אברהם צבי; החליף את השם קוקר לנתיב. מורה ומחנך, מייסד אולפנא. נקבר במצבה כפולה עם אשתו מרים בירקון.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "15 במרץ 1917 (כ״א באדר תרע״ז), ירושלים"
+    },
+    {
+     "name": "נפטר",
+     "value": "23 באוגוסט 2002 (ט״ו באלול תשס״ב)"
+    },
+    {
+     "name": "קבורה",
+     "value": "בית העלמין ירקון — גוש 15, אזור 1, שורה 1, חלקה 3"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/aharon-miriam-nativ-gravestone-gravez.jpg",
+     "caption": "מצבת אהרן יהודה ומרים נתיב בבית העלמין ירקון",
+     "credit": "Gravez",
+     "source": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+    }
+   ],
+   "parents": [
+    "cnd",
+    "crv"
+   ],
+   "spouses": [
+    "miriamn"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "מצבת אהרן יהודה נתיב ב־Gravez",
+     "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+    },
+    {
+     "name": "המשך הענף בעץ קוקר",
+     "url": "../kuker/index.html#aharon"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת אהרן יהודה ומרים נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+    },
+    {
+     "name": "מאגר המצבות Gravez",
+     "url": "https://gravez.me/"
+    }
+   ]
+  },
+  {
+   "id": "miriamn",
+   "name": "מרים נתיב לבית אוסלנדר",
+   "gender": "f",
+   "label": "1925–2008",
+   "generation": 3,
+   "about": "אשתו של אהרון יהודה נתיב, בתם של הרב אליהו ולאה אויסלנדר. נולדה בצ׳כיה. על מצבתה: \"מרים בת ר׳ אליהו ולאה לבית אוסלנדר\".",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "אוסלנדר (אויסלנדר)"
+    },
+    {
+     "name": "הורים",
+     "value": "הרב אליהו ולאה אויסלנדר"
+    },
+    {
+     "name": "נולדה",
+     "value": "2 בפברואר 1925 (ח׳ בשבט תרפ״ה)"
+    },
+    {
+     "name": "נפטרה",
+     "value": "6 בדצמבר 2008 (י׳ בכסלו תשס״ט)"
+    },
+    {
+     "name": "קבורה",
+     "value": "בית העלמין ירקון — גוש 15, אזור 1, שורה 1, חלקה 3"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/aharon-miriam-nativ-gravestone-gravez.jpg",
+     "caption": "מצבת אהרן יהודה ומרים נתיב בבית העלמין ירקון",
+     "credit": "Gravez",
+     "source": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+    }
+   ],
+   "parents": [],
+   "spouses": [
+    "aharon"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "מצבת מרים נתיב ב־Gravez",
+     "url": "https://gravez.me/en/deceased/E45D8734-D668-452D-87E1-0845A2FF1832"
+    },
+    {
+     "name": "המשך הענף בעץ קוקר",
+     "url": "../kuker/index.html#miriam"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת אהרן יהודה ומרים נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+    },
+    {
+     "name": "מאגר המצבות Gravez",
+     "url": "https://gravez.me/"
+    }
+   ]
+  },
+  {
+   "id": "doritn",
+   "name": "דורית נתיב לבית שמוש",
+   "gender": "f",
+   "label": "1963–2007",
+   "generation": 4,
+   "about": "כלתם של אהרון יהודה ומרים נתיב, בת ר׳ זבולון שמוש (שמש). נפטרה בגיל 44, בנר החמישי של חנוכה.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "שמוש"
+    },
+    {
+     "name": "אב",
+     "value": "זבולון שמוש (שמש)"
+    },
+    {
+     "name": "נולדה",
+     "value": "26 במאי 1963"
+    },
+    {
+     "name": "נפטרה",
+     "value": "8 בדצמבר 2007 (כ״ט בכסלו תשס״ח)"
+    },
+    {
+     "name": "קבורה",
+     "value": "בית העלמין ירקון — גוש 1, אזור 4, שורה 3, מקום 24"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/dorit-nativ-2007-gravestone-gravez.jpg",
+     "caption": "מצבת דורית נתיב בבית העלמין ירקון",
+     "credit": "Gravez",
+     "source": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+    }
+   ],
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "מצבת דורית נתיב ב־Gravez",
+     "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+    },
+    {
+     "name": "המשך הענף בעץ קוקר",
+     "url": "../kuker/index.html#dorit"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ענף משפחת קוקר, דוח שערך יצחק נתיב, 9 במאי 2017"
+    },
+    {
+     "name": "מצבת דורית נתיב, ירקון",
+     "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
+    },
+    {
+     "name": "מאגר המצבות Gravez",
+     "url": "https://gravez.me/"
     }
    ]
   },
@@ -4910,8 +5148,16 @@
     "crv"
    ],
    "children": [
-    "azvi"
+    "azvi",
+    "aharon"
    ]
+  },
+  {
+   "parents": [
+    "aharon",
+    "miriamn"
+   ],
+   "children": []
   },
   {
    "parents": [
@@ -5778,6 +6024,26 @@
   {
    "id": "mp",
    "name": "מצבת פנינה טובה נתיב, באר שבע"
+  },
+  {
+   "id": "maz",
+   "name": "מצבת אברהם צבי נתיב, באר שבע",
+   "url": "https://gravez.me/en/deceased/F8724D67-1FB3-4204-AE17-7747103A4FD2"
+  },
+  {
+   "id": "mpm",
+   "name": "מצבת פנינה טובה נתיב, Gravez",
+   "url": "https://gravez.me/en/deceased/FBA32146-FE64-4B2E-A04F-E9738EAD3A57"
+  },
+  {
+   "id": "mah",
+   "name": "מצבת אהרן יהודה ומרים נתיב, ירקון",
+   "url": "https://gravez.me/en/deceased/CFFA8E7F-EC61-4B3C-B22D-4647C8DF42D1"
+  },
+  {
+   "id": "mdo",
+   "name": "מצבת דורית נתיב, ירקון",
+   "url": "https://gravez.me/en/deceased/C83216E5-8960-42A8-93C2-F6618616E596"
   },
   {
    "id": "zh",
