@@ -49,6 +49,95 @@
   ],
   "updates": [
     {
+      "id": "2026-12-28-dain-kogan-odessa-yadvashem",
+      "discoveredAt": "2026-12-28T10:40:17+02:00",
+      "discoveredAtDisplay": "28 בדצמבר 2026, 10:40 (שעון ישראל)",
+      "title": "דאין־קוגן: אבי חווה חסקל, נישואי אודסה 1911 וכרטיסי פינוי 1942",
+      "summary": "שני מקורות עצמאיים קוראים לאבי חווה חסקל (יחזקאל): אינדקס נישואי אודסה 1911 (מסמך 240) וכרטיס הפינוי ביד ושם מ־1942. נוספו כרטיסי פינוי לחווה, מאיר/מירון ואוסקר/יחזקאל, והתאמה סבירה לנישואי אודסה למאיר וחווה.",
+      "branches": [
+        "דאין־קוגן",
+        "חרץ"
+      ],
+      "items": [
+        {
+          "what": "שונה שם התצוגה של אבי חווה (id haim) ל־חסקל (יחזקאל) חרץ; הוסבר שחסקל הוא צורה יידיש של יחזקאל, ושני מקורות עצמאיים קוראים לו כך; נשמרו חיים (ויקיפדיה) ויצחק (הקשר הרב־דורי) כעדות סותרת; הוחלפה השערת השם הכפול חיים־יצחק בהשערה שאוסקר נקרא על שם הסב",
+          "person": "חסקל (יחזקאל) חרץ",
+          "branch": "חרץ",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "אינדקס נישואי אודסה, 1911, מסמך 240 (Routes to Roots)",
+              "url": "https://www.rtrfoundation.org/lnresults_b.php?db=Odessa%20Marriage%20Index%201905-1907,1909-1915&txtSurname=KHARATS&txtGivenname=&rSearchBy=StartsWith&gSearchBy=StartsWith&txtTownname=&tSearchBy=StartsWith"
+            },
+            {
+              "title": "יד ושם, כרטיס פינוי: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        },
+        {
+          "what": "נוספה לחווה ולמאיר התאמה סבירה לאינדקס נישואי אודסה 1911 (מאיר דאין בן קופל וחווה חרץ בת חסקל), עם הערה שבאינדקס אין גילים או עיירות מוצא; נוספו כרטיסי הפינוי שלהם ביד ושם מפברואר 1942 מבלצי",
+          "person": "חווה דאין / מאיר דאין",
+          "branch": "דאין־קוגן",
+          "kind": "source",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "אינדקס נישואי אודסה, 1911, מסמך 240 (Routes to Roots)",
+              "url": "https://www.rtrfoundation.org/lnresults_b.php?db=Odessa%20Marriage%20Index%201905-1907,1909-1915&txtSurname=KHARATS&txtGivenname=&rSearchBy=StartsWith&gSearchBy=StartsWith&txtTownname=&tSearchBy=StartsWith"
+            },
+            {
+              "title": "יד ושם, כרטיס פינוי: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            },
+            {
+              "title": "יד ושם, כרטיס פינוי: מירון דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259817"
+            }
+          ]
+        },
+        {
+          "what": "נוסף לאוסקר כרטיס הפינוי ביד ושם מפברואר 1942: יחזקאל דאין יליד 1912, אביו מירון, מבלצי",
+          "person": "יחזקאל (אוסקר) דאין",
+          "branch": "דאין־קוגן",
+          "kind": "source",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם, כרטיס פינוי: יחזקאל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259894"
+            }
+          ]
+        },
+        {
+          "what": "עודכנו שאלות פתוחות, הערת המקורות החלוקים, סיפור ״שמות בשתי שפות״ וקטע הקברים כך שישקפו את השם חסקל ואת העדות הסותרת",
+          "person": "חסקל (יחזקאל) חרץ",
+          "branch": "חרץ",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "אינדקס נישואי אודסה, 1911, מסמך 240 (Routes to Roots)",
+              "url": "https://www.rtrfoundation.org/lnresults_b.php?db=Odessa%20Marriage%20Index%201905-1907,1909-1915&txtSurname=KHARATS&txtGivenname=&rSearchBy=StartsWith&gSearchBy=StartsWith&txtTownname=&tSearchBy=StartsWith"
+            },
+            {
+              "title": "יד ושם, כרטיס פינוי: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-gravestone-epitaph-batch",
       "discoveredAt": "2026-12-28T10:32:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 10:32 (שעון ישראל)",
