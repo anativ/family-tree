@@ -1076,20 +1076,70 @@
    "id": "kaufmanF",
    "name": "יצחק אייזיק קויפמן",
    "gender": "m",
+   "label": "1888–1942",
    "generation": 1,
-   "about": "אביה של דבורה יהודית קליין לבית קויפמן.",
-   "facts": [],
-   "unverified": [],
-   "photos": [],
-   "parents": [],
+   "about": "בנם של אברהם אליעזר ושיינה פשה קויפמן, אביהם של דבורה יהודית, ישראל, צבי דוד ויעקב. נולד ב־1888 במינסק מזובייצקי ושימש בה רב, שוחט ובודק. עבד בבית המטבחיים בעיר וגר ברחוב שייניצקה (Siennicka). נורה למוות במינסק מזובייצקי ביום הגירוש ב־1942.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1888, מינסק מזובייצקי"
+    },
+    {
+     "name": "מקצוע",
+     "value": "רב, שוחט ובודק (עבד בבית המטבחיים)"
+    },
+    {
+     "name": "מקום מגורים",
+     "value": "רחוב שייניצקה (Siennicka), מינסק מזובייצקי"
+    },
+    {
+     "name": "נרצח",
+     "value": "1942, מינסק מזובייצקי — נורה למוות ביום הגירוש"
+    }
+   ],
+   "unverified": [
+    "סביר שהייתה לו אחות בשם רחל ויסברג, שמסרה דף עד על יצחק אייזיק קופמן ממינסק מזובייצקי עם אותם שמות הורים (אברהם אליעזר ושיינה פשה), אך רשמה שנת לידה 1900 ושם נעורים אחר לאשתו (גיטליביטש)."
+   ],
+   "photos": [
+    {
+     "file": "img/yitzkhak-aizik-kaufman.jpg",
+     "caption": "תצלום שנמסר ליד ושם ב־26 במאי 1999 על ידי כלתו בת שבע קויפמן",
+     "credit": "יד ושם",
+     "source": "https://collections.yadvashem.org/he/names/14279014"
+    }
+   ],
+   "parents": [
+    "kaufmanGF",
+    "kaufmanGM"
+   ],
    "spouses": [
     "kaufmanM"
    ],
    "children": [
-    "kdvora"
+    "kdvora",
+    "kisrael",
+    "ktzvi",
+    "kyaakov"
    ],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף העד שמסר בנו יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/508964"
+    },
+    {
+     "name": "דף העד שמסרה כלתו בת שבע קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/979602"
+    },
+    {
+     "name": "דף העד שמסרה רחל ויסברג",
+     "url": "https://collections.yadvashem.org/he/names/1605625"
+    },
+    {
+     "name": "תצלום בהיכל השמות, יד ושם",
+     "url": "https://collections.yadvashem.org/he/names/14279014"
+    }
+   ],
    "sources": [
     {
      "name": "דפי העד, מאגר השמות של יד ושם",
@@ -1101,22 +1151,60 @@
    "id": "kaufmanM",
    "name": "חיה פרידה קויפמן",
    "gender": "f",
+   "label": "1887–1942",
    "generation": 1,
-   "about": "אמה של דבורה יהודית. אחיה של חיה פרידה הוא יעקב קויפמן.",
-   "facts": [],
-   "unverified": [
-    "נראה ששם נעוריה היה רוטלביץ."
+   "about": "בתם של חיים זליג ודבורה יהודית רוטלביץ, אשתו של יצחק אייזיק קויפמן ואמם של דבורה יהודית, ישראל, צבי דוד ויעקב. נולדה ב־1887 במוגיילניצה (Mogielnica) והייתה עקרת בית במינסק מזובייצקי. נרצחה בטרבלינקה ב־1942.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "רוטלביץ"
+    },
+    {
+     "name": "נולדה",
+     "value": "1887, מוגיילניצה"
+    },
+    {
+     "name": "נרצחה",
+     "value": "1942, טרבלינקה"
+    }
    ],
-   "photos": [],
-   "parents": [],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/chaya-freida-kaufman.jpg",
+     "caption": "תצלום שנמסר ליד ושם ב־28 במאי 1999 על ידי כלתה בת שבע קויפמן",
+     "credit": "יד ושם",
+     "source": "https://collections.yadvashem.org/he/names/14274501"
+    }
+   ],
+   "parents": [
+    "rotlevF",
+    "rotlevM"
+   ],
    "spouses": [
     "kaufmanF"
    ],
    "children": [
-    "kdvora"
+    "kdvora",
+    "kisrael",
+    "ktzvi",
+    "kyaakov"
    ],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף העד שמסר בנה יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/455843"
+    },
+    {
+     "name": "דף העד שמסרה כלתה בת שבע קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/957595"
+    },
+    {
+     "name": "תצלום בהיכל השמות, יד ושם",
+     "url": "https://collections.yadvashem.org/he/names/14274501"
+    }
+   ],
    "sources": [
     {
      "name": "דפי העד, מאגר השמות של יד ושם",
@@ -2151,7 +2239,7 @@
    "name": "שינדל מלינובסקי",
    "gender": "f",
    "generation": 2,
-   "about": "אחותה של רוחל. נשואה, עקרת בית ואם לילד אחד. רוחל לא זכרה את שם בעלה. לפי רוחל נורתה ונקברה בקבר אחים בלוקוב, בערך ב־1941.",
+   "about": "אחותה של רוחל. נשואה, עקרת בית ואם לילד אחד. רוחל לא זכרה את שם בעלה. לפי רוחל נורתה ונקברה בקבר אחים בלוקוב, בערך ב־1941. בדף העד שמסרה רוחל נרשמה בשם המשפחה מלינובסקי.",
    "facts": [
     {
      "name": "שם נעורים",
@@ -3297,6 +3385,463 @@
      "url": "../dain-kogan/"
     }
    ]
+  },
+  {
+   "id": "kaufmanGF",
+   "name": "אברהם אליעזר קויפמן",
+   "gender": "m",
+   "generation": 0,
+   "about": "אביו של יצחק אייזיק קויפמן ממינסק מזובייצקי, לפי דפי העד על בנו.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kaufmanGM"
+   ],
+   "children": [
+    "kaufmanF"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר נכדו יעקב קויפמן על יצחק אייזיק",
+     "url": "https://collections.yadvashem.org/he/names/508964"
+    },
+    {
+     "name": "דף העד שמסרה בת שבע קויפמן על יצחק אייזיק",
+     "url": "https://collections.yadvashem.org/he/names/979602"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kaufmanGM",
+   "name": "שיינה פשה קויפמן",
+   "gender": "f",
+   "generation": 0,
+   "about": "אמו של יצחק אייזיק קויפמן ממינסק מזובייצקי, לפי דף העד שמסר נכדה יעקב קויפמן (ובדף של רחל ויסברג נרשמה כפשה שיינה).",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kaufmanGF"
+   ],
+   "children": [
+    "kaufmanF"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר נכדה יעקב קויפמן על יצחק אייזיק",
+     "url": "https://collections.yadvashem.org/he/names/508964"
+    },
+    {
+     "name": "דף העד שמסרה רחל ויסברג על יצחק אייזיק",
+     "url": "https://collections.yadvashem.org/he/names/1605625"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "rotlevF",
+   "name": "חיים זליג רוטלביץ",
+   "gender": "m",
+   "generation": 0,
+   "about": "אביה של חיה פרידה קויפמן לבית רוטלביץ.",
+   "facts": [],
+   "unverified": [
+    "ייתכן שהוא הרב ומורה הצדק חיים זליג רוטלביץ, שנרשם בין הנרצחים בספר הזיכרון של מינסק מזובייצקי.",
+    "ייתכן שהיה אביו של דוד רוטלביץ (1896–1942), שנרצח בטרבלינקה."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "rotlevM"
+   ],
+   "children": [
+    "kaufmanM"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר נכדו יעקב קויפמן על חיה פרידה",
+     "url": "https://collections.yadvashem.org/he/names/455843"
+    },
+    {
+     "name": "דף העד שמסרה בת שבע קויפמן על חיה פרידה",
+     "url": "https://collections.yadvashem.org/he/names/957595"
+    },
+    {
+     "name": "חיים זליג רוטלביץ, רשימת הנרצחים בספר מינסק מזובייצקי",
+     "url": "https://collections.yadvashem.org/he/names/9504423"
+    },
+    {
+     "name": "דף העד של דוד רוטלביץ",
+     "url": "https://collections.yadvashem.org/he/names/1439479"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "rotlevM",
+   "name": "דבורה יהודית רוטלביץ",
+   "gender": "f",
+   "generation": 0,
+   "about": "אמה של חיה פרידה קויפמן לבית רוטלביץ.",
+   "facts": [],
+   "unverified": [
+    "ייתכן שהיא דבורה רוטלביץ, שנרשמה בין הנרצחים בספר הזיכרון של מינסק מזובייצקי."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "rotlevF"
+   ],
+   "children": [
+    "kaufmanM"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר נכדה יעקב קויפמן על חיה פרידה",
+     "url": "https://collections.yadvashem.org/he/names/455843"
+    },
+    {
+     "name": "דבורה רוטלביץ, רשימת הנרצחים בספר מינסק מזובייצקי",
+     "url": "https://collections.yadvashem.org/he/names/9504427"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kisrael",
+   "name": "ישראל קויפמן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של יצחק אייזיק וחיה פרידה קויפמן, יליד מינסק מזובייצקי (1910 לפי אחיו יעקב, 1913 לפי גיסתו בת שבע). היה מורה, נישא לאיטה לבית מיודובסקי ואב לשולמית (נולדה 1938). לפי גיסתו בת שבע גר בבז׳ז׳ין (Brzezin), ולפי אחיו יעקב שהה שם בזמן המלחמה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1910 (לפי יעקב) או 1913 (לפי בת שבע), מינסק מזובייצקי"
+    },
+    {
+     "name": "מקצוע",
+     "value": "מורה"
+    },
+    {
+     "name": "מקום מגורים",
+     "value": "בז׳ז׳ין (Brzezin)"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/israel-kaufman.jpg",
+     "caption": "תצלום שנמסר ליד ושם ב־8 ביולי 1999 על ידי גיסתו בת שבע קויפמן",
+     "credit": "יד ושם",
+     "source": "https://collections.yadvashem.org/he/names/14081914"
+    }
+   ],
+   "parents": [
+    "kaufmanF",
+    "kaufmanM"
+   ],
+   "spouses": [
+    "kita"
+   ],
+   "children": [
+    "kshulamit"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה גיסתו בת שבע קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/1108609"
+    },
+    {
+     "name": "דף העד שמסר אחיו יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/508968"
+    },
+    {
+     "name": "תצלום בהיכל השמות, יד ושם",
+     "url": "https://collections.yadvashem.org/he/names/14081914"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kita",
+   "name": "איטה קויפמן",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של שלמה וגולדה מיודובסקי לבית קירשנבאום ממינסק מזובייצקי, ואחותה של בת שבע קויפמן. נולדה במינסק מזובייצקי (1914 או 1915), הייתה עקרת בית, נישאה לישראל קויפמן וילדה את שולמית (1938). לפי אחותה בת שבע גרה בבז׳ז׳ין (Bzezin). נרצחה בשואה.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "מיודובסקי"
+    },
+    {
+     "name": "נולדה",
+     "value": "1914 או 1915, מינסק מזובייצקי"
+    }
+   ],
+   "unverified": [],
+   "photos": [
+    {
+     "file": "img/ita-kaufman.jpg",
+     "caption": "תצלום שנמסר ליד ושם ב־28 במאי 1999 על ידי אחותה בת שבע קויפמן",
+     "credit": "יד ושם",
+     "source": "https://collections.yadvashem.org/he/names/14280338"
+    }
+   ],
+   "parents": [],
+   "spouses": [
+    "kisrael"
+   ],
+   "children": [
+    "kshulamit"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה אחותה בת שבע קויפמן, 1999",
+     "url": "https://collections.yadvashem.org/he/names/983302"
+    },
+    {
+     "name": "דף העד שמסרה אחותה בת שבע קויפמן, רישום מוקדם",
+     "url": "https://collections.yadvashem.org/he/names/434716"
+    },
+    {
+     "name": "תצלום בהיכל השמות, יד ושם",
+     "url": "https://collections.yadvashem.org/he/names/14280338"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kshulamit",
+   "name": "שולמית קויפמן",
+   "gender": "f",
+   "generation": 3,
+   "about": "בתם של ישראל ואיטה קויפמן לבית מיודובסקי. נולדה ב־1938 ונרצחה בשואה כילדה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1938"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kisrael",
+    "kita"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר דודה יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/8748919"
+    },
+    {
+     "name": "דף העד שמסרה דודתה בת שבע קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/8759714"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "ktzvi",
+   "name": "צבי דוד קויפמן",
+   "gender": "m",
+   "label": "1914–1942",
+   "generation": 2,
+   "about": "בנם של יצחק אייזיק וחיה פרידה קויפמן. נולד במינסק מזובייצקי (1914 לפי אחיו יעקב, 1915 לפי גיסתו בת שבע) ועבד כסוחר. נרצח ב־1942. לפי יעקב בטרבלינקה, ולפי בת שבע במינסק מזובייצקי.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1914 או 1915, מינסק מזובייצקי"
+    },
+    {
+     "name": "מקצוע",
+     "value": "סוחר"
+    },
+    {
+     "name": "נרצח",
+     "value": "1942 (טרבלינקה לפי יעקב, מינסק מזובייצקי לפי בת שבע)"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kaufmanF",
+    "kaufmanM"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר אחיו יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/691026"
+    },
+    {
+     "name": "דף העד שמסרה גיסתו בת שבע קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/982474"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kyaakov",
+   "name": "יעקב קויפמן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של יצחק אייזיק וחיה פרידה קויפמן ממינסק מזובייצקי, ואחיהם של דבורה יהודית, ישראל וצבי דוד. שרד את השואה ומסר ליד ושם דפי עד על הוריו ועל אחיו ואחותו.",
+   "facts": [],
+   "unverified": [
+    "ככל הנראה היה בעלה של בת שבע לבית מיודובסקי: היא חתמה על דפי העד ככלתם של יצחק אייזיק וחיה פרידה וכגיסתם של ילדיהם, ויעקב הוא הבן ששרד."
+   ],
+   "photos": [],
+   "parents": [
+    "kaufmanF",
+    "kaufmanM"
+   ],
+   "spouses": [
+    "kbatsheva"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסר על אביו יצחק אייזיק",
+     "url": "https://collections.yadvashem.org/he/names/508964"
+    },
+    {
+     "name": "דף העד שמסר על אמו חיה פרידה",
+     "url": "https://collections.yadvashem.org/he/names/455843"
+    },
+    {
+     "name": "דף העד שמסר על אחיו ישראל",
+     "url": "https://collections.yadvashem.org/he/names/508968"
+    },
+    {
+     "name": "דף העד שמסר על אחיו צבי דוד",
+     "url": "https://collections.yadvashem.org/he/names/691026"
+    },
+    {
+     "name": "דף העד שמסר על אחותו דבורה יהודית",
+     "url": "https://collections.yadvashem.org/he/names/551237"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "kbatsheva",
+   "name": "בת שבע קויפמן",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של שלמה וגולדה מיודובסקי לבית קירשנבאום ממינסק מזובייצקי, ואחותה של איטה קויפמן. שרדה את השואה. ב־1999 מסרה מירושלים ליד ושם דפי עד ותצלומים של יצחק אייזיק וחיה פרידה קויפמן, של דבורה יהודית, של ישראל, של אחותה איטה, של שולמית ושל צבי דוד.",
+   "facts": [
+    {
+     "name": "שם נעורים",
+     "value": "מיודובסקי"
+    }
+   ],
+   "unverified": [
+    "ככל הנראה הייתה אשתו של יעקב קויפמן: היא חתמה על דפי העד ככלתם של יצחק אייזיק וחיה פרידה וכגיסתם של ילדיהם, ויעקב הוא הבן ששרד."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kyaakov"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה על יצחק אייזיק קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/979602"
+    },
+    {
+     "name": "דף העד שמסרה על חיה פרידה קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/957595"
+    },
+    {
+     "name": "דף העד שמסרה על ישראל קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/1108609"
+    },
+    {
+     "name": "דף העד שמסרה על אחותה איטה, 1999",
+     "url": "https://collections.yadvashem.org/he/names/983302"
+    },
+    {
+     "name": "דף העד שמסרה על אחותה איטה, רישום מוקדם",
+     "url": "https://collections.yadvashem.org/he/names/434716"
+    },
+    {
+     "name": "דף העד שמסרה על צבי דוד קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/982474"
+    },
+    {
+     "name": "דף העד שמסרה על דבורה יהודית קליין",
+     "url": "https://collections.yadvashem.org/he/names/982483"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
   }
  ],
  "families": [
@@ -3365,12 +3910,49 @@
   },
   {
    "parents": [
+    "kaufmanGF",
+    "kaufmanGM"
+   ],
+   "children": [
+    "kaufmanF"
+   ]
+  },
+  {
+   "parents": [
+    "rotlevF",
+    "rotlevM"
+   ],
+   "children": [
+    "kaufmanM"
+   ]
+  },
+  {
+   "parents": [
     "kaufmanF",
     "kaufmanM"
    ],
    "children": [
-    "kdvora"
+    "kdvora",
+    "kisrael",
+    "ktzvi",
+    "kyaakov"
    ]
+  },
+  {
+   "parents": [
+    "kisrael",
+    "kita"
+   ],
+   "children": [
+    "kshulamit"
+   ]
+  },
+  {
+   "parents": [
+    "kyaakov",
+    "kbatsheva"
+   ],
+   "children": []
   },
   {
    "parents": [
