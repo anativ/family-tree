@@ -1326,7 +1326,9 @@
    "spouses": [
     "matit"
    ],
-   "children": [],
+   "children": [
+    "zeligrab"
+   ],
    "bio": "אביה ישראל עבר לגור בביתה בפתח תקווה לעת זקנתו. על מצבתה: \"בת ר׳ ישראל קוקר ז״ל, נפ׳ כ׳ אייר תשנ״ו\".",
    "note": null,
    "unprovenGuess": null,
@@ -1355,6 +1357,135 @@
    ]
   },
   {
+   "id": "zeligaryeh",
+   "name": "זליג אריה רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1875-01-21",
+   "birthHebrew": "ט״ו בשבט תרל״ה",
+   "death": "1939-06-07",
+   "deathHebrew": "כ׳ בסיון תרצ״ט",
+   "married": null,
+   "burial": "בית העלמין טרומפלדור, תל אביב, אזור ב, שורה טו, חלקה 42",
+   "parents": [],
+   "spouses": [
+    "toiba"
+   ],
+   "children": [
+    "matit"
+   ],
+   "bio": "אביו של מתתיהו רבינוביץ. נולד ב־21 בינואר 1875 בלידא (פלך וילנה), בנם של אברהם דוב. התייתם בילדותו וגדל אצל סבו מצד אמו, הרה״ג ר׳ טודרוס ליבוביץ, משגיח ישיבת עץ חיים בירושלים, שעלה איתו לארץ ב־1882. עבד בראשון לציון ובחדרה, סחר בתבואה בעזה וביפו/תל אביב, היה ממייסדי רמת השרון, וב־1924 הקים ליד פתח תקווה את בית החרושת הראשון ליי״ש ולשמרים בארץ ישראל. נפטר בתל אביב ביוני 1939 (לפי חברה קדישא/Gravez ב־7 ביוני; לפי תדהר ב־9 ביוני / כ״ב בסיון תרצ״ט) ונקבר בטרומפלדור. ילדיו לפי תדהר: חיים (ז״ל), מרים (אשת משה זיו), אברהם, אסתר (אשת ד״ר יעקב מיכלין), מתתיהו (בעל איילה קוקר) ומשה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת זליג אריה רבינוביץ, טרומפלדור",
+     "url": "https://gravez.me/en/deceased/522FA789-D6F2-4816-8A0F-B058B3D14AA9"
+    },
+    {
+     "title": "GraveZ, מצבת טובה רבינוביץ, טרומפלדור",
+     "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+    },
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    }
+   ],
+   "images": [
+    {
+     "file": "img/zelig-aryeh-rabinowitz-portrait.jpg",
+     "caption": "זליג אריה רבינוביץ",
+     "credit": "דיוקן ארכיוני. נולד בלידא ב־1875, נפטר בתל אביב ב־1939.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "file": "img/toiba-rabinowitz-1945-gravestone-gravez.jpg",
+     "caption": "מצבה כפולה של זליג אריה וטובה רבינוביץ בטרומפלדור",
+     "credit": "צילום מ־GraveZ. חלקה 42–43, אזור ב, שורה טו.",
+     "source": "https://gravez.me/en/deceased/522FA789-D6F2-4816-8A0F-B058B3D14AA9"
+    }
+   ]
+  },
+  {
+   "id": "toiba",
+   "name": "טובה (טויבה) רבינוביץ לבית לוי",
+   "sex": "f",
+   "living": false,
+   "birth": "1875",
+   "birthHebrew": null,
+   "death": "1945-04-11",
+   "deathHebrew": "כ״ח בניסן תש״ה",
+   "married": null,
+   "burial": "בית העלמין טרומפלדור, תל אביב, אזור ב, שורה טו, חלקה 43",
+   "parents": [
+    "chaimlevi"
+   ],
+   "spouses": [
+    "zeligaryeh"
+   ],
+   "children": [
+    "matit"
+   ],
+   "bio": "אמו של מתתיהו רבינוביץ ואשת זליג אריה. בת ר׳ חיים לוי, ילידת ירושלים (~1875–1876). על המצבה הכפולה בטרומפלדור: \"טובה רבינוביץ בת ר׳ חיים … לוי, ילידת ירושלים, אשה יראת ה׳ וצנועה, אם מסורה גדלה וחנכה ילדיה לאהבת העם והארץ… נפטרה כ״ח ניסן תש״ה בת ס״ט שנה לחייה\". נפטרה ב־10–11 באפריל 1945.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
+     "title": "GraveZ, מצבת טובה רבינוביץ, טרומפלדור",
+     "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+    },
+    {
+     "title": "ענף משפחת קוקר, דוח שליקט וערך יצחק נתיב, מאי 2017",
+     "url": null
+    }
+   ],
+   "images": [
+    {
+     "file": "img/toiba-rabinowitz-1945-gravestone-gravez.jpg",
+     "caption": "מצבת טובה רבינוביץ בטרומפלדור, תל אביב",
+     "credit": "צילום מ־GraveZ. על האבן: ילידת ירושלים, כ״ח ניסן תש״ה, בת ס״ט.",
+     "source": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+    }
+   ]
+  },
+  {
+   "id": "chaimlevi",
+   "name": "ר׳ חיים לוי",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "toiba"
+   ],
+   "bio": "אביה של טובה (טויבה) רבינוביץ. שמו נזכר על מצבת בתו בטרומפלדור.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת טובה רבינוביץ, טרומפלדור",
+     "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+    }
+   ]
+  },
+  {
    "id": "matit",
    "name": "מתתיהו רבינוביץ",
    "sex": "m",
@@ -1365,12 +1496,17 @@
    "deathHebrew": "י״ט בשבט תשמ״ח",
    "married": null,
    "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז׳, שורה יד/א, מקום 10",
-   "parents": [],
+   "parents": [
+    "zeligaryeh",
+    "toiba"
+   ],
    "spouses": [
     "ayala"
    ],
-   "children": [],
-   "bio": "בנם של זליג אריה וטובה. על מצבתו: \"ב״ר זליג אריה ז״ל, נפ׳ י״ט שבט תשמ״ח\".",
+   "children": [
+    "zeligrab"
+   ],
+   "bio": "בנם של זליג אריה וטובה רבינוביץ לבית לוי. על מצבתו: \"ב״ר זליג אריה ז״ל, נפ׳ י״ט שבט תשמ״ח\".",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1384,6 +1520,10 @@
      "url": "https://www.tidhar.tourolib.org/tidhar/view/2/668"
     },
     {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+    },
+    {
      "title": "GraveZ, מצבת מתתיהו רבינוביץ, סגולה",
      "url": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
     }
@@ -1394,6 +1534,34 @@
      "caption": "מצבת מתתיהו רבינוביץ בסגולה, פתח תקווה",
      "credit": "צילום מ־GraveZ. על האבן: ב״ר זליג אריה, י״ט שבט תשמ״ח.",
      "source": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
+    }
+   ]
+  },
+  {
+   "id": "zeligrab",
+   "name": "זליג רבינוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "2024-07-24",
+   "deathHebrew": "י״ח בתמוז תשפ״ד",
+   "married": null,
+   "burial": "בית העלמין החדש בחדרה, חלקה 46, שורה 4, מקום 10",
+   "parents": [
+    "ayala",
+    "matit"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של מתתיהו רבינוביץ ואיילה קוקר; נקרא על שם סבו זליג אריה. נפטר ב־24 ביולי 2024 ונקבר בבית העלמין החדש בחדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "GraveZ, מצבת זליג רבינוביץ, בית העלמין החדש בחדרה",
+     "url": "https://gravez.me/en/deceased/5DBF1175-D5D6-4D02-B92A-ECFFEA8B2744"
     }
    ]
   },
@@ -6597,6 +6765,22 @@
   {
    "title": "GraveZ, מצבת מתתיהו רבינוביץ, סגולה",
    "url": "https://gravez.me/en/deceased/D2D2DC74-1E7D-45B2-A608-43851CD6DF93"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+  },
+  {
+   "title": "GraveZ, מצבת זליג אריה רבינוביץ, טרומפלדור",
+   "url": "https://gravez.me/en/deceased/522FA789-D6F2-4816-8A0F-B058B3D14AA9"
+  },
+  {
+   "title": "GraveZ, מצבת טובה רבינוביץ, טרומפלדור",
+   "url": "https://gravez.me/en/deceased/B7C7436E-20FE-4091-8FE5-9B625231BF6E"
+  },
+  {
+   "title": "GraveZ, מצבת זליג רבינוביץ, בית העלמין החדש בחדרה",
+   "url": "https://gravez.me/en/deceased/5DBF1175-D5D6-4D02-B92A-ECFFEA8B2744"
   },
   {
    "title": "דואר היום, 24 בינואר 1935: אברהם צבי קוקר, החייט האירופי הראשון בירושלים",
