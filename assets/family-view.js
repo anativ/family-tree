@@ -78,8 +78,8 @@ function familyView(icon) {
             <div class="zoom">
               <button aria-label="הגדלה">+</button>
               <button aria-label="הקטנה">−</button>
-              <button id="fit" title="הצגת כל הענף" aria-label="הצגת כל הענף"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16M21 4v16M6 12h12M9 9l-3 3 3 3m6-6 3 3-3 3"/></svg></button>
-              <button title="מיקוד באדם שנבחר בגודל מקורי" aria-label="100% · מיקוד באדם שנבחר בגודל מקורי">100%</button>
+              <button id="fit" title="התאמה לכל העץ" aria-label="התאמה לכל העץ"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16M21 4v16M6 12h12M9 9l-3 3 3 3m6-6 3 3-3 3"/></svg></button>
+              <button title="גודל מלא ומיקוד באדם שנבחר" aria-label="100% · גודל מלא ומיקוד באדם שנבחר">100%</button>
             </div>
           </div>
         </div>

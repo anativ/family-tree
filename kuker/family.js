@@ -64,6 +64,104 @@
   ancestors('sarahseg');
   ancestors('eliyahuseganc');
   ancestors('gitelkramer');
+  // Spouses and children the ancestor walk never reached (for example Moshe's
+  // children, or Simcha's other wives) still need chart coordinates. Place them
+  // beside an already-laid-out relative without moving anyone who is already set.
+  // A final pass also catches anyone still missing coords so one gap cannot NaN
+  // the whole full-tree layout.
+  function fillGaps() {
+    const occupied = r => {
+      const spots = [];
+      for (const p of Object.values(people)) if (p.r === r && Number.isFinite(p.x)) spots.push(p.x);
+      return spots;
+    };
+    const freeX = (r, prefer) => {
+      const spots = occupied(r);
+      // Cards are ~0.9 units wide; keep a full unit free so neighbors do not overlap.
+      for (let i = 0; i < 240; i++) {
+        const trial = prefer + (i % 2 ? 1 : -1) * Math.ceil(i / 2);
+        if (!spots.some(x => Math.abs(x - trial) < 1)) return trial;
+      }
+      return prefer + 4;
+    };
+    const linkCouple = (a, b) => {
+      if (!families.some(([pair]) => pair.includes(a) && pair.includes(b))) families.push([[a, b], []]);
+    };
+    const linkChild = (parent, child) => {
+      const alone = families.find(([pair]) => pair.length === 1 && pair[0] === parent);
+      if (alone) {
+        if (!alone[1].includes(child)) alone[1].push(child);
+        return;
+      }
+      if (!families.some(([pair, kids]) => pair.includes(parent) && kids.includes(child))) {
+        families.push([[parent], [child]]);
+      }
+    };
+    for (let pass = 0; pass < 8; pass++) {
+      let added = 0;
+      for (const id of Object.keys(data)) {
+        if (!Number.isFinite(people[id]?.x) || !Number.isFinite(people[id]?.r)) continue;
+        for (const spouse of data[id].spouses) {
+          if (Number.isFinite(people[spouse]?.x)) continue;
+          Object.assign(people[spouse], {x: freeX(people[id].r, people[id].x + 1), r: people[id].r});
+          linkCouple(id, spouse);
+          added++;
+        }
+        data[id].children.forEach((child, index) => {
+          if (Number.isFinite(people[child]?.x)) return;
+          const r = people[id].r + 1;
+          Object.assign(people[child], {x: freeX(r, people[id].x + index * .8), r});
+          linkChild(id, child);
+          added++;
+        });
+        data[id].parents.forEach((parent, index) => {
+          if (Number.isFinite(people[parent]?.x)) return;
+          const r = people[id].r - 1;
+          Object.assign(people[parent], {x: freeX(r, people[id].x + index), r});
+          linkChild(parent, id);
+          added++;
+        });
+      }
+      if (!added) break;
+    }
+    // Last resort: anyone still without a place sits beside the nearest relative.
+    for (const id of Object.keys(people)) {
+      if (Number.isFinite(people[id]?.x) && Number.isFinite(people[id]?.r)) continue;
+      const rel = data[id];
+      const ref = [...(rel?.spouses || []), ...(rel?.parents || []), ...(rel?.children || [])]
+        .find(other => Number.isFinite(people[other]?.x) && Number.isFinite(people[other]?.r));
+      if (!ref) {
+        Object.assign(people[id], {x: freeX(0, 0), r: 0});
+        continue;
+      }
+      const sameGen = (rel.spouses || []).includes(ref);
+      const asParent = (rel.children || []).includes(ref);
+      const r = sameGen ? people[ref].r : asParent ? people[ref].r - 1 : people[ref].r + 1;
+      Object.assign(people[id], {x: freeX(r, people[ref].x + 1), r});
+      if (sameGen) linkCouple(id, ref);
+      else if (asParent) linkChild(id, ref);
+      else linkChild(ref, id);
+    }
+  }
+  fillGaps();
+  // Same-generation collisions (two spouses/siblings landing on one x) overlap on screen.
+  function resolveOverlaps(gap = 1) {
+    const byR = new Map();
+    for (const [id, p] of Object.entries(people)) {
+      if (!Number.isFinite(p.x) || !Number.isFinite(p.r)) continue;
+      (byR.get(p.r) ?? byR.set(p.r, []).get(p.r)).push({id, p});
+    }
+    for (const row of byR.values()) {
+      row.sort((a, b) => a.p.x - b.p.x || a.id.localeCompare(b.id));
+      for (let i = 1; i < row.length; i++) {
+        if (row[i].p.x - row[i - 1].p.x < gap) {
+          const delta = gap - (row[i].p.x - row[i - 1].p.x);
+          for (let j = i; j < row.length; j++) row[j].p.x += delta;
+        }
+      }
+    }
+  }
+  resolveOverlaps();
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],

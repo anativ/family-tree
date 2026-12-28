@@ -88,7 +88,7 @@ const TreeUI = (() => {
     const view = get('wrap');
     enableDrag(view);
     view.setAttribute('tabindex','0');
-    view.setAttribute('aria-label','עץ המשפחה. אפשר לגרור את העץ או לגלול בו.');
+    view.setAttribute('aria-label','עץ המשפחה. אפשר לגרור, לגלול, או לשנות גודל עם הכפתורים למטה.');
   });
   return {search};
 })();
