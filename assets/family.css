@@ -286,6 +286,9 @@ h3[tabindex]:focus { outline: none }
 /* The full tree scrolls independently of its controls. */
 #overview { display: grid; height: 100%; grid-template-columns: minmax(0,1fr); grid-template-rows: minmax(0,1fr) auto }
 #wrap {
+  display: flex;
+  justify-content: safe center;
+  align-items: safe center;
   overflow: auto;
   direction: ltr;
   overscroll-behavior: contain;
@@ -299,8 +302,9 @@ h3[tabindex]:focus { outline: none }
 }
 #wrap:active { cursor: grabbing }
 #wrap:focus-visible { outline-offset: -3px }
-/* No margin:auto — auto margins on an oversized child clip one side from scrolling. */
-#tree { position: relative; margin: 0 }
+/* safe center centers a small tree; when the tree is larger, it starts at the
+   origin so every side stays reachable by scrolling (unlike margin:auto). */
+#tree { position: relative; margin: 0; flex: 0 0 auto }
 #tree .person { position: absolute; width: var(--full-width); height: var(--full-height); display: grid; grid-template-columns: 40px 1fr; align-content: center; justify-items: start; direction: rtl; gap: 2px 8px; padding: 6px 9px; text-align: start; font-size: 16px }
 #tree .avatar { grid-row: 1/3; width: 40px; margin: 0 }
 #tree small { font-size: 13px }

@@ -144,6 +144,24 @@
     }
   }
   fillGaps();
+  // Same-generation collisions (two spouses/siblings landing on one x) overlap on screen.
+  function resolveOverlaps(gap = 1) {
+    const byR = new Map();
+    for (const [id, p] of Object.entries(people)) {
+      if (!Number.isFinite(p.x) || !Number.isFinite(p.r)) continue;
+      (byR.get(p.r) ?? byR.set(p.r, []).get(p.r)).push({id, p});
+    }
+    for (const row of byR.values()) {
+      row.sort((a, b) => a.p.x - b.p.x || a.id.localeCompare(b.id));
+      for (let i = 1; i < row.length; i++) {
+        if (row[i].p.x - row[i - 1].p.x < gap) {
+          const delta = gap - (row[i].p.x - row[i - 1].p.x);
+          for (let j = i; j < row.length; j++) row[j].p.x += delta;
+        }
+      }
+    }
+  }
+  resolveOverlaps();
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],

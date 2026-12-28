@@ -294,6 +294,8 @@ function FamilyTree(DATA,options) {
     const narrow = phone.matches;
     const width = narrow ? 108 : 188;
     const unit = narrow ? 124 : 210;
+    // Keep one full column between neighbors so cards (≈0.9 units wide) never overlap.
+    untangleChart(N, E, 1);
     const height = (narrow ? 126 : 96) + (options.showRoles && me.value ? 28 : 0);
     const step = Math.max(162,height+34);
     rowStep = step;
@@ -336,6 +338,36 @@ function FamilyTree(DATA,options) {
     if (outside.length) console.warn('Family tree cards outside the scrollable canvas:', outside.join(', '));
     if (options.charts) one('.key').textContent = options.charts[chartKey].title;
     refreshNavigatorMap(width, height);
+  }
+  // Push same-generation nodes apart in chart units, and remap edge endpoints so
+  // connectors follow. Relatives stay in order; only the crowded axis is stretched.
+  function untangleChart(N, E, gap) {
+    const before = new Map(N.map(n => [n.id, +n.x]));
+    const byG = new Map();
+    for (const n of N) (byG.get(n.g) ?? byG.set(n.g, []).get(n.g)).push(n);
+    for (const row of byG.values()) {
+      row.sort((a, b) => a.x - b.x || a.id.localeCompare(b.id));
+      for (let i = 1; i < row.length; i++) {
+        if (row[i].x - row[i - 1].x < gap) {
+          const delta = gap - (row[i].x - row[i - 1].x);
+          for (let j = i; j < row.length; j++) row[j].x += delta;
+        }
+      }
+    }
+    const after = new Map(N.map(n => [n.id, +n.x]));
+    const mapXs = (xs, g) => {
+      const used = new Set();
+      return xs.map(oldX => {
+        const match = N.find(n => n.g === g && !used.has(n.id) && Math.abs(before.get(n.id) - oldX) < 1e-6);
+        if (!match) return oldX;
+        used.add(match.id);
+        return after.get(match.id);
+      });
+    };
+    for (const e of E) {
+      e.xs = mapXs(e.xs, e.g);
+      e.ks = mapXs(e.ks, e.g + 1);
+    }
   }
   // Keep the scrollable canvas large enough for every card, with padding on all sides.
   // Read style.left/top — not offset* — because ensureLayout often runs while #overview
