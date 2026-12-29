@@ -208,6 +208,7 @@ const ROUTES = {
   natalia_dain: 'chisinau 1950',
   leahd: 'chisinau 1955, floresti 1981',
   shulp: 'vertiujeni 1948, floresti 1981',
+  leonid: 'floresti 1965',
  },
  'kuker': {
   moshe: 'delatyn *?1815', heifetz: 'slutsk ?1835',
