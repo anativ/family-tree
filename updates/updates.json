@@ -64,6 +64,73 @@
   ],
   "updates": [
     {
+      "id": "2026-12-29-dain-meir-hava-graves-jowbr",
+      "discoveredAt": "2026-12-29T08:00:00+02:00",
+      "discoveredAtDisplay": "29 בדצמבר 2026, 08:00 (שעון ישראל)",
+      "title": "מצבות מאיר וחווה דאין בקישינב",
+      "summary": "אומתו מצבות מאיר וחווה דאין בבית העלמין היהודי בקישינב (רחוב מילאנו 1, סקטור 5) לפי JewishGen JOWBR, כולל מספרי חלקות וצילומים. תוקנו שמות קלרה קארק על מצבת חווה, נוסח האזכור של יפים ונסטיה, וקשר הסב חסקל קוגן.",
+      "branches": [
+        "דאין־קוגן"
+      ],
+      "items": [
+        {
+          "what": "מאיר (מירון קרלוביץ׳) דאין נפטר ב־8 ביולי 1963 ונקבר בבית העלמין היהודי בקישינב, סקטור 5, חלקה 0952 (JOWBR 050952). על המצבה: 21.VIII.1882 — 8.VII.1963; תאריך הלידה הוא 8 באוגוסט 1882 לפי הלוח הישן, ו־21 באוגוסט על המצבה הוא כנראה המרה ללוח החדש.",
+          "person": "מאיר דאין",
+          "branch": "דאין־קוגן",
+          "kind": "photo",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת מאיר דאין",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058719"
+            }
+          ]
+        },
+        {
+          "what": "אומתה קבורת חווה (אווה חריטונובנה) דאין לבית חרץ בבית העלמין היהודי בקישינב, סקטור 5, חלקה 0721 (JOWBR 050721). בצילום מצבתה נראית מצבת מאיר לצדה ומעט מאחוריה.",
+          "person": "חווה דאין",
+          "branch": "דאין־קוגן",
+          "kind": "photo",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת חווה דאין",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058707"
+            }
+          ]
+        },
+        {
+          "what": "לפי המצבה עצמה, שם המשפחה של אידה, מירון וקלרה הוא קארק (КАРК); בתעתיק המשפחתי באנגלית נרשמו Karż ו־Clarissa.",
+          "person": "חווה דאין / יפים חרץ / נסטיה חרץ",
+          "branch": "דאין־קוגן",
+          "kind": "note",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת חווה דאין",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0058707"
+            }
+          ]
+        },
+        {
+          "what": "תוקנו כמה ניסוחים בביוגרפיות של יפים חרץ, נסטיה חרץ וחסקל קוגן.",
+          "person": "יפים חרץ / נסטיה חרץ / חסקל קוגן",
+          "branch": "דאין־קוגן",
+          "kind": "note",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-caspi-goodman-gazit-ida-yv968019",
       "discoveredAt": "2026-12-28T23:32:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 23:32 (שעון ישראל)",
