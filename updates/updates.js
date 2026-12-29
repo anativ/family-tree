@@ -68,6 +68,7 @@
       <div class="outreach-body">
         <h4>למה פנינו / מה ביקשנו</h4>
         <p>${escape(item.why)}</p>
+        ${item.reply ? `<h4>תשובה</h4><p>${escape(item.reply)}</p>` : ''}
       </div>
     </article>`;
 
