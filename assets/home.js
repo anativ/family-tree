@@ -132,12 +132,27 @@
       })
       .catch(() => {});
   }
+  const questionsMeta = document.getElementById('home-questions-meta');
+  if (questionsMeta && location.protocol !== 'file:') {
+    fetch('questions/questions.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        const open = (data?.groups || []).flatMap(g =>
+          (g.questions || []).filter(q => (q.status || 'open') !== 'answered'));
+        if (!open.length) return;
+        questionsMeta.textContent = open.length === 1
+          ? 'שאלה פתוחה אחת לפי משפחה'
+          : `${open.length} שאלות פתוחות לפי משפחה`;
+      })
+      .catch(() => {});
+  }
 
   if (location.protocol === 'file:') {
     // Local files cannot fetch JSON in most browsers. Each tree still works offline.
     search.hidden = true;
     if (updatesMeta) updatesMeta.textContent = 'יומן הממצאים המאומתים';
     if (findingsMeta) findingsMeta.textContent = 'מסמכים, תצלומים וקישורים שלא שייכים לאדם אחד';
+    if (questionsMeta) questionsMeta.textContent = 'מה עוד לא יודעים — לפי משפחה';
   } else {
     load().then(() => { loading = false; render(); });
   }
