@@ -238,7 +238,7 @@ const ROUTES = {
   shifra: 'kaluszyn ?1899, lukow ?1910, jerusalem 1933', machla: 'kaluszyn *1904, lukow ?1910, jerusalem 1933',
   hn: 'kaluszyn 1899, warsaw *~1907, lukow ?1915, trieste 1932, jaffa 1932, jerusalem ?1933',
   zila: 'lukow ~1902, constanta 1935, haifa 1935, jerusalem ~1935',
-  pnina: 'lukow 1919, constanta 1935, haifa 1935, jerusalem ~1935, beersheva *?1965',
+  pnina: 'lukow 1919, warsaw 1935, constanta 1935, haifa 1935, jerusalem ~1935, beersheva *?1965',
   b1: 'lukow *?1918', b2: 'lukow *?1924',
   klein: 'kaluszyn 1888, warsaw ?1910', gitel: 'lukow *~1890, warsaw ?1910', pbaum: 'warsaw *?1918',
   kbenz: 'warsaw 1914, minskmaz ?1938', kdvora: 'minskmaz 1912, treblinka 1942', krivka: 'warsaw 1922, treblinka 1943',
