@@ -64,6 +64,48 @@
   ],
   "updates": [
     {
+      "id": "2026-12-29-dain-feiga-grave-jowbr",
+      "discoveredAt": "2026-12-29T08:16:00+02:00",
+      "discoveredAtDisplay": "29 בדצמבר 2026, 08:16 (שעון ישראל)",
+      "title": "מצבת פייגה קוגן בבית העלמין דוינה",
+      "summary": "אומתה מצבת פייגה שולימובנה קוגן בבית העלמין דוינה (סנט לזר) בקישינב, חלקה 179-2-11, לפי JewishGen JOWBR, כולל צילום המצבה עם דיוקנה. תאריך הלידה בתעודה נשאר 20 ביוני 1912; על המצבה כתוב 24 ביוני 1912.",
+      "branches": [
+        "דאין־קוגן"
+      ],
+      "items": [
+        {
+          "what": "פייגה שולימובנה קוגן נקברה בבית העלמין דוינה (סנט לזר), רחוב דוינה 189 בקישינב, חלקה 179-2-11 (רובע 179, שורה 2, קבר 11). על המצבה: КОГАН / Фейга / Шулимовна / 24.VI.1912 · 24.V.1992 / Любимой маме от детей и внуков.",
+          "person": "פייגה קוגן",
+          "branch": "דאין־קוגן",
+          "kind": "photo",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת פייגה קוגן",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0053042"
+            }
+          ]
+        },
+        {
+          "what": "תאריך הלידה נשאר 20 ביוני 1912 לפי תעודת הלידה; על המצבה מופיע 24 ביוני 1912.",
+          "person": "פייגה קוגן",
+          "branch": "דאין־קוגן",
+          "kind": "note",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת פייגה קוגן",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0053042"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-dain-meir-hava-graves-jowbr",
       "discoveredAt": "2026-12-29T08:00:00+02:00",
       "discoveredAtDisplay": "29 בדצמבר 2026, 08:00 (שעון ישראל)",
