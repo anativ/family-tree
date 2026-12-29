@@ -80,6 +80,67 @@
   ],
   "updates": [
     {
+      "id": "2026-12-29-dain-elkif-grave-pinkhas",
+      "discoveredAt": "2026-12-29T11:26:00+02:00",
+      "discoveredAtDisplay": "29 בדצמבר 2026, 11:26 (שעון ישראל)",
+      "title": "מצבת אלקי פיגיס בפלורשטי ואביה פנחס",
+      "summary": "אומתה מצבת אלקי (עלקע) פיגיס בבית העלמין היהודי בפלורשטי, חלקה 112 (1896–1971), לפי JewishGen JOWBR. נכדה שולים זיהה את הקבר. על המצבה נכתב עלקע בת פנחס פייגוס; נוסף לעץ אביה פנחס ראוימישר.",
+      "branches": [
+        "דאין־קוגן",
+        "פיגיס"
+      ],
+      "items": [
+        {
+          "what": "אלקי (עלקע) פיגיס נולדה ב־1896 ונפטרה ב־1971. נקברה בבית העלמין היהודי בפלורשטי, חלקה 112. על המצבה: עלקע בת פנחס פייגוס; שם המשפחה על האבן מאוית פייגוס, וב־JOWBR הוא רשום כ־PAYGUS. ברוסית: Дорогой, любимой матери, бабушке и тёте от вечно скорбящих детей, внуков и племянниц. נכדה שולים זיהה את הקבר בדצמבר 2026.",
+          "person": "אלקי פיגיס",
+          "branch": "פיגיס",
+          "kind": "photo",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת אלקי (עלקע) פיגיס, פלורשטי",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0020091"
+            },
+            {
+              "title": "פרטים שמסר שולים פיגיס בכתב, דצמבר 2026"
+            }
+          ]
+        },
+        {
+          "what": "נוסף לעץ אביה של אלקי: פנחס ראוימישר. שמו ידוע רק ממצבת בתו; שולים אישר את זיהוי הקבר אך אינו יודע אם אביה נקרא פנחס. שם המשפחה הוסק משם נעוריה של אלקי.",
+          "person": "פנחס ראוימישר",
+          "branch": "פיגיס",
+          "kind": "person",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "JewishGen JOWBR — מצבת אלקי (עלקע) פיגיס, פלורשטי",
+              "url": "https://www.jewishgen.org/databases/cemetery/jowbr_2.php?rec=J_BESSARAB_0020091"
+            }
+          ]
+        },
+        {
+          "what": "השערה לא מבוססת: שם הנעורים ראוימישר הוא כנראה רוימישר (Roymisher), המופיע במפקדי בסרביה בעיקר בדומברובני.",
+          "person": "אלקי פיגיס",
+          "branch": "פיגיס",
+          "kind": "note",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "שמות במפקדי בסרביה",
+              "url": "https://www.jewishgen.org/bessarabia/files/databases/AllBessarabiaRevListSurnames.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-dain-feigis-goldenberg-parents",
       "discoveredAt": "2026-12-29T10:58:00+02:00",
       "discoveredAtDisplay": "29 בדצמבר 2026, 10:58 (שעון ישראל)",
