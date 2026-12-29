@@ -47,7 +47,8 @@ const archiveHomeLink = `<a class="home-button" href="../index.html">
     // Video, presentation, updates and findings pages have no family download target.
     const media = document.body.classList.contains('media');
     const catalog = document.body.classList.contains('updates-page')
-      || document.body.classList.contains('findings-page');
+      || document.body.classList.contains('findings-page')
+      || document.body.classList.contains('questions-page');
     const contents = home ? '' : media ? archiveHomeLink : `
       ${archiveHomeLink}
       <details class="chapters">
