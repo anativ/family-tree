@@ -211,7 +211,7 @@ const ROUTES = {
   shulp: 'vertiujeni 1948, floresti 1981',
   leonid: 'vertiujeni ?1923, floresti 1965',
   moshef: 'vertiujeni ?1920',
-  elkif: 'vertiujeni ?1920',
+  elkif: 'vertiujeni ?1920, floresti 1971',
   yitzchakg: 'kalarash ?1920',
   bruchag: 'kalarash ?1920',
   rahel: 'kalarash *?1923',
