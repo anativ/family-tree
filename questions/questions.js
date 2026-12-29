@@ -60,12 +60,21 @@
     </div>`;
   };
 
+  const answerHtml = q => {
+    if (!q.answer) return '';
+    return `<div class="answer-block">
+      <h4>תשובה</h4>
+      <p class="answer">${escape(q.answer)}</p>
+    </div>`;
+  };
+
   const questionHtml = q => `
     <article class="question-card" id="${escape(q.id)}" data-status="${escape(q.status || 'open')}">
       <header>
         <h3>${escape(q.question)}</h3>
       </header>
       ${q.context ? `<p class="context">${escape(q.context)}</p>` : ''}
+      ${answerHtml(q)}
       ${peopleHtml(q.people)}
       ${imagesHtml(q.images)}
       ${sourcesHtml(q.sources)}
@@ -91,6 +100,7 @@
     group.side,
     q.question,
     q.context,
+    q.answer,
     ...(q.people || []).map(p => p.name),
     ...(q.sources || []).map(s => s.title)
   ].filter(Boolean).join(' ').toLowerCase();
