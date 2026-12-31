@@ -48,12 +48,23 @@
 
 בכל רשומה: כותרת, תיאור, תמונה אופציונלית, מקור עם קישור, ואיך נמצא (כולל ציטוט).
 
-## סרטונים ומצגות
+## סרטונים, מצגות והקלטות
 
-[`hagai/`](hagai/): סרטון ומצגת על השושלת של חגי נתיב, https://anativ.github.io/family-tree/hagai/. האזור ״סרטונים ומצגות״ בעמוד הבית מקשר אליהם.
+[`hagai/`](hagai/): סרטון ומצגת על השושלת של חגי נתיב, https://anativ.github.io/family-tree/hagai/. האזור ״סרטונים, מצגות והקלטות״ בעמוד הבית מקשר אליהם.
 
 - `hagai/index.html`: העמוד, כולל השקופיות עצמן. ההרחבה לכל שקופית נמצאת בתגית `aside`
 - `hagai/slides.css`: עיצוב השקופיות, `hagai/hagai.css` ו־`hagai/hagai.js`: עיצוב העמוד והמעבר בין השקופיות
+
+[`aharon-bromberg/`](aharon-bromberg/): אהרון לייב ברומברג מספר לנכדתו רינת ברומברג את סיפור בריחתו מוורשה, הקלטה ותמליל, https://anativ.github.io/family-tree/aharon-bromberg/. התמליל מתקדם יחד עם השמע, ולחיצה על משפט מנגנת אותו.
+
+- `aharon-bromberg/transcript.txt`: התמליל, עם הזמן של כל משפט בהקלטה. המבנה מוסבר בראש הקובץ
+- `aharon-bromberg/build.js`: אחרי שינוי ב־`transcript.txt` מריצים `node aharon-bromberg/build.js`. הוא מעדכן את התמליל ב־`index.html` וכותב מחדש את `transcript.md` ואת `transcript.pdf`. ל־PDF צריך Google Chrome או Chromium
+- `aharon-bromberg/index.html`: העמוד. את הקטעים שבין `<!-- build:… -->` ל־`<!-- /build:… -->` כותב `build.js`, ואת השאר עורכים ישירות
+- `aharon-bromberg/recording.css` ו־`aharon-bromberg/recording.js`: העיצוב, הנגן והמעקב של התמליל אחרי השמע
+- `aharon-bromberg/aharon-bromberg.mp3`: ההקלטה אחרי ניקוי רעשים, בלי השקט שהיה בתחילתה
+- `aharon-bromberg/img/poster.jpg`: התמונה של הכרטיס בעמוד הבית ושל הקישור כשמשתפים אותו
+
+השרת `python3 -m http.server` לא תומך בבקשות טווח, ולכן בבדיקה מקומית איתו אי אפשר לקפוץ למקום אחר בהקלטה. ב־GitHub Pages זה עובד.
 
 ## הקבצים
 
