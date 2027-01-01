@@ -1099,13 +1099,22 @@
    "spouses": [
     "ruchulr"
    ],
+   "children": [
+    "mosheulr",
+    "tolaulr",
+    "adamulr"
+   ],
    "stories": [
-    "בנם של משה וננה לבית גרוביץ. נישא ב־31 בינואר 1907 בוורשה לרוחלה גולדה ברומברג."
+    "בנם של משה וננה לבית גרוביץ. נישא ב־31 בינואר 1907 בוורשה לרוחלה גולדה ברומברג. בדפי העד שמסר בנו שמו הרש."
    ],
    "sources": [
     {
      "title": "JRI-Poland, ורשה רובע IV, נישואין 1907 רשומה מס׳ 32",
      "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=72/200/0/-/66&jpgpage=17"
+    },
+    {
+     "title": "יד ושם: דף עד על רוחלה גולדה אולריך לבית ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/1809467"
     }
    ]
   },
@@ -1114,6 +1123,11 @@
    "name": "רוחלה גולדה אולריך לבית ברומברג",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
+   "birth": "1885",
+   "birthPlace": "אוסטרוב",
+   "death": "1943",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
     "dan",
@@ -1122,13 +1136,22 @@
    "spouses": [
     "gershulr"
    ],
+   "children": [
+    "mosheulr",
+    "tolaulr",
+    "adamulr"
+   ],
    "stories": [
-    "בת דן אריה ומאלה מרים ברומברג. נישאה ב־31 בינואר 1907 בוורשה לגרש אולריך."
+    "בת דן אריה ומאלה מרים ברומברג. נישאה ב־31 בינואר 1907 בוורשה לגרש אולריך. לפי דף העד שמסר בנה, נולדה ב־1885 באוסטרוב ונספתה בוורשה ב־1943. בדף שם בעלה הוא הרש."
    ],
    "sources": [
     {
      "title": "JRI-Poland, ורשה רובע IV, נישואין 1907 רשומה מס׳ 32",
      "url": "https://legacy.jri-poland.org/databases/psa_image2.php?urldir=72/200/0/-/66&jpgpage=17"
+    },
+    {
+     "title": "יד ושם: דף עד על רוחלה גולדה אולריך לבית ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/1809467"
     }
    ]
   },
@@ -2529,6 +2552,10 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: כרטסת תושבי ביאלה פודלסקה: ראובן דוד קנטור",
+     "url": "https://collections.yadvashem.org/en/names/10975227"
     }
    ]
   },
@@ -2560,8 +2587,9 @@
    "name": "רובין־דוד קנטור",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
-   "birth": "1889 או 1891",
+   "birth": "15 בנובמבר 1889",
    "fate": "murdered in the Holocaust",
+   "lived": "ביאלה פודלסקה",
    "inOriginalTree": false,
    "parents": [
     "tova",
@@ -2576,21 +2604,31 @@
     "raff"
    ],
    "stories": [
-    "הבכור מבין שלושת האחים קנטור. נספה עם בתו שפרה ובנו רפאל־פישל. גורלם של אשתו ושל בנו חנוך לא ידוע."
+    "הבכור מבין שלושת האחים קנטור. היה סוחר בביאלה פודלסקה וגר ברחוב גרבנובסקה 2.",
+    "לפי כרטסת העיר גורש ב־26 בספטמבר 1942 לגטו מיינדזיז׳ץ עם בתו שפרה ובנו רפאל־פישל. דף עד של מכר כותב שנרצח בטרבלינקה ב־1942. גם אשתו נספתה. גורלו של הבן חנוך לא ידוע."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: כרטסת תושבי ביאלה פודלסקה: ראובן דוד קנטור",
+     "url": "https://collections.yadvashem.org/en/names/10975227"
+    },
+    {
+     "title": "יד ושם: דף עד על דוד קנטור",
+     "url": "https://collections.yadvashem.org/en/names/13842615"
     }
    ]
   },
   {
    "id": "bfr",
-   "name": "ביילה־פריידלה לבית זוסמן",
+   "name": "ביילה־פריידלה קנטור לבית זוסמן",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1891",
-   "fate": "unknown",
+   "fate": "murdered in the Holocaust",
+   "lived": "ביאלה פודלסקה",
    "inOriginalTree": false,
    "spouses": [
     "rdk"
@@ -2600,9 +2638,16 @@
     "hen",
     "raff"
    ],
+   "stories": [
+    "אשתו של רובין־דוד קנטור. דף עד ביד ושם על אשתו של דוד קנטור מביאלה פודלסקה, לבית זוסמן, קובע שנרצחה בשואה. השם הפרטי חסר בדף."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על אשתו של דוד קנטור, לבית זוסמן",
+     "url": "https://collections.yadvashem.org/en/names/5576084"
     }
    ]
   },
@@ -2611,16 +2656,28 @@
    "name": "שפרה קנטור",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
-   "birth": "1913",
+   "birth": "19 באוקטובר 1913",
+   "birthPlace": "ביאלה פודלסקה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
     "rdk",
     "bfr"
    ],
+   "stories": [
+    "קוסמטיקאית. בבית קראו לה סלקה. לפי כרטסת העיר גורשה עם אביה ואחיה לגטו מיינדזיז׳ץ ב־26 בספטמבר 1942. דף עד של מכר כותב שנספתה בביאלה פודלסקה ב־1942."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: כרטסת תושבי ביאלה פודלסקה: שפרה קנטור",
+     "url": "https://collections.yadvashem.org/en/names/10975235"
+    },
+    {
+     "title": "יד ושם: דף עד על שפרה קנטור",
+     "url": "https://collections.yadvashem.org/en/names/13842427"
     }
    ]
   },
@@ -2650,7 +2707,8 @@
    "name": "רפאל־פישל קנטור",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
-   "birth": "1922",
+   "birth": "23 באפריל 1922",
+   "birthPlace": "ביאלה פודלסקה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
@@ -2658,11 +2716,20 @@
     "bfr"
    ],
    "stories": [
-    "אחד משלושה בני דודים בשם רפאל שנולדו ב־1922–1923, כל אחד לאח אחר. כנראה כולם נקראו על שם אותו קרוב שנפטר. הוא נספה, והשניים האחרים שרדו."
+    "אחד משלושה בני דודים בשם רפאל שנולדו ב־1922–1923, כל אחד לאח אחר. כנראה כולם נקראו על שם אותו קרוב שנפטר. הוא נספה, והשניים האחרים שרדו.",
+    "היה תלמיד תיכון. לפי כרטסת העיר גורש לגטו מיינדזיז׳ץ ב־26 בספטמבר 1942, ולפי דף עד של חבר נספה ב־1942 במחנה גולומב."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: כרטסת תושבי ביאלה פודלסקה: רפאל פישל קנטור",
+     "url": "https://collections.yadvashem.org/en/names/10975255"
+    },
+    {
+     "title": "יד ושם: דף עד על פישל קנטור",
+     "url": "https://collections.yadvashem.org/en/names/13843268"
     }
    ]
   },
@@ -2764,7 +2831,11 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1896",
+   "birthPlace": "שדלץ (Siedlce)",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "צ׳נסטוחובה",
    "inOriginalTree": false,
    "parents": [
     "tova",
@@ -2784,17 +2855,28 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על טוביה קנטור",
+     "url": "https://collections.yadvashem.org/en/names/3995666"
     }
    ]
   },
   {
    "id": "chp",
-   "name": "חוה לבית פרייז׳רוביץ׳",
+   "name": "חוה קנטור לבית פרייז׳רוביץ׳",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1900",
+   "birthPlace": "צ׳נסטוחובה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "צ׳נסטוחובה",
    "inOriginalTree": false,
+   "parents": [
+    "efraimprez"
+   ],
    "spouses": [
     "tow"
    ],
@@ -2803,9 +2885,16 @@
     "shlk",
     "rivk"
    ],
+   "stories": [
+    "אמם של רפאל (ריי), שלמה ורבקה. ילידת צ׳נסטוחובה, בתו של אפרים. נרצחה בטרבלינקה עם בעלה."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על חוה קנטור לבית פרייז׳רוביץ׳",
+     "url": "https://collections.yadvashem.org/en/names/3995667"
     }
    ]
   },
@@ -2901,7 +2990,10 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1874",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": true,
    "parents": [
     "ee",
@@ -2922,11 +3014,24 @@
    ],
    "stories": [
     "אם לשמונה. היא ושבעה מילדיה נספו, ורק אלימלך נותר.",
-    "בתה לאה נישאה לבערל, אחיה של אתל."
+    "בתה לאה נישאה לבערל, אחיה של אתל.",
+    "לפי ספר הזיכרון של רמברטוב נרצחה בטרבלינקה בז׳ באלול תש״ב, עם שאר יהודי העיירה."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: אטל פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15301656"
     }
    ]
   },
@@ -2938,6 +3043,7 @@
    "birth": "1877 בערך",
    "death": "31 באוקטובר 1936",
    "deathPlace": "פולין",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "spouses": [
     "etel"
@@ -2953,11 +3059,34 @@
     "mof"
    ],
    "stories": [
-    "נפטר שלוש שנים לפני המלחמה."
+    "נפטר שלוש שנים לפני המלחמה.",
+    "סוחר עצים וראש קהילת רמברטוב. ספר הזיכרון מתאר אותו כאיש יודע ספר ושתקן, שביתו ברחוב הראשי היה פתוח לכולם, ומספר שמת מהתקף לב בשבת לפנות בוקר."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/henech-finkelstein.jpg",
+     "caption": "ר׳ הענעך פינקלשטיין",
+     "credit": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105. סריקה באוסף מרכז הספר היידי.",
+     "source": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "file": "img/finkelstein-family.jpg",
+     "caption": "בית פינקלשטיין מרמברטוב. שמות המצולמים לא נרשמו בספר.",
+     "credit": "ספר הזיכרון לרמברטוב, 1974, דף ההנצחה של המשפחה.",
+     "source": "https://archive.org/details/nybc313961/page/n22/mode/1up"
     }
    ]
   },
@@ -2967,7 +3096,10 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1897 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
@@ -2979,6 +3111,18 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: צביה פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298418"
     }
    ]
   },
@@ -2988,7 +3132,10 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1900 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
@@ -3006,6 +3153,18 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: לאה ברומברג לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298419"
     }
    ]
   },
@@ -3022,7 +3181,8 @@
     "berl"
    ],
    "stories": [
-    "שמו לא ידוע. היה בן שנה בערך בפרוץ המלחמה."
+    "שמו לא ידוע. היה בן שנה בערך בפרוץ המלחמה.",
+    "דף ההנצחה של הדוד אלימלך מונה בין הנרצחים את בערל ואת האחיות ״ומשפחותיהם״, ולכן כנראה נספה עם הוריו. הוא לא נזכר במפורש."
    ],
    "sources": [
     {
@@ -3036,15 +3196,37 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1902 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
     "enf"
    ],
+   "stories": [
+    "היה חבר ״הפועל המזרחי״ ברמברטוב. נרצח בטרבלינקה עם אמו ואחיו."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: אברהם פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298413"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974, עמ׳ 382: אברהם, יהושע ושכנא פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n401/mode/1up"
     }
    ]
   },
@@ -3120,7 +3302,10 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1906 בערך",
+   "death": "1943",
+   "deathPlace": "מיידאנק",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
@@ -3130,17 +3315,31 @@
     "yehu"
    ],
    "stories": [
-    "לפי מסמכי המשפחה, אשתו יהודית נפטרה ב־1991."
+    "לפי מסמכי המשפחה, אשתו יהודית נפטרה ב־1991.",
+    "קבלן בניין וחבר ״הפועל המזרחי״. ברח מזרחה ב־1939 והבריח את עצמו בחזרה לרמברטוב.",
+    "מקום מותו שנוי במחלוקת. אלמנתו, גיסתו ועמ׳ 382 בספר הזיכרון כותבים מיידאנק, והדפים נותנים את השנה 1943. עמ׳ 106 באותו ספר מונה אותו עם הנרצחים בטרבלינקה ב־20 באוגוסט 1942."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974, עמ׳ 382: אברהם, יהושע ושכנא פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n401/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "יד ושם: יהושע פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298415"
     }
    ]
   },
   {
    "id": "yehu",
-   "name": "יהודית",
+   "name": "יהודית פינקלשטיין לבית ינובסקי",
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1919",
@@ -3152,6 +3351,10 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: יהושע פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298415"
     }
    ]
   },
@@ -3161,15 +3364,33 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "female",
    "birth": "1911 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
     "enf"
    ],
+   "stories": [
+    "נרצחה בטרבלינקה עם אמה ואחיה."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: פייגה פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298417"
     }
    ]
   },
@@ -3179,15 +3400,37 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1917 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
     "enf"
    ],
+   "stories": [
+    "ניגן בתזמורת ״המזרחי״ ברמברטוב. ב־1939 ברח לביאליסטוק וחזר. נרצח בטרבלינקה עם אמו ואחיו."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: שכנא פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298414"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974, עמ׳ 382: אברהם, יהושע ושכנא פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n401/mode/1up"
     }
    ]
   },
@@ -3197,15 +3440,33 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1920 בערך",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": false,
    "parents": [
     "etel",
     "enf"
    ],
+   "stories": [
+    "בבית קראו לו מאניעק. ב־1939 ברח לביאליסטוק וחזר. נרצח בטרבלינקה עם אמו ואחיו."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של בית פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+    },
+    {
+     "title": "יד ושם: משה פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/15298416"
     }
    ]
   },
@@ -3355,7 +3616,7 @@
    ],
    "stories": [
     "נפטרה כארבעה עשר חודשים אחרי בעלה. בנה הבכור אהרון לייב נושא את שמו של סבה, אהרון לייב פיזיץ.",
-    "בתם של אליעזר שיין וחסיה לבית פיזיץ, לפי Geni. בזיכרונות המשפחה נזכר גם שם האב ישראל מרדכי; על מצבתה כתוב שהיא בת ר׳ ישראל, והדבר תומך בזיכרון המשפחה. נולדה ב־1880 ונפטרה ב־8 בנובמבר 1937 ממחלת הסרטן, בת 57."
+    "בתם של ישראל מרדכי שיין וחסיה לבית פיזיץ. על מצבתה כתוב שהיא בת ר׳ ישראל. ב־Geni שם האב הוא אליעזר, אבל דפי עד על אחיותיה ביד ושם כותבים ישראל מרדכי, כמו שזוכרת המשפחה. נולדה ב־1880 ונפטרה ב־8 בנובמבר 1937 ממחלת הסרטן, בת 57."
    ],
    "sources": [
     {
@@ -4009,11 +4270,16 @@
     "nis"
    ],
    "stories": [
-    "נושא את אותו שם כמו חותנו. לפי מקור אחד גורלו לא ידוע, ולפי אחר נספה בשואה עם משפחתו."
+    "נושא את אותו שם כמו חותנו. לפי מקור אחד גורלו לא ידוע, ולפי אחר נספה בשואה עם משפחתו.",
+    "בדף ביד ושם נרשם כניצול (survived), והדף אינו אומר מי מסר את המידע. לכן הגורל עדיין לא ברור."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף על חיים חרי",
+     "url": "https://collections.yadvashem.org/en/names/5593059"
     }
    ]
   },
@@ -4079,6 +4345,7 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1906",
+   "birthPlace": "ורשה",
    "death": "1942",
    "deathPlace": "סיביר",
    "inOriginalTree": false,
@@ -4090,7 +4357,8 @@
    ],
    "stories": [
     "מת בסיביר ב־1942, כשבתו הייתה פעוטה.",
-    "עבד במחסן במחנה סמנובקה. לקח הביתה חופן חיטה כדי לבשל לבתו, שסבלה מתת תזונה. הוא נתפס, נכלא ומת בכלא כעבור שנה."
+    "עבד במחסן במחנה סמנובקה. לקח הביתה חופן חיטה כדי לבשל לבתו, שסבלה מתת תזונה. הוא נתפס, נכלא ומת בכלא כעבור שנה.",
+    "אמו הייתה לבית פינקלשטיין. אחיו מיילך, רווק מוורשה, נספה גם הוא בשואה."
    ],
    "sources": [
     {
@@ -4098,6 +4366,14 @@
     },
     {
      "title": "אברהם ברומברג, ״שנים ראשונות״, זיכרונות"
+    },
+    {
+     "title": "יד ושם: דף עד על שמואל שיינגרוס",
+     "url": "https://collections.yadvashem.org/en/names/5581024"
+    },
+    {
+     "title": "יד ושם: דף עד על מיילך שיינגרוס",
+     "url": "https://collections.yadvashem.org/en/names/5575771"
     }
    ]
   },
@@ -4170,6 +4446,7 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1913",
+   "birthPlace": "ולודימיר וולינסקי",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
@@ -4182,6 +4459,10 @@
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על אשר דוד חרי",
+     "url": "https://collections.yadvashem.org/en/names/5581025"
     }
    ]
   },
@@ -4398,7 +4679,10 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "birth": "1893",
+   "death": "20 באוגוסט 1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "רמברטוב",
    "inOriginalTree": true,
    "parents": [
     "ee",
@@ -4411,11 +4695,24 @@
     "lbs"
    ],
    "stories": [
-    "במסמכים: ברקו. נשא לאישה את אחייניתו לאה פינקלשטיין, בתה של אחותו אתל."
+    "במסמכים: ברקו. נשא לאישה את אחייניתו לאה פינקלשטיין, בתה של אחותו אתל.",
+    "ספר הזיכרון של רמברטוב מונה אותו עם חשובי העיירה, בעל בתים ומחסן קרשים. נרצח בטרבלינקה עם אשתו ומשפחתה."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "ספר הזיכרון לקהילות רמברטוב, אוקוניב ומילוסנה, 1974, עמ׳ 105–106: ר׳ הענעך פינקלשטיין",
+     "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+    },
+    {
+     "title": "ספר הזיכרון לרמברטוב, 1974, עמ׳ 378: בערל ברומברג",
+     "url": "https://archive.org/details/nybc313961/page/n397/mode/1up"
+    },
+    {
+     "title": "יד ושם: בערל ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/12584583"
     }
    ]
   },
@@ -4658,7 +4955,7 @@
   },
   {
    "id": "im",
-   "name": "אליעזר שיין",
+   "name": "ישראל מרדכי שיין",
    "branch": "שיין, פיזיץ ויפה",
    "sex": "male",
    "inOriginalTree": true,
@@ -4670,10 +4967,13 @@
     "est",
     "aber",
     "eli",
-    "sars"
+    "sars",
+    "sheindlbarg",
+    "tilalamdan",
+    "hudeswisz"
    ],
    "stories": [
-    "אביה של זלאטא ברומברג לבית שיין. בזיכרונות המשפחה נזכר גם בשם ישראל מרדכי; על מצבתה של זלאטא כתוב שהיא בת ר׳ ישראל, והדבר תומך בזיכרון המשפחה."
+    "אביה של זלאטא ברומברג לבית שיין. ארבעה דפי עד ביד ושם, שמסר נכדו, כותבים שבנותיו היו בנות ישראל מרדכי וחסיה. כך זוכרת אותו גם המשפחה, ועל מצבתה של זלאטא כתוב ״בת ר׳ ישראל״. ב־Geni הוא מופיע בשם אליעזר, שהוא שמו של בנו."
    ],
    "sources": [
     {
@@ -4687,6 +4987,22 @@
     {
      "title": "מאגר בית העלמין היהודי באוקופובה: זלאטא ברומברג",
      "url": "https://cemetery.jewish.org.pl/id_26372/info/"
+    },
+    {
+     "title": "יד ושם: דף עד על אסתר וולובלסקי לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/881717"
+    },
+    {
+     "title": "יד ושם: דף עד על שיינדל ברג לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/1993081"
+    },
+    {
+     "title": "יד ושם: דף עד על טילה למדן לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/473849"
+    },
+    {
+     "title": "יד ושם: דף עד על הודס וישגרד לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/1548839"
     }
    ]
   },
@@ -4707,10 +5023,13 @@
     "est",
     "aber",
     "eli",
-    "sars"
+    "sars",
+    "sheindlbarg",
+    "tilalamdan",
+    "hudeswisz"
    ],
    "stories": [
-    "אמה של זלאטא ואשת אליעזר שיין. בת אהרון לייב פיזיץ."
+    "אמה של זלאטא ואשת ישראל מרדכי שיין. בת אהרון לייב פיזיץ."
    ],
    "sources": [
     {
@@ -4729,20 +5048,28 @@
   },
   {
    "id": "est",
-   "name": "אסתר וולובלסקי",
+   "name": "אסתר וולובלסקי לבית שיין",
    "branch": "שיין, פיזיץ ויפה",
    "sex": "female",
+   "birth": "1885 בערך",
+   "birthPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
    "lived": "בריסק",
    "inOriginalTree": true,
    "parents": [
     "im",
     "chas"
    ],
+   "spouses": [
+    "yankelwol"
+   ],
    "stories": [
-    "אהרון לייב מצא אצלה מקלט בספטמבר 1939. בעצתה שלח שליח להביא את שרה מוורשה."
+    "אהרון לייב מצא אצלה מקלט בספטמבר 1939. בעצתה שלח שליח להביא את שרה מוורשה.",
+    "נולדה בבריסק ונספתה בשואה. בעלה היה יעקב וולובלסקי."
    ],
    "unverified": [
-    "קרבה לשלום וולובלסקי, יליד בריסק 1903, שהקים את מרכז וולובלסקי בתל אביב. אברהם כתב שזו אותה משפחה, אך הקשר המדויק לא ידוע."
+    "קרבה לשלום וולובלסקי, יליד בריסק 1903, שהקים את מרכז וולובלסקי בתל אביב. אברהם כתב שזו אותה משפחה, אך הקשר המדויק לא ידוע.",
+    "ברכה וולובלסקי, ילידת בריסק 1908, פקידה שנספתה בשואה, הייתה כנראה בתם של אסתר ויעקב. בדף העד רשומים ההורים יעקב ואסתר, והמוסר הוא בן דוד בשם וולובלסקי."
    ],
    "sources": [
     {
@@ -4751,6 +5078,18 @@
     {
      "title": "אנציקלופדיית תדהר: שלום וולובלסקי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1514"
+    },
+    {
+     "title": "יד ושם: דף עד על אסתר וולובלסקי לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/881717"
+    },
+    {
+     "title": "יד ושם: יעקב וולובלסקי, דף עד וטופס תעודת זהות מגטו בריסק",
+     "url": "https://collections.yadvashem.org/en/names/13654943"
+    },
+    {
+     "title": "יד ושם: דף עד על ברכה וולובלסקי",
+     "url": "https://collections.yadvashem.org/en/names/881772"
     }
    ]
   },
@@ -4764,8 +5103,20 @@
     "im",
     "chas"
    ],
+   "spouses": [
+    "rachelshein"
+   ],
    "children": [
     "eiz"
+   ],
+   "stories": [
+    "אחיה של זלאטא ברומברג, ממשפחת שיין מבריסק. אשתו הייתה רחל."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: רשומה של יצחק שיין, בן אברהם דב ורחל",
+     "url": "https://collections.yadvashem.org/en/names/17482423"
+    }
    ]
   },
   {
@@ -4820,7 +5171,8 @@
    "lived": "תל אביב",
    "inOriginalTree": true,
    "parents": [
-    "aber"
+    "aber",
+    "rachelshein"
    ],
    "spouses": [
     "yona"
@@ -12841,7 +13193,8 @@
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
-    "aveis"
+    "aveis",
+    "goldaeis"
    ],
    "spouses": [
     "guljak"
@@ -12850,12 +13203,16 @@
     "sareis"
    ],
    "stories": [
-    "בן אברהם אייזמן, יליד קוטנו (1893). היה סוחר, נישא לגולה (גולדה) ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+    "בן אברהם אייזמן, יליד קוטנו (1893). היה סוחר, נישא לגולה (גולדה) ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה. דף עד נוסף, שמסרה בת אחיו, כותב שהיה סוחר עצים, שנולד ב־1890 ושנרצח בקוטנו ב־1944."
    ],
    "sources": [
     {
      "title": "יד ושם: דף העד של שמואל אייזמן",
      "url": "https://collections.yadvashem.org/he/names/1856183"
+    },
+    {
+     "title": "יד ושם: דף עד על שמואל אייזמן",
+     "url": "https://collections.yadvashem.org/en/names/1288183"
     }
    ]
   },
@@ -12865,7 +13222,11 @@
    "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
    "sex": "male",
    "inOriginalTree": false,
+   "spouses": [
+    "goldaeis"
+   ],
    "children": [
+    "leoneis",
     "shmeis"
    ],
    "stories": [
@@ -12951,7 +13312,7 @@
     "anaavr"
    ],
    "stories": [
-    "בתם של ברכיהו וחנה ליכטנברג, ילידת ורשה (1899). הייתה סוחרת, נישאה לאברהם ברומברג וגרה בוורשה. בדף העד ביד ושם (#968019), שהגישה ב־12 באפריל 1999 מבני ברק אחייניתה חנה אינטרטור לבית זילברינג (ניצולת שואה), נרשמה אידה ברומברג לבית ליכטנברג כעקרת בית שנולדה וגרה בוורשה ונספתה ב־1942 בוורשה (גטו/גירוש). בדף זה שדות שנת הלידה ושם הבעל ריקים — ההתאמה חזקה אך אינה אישור מוחלט לשם הבעל."
+    "בתם של ברכיהו וחנה ליכטנברג, ילידת ורשה (1899). הייתה סוחרת, נישאה לאברהם ברומברג וגרה בוורשה. בדף העד ביד ושם (#968019), שהגישה ב־12 באפריל 1999 מבני ברק אחייניתה חנה אינטרטור לבית זילברינג (ניצולת שואה), נרשמה אידה ברומברג לבית ליכטנברג כעקרת בית שנולדה וגרה בוורשה ונספתה ב־1942 בוורשה (גטו/גירוש). בדף הזה שנת הלידה ושם הבעל ריקים, אבל דפים נוספים של אותה אחיינית מחברים את השתיים: בת דודתה נקראה חנה (הנקה) ברומברג, בתה של אידה, ואביהם של דודיה לבית ליכטנברג נקרא ברכיה, כמו אביה של אידה שלנו."
    ],
    "sources": [
     {
@@ -12961,6 +13322,14 @@
     {
      "title": "יד ושם: דף העד של אידה ברומברג (#968019)",
      "url": "https://collections.yadvashem.org/en/names/968019"
+    },
+    {
+     "title": "יד ושם: דף עד על חנה (הנקה) ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/969420"
+    },
+    {
+     "title": "יד ושם: דף עד על נפתלי ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402542"
     }
    ],
    "photos": [
@@ -12982,15 +13351,27 @@
     "hanlicht"
    ],
    "children": [
-    "idaavr"
+    "idaavr",
+    "goldalicht",
+    "naftalilicht",
+    "yaakovlicht",
+    "lubalicht"
    ],
    "stories": [
-    "אביה של אידה ברומברג, מוורשה. שמו רשום בדף העד של בתו."
+    "אביה של אידה ברומברג, מוורשה. בדפי העד שמסרה נכדתו שמו ברכיה או ברכה. נוסף על אידה, גולדה, נפתלי, יעקב ולובה, גם ד״ר יצחק ליכטנברג, רופא שהתאבד בגטו ורשה ב־1942, היה דודה של הנכדה. שם אביו לא רשום בדפים, ולכן לא נוסף כבנו."
    ],
    "sources": [
     {
      "title": "יד ושם: דף העד של אידה ברומברג",
      "url": "https://collections.yadvashem.org/he/names/1911271"
+    },
+    {
+     "title": "יד ושם: דף עד על נפתלי ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402542"
+    },
+    {
+     "title": "יד ושם: דף עד על ד״ר יצחק ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4349981"
     }
    ]
   },
@@ -13004,7 +13385,11 @@
     "brlicht"
    ],
    "children": [
-    "idaavr"
+    "idaavr",
+    "goldalicht",
+    "naftalilicht",
+    "yaakovlicht",
+    "lubalicht"
    ],
    "stories": [
     "אמה של אידה ברומברג, מוורשה. שמה רשום בדף העד של בתה."
@@ -13023,6 +13408,8 @@
    "sex": "female",
    "birth": "1927",
    "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
@@ -13030,12 +13417,16 @@
     "idaavr"
    ],
    "stories": [
-    "בתם של אברהם ואידה ברומברג לבית ליכטנברג. נולדה בוורשה ב־1927 וגרה בה. נרצחה בשואה."
+    "בתם של אברהם ואידה ברומברג לבית ליכטנברג. נולדה בוורשה ב־1927 וגרה בה. נרצחה בשואה. בת דודתה מסרה דף עד שבו היא נקראת הנקה, בת 11, שנרצחה בטרבלינקה ב־1942."
    ],
    "sources": [
     {
      "title": "יד ושם: דף העד של אנה ברומברג",
      "url": "https://collections.yadvashem.org/he/names/1897188"
+    },
+    {
+     "title": "יד ושם: דף עד על חנה (הנקה) ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/969420"
     }
    ]
   },
@@ -14107,6 +14498,647 @@
      "source": "https://gravez.me/en/deceased/5B8AD2DB-AE91-41ED-A4BA-E20C55CB9F49"
     }
    ]
+  },
+  {
+   "id": "yankelwol",
+   "name": "יעקב (ינקל) וולובלסקי",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "birth": "1881 או 1883",
+   "birthPlace": "בריסק",
+   "deathPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
+   "lived": "בריסק",
+   "inOriginalTree": false,
+   "spouses": [
+    "est"
+   ],
+   "stories": [
+    "בעלה של אסתר לבית שיין, סוחר סדקית. בנם של משה לייב והינדה. דף העד שמסר אחיינו כותב ששם נעוריה של אסתר היה פוזיץ, שהוא שם נעוריה של אמה. ב־16 בנובמבר 1941 מולא עבורו טופס תעודת זהות בבריסק, עם תצלומו. נספה כשחוסל הגטו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: יעקב וולובלסקי, דף עד וטופס תעודת זהות מגטו בריסק",
+     "url": "https://collections.yadvashem.org/en/names/13654943"
+    },
+    {
+     "title": "יד ושם: דף עד על אסתר וולובלסקי לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/881717"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/yankel-wolowelski.jpg",
+     "caption": "יעקב (ינקל) וולובלסקי, מתוך טופס תעודת הזהות, נובמבר 1941",
+     "credit": "יד ושם, טופסי תעודות הזהות של גטו בריסק.",
+     "source": "https://collections.yadvashem.org/en/names/13654943"
+    }
+   ]
+  },
+  {
+   "id": "rachelshein",
+   "name": "רחל שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "lived": "בריסק",
+   "inOriginalTree": false,
+   "spouses": [
+    "aber"
+   ],
+   "children": [
+    "eiz"
+   ],
+   "stories": [
+    "אשתו של אברהם בער ואמו של אייזיק (יצחק)."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: רשומה של יצחק שיין, בן אברהם דב ורחל",
+     "url": "https://collections.yadvashem.org/en/names/17482423"
+    }
+   ]
+  },
+  {
+   "id": "sheindlbarg",
+   "name": "שיינדל ברג לבית שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "birth": "1891",
+   "birthPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
+   "lived": "מיינדזיז׳ץ פודלסקי",
+   "inOriginalTree": false,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "spouses": [
+    "meirbarg"
+   ],
+   "stories": [
+    "אחותה של זלאטא ברומברג. נישאה למאיר ברג. את דף העד מסר אחיינה, בנו של אברהם בער."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שיינדל ברג לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/1993081"
+    }
+   ]
+  },
+  {
+   "id": "meirbarg",
+   "name": "מאיר ברג",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "male",
+   "lived": "מיינדזיז׳ץ פודלסקי",
+   "inOriginalTree": false,
+   "spouses": [
+    "sheindlbarg"
+   ],
+   "stories": [
+    "בעלה של שיינדל לבית שיין. גורלו לא כתוב בדף העד שלה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שיינדל ברג לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/1993081"
+    }
+   ]
+  },
+  {
+   "id": "tilalamdan",
+   "name": "טילה למדן לבית שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "birth": "1892",
+   "birthPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
+   "lived": "בריסק",
+   "inOriginalTree": false,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "stories": [
+    "אחותה של זלאטא ברומברג. הייתה נשואה; שם בעלה לא רשום."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על טילה למדן לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/473849"
+    }
+   ]
+  },
+  {
+   "id": "hudeswisz",
+   "name": "הודס (הדסה) וישגרד לבית שיין",
+   "branch": "שיין, פיזיץ ויפה",
+   "sex": "female",
+   "birth": "1895",
+   "birthPlace": "בריסק",
+   "fate": "murdered in the Holocaust",
+   "lived": "בריסק",
+   "inOriginalTree": false,
+   "parents": [
+    "im",
+    "chas"
+   ],
+   "stories": [
+    "אחותה של זלאטא ברומברג. הייתה נשואה; שם בעלה לא רשום."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על הודס וישגרד לבית שיין",
+     "url": "https://collections.yadvashem.org/en/names/1548839"
+    }
+   ]
+  },
+  {
+   "id": "efraimprez",
+   "name": "אפרים פרייז׳רוביץ׳",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "chp"
+   ],
+   "stories": [
+    "אביה של חוה קנטור. שמו רשום בדף העד של בתו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על חוה קנטור לבית פרייז׳רוביץ׳",
+     "url": "https://collections.yadvashem.org/en/names/3995667"
+    }
+   ]
+  },
+  {
+   "id": "mosheulr",
+   "name": "משה אולריך",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1908",
+   "birthPlace": "ורשה",
+   "death": "1943",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "gershulr",
+    "ruchulr"
+   ],
+   "stories": [
+    "מהנדס. נספה בוורשה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על משה אולריך",
+     "url": "https://collections.yadvashem.org/en/names/1772352"
+    }
+   ]
+  },
+  {
+   "id": "tolaulr",
+   "name": "טולה צוויבאום לבית אולריך",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1914",
+   "death": "1943",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה",
+   "inOriginalTree": false,
+   "parents": [
+    "gershulr",
+    "ruchulr"
+   ],
+   "stories": [
+    "הייתה נשואה. נספתה בוורשה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על טולה צוויבאום לבית אולריך",
+     "url": "https://collections.yadvashem.org/en/names/1809569"
+    }
+   ]
+  },
+  {
+   "id": "adamulr",
+   "name": "אדם אולריך",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "parents": [
+    "gershulr",
+    "ruchulr"
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על רוחלה גולדה אולריך לבית ברומברג",
+     "url": "https://collections.yadvashem.org/en/names/1809467"
+    }
+   ]
+  },
+  {
+   "id": "goldaeis",
+   "name": "גולדה אייזמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "aveis"
+   ],
+   "children": [
+    "leoneis",
+    "shmeis"
+   ],
+   "stories": [
+    "אמם של שמואל ולאון אייזמן מקוטנו. גם שמה של כלתה, אשת שמואל, היה גולדה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שמואל אייזמן",
+     "url": "https://collections.yadvashem.org/en/names/1288183"
+    },
+    {
+     "title": "יד ושם: דף עד על לאון אייזמן",
+     "url": "https://collections.yadvashem.org/en/names/1288152"
+    }
+   ]
+  },
+  {
+   "id": "leoneis",
+   "name": "לאון אייזמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1888",
+   "birthPlace": "קוטנו",
+   "death": "1942",
+   "deathPlace": "לודז׳",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "aveis",
+    "goldaeis"
+   ],
+   "spouses": [
+    "sheindleis"
+   ],
+   "stories": [
+    "אחיו של שמואל אייזמן. היה בעל מפעל בלודז׳."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על לאון אייזמן",
+     "url": "https://collections.yadvashem.org/en/names/1288152"
+    }
+   ]
+  },
+  {
+   "id": "sheindleis",
+   "name": "שיינדל אייזמן לבית טראגשטרגר",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "17 בספטמבר 1895",
+   "birthPlace": "טומשוב מזובייצקי",
+   "death": "1942",
+   "deathPlace": "לודז׳",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "leoneis"
+   ],
+   "stories": [
+    "אשתו של לאון אייזמן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: שיינדל אייזמן לבית טראגשטרגר",
+     "url": "https://collections.yadvashem.org/en/names/15757812"
+    },
+    {
+     "title": "יד ושם: דף עד על לאון אייזמן",
+     "url": "https://collections.yadvashem.org/en/names/1288152"
+    }
+   ]
+  },
+  {
+   "id": "goldalicht",
+   "name": "גולדה זילברינג לבית ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "lived": "ורשה, רחוב חלודנה 24",
+   "inOriginalTree": false,
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
+   "spouses": [
+    "izidorzyl"
+   ],
+   "children": [
+    "bronekzyl",
+    "brachiazyl"
+   ],
+   "stories": [
+    "אחותה של אידה ברומברג. בתה ניצלה ומסרה ליד ושם את דפי העד על המשפחה. בדף העד על בעלה נרשם שגם היא כבר אינה בחיים; איך ומתי מתה לא כתוב."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: איזידור זילברינג",
+     "url": "https://collections.yadvashem.org/en/names/13543537"
+    },
+    {
+     "title": "יד ושם: דף עד על ברוניסלב זילברינג",
+     "url": "https://collections.yadvashem.org/en/names/969821"
+    }
+   ]
+  },
+  {
+   "id": "izidorzyl",
+   "name": "איזידור זילברינג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1900",
+   "birthPlace": "קיילצה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב חלודנה 24",
+   "inOriginalTree": false,
+   "spouses": [
+    "goldalicht"
+   ],
+   "children": [
+    "bronekzyl",
+    "brachiazyl"
+   ],
+   "stories": [
+    "סוחר עצים, בנם של שמעון ורבקה. בעלה של גולדה לבית ליכטנברג. גורש מגטו ורשה ונרצח בטרבלינקה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: איזידור זילברינג",
+     "url": "https://collections.yadvashem.org/en/names/13543537"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/izidor-zylberyng.jpg",
+     "caption": "איזידור זילברינג, לפי יד ושם עם בנו ברכיה",
+     "credit": "יד ושם, תצלום 14078402, שמצורף לרשומות של שניהם.",
+     "source": "https://collections.yadvashem.org/en/names/13543537"
+    }
+   ]
+  },
+  {
+   "id": "bronekzyl",
+   "name": "ברוניסלב (ברונק) זילברינג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "מאי 1924",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "izidorzyl",
+    "goldalicht"
+   ],
+   "stories": [
+    "תלמיד, בן 17 במותו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על ברוניסלב זילברינג",
+     "url": "https://collections.yadvashem.org/en/names/969821"
+    }
+   ]
+  },
+  {
+   "id": "brachiazyl",
+   "name": "ברכיה זילברינג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "24 במאי 1926",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "izidorzyl",
+    "goldalicht"
+   ],
+   "stories": [
+    "תלמיד. סבו, אבי אמו, נקרא גם הוא ברכיה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: ברכיה זילברינג",
+     "url": "https://collections.yadvashem.org/en/names/13911886"
+    }
+   ],
+   "photos": [
+    {
+     "file": "img/izidor-zylberyng.jpg",
+     "caption": "איזידור זילברינג, לפי יד ושם עם בנו ברכיה",
+     "credit": "יד ושם, תצלום 14078402, שמצורף לרשומות של שניהם.",
+     "source": "https://collections.yadvashem.org/en/names/13543537"
+    }
+   ]
+  },
+  {
+   "id": "naftalilicht",
+   "name": "נפתלי ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1902 בערך",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
+   "spouses": [
+    "esterlicht"
+   ],
+   "children": [
+    "chanalicht"
+   ],
+   "stories": [
+    "כימאי, אחיה של אידה ברומברג."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על נפתלי ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402542"
+    }
+   ]
+  },
+  {
+   "id": "esterlicht",
+   "name": "אסתר ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1902 בערך",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "spouses": [
+    "naftalilicht"
+   ],
+   "children": [
+    "chanalicht"
+   ],
+   "stories": [
+    "אשתו של נפתלי ליכטנברג."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על אסתר ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402543"
+    }
+   ]
+  },
+  {
+   "id": "chanalicht",
+   "name": "חנה ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1931",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "naftalilicht",
+    "esterlicht"
+   ],
+   "stories": [
+    "בתם של נפתלי ואסתר. בת 11 במותה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: חנה ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/13834790"
+    }
+   ]
+  },
+  {
+   "id": "yaakovlicht",
+   "name": "יעקב ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1902 בערך",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
+   "spouses": [
+    "emalicht"
+   ],
+   "children": [
+    "jerzylicht"
+   ],
+   "stories": [
+    "כימאי, אחיה של אידה ברומברג."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על יעקב ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402538"
+    }
+   ]
+  },
+  {
+   "id": "emalicht",
+   "name": "אמה ליכטנברג לבית ליכטנבאום",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "lived": "ורשה",
+   "inOriginalTree": false,
+   "spouses": [
+    "yaakovlicht"
+   ],
+   "children": [
+    "jerzylicht"
+   ],
+   "stories": [
+    "אשתו של יעקב ליכטנברג."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על יעקב ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402538"
+    },
+    {
+     "title": "יד ושם: יז׳י ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/14039779"
+    }
+   ]
+  },
+  {
+   "id": "jerzylicht",
+   "name": "יז׳י ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "birth": "1938–1940 בערך",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "yaakovlicht",
+    "emalicht"
+   ],
+   "stories": [
+    "בנם הקטן של יעקב ואמה. דף עד אחד כותב שהיה בן שנתיים במותו, ואחר כותב בן ארבע."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: יז׳י ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/14039779"
+    }
+   ]
+  },
+  {
+   "id": "lubalicht",
+   "name": "לובה וייסבורד לבית ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "birth": "1902 בערך",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
+   "fate": "murdered in the Holocaust",
+   "inOriginalTree": false,
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
+   "stories": [
+    "אחותה של אידה ברומברג."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על לובה וייסבורד לבית ליכטנברג",
+     "url": "https://collections.yadvashem.org/en/names/4402544"
+    }
+   ]
   }
  ],
  "families": [
@@ -14210,7 +15242,11 @@
     "gershulr",
     "ruchulr"
    ],
-   "children": []
+   "children": [
+    "mosheulr",
+    "tolaulr",
+    "adamulr"
+   ]
   },
   {
    "parents": [
@@ -14461,6 +15497,14 @@
   },
   {
    "parents": [
+    "efraimprez"
+   ],
+   "children": [
+    "chp"
+   ]
+  },
+  {
+   "parents": [
     "tow",
     "chp"
    ],
@@ -14697,12 +15741,30 @@
     "est",
     "aber",
     "eli",
-    "sars"
+    "sars",
+    "sheindlbarg",
+    "tilalamdan",
+    "hudeswisz"
    ]
   },
   {
    "parents": [
-    "aber"
+    "yankelwol",
+    "est"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "meirbarg",
+    "sheindlbarg"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "aber",
+    "rachelshein"
    ],
    "children": [
     "eiz"
@@ -15649,11 +16711,20 @@
   },
   {
    "parents": [
-    "aveis"
+    "aveis",
+    "goldaeis"
    ],
    "children": [
+    "leoneis",
     "shmeis"
    ]
+  },
+  {
+   "parents": [
+    "leoneis",
+    "sheindleis"
+   ],
+   "children": []
   },
   {
    "parents": [
@@ -15669,7 +16740,39 @@
     "hanlicht"
    ],
    "children": [
-    "idaavr"
+    "idaavr",
+    "goldalicht",
+    "naftalilicht",
+    "yaakovlicht",
+    "lubalicht"
+   ]
+  },
+  {
+   "parents": [
+    "izidorzyl",
+    "goldalicht"
+   ],
+   "children": [
+    "bronekzyl",
+    "brachiazyl"
+   ]
+  },
+  {
+   "parents": [
+    "naftalilicht",
+    "esterlicht"
+   ],
+   "children": [
+    "chanalicht"
+   ]
+  },
+  {
+   "parents": [
+    "yaakovlicht",
+    "emalicht"
+   ],
+   "children": [
+    "jerzylicht"
    ]
   },
   {

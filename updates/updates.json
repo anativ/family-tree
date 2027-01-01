@@ -80,6 +80,287 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-bromberg-testimonies",
+      "discoveredAt": "2027-01-01T16:28:11+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:28 (שעון ישראל)",
+      "title": "דפי עד וספר הזיכרון של רמברטוב: פינקלשטיין, קנטור, שיין וליכטנברג",
+      "summary": "נוספו 24 אנשים ממשפחות שיין, אולריך, אייזמן וליכטנברג, ונמצאו תאריכים ומקומות מותם של בני פינקלשטיין וקנטור. נפתרה השאלה על אידה ברומברג.",
+      "branches": [
+        "ברומברג",
+        "שיין"
+      ],
+      "items": [
+        {
+          "what": "אתל פינקלשטיין, ילדיה אברהם, שכנא, משה, פייגה, צביה ולאה, וחתנה בערל ברומברג נרצחו בטרבלינקה ב־20 באוגוסט 1942, ז׳ באלול תש״ב.",
+          "person": "אתל פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 106",
+              "url": "https://archive.org/details/nybc313961/page/n125/mode/1up"
+            },
+            {
+              "title": "יד ושם: אטל פינקלשטיין",
+              "url": "https://collections.yadvashem.org/en/names/15301656"
+            },
+            {
+              "title": "יד ושם: בערל ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/12584583"
+            }
+          ]
+        },
+        {
+          "what": "מקום מותו של יהושע פינקלשטיין שנוי במחלוקת. אלמנתו, גיסתו ועמ׳ 382 בספר הזיכרון כותבים מיידאנק, ועמ׳ 106 באותו ספר כותב טרבלינקה. שתי הגרסאות כתובות בכרטיס.",
+          "person": "יהושע פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 382",
+              "url": "https://archive.org/details/nybc313961/page/n401/mode/1up"
+            },
+            {
+              "title": "יד ושם: יהושע פינקלשטיין",
+              "url": "https://collections.yadvashem.org/en/names/15298415"
+            }
+          ]
+        },
+        {
+          "what": "חנוך פינקלשטיין היה סוחר עצים וראש קהילת רמברטוב. נוספו דיוקנו ותצלום משפחתי שבו שמות המצולמים לא נרשמו.",
+          "person": "חנוך פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 105",
+              "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+            },
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של המשפחה",
+              "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+            }
+          ]
+        },
+        {
+          "what": "כרטסת העיר ביאלה פודלסקה נותנת תאריכי לידה לראובן־דוד קנטור (15 בנובמבר 1889), לשפרה (19 באוקטובר 1913) ולרפאל־פישל (23 באפריל 1922), וכותבת ששלושתם גורשו לגטו מיינדזיז׳ץ ב־26 בספטמבר 1942. גם אשתו של ראובן־דוד נרצחה.",
+          "person": "ראובן־דוד קנטור",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: ראובן דוד קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975227"
+            },
+            {
+              "title": "יד ושם: שפרה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975235"
+            },
+            {
+              "title": "יד ושם: רפאל פישל קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975255"
+            },
+            {
+              "title": "יד ושם: אשתו של דוד קנטור, לבית זוסמן",
+              "url": "https://collections.yadvashem.org/en/names/5576084"
+            }
+          ]
+        },
+        {
+          "what": "טוביה קנטור, יליד שדלץ, ואשתו חוה נרצחו בטרבלינקה ב־1942. נוסף אביה, אפרים פרייז׳רוביץ׳.",
+          "person": "טוביה וחוה קנטור",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: טוביה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/3995666"
+            },
+            {
+              "title": "יד ושם: חוה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/3995667"
+            }
+          ]
+        },
+        {
+          "what": "תוקן שמו של אבי משפחת שיין מאליעזר לישראל מרדכי. ארבעה דפי עד, המצבה של זלאטא וזיכרון המשפחה מסכימים, ורק ב־Geni הוא אליעזר.",
+          "person": "ישראל מרדכי שיין",
+          "branch": "שיין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אסתר וולובלסקי לבית שיין",
+              "url": "https://collections.yadvashem.org/en/names/881717"
+            },
+            {
+              "title": "יד ושם: שיינדל ברג לבית שיין",
+              "url": "https://collections.yadvashem.org/en/names/1993081"
+            }
+          ]
+        },
+        {
+          "what": "שלוש אחיות של זלאטא שלא היו בעץ ונספו בשואה: שיינדל ברג, טילה למדן והודס וישגרד. נוספו גם מאיר ברג ורחל, אשתו של אברהם בער שיין.",
+          "person": "שיינדל, טילה והודס לבית שיין",
+          "branch": "שיין",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: שיינדל ברג",
+              "url": "https://collections.yadvashem.org/en/names/1993081"
+            },
+            {
+              "title": "יד ושם: טילה למדן",
+              "url": "https://collections.yadvashem.org/en/names/473849"
+            },
+            {
+              "title": "יד ושם: הודס וישגרד",
+              "url": "https://collections.yadvashem.org/en/names/1548839"
+            },
+            {
+              "title": "יד ושם: יצחק שיין",
+              "url": "https://collections.yadvashem.org/en/names/17482423"
+            }
+          ]
+        },
+        {
+          "what": "יעקב וולובלסקי, בעלה של אסתר לבית שיין, עם תצלום מטופס תעודת הזהות שמולא לו בבריסק בנובמבר 1941. הזיהוי נשען על שמו, שם אשתו, העיר ושמות הוריו; שנת הלידה היא 1881 במסמך אחד ו־1883 באחר.",
+          "person": "יעקב וולובלסקי",
+          "branch": "שיין",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יעקב וולובלסקי",
+              "url": "https://collections.yadvashem.org/en/names/13654943"
+            },
+            {
+              "title": "יד ושם: אסתר וולובלסקי",
+              "url": "https://collections.yadvashem.org/en/names/881717"
+            }
+          ]
+        },
+        {
+          "what": "רוחלה גולדה אולריך נולדה באוסטרוב ב־1885 ונספתה בוורשה ב־1943, וכך גם ילדיה משה וטולה. בנה אדם מסר את דפי העד.",
+          "person": "רוחלה גולדה אולריך",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: רוחלה גולדה אולריך",
+              "url": "https://collections.yadvashem.org/en/names/1809467"
+            },
+            {
+              "title": "יד ושם: משה אולריך",
+              "url": "https://collections.yadvashem.org/en/names/1772352"
+            },
+            {
+              "title": "יד ושם: טולה צוויבאום",
+              "url": "https://collections.yadvashem.org/en/names/1809569"
+            }
+          ]
+        },
+        {
+          "what": "אידה ברומברג מדף העד משנת 1999 היא אידה שבעץ. נוספו אחיותיה ואחיה גולדה, נפתלי, יעקב ולובה ומשפחותיהם, ותצלום של איזידור זילברינג.",
+          "person": "אידה ברומברג לבית ליכטנברג",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אידה ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/968019"
+            },
+            {
+              "title": "יד ושם: חנה (הנקה) ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/969420"
+            },
+            {
+              "title": "יד ושם: נפתלי ליכטנברג",
+              "url": "https://collections.yadvashem.org/en/names/4402542"
+            },
+            {
+              "title": "יד ושם: איזידור זילברינג",
+              "url": "https://collections.yadvashem.org/en/names/13543537"
+            }
+          ]
+        },
+        {
+          "what": "אמו של שמואל אייזמן, גולדה, ואחיו לאון עם אשתו שיינדל, שנספו בלודז׳ ב־1942.",
+          "person": "משפחת אייזמן",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: שמואל אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/1288183"
+            },
+            {
+              "title": "יד ושם: לאון אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/1288152"
+            },
+            {
+              "title": "יד ושם: שיינדל אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/15757812"
+            }
+          ]
+        },
+        {
+          "what": "דף ביד ושם רושם את חיים חרי כניצול, בלי לציין מי מסר את המידע. נוספו גם פרטים על שמואל שיינגרוס ואחיו מיילך ועל אשר־דוד חרי.",
+          "person": "משפחת חרי",
+          "branch": "ברומברג",
+          "kind": "note",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: חיים חרי",
+              "url": "https://collections.yadvashem.org/en/names/5593059"
+            },
+            {
+              "title": "יד ושם: שמואל שיינגרוס",
+              "url": "https://collections.yadvashem.org/en/names/5581024"
+            },
+            {
+              "title": "יד ושם: אשר דוד חרי",
+              "url": "https://collections.yadvashem.org/en/names/5581025"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-frida-diskin-medalia-katzorin",
       "discoveredAt": "2027-01-01T16:13:47+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:13 (שעון ישראל)",

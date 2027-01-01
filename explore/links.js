@@ -130,6 +130,8 @@ const FACES = {
  'kuker/chaimmichel': ['kuker/img/chaim-michal-michlin-portrait-tidhar.jpg', 52, 44, 1.1],
  'kuker/mordechaimeedia': ['kuker/img/mordechai-medalia-portrait-tidhar.jpg', 52, 45, 1.1],
  'kuker/libamedalia': ['kuker/img/liba-medalia-portrait-tidhar.jpg', 50, 42, 1.3],
+ 'bromberg-halpin/enf': ['bromberg-halpin/img/henech-finkelstein.jpg', 50, 42, 1.1],
+ 'bromberg-halpin/yankelwol': ['bromberg-halpin/img/yankel-wolowelski.jpg', 50, 45, 1],
  'kuker/avrahamdiskinb': ['kuker/img/avraham-diskin-portrait-tidhar.jpg', 50, 42, 1.1],
  'kuker/binyamindiskin': ['kuker/img/binyamin-diskin-portrait-tidhar.jpg', 54, 44, 1.1],
  'kuker/tzitadiskin': ['kuker/img/tzita-diskin-portrait-tidhar.jpg', 48, 42, 1.2],
