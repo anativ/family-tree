@@ -73,6 +73,11 @@ const SAME = [
  ['bromberg-halpin/kesga', 'kuker/eliyahuseganc'],
  ['bromberg-halpin/kasga', 'kuker/avrahamseg'],
  ['bromberg-halpin/kgkr', 'kuker/gitelkramer'],
+ ['bromberg-halpin/kels', 'kuker/elisegal'],
+ ['bromberg-halpin/knch', 'kuker/nechamasegal'],
+ ['bromberg-halpin/kish', 'kuker/yitzhakshv'],
+ ['bromberg-halpin/kchl', 'kuker/chayaleahshv'],
+ ['bromberg-halpin/kmh', 'kuker/maharsham'],
  ['bromberg-halpin/khvl', 'kuker/chanavilner'],
  // כספי / זילברמן / מדליה / גודמן
  ['kuker/tzvisofer', 'bromberg-halpin/ktzs'],

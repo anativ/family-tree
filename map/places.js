@@ -142,6 +142,24 @@ const PLACES = {
  lajolla: ['לה הויה, קליפורניה', 32.83, -117.27, 'ארצות הברית'],
  australia: ['אוסטרליה', -26, 135, 'אוסטרליה', 'vague'],
  johannesburg: ['יוהנסבורג', -26.20, 28.05, 'דרום אפריקה'],
+  olesko: ['אולסקו', 49.96, 24.89, 'אוקראינה'],
+ tlumacz: ['טלומטש', 48.87, 25.00, 'אוקראינה'],
+ czortkow: ['צ׳ורטקוב', 49.02, 25.80, 'אוקראינה'],
+ berdichev: ['ברדיצ׳ב', 49.90, 28.58, 'אוקראינה'],
+ dubrovno: ['דוברובנה', 54.57, 30.69, 'בלארוס'],
+ kamenets: ['קמיניץ דליטא', 52.40, 23.82, 'בלארוס'],
+ pinsk: ['פינסק', 52.12, 26.10, 'בלארוס'],
+ bialystok: ['ביאליסטוק', 53.13, 23.16, 'פולין'],
+ jadow: ['יאדוב', 52.48, 21.63, 'פולין'],
+ auschwitz: ['אושוויץ', 50.03, 19.20, 'פולין'],
+ dragomiresti: ['דרגומירשט, מרמורש', 47.67, 24.30, 'רומניה'],
+ sighet: ['סיגט', 47.93, 23.89, 'רומניה'],
+ borgoprund: ['בורגו־פרונד', 47.22, 25.73, 'רומניה'],
+ vienna: ['וינה', 48.21, 16.37, 'אוסטריה'],
+ london: ['לונדון', 51.51, -0.13, 'אנגליה'],
+ newyork: ['ניו יורק', 40.71, -74.01, 'ארצות הברית'],
+ romny: ['רומני, פלך פולטבה', 50.75, 33.47, 'אוקראינה'],
+ rehovot: ['רחובות', 31.89, 34.81, 'ישראל'],
 };
 
 // המסלולים: תיקיית העץ, מזהה האדם ב־data.json, והתחנות לפי הסדר.
@@ -332,7 +350,33 @@ const ROUTES = {
   binyamindiskin: 'grodno 1863, jerusalem 1882, petahtikva ?1890', tzitadiskin: 'jerusalem ?1883, petahtikva ?1890', saradiskinpt: 'petahtikva *?1900, jerusalem ?1923, telaviv ?1941',
   nachumsnapiri: 'vilna 1911, jerusalem 1930', tzvisofer: 'jerusalem ?1870',
   // הורים שמקומם נזכר בכרטיסי ילדיהם
-  yaakovkstern: 'dlugosiodlo ?1916', chavastern: 'dlugosiodlo ?1916',
+  yaakovkstern: 'dlugosiodlo ?1916', chavastern: 'lodz *?1890, dlugosiodlo ?1916',
+  // סגל ושבדרון
+  elisegal: 'odesa *?1885, jerusalem ~1900', nechamasegal: 'tlumacz 1898, jerusalem ~1903', yitzhaksegal: 'jerusalem *1923, telaviv ?1970', yomtovsegal: 'jerusalem *?1900, egypt ?1915',
+  maharsham: 'zloczow 1835, brzezany ?1880', yentapepper: 'brzezany ?1880', yitzhakshv: 'brzezany *1856, tlumacz ?1877, jerusalem 1903', chayaleahshv: 'tlumacz ~1857', yaakovweint: 'tlumacz ?1857', shindelweint: 'tlumacz ?1857',
+  fridashv: 'jerusalem ?1905', chanafeldman: 'tlumacz *1877, dragomiresti ?1900', mosheyfeldman: 'dragomiresti ?1900, auschwitz 1944', chaimfeldman: 'sighet ?1925, auschwitz 1944', yentastroli: 'dragomiresti ?1910, auschwitz 1944',
+  sheindelfried: 'brzezany 1910, dragomiresti ?1912, borgoprund ?1940, auschwitz 1944', yosefshv: 'tlumacz *1881, herzliya ?1950', moshehshv: 'tlumacz *1883, olesko 1903, vienna 1915', mendelshv: 'tlumacz *1885, jerusalem 1903', aharonshv: 'tlumacz *1888', gadshv: 'tlumacz *1891, czortkow ?1930', esthershv: 'tlumacz *1894, jerusalem ?1920',
+  chaimshv: 'jerusalem ?1910', shalomshv: 'jerusalem 1912',
+  // קמיניץ
+  aharonboim: 'brest ?1800', mendelboim: 'brest 1800, kamenets ?1815, haifa 1833, safed 1833, jerusalem ?1842', tzipaboim: 'kamenets ?1815, haifa 1833, safed 1833, jerusalem ?1842',
+  lipmankamin: 'jerusalem 1845, jaffa 1915', saradinakamin: 'jerusalem ?1867', betzalelkamin: 'jerusalem 1867, jaffa ?1892', hanakamin: 'pinsk *?1870, jaffa ?1892, telaviv 1917',
+  chaimkamin: 'jerusalem 1884, jaffa ?1892', davidkamin: 'jaffa 1892, newyork 1968', yaakovkamin: 'jaffa 1898, newyork 1920', yosefkamin: 'jaffa 1899',
+  markuskamin: 'jerusalem 1872', esthercohenr: 'jerusalem ?1895', efraimcohenr: 'jerusalem 1863', aryeleibcohen: 'jerusalem 1863',
+  // פרומקין ודיסקין מפתח תקווה
+  israelfrumkin: 'dubrovno 1850, jerusalem 1859', senderfrumkin: 'dubrovno 1850, jerusalem 1859', aryetzvifrum: 'dubrovno *?1850, jerusalem ?1860', rivkafrumkin: 'jerusalem ?1860', mindelfrumkin: 'jerusalem ?1865', bilafrumkin: 'jerusalem ~1855',
+  israelbak: 'berdichev 1792, safed 1831, jerusalem ~1840', gadfrumkin: 'jerusalem 1887', yitzhakfrumkin: 'jerusalem 1898, london 1965',
+  mordechaidiskin: 'grodno 1839, jerusalem 1882, petahtikva ?1883', dinadiskin: 'grodno ?1856, jerusalem 1882, petahtikva ?1883', yitzhakdiskinpt: 'jerusalem 1888, petahtikva 1889',
+  yehudaleibschechter: 'jerusalem ?1905', yaakovgschechter: 'jerusalem 1914',
+  // שטרן ושצ׳יחה
+  tzvizstern: 'dlugosiodlo ?1882', rivkastern: 'dlugosiodlo ?1882', sheinewrona: 'dlugosiodlo 1884, lomza ?1904', naftaliwrona: 'lomza ?1904', moshestern: 'warsaw ?1920', esterdstern: 'warsaw ?1920', shimonstern: 'warsaw ?1920', hershzstern: 'warsaw 1920', sarastern: 'warsaw 1922', feigastern: 'warsaw 1934',
+  aryelstern: 'dlugosiodlo ?1890, jadow ?1920', chawastern: 'jadow ?1920', rachelstern: 'jadow ?1920',
+  yaakovshech: 'lodz ?1875', rachelshech: 'lodz ?1875', yeshayahushech: 'lodz 1875, dlugosiodlo ?1898', saragshech: 'dlugosiodlo ?1908', binyaminshech: 'dlugosiodlo ?1922', reizlshech: 'dlugosiodlo ?1922', hersh22shech: 'dlugosiodlo 1922', chaimshech: 'dlugosiodlo 1925', gitelshech: 'dlugosiodlo ?1928',
+  chanaszaf: 'dlugosiodlo 1898', fiszelszaf: 'dlugosiodlo ?1925', yitzhakszaf: 'dlugosiodlo 1925', gitelszaf: 'dlugosiodlo 1930', hersh08shech: 'dlugosiodlo 1908', esterrshech: 'dlugosiodlo ?1910',
+  davidshech: 'lodz 1882, lomza ?1908, bialystok ?1930', feigershech: 'lomza ?1908, bialystok ?1930', israelyshech: 'lomza 1908, bialystok ?1930', yaakov10shech: 'lomza 1910, bialystok ?1930', chayashech: 'lomza ?1925',
+  dovbshech: 'lodz ?1885', mashashech: 'lodz ?1920', yaakovlshech: 'lodz ?1925', israellshech: 'lodz ?1925', dvoralshech: 'lodz ?1925',
+  // שכביץ, פרץ וכהן
+  nachumshk: 'kharkov ?1844', mordechaishkav: 'kharkov 1878, gedera 1893', chaimshk: 'romny 1888, gedera 1896, rehovot ?1935', chaimperetz: 'jerusalem ?1872', loniaperetz: 'jerusalem ?1872',
+  yehoshuacohenby: 'bykhaw ?1874, gedera 1891', rizacohen: 'bykhaw ?1874, gedera 1891',
  },
  'nativ-halevi': {
   yakir: 'kaluszyn *?1850', havay: 'kaluszyn *?1850', edov: 'kaluszyn ?1878',

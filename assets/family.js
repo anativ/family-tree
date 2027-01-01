@@ -44,6 +44,25 @@ function FamilyTree(DATA,options) {
   for (const [id,name] of options.branches) $('jump').add(new Option(name,id));
   one('.key').innerHTML = options.key;
   let household = 0;
+  // The direct line of one person: everyone above and everyone below, without side branches.
+  function directLine(id) {
+    const up = new Set(), down = new Set(), mates = new Set();
+    const climb = [id], descend = [id];
+    while (climb.length) {
+      const child = climb.pop();
+      for (const [pair,kids] of families) if (kids.includes(child)) {
+        for (const parent of pair) if (parent !== id && !up.has(parent)) { up.add(parent); climb.push(parent); }
+      }
+    }
+    while (descend.length) {
+      for (const [pair,kids] of households(descend.pop())) {
+        for (const p of pair) mates.add(p);
+        for (const kid of kids) if (kid !== id && !down.has(kid)) { down.add(kid); descend.push(kid); }
+      }
+    }
+    for (const p of [id,...up,...down]) mates.delete(p);
+    return {up,down,mates};
+  }
   const dialog = $('path');
   const me = $('me');
   const other = $('other');
@@ -51,6 +70,7 @@ function FamilyTree(DATA,options) {
   const linked = Object.hasOwn(people,initial);
   let current = linked ? initial : first;
   let whole = false;
+  let traced = linked;
   const visited = [current];
   let cursor = 0;
   const card = $('card');
@@ -134,8 +154,8 @@ function FamilyTree(DATA,options) {
       const r = el.getBoundingClientRect();
       return {x:r.left + r.width / 2 - bounds.left, top:r.top - bounds.top, bottom:r.bottom - bounds.top, y:r.top + r.height/2 - bounds.top};
     };
-    const path = [];
-    function descend(parents,kids) {
+    const path = {side:[],up:[],down:[]};
+    function descend(parents,kids,line) {
       if (!parents || !kids.length) return;
       const joint = rect(parents.querySelector('.union') || parents);
       const y = parents.querySelector('.union') ? joint.y : joint.bottom;
@@ -144,28 +164,28 @@ function FamilyTree(DATA,options) {
       for (const child of positions) {
         if (parents.closest('.elders')) {
           // Separate adjacent lines when several grandparents are on the same side.
-          path.push(`M${joint.x},${y} V${rect(parents).bottom} C${joint.x},${branch} ${child.x},${branch} ${child.x},${child.top}`);
+          path[line].push(`M${joint.x},${y} V${rect(parents).bottom} C${joint.x},${branch} ${child.x},${branch} ${child.x},${child.top}`);
           continue;
         }
         const dx = child.x - joint.x;
         const r = Math.min(9, Math.abs(dx)/2);
         const turn = Math.sign(dx)*r;
-        path.push(`M${joint.x},${y} V${branch-r} q0,${r} ${turn},${r} H${child.x-turn} q${turn},0 ${turn},${r} V${child.top}`);
+        path[line].push(`M${joint.x},${y} V${branch-r} q0,${r} ${turn},${r} H${child.x-turn} q${turn},0 ${turn},${r} V${child.top}`);
       }
     }
     const center = kin.querySelector('.center .couple');
     for (const col of kin.querySelectorAll('[data-parent]')) {
       const node = kin.querySelector(`.parents [data-p="${col.dataset.parent}"]`);
-      descend(col.querySelector('.couple'),[node]);
+      descend(col.querySelector('.couple'),[node],node.classList.contains('up')?'up':'side');
     }
     for (const col of kin.querySelectorAll('[data-for]')) {
       const node = center.querySelector(`[data-p="${col.dataset.for}"]`);
-      descend(col.querySelector('.couple'),[node]);
+      descend(col.querySelector('.couple'),[node],node.dataset.p===current?'up':'side');
     }
     // One line connects both parents to the whole group when children fill multiple rows.
     const group = kin.querySelector('.children.group');
-    descend(center, group ? [group] : [...kin.querySelectorAll('.children > .person, .children > .couple > .person:first-child')]);
-    kin.querySelector('.links path').setAttribute('d',path.join(' '));
+    descend(center, group ? [group] : [...kin.querySelectorAll('.children > .person, .children > .couple > .person:first-child')],'down');
+    for (const [line,parts] of Object.entries(path)) kin.querySelector(`.links .${line}`).setAttribute('d',parts.join(' '));
   }
   // Show another generation and the children's partners when there is room.
   let extended = false;
@@ -181,6 +201,11 @@ function FamilyTree(DATA,options) {
   new ResizeObserver(connect).observe(kin);
   document.fonts.ready.then(connect);
 
+  function markCards(root,line) {
+    for (const card of root.querySelectorAll('.person')) {
+      for (const [name,key] of [['up','up'],['down','down'],['mate','mates']]) card.classList.toggle(name,!!line && line[key].has(card.dataset.p));
+    }
+  }
   function drawFamily() {
     const groups = households(current);
     const [pair,kids] = groups[household] || [[current],[]];
@@ -202,7 +227,7 @@ function FamilyTree(DATA,options) {
       if (!extended || kids.length>3 || homes.length!==1 || homes[0][0].length!==2) return person(id);
       return couple([id,...others(homes[0][0],id)]);
     }).join('');
-    kin.innerHTML = `<svg class="links" aria-hidden="true"><path/></svg>
+    kin.innerHTML = `<svg class="links" aria-hidden="true"><path class="side"/><path class="up"/><path class="down"/></svg>
       ${choices}
       ${elders?`<div class="elders" style="--columns:${grandparents.length}">${elders}</div>`:''}
       ${above?`<div class="parents" style="--columns:${above}">${parents.map((list,index) =>
@@ -211,6 +236,7 @@ function FamilyTree(DATA,options) {
       ${kids.length>3?`<div class="children group${kids.length%2?'':' even'}"><b>${kids.length} ילדים</b>${children}</div>`
         : kids.length?`<div class="children">${children}</div>`:''}
       ${!kids.length && siblings.length?`<div class="siblings"><b>אחים ואחיות</b>${siblings.map(relative).join('')}</div>`:''}`;
+    markCards(kin,directLine(current));
     connect();
   }
 
@@ -276,7 +302,7 @@ function FamilyTree(DATA,options) {
   const charts = options.charts || {main:{
     N:ids.map(id=>({id,g:people[id].r,x:people[id].x})),
     E:families.map(([pair,kids,off=0])=>({
-      g:people[pair[0]].r, xs:pair.map(id=>people[id].x), ks:kids.map(id=>people[id].x), off,
+      pair, kids, off,
       direct:pair.length===2 && pair.every(id=>people[id].d),
       line:kids.map(id=>people[id].d && pair.some(k=>people[k].d))
     }))
@@ -288,14 +314,12 @@ function FamilyTree(DATA,options) {
     const source = charts[chartKey];
     // Skip people without chart coordinates — one NaN x would collapse the whole layout.
     const N = source.N.filter(n => Number.isFinite(+n.x) && Number.isFinite(+n.g));
-    const E = source.E.filter(e =>
-      Number.isFinite(+e.g) && e.xs.every(Number.isFinite) && e.ks.every(Number.isFinite));
     if (!N.length) return;
     const narrow = phone.matches;
     const width = narrow ? 108 : 188;
     const unit = narrow ? 124 : 210;
     // Keep one full column between neighbors so cards (≈0.9 units wide) never overlap.
-    untangleChart(N, E, 1);
+    untangleChart(N, 1);
     const height = (narrow ? 126 : 96) + (options.showRoles && me.value ? 28 : 0);
     const step = Math.max(162,height+34);
     rowStep = step;
@@ -318,16 +342,27 @@ function FamilyTree(DATA,options) {
     tree.style.width = ((max-min)*unit + width + 2*padX)+'px';
     tree.style.height = ((maxG-minG)*step + height + 2*padY)+'px';
     const paths = [];
-    function edge(d,highlight,guess) {
-      paths.push(`<path d="${d}" ${highlight?'class="direct"':''} ${guess?'stroke-dasharray="5 5"':''}/>`);
+    function edge(d,highlight,guess,pair='',kid='') {
+      paths.push(`<path d="${d}" data-pair="${pair}" data-kid="${kid}" ${highlight?'class="direct"':''} ${guess?'stroke-dasharray="5 5"':''}/>`);
     }
-    for (const e of E) {
-      const x = e.xs.reduce((total,v)=>total+cx(v),0)/e.xs.length;
-      const y = top(e.g) + height/2;
-      const fork = top(e.g) + (height+step)/2 + (e.off || 0);
-      if (e.xs.length===2) edge(`M${cx(e.xs[0])} ${y}H${cx(e.xs[1])}`,e.direct);
-      if (!e.ks.length && e.stub) edge(`M${x} ${y}V${fork}`,false,true);
-      e.ks.forEach((v,index)=>edge(`M${x} ${y}V${fork}H${cx(v)}V${top(e.g+1)}`,e.line?.[index],e.guess));
+    const at = new Map(N.map(n=>[n.id,n]));
+    for (const e of source.E) {
+      const pair = e.pair.map(id=>at.get(id)).filter(Boolean);
+      if (!pair.length) continue;
+      const key = pair.map(n=>n.id).join(' ');
+      const g = pair[0].g;
+      const x = pair.reduce((total,n)=>total+cx(n.x),0)/pair.length;
+      const y = top(g) + height/2;
+      const fork = top(g) + (height+step)/2 + (e.off || 0);
+      if (pair.length===2) edge(`M${cx(pair[0].x)} ${y}H${cx(pair[1].x)}`,e.direct,false,key);
+      if (!e.kids.length && e.stub) edge(`M${x} ${y}V${fork}`,false,true,key);
+      e.kids.forEach((id,index)=>{
+        const kid = at.get(id);
+        if (!kid) return;
+        // After a marriage between generations a child can sit beside or above the parents.
+        const end = top(kid.g) + (kid.g>g ? 0 : height);
+        edge(`M${x} ${y}V${fork}H${cx(kid.x)}V${end}`,e.line?.[index],e.guess,key,id);
+      });
     }
     tree.innerHTML = `<svg class="links" aria-hidden="true">${paths.join('')}</svg>` +
       [...N].sort((a,b)=>a.g-b.g || a.x-b.x)
@@ -338,11 +373,11 @@ function FamilyTree(DATA,options) {
     if (outside.length) console.warn('Family tree cards outside the scrollable canvas:', outside.join(', '));
     if (options.charts) one('.key').textContent = options.charts[chartKey].title;
     refreshNavigatorMap(width, height);
+    trace();
   }
-  // Push same-generation nodes apart in chart units, and remap edge endpoints so
-  // connectors follow. Relatives stay in order; only the crowded axis is stretched.
-  function untangleChart(N, E, gap) {
-    const before = new Map(N.map(n => [n.id, +n.x]));
+  // Push same-generation nodes apart in chart units. Relatives stay in order; only
+  // the crowded axis is stretched. Lines are drawn by person, so they follow the cards.
+  function untangleChart(N, gap) {
     const byG = new Map();
     for (const n of N) (byG.get(n.g) ?? byG.set(n.g, []).get(n.g)).push(n);
     for (const row of byG.values()) {
@@ -353,20 +388,6 @@ function FamilyTree(DATA,options) {
           for (let j = i; j < row.length; j++) row[j].x += delta;
         }
       }
-    }
-    const after = new Map(N.map(n => [n.id, +n.x]));
-    const mapXs = (xs, g) => {
-      const used = new Set();
-      return xs.map(oldX => {
-        const match = N.find(n => n.g === g && !used.has(n.id) && Math.abs(before.get(n.id) - oldX) < 1e-6);
-        if (!match) return oldX;
-        used.add(match.id);
-        return after.get(match.id);
-      });
-    };
-    for (const e of E) {
-      e.xs = mapXs(e.xs, e.g);
-      e.ks = mapXs(e.ks, e.g + 1);
     }
   }
   // Keep the scrollable canvas large enough for every card, with padding on all sides.
@@ -432,9 +453,72 @@ function FamilyTree(DATA,options) {
     map.innerHTML = [...tree.querySelectorAll('.person')].map(c => {
       const b = cardBox(c, nodeW, nodeH);
       if (!b.ok) return '';
-      return `<rect x="${b.left}" y="${b.top}" width="${b.w}" height="${b.h}" rx="15"/>`;
+      return `<rect data-id="${c.dataset.p}" x="${b.left}" y="${b.top}" width="${b.w}" height="${b.h}" rx="15"/>`;
     }).join('') + `<rect id="window-marker"/><rect id="current-marker" width="${nodeW}" height="${nodeH}"/>`;
   }
+  // Light the selected person's direct line in the full tree and fade everyone else.
+  const legend = document.createElement('div');
+  legend.className = 'lineage';
+  legend.hidden = true;
+  legend.innerHTML = `<span class="up"></span><span class="down"></span>
+    <button type="button" data-act="fit">${icon('full')}הצגת כל הקו</button>
+    <button type="button" data-act="clear" class="tool" aria-label="ביטול ההדגשה" title="ביטול ההדגשה">${icon('x')}</button>`;
+  $('overview').append(legend);
+  legend.onclick = event => {
+    const act = event.target.closest('[data-act]')?.dataset.act;
+    if (act==='fit') fitLine();
+    if (act==='clear') untrace();
+    if (act) wrap.focus({preventScroll:true});
+  };
+  function trace() {
+    const line = traced && directLine(current);
+    tree.classList.toggle('tracing',!!line);
+    markCards(tree,line);
+    const links = tree.querySelector('.links');
+    const lit = [];
+    for (const path of links?.children || []) {
+      const pair = path.dataset.pair.split(' '), kid = path.dataset.kid;
+      const below = id => id===current || line.down.has(id);
+      const up = line && (kid ? kid===current || line.up.has(kid) : pair.length===2 && pair.every(id=>line.up.has(id)));
+      const down = line && !up && (kid ? line.down.has(kid) && pair.some(below)
+        : pair.some(below) && households(pair.find(below)).some(([both,kids])=>kids.length && pair.every(id=>both.includes(id))));
+      path.classList.toggle('up',!!up);
+      path.classList.toggle('down',!!down);
+      if (up || down) lit.push(path);
+    }
+    links?.append(...lit);
+    for (const mark of all('#navigator [data-id]')) {
+      mark.classList.toggle('up',!!line && line.up.has(mark.dataset.id));
+      mark.classList.toggle('down',!!line && line.down.has(mark.dataset.id));
+    }
+    legend.hidden = !line;
+    if (!line) return;
+    const shown = set => [...set].filter(id=>tree.querySelector(`[data-p="${id}"]`)).length;
+    const text = (n,single,many) => n===1 ? single : `${n} ${many}`;
+    const up = shown(line.up), down = shown(line.down);
+    legend.querySelector('.up').textContent = up ? text(up,'הורה אחד','הורים ודורות קודמים') : 'אין הורים בעץ';
+    legend.querySelector('.down').textContent = down ? text(down,'צאצא אחד','צאצאים') : 'אין צאצאים בעץ';
+  }
+  function untrace() {
+    traced = false;
+    trace();
+  }
+  function fitLine() {
+    const boxes = [...tree.querySelectorAll('.person:is(.up,.down,.mate,[aria-pressed=true])')].map(c=>cardBox(c));
+    const left = Math.min(...boxes.map(b=>b.left)), right = Math.max(...boxes.map(b=>b.right));
+    const top = Math.min(...boxes.map(b=>b.top)), bottom = Math.max(...boxes.map(b=>b.bottom));
+    resize(Math.max(.08,Math.min(1,(wrap.clientWidth-40)/(right-left),(wrap.clientHeight-120)/(bottom-top))));
+    const canvas = tree.getBoundingClientRect(), view = wrap.getBoundingClientRect();
+    wrap.scrollBy({left:canvas.left+(left+right)/2*scale-view.left-view.width/2,
+                   top:canvas.top+(top+bottom)/2*scale-view.top-view.height/2+30,behavior:'instant'});
+    updateNavigator();
+  }
+  let pressed;
+  wrap.addEventListener('pointerdown',e=>{pressed=[e.clientX,e.clientY]});
+  wrap.addEventListener('click',e=>{
+    const still = pressed && Math.hypot(e.clientX-pressed[0],e.clientY-pressed[1])<6;
+    if (still && !e.target.closest('[data-p]')) untrace();
+  });
   function updateNavigator() {
     if (!whole) return;
     const marker = $('window-marker');
@@ -705,6 +789,7 @@ function FamilyTree(DATA,options) {
   one('.close-profile').onclick = closeProfile;
   document.addEventListener('keydown',e=>{
     if (e.key==='Escape' && !inspector.hidden && !compact() && !one('dialog[open]') && !e.defaultPrevented) closeProfile();
+    else if (e.key==='Escape' && whole && traced && !one('.sheet[open],#path[open]') && !expanded.open) untrace();
   });
   function details() {
     if (compact()) {
@@ -742,7 +827,8 @@ function FamilyTree(DATA,options) {
 
   // The local history follows family members without taking over browser navigation.
   let linkTimer;
-  function select(id, remember=true) {
+  let ready = false;
+  function select(id, remember=true, keepZoom=false) {
     if (remember && current !== id) {
       visited.splice(++cursor);
       visited.push(id);
@@ -757,6 +843,7 @@ function FamilyTree(DATA,options) {
       household = Math.max(0,households(id).findIndex(([pair,kids])=>pair.includes(current)||kids.includes(current)));
     }
     current = id;
+    if (ready) traced = true;
     one('.previous').disabled = !cursor;
     one('.next').disabled = cursor === visited.length-1;
     drawFamily();
@@ -764,7 +851,8 @@ function FamilyTree(DATA,options) {
     if (whole) ensureLayout();
     tree.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed',false);
     tree.querySelector(`[data-p="${id}"]`)?.setAttribute('aria-pressed',true);
-    if (whole && scale<.5) resize(.9);
+    trace();
+    if (whole && scale<.5 && !keepZoom) resize(.9);
     else centerAll(motion());
     updateNavigator();
     if (!whole) {
@@ -786,6 +874,7 @@ function FamilyTree(DATA,options) {
   $('reset').onclick = () => {
     inspector.hidden = true;
     select(first);
+    untrace();
     switchMode(false);
     resize(1);
     near.scrollTop = 0;
@@ -799,7 +888,7 @@ function FamilyTree(DATA,options) {
     const wasSelected = button.dataset.p === current;
     const inChart = !!button.closest('.diagram');
     const fromProfile = card.contains(button);
-    select(button.dataset.p);
+    select(button.dataset.p,true,tree.contains(button));
     if (button.hasAttribute('data-story')) {
       card.querySelector('[data-tab=memories]').click();
       card.querySelector('#memories details').open = true;
@@ -925,6 +1014,7 @@ function FamilyTree(DATA,options) {
   };
   ensureLayout();
   select(current,false);
+  ready = true;
   dock();
   switchMode(false);
   if (linked) details();
