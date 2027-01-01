@@ -112,30 +112,61 @@
       if (same) same[1].push(child);
       else families.push([[...parents], [child]]);
     };
-    for (let pass = 0; pass < 8; pass++) {
+    const placed = id => Number.isFinite(people[id]?.x) && Number.isFinite(people[id]?.r);
+    // One person, their spouses and all their descendants, laid out around x = 0.
+    function household(id, r, taken) {
+      const fresh = key => !placed(key) && !taken.has(key);
+      taken.add(id);
+      const mates = data[id].spouses.filter(fresh);
+      mates.forEach(key => taken.add(key));
+      const row = mates.length > 1 ? [mates[0], id, ...mates.slice(1)] : [id, ...mates];
+      const kids = side([...new Set([id, ...mates].flatMap(key => data[key].children))].filter(fresh), r + 1, taken);
+      const width = Math.max(kids.width, row.length);
+      return {width, cells: [
+        ...row.map((key, i) => ({key, r, x: (width - row.length) / 2 + i})),
+        ...kids.cells.map(cell => ({...cell, x: cell.x + (width - kids.width) / 2}))
+      ]};
+    }
+    // Several households side by side.
+    function side(ids, r, taken) {
+      const cells = [];
+      let width = 0;
+      for (const id of ids) {
+        if (taken.has(id)) continue;
+        const block = household(id, r, taken);
+        cells.push(...block.cells.map(cell => ({...cell, x: cell.x + width})));
+        width += block.width;
+      }
+      return {width, cells};
+    }
+    // Move a whole block to the closest free spot, so a family is never split up.
+    function settle({cells, width}, center) {
+      if (!cells.length) return 0;
+      const spots = new Map([...new Set(cells.map(cell => cell.r))].map(r => [r, occupied(r)]));
+      const start = center - (width - 1) / 2;
+      for (let i = 0; i < 600; i++) {
+        const shift = start + (i % 2 ? 1 : -1) * Math.ceil(i / 2) / 2;
+        if (i < 599 && cells.some(cell => spots.get(cell.r).some(x => Math.abs(x - cell.x - shift) < 1))) continue;
+        for (const {key, r, x} of cells) Object.assign(people[key], {x: x + shift, r});
+        return cells.length;
+      }
+    }
+    for (let pass = 0; pass < 12; pass++) {
       let added = 0;
-      for (const id of Object.keys(data)) {
-        if (!Number.isFinite(people[id]?.x) || !Number.isFinite(people[id]?.r)) continue;
-        for (const spouse of data[id].spouses) {
-          if (Number.isFinite(people[spouse]?.x)) continue;
-          Object.assign(people[spouse], {x: freeX(people[id].r, people[id].x + 1), r: people[id].r});
-          linkCouple(id, spouse);
-          added++;
-        }
-        data[id].children.forEach((child, index) => {
-          if (Number.isFinite(people[child]?.x)) return;
-          const r = people[id].r + 1;
-          Object.assign(people[child], {x: freeX(r, people[id].x + index * .8), r});
-          linkChild(id, child);
-          added++;
-        });
-        data[id].parents.forEach((parent, index) => {
-          if (Number.isFinite(people[parent]?.x)) return;
-          const r = people[id].r - 1;
-          Object.assign(people[parent], {x: freeX(r, people[id].x + index), r});
-          linkChild(parent, id);
-          added++;
-        });
+      const ready = () => Object.keys(data).filter(placed);
+      for (const id of ready()) for (const spouse of data[id].spouses) {
+        if (placed(spouse)) continue;
+        Object.assign(people[spouse], {x: freeX(people[id].r, people[id].x + 1), r: people[id].r});
+        added++;
+      }
+      for (const id of ready()) {
+        const parents = data[id].parents.filter(key => !placed(key));
+        added += settle({width: parents.length, cells: parents.map((key, x) => ({key, x, r: people[id].r - 1}))}, people[id].x);
+      }
+      for (const id of ready()) {
+        const pair = [id, ...data[id].spouses.filter(placed)];
+        const kids = data[id].children.filter(key => !placed(key));
+        added += settle(side(kids, people[id].r + 1, new Set()), pair.reduce((sum, key) => sum + people[key].x, 0) / pair.length);
       }
       if (!added) break;
     }
@@ -159,6 +190,17 @@
     }
   }
   fillGaps();
+  // Every recorded couple and every recorded child gets a line, each exactly once.
+  for (const id of Object.keys(data)) {
+    for (const spouse of data[id].spouses) {
+      if (!families.some(([pair]) => pair.includes(id) && pair.includes(spouse))) families.push([[id, spouse], []]);
+    }
+    const parents = data[id].parents;
+    if (!parents.length || families.some(([, kids]) => kids.includes(id))) continue;
+    const same = families.find(([pair]) => pair.length === parents.length && parents.every(key => pair.includes(key)));
+    if (same) same[1].push(id);
+    else families.push([[...parents], [id]]);
+  }
   // Same-generation collisions (two spouses/siblings landing on one x) overlap on screen.
   function resolveOverlaps(gap = 1) {
     const byR = new Map();
@@ -177,6 +219,20 @@
     }
   }
   resolveOverlaps();
+  // Families of one generation share the gap below it. Give lines that would run
+  // over each other their own height.
+  const lanes = new Map();
+  const reach = families.filter(([, kids]) => kids.length).map(family => {
+    const middle = family[0].reduce((sum, id) => sum + people[id].x, 0) / family[0].length;
+    const all = [middle, ...family[1].map(id => people[id].x)];
+    return {family, r: people[family[0][0]].r, from: Math.min(...all), to: Math.max(...all)};
+  }).filter(line => line.to > line.from).sort((a, b) => a.from - b.from);
+  for (const {family, r, from, to} of reach) {
+    const row = lanes.get(r) ?? lanes.set(r, [0, 8, -8, 15, -15].map(off => ({off, to: -Infinity}))).get(r);
+    const lane = row.find(lane => lane.to < from - .1) ?? row.reduce((a, b) => b.to < a.to ? b : a);
+    lane.to = Math.max(lane.to, to);
+    family[2] = lane.off;
+  }
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],

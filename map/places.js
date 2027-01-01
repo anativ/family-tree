@@ -45,6 +45,10 @@ const PLACES = {
  popelan: ['פופליאן, פלך קובנה', 56.15, 22.79, 'ליטא', 'near'],
  lida: ['לידא', 53.89, 25.30, 'בלארוס'],
  horki: ['הורקי', 54.28, 30.99, 'בלארוס'],
+ bykhaw: ['ביחוב', 53.52, 30.25, 'בלארוס'],
+ antopol: ['אנטופול', 52.20, 24.78, 'בלארוס'],
+ grodno: ['גרודנה', 53.68, 23.83, 'בלארוס'],
+ vilna: ['וילנה', 54.69, 25.28, 'ליטא'],
  mstislavl: ['מסטיסלב', 54.02, 31.72, 'בלארוס'],
  khislavichi: ['חסלביץ', 54.18, 32.15, 'רוסיה'],
  slutsk: ['סלוצק', 53.03, 27.55, 'בלארוס'],
@@ -81,6 +85,8 @@ const PLACES = {
  // ברית המועצות במלחמה
  semanovka: ['סמנובקה, סיביר', 54.5, 83.2, 'רוסיה', 'near'],
  mariinsk: ['מרינסק, סיביר', 56.21, 87.75, 'רוסיה'],
+ tomsk: ['טומסק, סיביר', 56.50, 84.97, 'רוסיה'],
+ irkutsk: ['אירקוצק, סיביר', 52.29, 104.29, 'רוסיה'],
  moscow: ['מוסקבה', 55.75, 37.62, 'רוסיה'],
  barnaul: ['ברנאול', 53.35, 83.78, 'רוסיה'],
  almaty: ['אזור אלמטה', 43.24, 76.9, 'קזחסטן', 'near'],
@@ -113,12 +119,14 @@ const PLACES = {
  beersheva: ['באר שבע', 31.25, 34.79, 'ישראל'],
  israel: ['ישראל', 31.62, 34.80, 'ישראל', 'vague'],
  egypt: ['מצרים', 29.9, 31.1, 'מצרים', 'vague'],
+ izmir: ['אזור איזמיר', 38.42, 27.14, 'טורקיה', 'near'],
  // מעבר לים
  usa: ['ארצות הברית', 39.8, -96, 'ארצות הברית', 'vague'],
  bronx: ['ברונקס, ניו יורק', 40.84, -73.87, 'ארצות הברית'],
  cincinnati: ['סינסינטי, אוהיו', 39.10, -84.51, 'ארצות הברית'],
  lajolla: ['לה הויה, קליפורניה', 32.83, -117.27, 'ארצות הברית'],
  australia: ['אוסטרליה', -26, 135, 'אוסטרליה', 'vague'],
+ johannesburg: ['יוהנסבורג', -26.20, 28.05, 'דרום אפריקה'],
 };
 
 // המסלולים: תיקיית העץ, מזהה האדם ב־data.json, והתחנות לפי הסדר.
@@ -255,9 +263,14 @@ const ROUTES = {
   nisan: 'jerusalem *1907', nehamah: 'egypt 1918, israel 1932', aliza: 'jerusalem *1911',
   // הכהן וקצורין
   michaldatnuva: 'dotnuva ?1750', eliezerhakohen: 'yasvin ?1834, jerusalem 1844', badanaelder: 'yasvin ?1834, jerusalem 1844',
-  michelhakohen: 'yasvin 1834, jerusalem 1844', libadevora: 'jerusalem *?1845', shaulkatzorin: 'england ?1810, jerusalem ?1844',
+  michelhakohen: 'yasvin 1834, jerusalem 1844', libadevora: 'jerusalem ?1845', shaulkatzorin: 'england ?1810, jerusalem ?1844',
   avrahamkatzorin: 'jerusalem 1844, jaffa 1896', israelcohen: 'jerusalem 1869', rivkacaspi: 'jerusalem 1892',
   eliascohen: 'jerusalem *~1863, gaza ?1897, jerusalem ?1900, petahtikva ?1914',
+  netanelpapo: 'antopol ?1850, jerusalem ~1893', israelpapo: 'antopol *?1870, jerusalem ~1893', minapapo: 'jerusalem ?1875',
+  neshakatzorin: 'jerusalem *?1875, jaffa 1897', mosheyrozman: 'jerusalem ?1875', dovkatzorin: 'jerusalem 1876, jaffa 1896',
+  zalmankatzorin: 'jerusalem *?1880, jaffa ?1896', estherkatzorin: 'jerusalem *?1887, jaffa ?1896',
+  michaelshechter: 'jerusalem 1888, jaffa 1889, johannesburg 1912, rishon 1921, telaviv 1930',
+  menachemkatzorin: 'jaffa 1897, telaviv ?1919', shoshanakatzorin: 'jerusalem ?1895, jaffa 1914',
   // מיכלין וגולדין
   shragamich: 'mstislavl ?1840, khislavichi ?1867, jerusalem 1875', sheinatoiba: 'khislavichi ?1850, jerusalem 1875',
   fradelmich: 'mstislavl *?1840, khislavichi ?1867, jerusalem 1875', gineshamich: 'khislavichi *?1870, jerusalem 1875',
@@ -275,6 +288,17 @@ const ROUTES = {
   libamedalia: 'horki 1856, mariinsk ~1865, jaffa 1889, gedera ?1897', shragashafran: 'horki ?1856, mariinsk ~1865, jaffa 1889, faluja ?1900',
   reizashafran: 'horki ?1856, mariinsk ~1865', yehudaleibmed: 'mariinsk *?1876, jaffa 1889, faluja 1907',
   moshemed: 'gedera 1897, beertuvia 1920, hadera ?1925',
+  maniamed: 'tomsk 1878, lod 1890, gedera ?1896, rishon ?1897', yehudabarnitzki: 'rishon ?1897',
+  menachemcohenrl: 'bykhaw 1874, gedera 1891, beertuvia ?1893, rishon ?1901', yehudityud: 'rishon 1899', yefetyud: 'rishon 1895',
+  yehoshuacohenrl: 'rishon *?1902, australia ?1950', yirmiyahucohen: 'rishon 1904', mordechaicohenrl: 'rishon *?1906',
+  estherleahmed: 'irkutsk 1887, tomsk 1887, lod 1890, gedera ?1897, izmir 1908, gedera ~1920',
+  mosheshkavitz: 'kharkov 1884, gedera 1896, izmir 1908, gedera ~1920',
+  yaakovshkavitz: 'kharkov 1844, gedera 1893, haifa ?1930', rachelshkavitz: 'kharkov ?1884, gedera 1896',
+  mosheperetz: 'jerusalem 1872, beertuvia 1898, telaviv 1919', zehavaperetz: 'beertuvia ?1898, telaviv ?1919', tzruyamed: 'beertuvia ?1900, hadera ?1925',
+  // דיסקין
+  avrahamdiskinb: 'jerusalem 1894, haifa ?1912, egypt 1915, jerusalem 1920, telaviv 1941',
+  binyamindiskin: 'grodno 1863, jerusalem 1882, petahtikva ?1890', tzitadiskin: 'jerusalem ?1883, petahtikva ?1890', saradiskinpt: 'petahtikva *?1900, jerusalem ?1923, telaviv ?1941',
+  nachumsnapiri: 'vilna 1911, jerusalem 1930', tzvisofer: 'jerusalem ?1870',
   // הורים שמקומם נזכר בכרטיסי ילדיהם
   yaakovkstern: 'dlugosiodlo ?1916', chavastern: 'dlugosiodlo ?1916',
  },

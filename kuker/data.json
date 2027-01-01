@@ -441,10 +441,14 @@
    "parents": [
     "simdisk"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בנו של שמחה שלמה. על מצבתו בהר הזיתים (כרטיס עיר דוד 73467): ״פנ ר׳ יצחק יעקב ב״ר שמחה שלמה יאניווער דיסקין נפטר כ״ג סיון תרצ״ב תנצב״ה״.",
-   "note": null,
+   "spouses": [
+    "fridadiskin"
+   ],
+   "children": [
+    "avrahamdiskinb"
+   ],
+   "bio": "בנו של שמחה שלמה. על מצבתו בהר הזיתים (כרטיס עיר דוד 73467): ״פנ ר׳ יצחק יעקב ב״ר שמחה שלמה יאניווער דיסקין נפטר כ״ג סיון תרצ״ב תנצב״ה״. לפי תדהר, יעקב בן ר׳ שמחה יאנובר היה בעלה של בת דודו פרידה, בת משה יהושע, ואביו של אברהם דיסקין.",
+   "note": "תדהר כותב ״יעקב״ בלבד, והזיהוי עם יצחק יעקב הוא שלנו.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -455,6 +459,10 @@
     {
      "title": "פנחס גריבסקי, מגנזי ירושלם, חוברת י״ד, שמחה שלמה יאניבר דיסקין",
      "url": "https://benyehuda.org/read/33076"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961 — אברהם דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
     }
    ]
   },
@@ -639,13 +647,46 @@
     "alterdisk",
     "frumareizel"
    ],
-   "spouses": [],
+   "spouses": [
+    "nachumsnapiri"
+   ],
    "children": [],
    "bio": "בתם של אלתר אברהם חיים ופרומה רייזל דיסקין. אשת נחום סנפירי בירושלים, לפי תדהר.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
    "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+    }
+   ]
+  },
+  {
+   "id": "nachumsnapiri",
+   "name": "נחום סנפירי (וירשופ)",
+   "sex": "m",
+   "living": false,
+   "birth": "1911-07-02",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "sarahsanpiri"
+   ],
+   "children": [],
+   "bio": "בעלה של שרה לבית דיסקין. נולד בווילנה, בנם של אהרן יצחק הכהן וירשופ ואסתר בת שמואל יוסף גולומב. עלה ב־1930, למד באוניברסיטה העברית והיה חשבונאי בירושלים, חבר האצ״ל וחבר ועד הקהילה האחרון בעיר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3860–3861 — נחום סנפירי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3860"
+    },
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3793 — אלתר (אברהם חיים) דיסקין",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
@@ -758,17 +799,17 @@
    "living": false,
    "birth": null,
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1893-09-17",
+   "deathHebrew": "ז׳ בתשרי תרנ״ד",
    "married": null,
-   "burial": null,
+   "burial": "הר הזיתים, פרושים, גוש ישן, חלקה ט, שורה 18, קבר 40",
    "parents": [],
    "spouses": [],
    "children": [
     "avrahamchaimz"
    ],
    "bio": "אביו של אברהם חיים זילברמן (כספי). בתדהר מכונה ״הסופר מצייקיץ״ (סופר סת״ם). שמו אומת גם על מצבת בנו בהר הזיתים: ״ר׳ אברהם חיים ב״ר צבי אריה סופר זצ״ל למשפחת כספי״.",
-   "note": null,
+   "note": "תאריך הפטירה הוא לפי כרטיס 84057 במאגר של הר הזיתים: ״הר׳ צבי ארי׳ סופר בר׳ מרדכי מציקיעק נ׳ ז׳ תשרי תרנ״ד״. הזיהוי סביר מאוד: השם המלא, הכינוי סופר, שם עיירה דומה, והנכד הבכור מרדכי כספי, שנקרא כשם האב הכתוב על האבן. המצבה אינה מזכירה אישה או ילדים.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -779,6 +820,10 @@
     {
      "title": "מאגר הקברים של הר הזיתים: אברהם חיים כספי",
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73363"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: צבי אריה סופר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=84057"
     }
    ]
   },
@@ -873,7 +918,7 @@
     "daliacaspi"
    ],
    "bio": "בנם של אברהם חיים ונחמה רבקה זילברמן. נולד בירושלים בי״א בניסן תרמ״ה (1885). בשנת תרע״א נישא לרבקה בת ר׳ ישראל כהן (נכדת הסופר מיכל כהן). ממייסדי הפירמה ״כספי, דיסקין וקפלן״. ילדיהם: יגאל חי, עו״ד מיכאל, חיה, אראלה ודליה. על מצבתו בהר הזיתים: ״פ״נ / איש ירושלים / מורדכי כספי / בן ר׳ אברהם חיים ז״ל / י״א ניסן התרמ״ה / ז׳ אלול התש״ז / תנצב״ה״.",
-   "note": "על האבן נקרא ז׳ באלול תש״ז; בכרטיס עיר דוד 32197 ובוויקיפדיה נרשם ו׳ באלול. ב־GraveZ נרשם פטירה ב־22 באוגוסט 1947.",
+   "note": "על האבן נקרא ז׳ באלול תש״ז; בכרטיס עיר דוד 32197 ובוויקיפדיה נרשם ו׳ באלול. ב־GraveZ נרשם פטירה ב־22 באוגוסט 1947. תדהר (כרך ב׳, עמ׳ 1055) רושם ה׳ באלול (21 באוגוסט).",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -900,6 +945,10 @@
     {
      "title": "ויקיפדיה, מרדכי כספי",
      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%9B%D7%A1%D7%A4%D7%99"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 1055 — פטירת מרדכי כספי",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/1055"
     }
    ],
    "images": [
@@ -1672,19 +1721,29 @@
    "name": "מניה (מלכה) כהן לבית מדליה",
    "sex": "f",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "birth": "1878",
+   "birthHebrew": "תרל״ח",
+   "death": "1956-03-31",
+   "deathHebrew": "י״ט בניסן תשט״ז",
    "married": null,
    "burial": null,
    "parents": [
     "mordechaimeedia",
     "libamedalia"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בתם של מרדכי וליבה מדליה. נישאה ליהודה לייב ברניצקי, איכר מראשון לציון. אחרי מותו נישאה ב־1901 למנחם כהן, מאיכרי באר טוביה ואחר כך ראשון לציון, שגידל כבתו את יהודית, בתה מנישואיה הראשונים. בנם ירמיהו נולד ב־1904.",
+   "spouses": [
+    "yehudabarnitzki",
+    "menachemcohenrl"
+   ],
+   "children": [
+    "yehudityud",
+    "yehoshuacohenrl",
+    "yirmiyahucohen",
+    "mordechaicohenrl",
+    "boazcohenrl",
+    "shoshanaeyal"
+   ],
+   "bio": "בתם של מרדכי וליבה מדליה. נולדה בטומסק שבסיביר והגיעה לארץ עם אמה בגיל שתים־עשרה. נישאה ליהודה לייב ברניצקי, איכר מראשון לציון, שמת מקדחת כשהייתה בחודש השביעי להריונה. ב־1901 נישאה למנחם כהן, וגרו בראשון לציון. טיפלה באמה יותר משלושים שנה, ונפטרה פחות משלושה חודשים לפניה. ילדיה: יהודית מנישואיה הראשונים, ויהושע, ירמיהו, מרדכי, בועז ושושנה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1700,12 +1759,344 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5168 — יפת יודילוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/mania-cohen-portrait-tidhar.jpg",
+     "caption": "מניה כהן לבית מדליה",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
     }
    ]
   },
   {
-   "id": "estherleahmed",
-   "name": "אסתר לאה שכביץ לבית מדליה",
+   "id": "yehudabarnitzki",
+   "name": "יהודה לייב (אריה) ברניצקי",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "maniamed"
+   ],
+   "children": [
+    "yehudityud"
+   ],
+   "bio": "בעלה הראשון של מניה לבית מדליה. איכר בקצה המערבי של ראשון לציון. מת מקדחת שחור־השתן, כחודשיים לפני שנולדה בתו, ועל שמו נקראה יהודית.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5168 — יפת יודילוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+    }
+   ]
+  },
+  {
+   "id": "menachemcohenrl",
+   "name": "מנחם כהן",
+   "sex": "m",
+   "living": false,
+   "birth": "1874",
+   "birthHebrew": "תרל״ד",
+   "death": "1942-05-16",
+   "deathHebrew": "כ״ט באייר תש״ב",
+   "married": "1901",
+   "burial": "ראשון לציון",
+   "parents": [],
+   "spouses": [
+    "maniamed"
+   ],
+   "children": [
+    "yehoshuacohenrl",
+    "yirmiyahucohen",
+    "mordechaicohenrl",
+    "boazcohenrl",
+    "shoshanaeyal"
+   ],
+   "bio": "בעלה השני של מניה לבית מדליה. נולד בביחוב הישנה שבפלך מוהילב, בנם של יהושע וריזע, ועלה עם הוריו ב־1891. היה איכר בבאר טוביה ואחר כך ארבעים ואחת שנה בראשון לציון, חבר ועד המושבה ומומחה לגפנים. גידל את יהודית כבתו. נפטר בתל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/menachem-cohen-portrait-tidhar.jpg",
+     "caption": "מנחם כהן",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "yehudityud",
+   "name": "יהודית יודילוביץ לבית ברניצקי",
+   "sex": "f",
+   "living": false,
+   "birth": "1899-01-11",
+   "birthHebrew": "כ״ט בטבת תרנ״ט",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yehudabarnitzki",
+    "maniamed"
+   ],
+   "spouses": [
+    "yefetyud"
+   ],
+   "children": [],
+   "bio": "בתם של יהודה לייב ברניצקי ומניה לבית מדליה. נולדה בראשון לציון כחודשיים אחרי מות אביה, וגדלה אצל אביה החורג מנחם כהן. נישאה ליפת יודילוביץ ב־1920.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5168 — יפת יודילוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "yefetyud",
+   "name": "יפת יודילוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1895-07-20",
+   "birthHebrew": "כ״ח בתמוז תרנ״ה",
+   "death": null,
+   "deathHebrew": null,
+   "married": "1920",
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yehudityud"
+   ],
+   "children": [],
+   "bio": "בעלה של יהודית לבית ברניצקי. נולד בראשון לציון, בנם של דוד יודילוביץ, איש ביל״ו ומהמורים העבריים הראשונים, וצפורה לבית פריימן. הדריך הקמת מפעלי תעשייה בארץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5168 — יפת יודילוביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+    }
+   ]
+  },
+  {
+   "id": "yehoshuacohenrl",
+   "name": "יהושע כהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "menachemcohenrl",
+    "maniamed"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של מנחם ומניה כהן מראשון לציון. היגר לאוסטרליה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "yirmiyahucohen",
+   "name": "ירמיהו כהן",
+   "sex": "m",
+   "living": false,
+   "birth": "1904-07-03",
+   "birthHebrew": "כ׳ בתמוז תרס״ד",
+   "death": null,
+   "deathHebrew": null,
+   "married": "1927",
+   "burial": null,
+   "parents": [
+    "menachemcohenrl",
+    "maniamed"
+   ],
+   "spouses": [
+    "yochanacohen"
+   ],
+   "children": [],
+   "bio": "בנם של מנחם ומניה כהן. נולד בראשון לציון, ב־3 ביולי 1904, יום מותו של הרצל. היה ממפקדי הצופים במושבה, איכר שהמשיך את משק אביו ועובד המועצה המקומית. נישא ב־1927 ליוחנה לבית מזובר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ז׳, עמ׳ 2801–2802 — ירמיהו כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/7/2801"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/yirmiyahu-cohen-portrait-tidhar.jpg",
+     "caption": "ירמיהו כהן",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ז׳, עמ׳ 2802.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/7/2802"
+    }
+   ]
+  },
+  {
+   "id": "yochanacohen",
+   "name": "יוחנה כהן לבית מזובר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": "1927",
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yirmiyahucohen"
+   ],
+   "children": [],
+   "bio": "אשתו של ירמיהו כהן, בתו של מרדכי מזובר, ממייסדי באר יעקב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ז׳, עמ׳ 2801–2802 — ירמיהו כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/7/2801"
+    }
+   ]
+  },
+  {
+   "id": "mordechaicohenrl",
+   "name": "מרדכי כהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "menachemcohenrl",
+    "maniamed"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של מנחם ומניה כהן מראשון לציון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "boazcohenrl",
+   "name": "בועז כהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "menachemcohenrl",
+    "maniamed"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של מנחם ומניה כהן מראשון לציון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "shoshanaeyal",
+   "name": "שושנה איל לבית כהן",
    "sex": "f",
    "living": false,
    "birth": null,
@@ -1715,12 +2106,46 @@
    "married": null,
    "burial": null,
    "parents": [
-    "mordechaimeedia",
-    "libamedalia"
+    "menachemcohenrl",
+    "maniamed"
    ],
    "spouses": [],
    "children": [],
-   "bio": "בתם של מרדכי וליבה מדליה, אשת משה שכביץ מגדרה.",
+   "bio": "בתם של מנחם ומניה כהן מראשון לציון, אשת משה איל (רובשקין).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "estherleahmed",
+   "name": "אסתר לאה שכביץ לבית מדליה",
+   "sex": "f",
+   "living": false,
+   "birth": "1887",
+   "birthHebrew": "תרמ״ז",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mordechaimeedia",
+    "libamedalia"
+   ],
+   "spouses": [
+    "mosheshkavitz"
+   ],
+   "children": [],
+   "bio": "בתם של מרדכי וליבה מדליה, אשת משה שכביץ מגדרה. נולדה באירקוצק שבסיביר כשהוריה היו בדרך לרגל מסחרם, ואחרי שבועיים נסעו איתה במזחלה הביתה לטומסק. ב־1908 נפצע ערבי מירייה של משה, וכשהערבי מת נישאו השניים בחופזה והפליגו לאזור איזמיר כדי להתרחק מגאולת דם. חזרו לגדרה ב־1920 או ב־1921. ילדיהם: עמנואל, מרדכי, יהודית ורחביה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1732,6 +2157,251 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 411–412 — מרדכי מדליה",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/411"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/esther-lea-shkavitz-portrait-tidhar.jpg",
+     "caption": "אסתר לאה שכביץ לבית מדליה",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3588.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/10/3588"
+    }
+   ]
+  },
+  {
+   "id": "mosheshkavitz",
+   "name": "משה שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1884-03-27",
+   "birthHebrew": "ר״ח ניסן תרמ״ד",
+   "death": "1945-12-03",
+   "deathHebrew": "כ״ח בכסלו תש״ו",
+   "married": null,
+   "burial": "גדרה",
+   "parents": [
+    "yaakovshkavitz",
+    "rachelshkavitz"
+   ],
+   "spouses": [
+    "estherleahmed"
+   ],
+   "children": [
+    "emanuelshk",
+    "mordechaishk",
+    "yehuditsofer",
+    "rehaviashk"
+   ],
+   "bio": "בעלה של אסתר לאה לבית מדליה. נולד בחרקוב, בנם של יעקב ורחל, והגיע לגדרה ב־1896. חקלאי, בנאי וכנר, שידע לייצר כדורי רובה להגנת המושבה. נפטר בתל אביב ונקבר בגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-shkavitz-portrait-tidhar.jpg",
+     "caption": "משה שכביץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    }
+   ]
+  },
+  {
+   "id": "yaakovshkavitz",
+   "name": "יעקב הכהן שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1844",
+   "birthHebrew": "א׳ בניסן תר״ד",
+   "death": "1933-01-13",
+   "deathHebrew": "ט״ו בטבת תרצ״ג",
+   "married": null,
+   "burial": "גדרה",
+   "parents": [],
+   "spouses": [
+    "rachelshkavitz"
+   ],
+   "children": [
+    "mosheshkavitz"
+   ],
+   "bio": "אביו של משה. נולד בחרקוב, בנו של ר׳ נחום הכהן, ממשפחה המתייחסת על הש״ך. למד בישיבת וולוז׳ין, שם נודע כעילוי, ואחר כך כימיה בברלין, וייסד בחרקוב בית חרושת לסבון. עלה לגדרה ב־1893. נפטר בחיפה ונקבר בגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    }
+   ]
+  },
+  {
+   "id": "rachelshkavitz",
+   "name": "רחל שכביץ לבית לוי",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yaakovshkavitz"
+   ],
+   "children": [
+    "mosheshkavitz"
+   ],
+   "bio": "אמו של משה שכביץ, בתו של ר׳ צבי הלוי לוי. הצטרפה אל בעלה בגדרה ב־1896.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    }
+   ]
+  },
+  {
+   "id": "emanuelshk",
+   "name": "עמנואל שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של משה ואסתר לאה שכביץ מגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    }
+   ]
+  },
+  {
+   "id": "mordechaishk",
+   "name": "מרדכי שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של משה ואסתר לאה שכביץ מגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+    }
+   ]
+  },
+  {
+   "id": "yehuditsofer",
+   "name": "יהודית סופר לבית שכביץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של משה ואסתר לאה שכביץ מגדרה, אשת שלום סופר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    }
+   ]
+  },
+  {
+   "id": "rehaviashk",
+   "name": "רחביה שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של משה ואסתר לאה שכביץ מגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
     }
    ]
   },
@@ -1804,19 +2474,21 @@
    "name": "משה מדליה",
    "sex": "m",
    "living": false,
-   "birth": "1897",
+   "birth": "1897-06-20",
    "birthHebrew": "כ׳ בסיוון תרנ״ז",
-   "death": null,
-   "deathHebrew": null,
+   "death": "1970-07-11",
+   "deathHebrew": "ז׳ בתמוז תש״ל",
    "married": null,
    "burial": null,
    "parents": [
     "mordechaimeedia",
     "libamedalia"
    ],
-   "spouses": [],
+   "spouses": [
+    "tzruyamed"
+   ],
    "children": [],
-   "bio": "בנם של מרדכי וליבה מדליה. נולד בגדרה והתייתם מאביו בגיל תשע. שירת כשנתיים בגדוד העברי, ומ־1920 היה מורה בבאר טוביה ואחר כך בחדרה. נישא לצרויה לבית פרץ מבאר טוביה.",
+   "bio": "בנם של מרדכי וליבה מדליה. נולד בגדרה והתייתם מאביו בגיל תשע. שירת כשנתיים בגדוד העברי, ומ־1920 היה מורה בבאר טוביה, בחדרה, בשפיה, באביחיל ובתל אביב, וניהל מקהלות ותזמורות של תלמידים. נפטר בגדרה. נישא לצרויה לבית פרץ מבאר טוביה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -1832,6 +2504,122 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 411–412 — מרדכי מדליה",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/411"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5716 — פטירת משה מדליה",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5716"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-medalia-portrait-tidhar.jpg",
+     "caption": "משה מדליה",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2645.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/6/2645"
+    }
+   ]
+  },
+  {
+   "id": "tzruyamed",
+   "name": "צרויה מדליה לבית פרץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheperetz",
+    "zehavaperetz"
+   ],
+   "spouses": [
+    "moshemed"
+   ],
+   "children": [],
+   "bio": "אשתו של משה מדליה. נולדה בבאר טוביה, בתם של משה וזהבה פרץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2645–2646 — משה מדליה",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2645"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ]
+  },
+  {
+   "id": "mosheperetz",
+   "name": "משה פרץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1872-06-19",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "zehavaperetz"
+   ],
+   "children": [
+    "tzruyamed"
+   ],
+   "bio": "אביה של צרויה מדליה. נולד בירושלים, בנם של חיים ולוניה, ולמד בבית ספר אליאנס. נגר וכורם שהתיישב בבאר טוביה, ובמלחמת העולם הראשונה מוכתר גדרה ובאר טוביה. הוגלה לדמשק אחרי חשיפת ניל״י, וישב שם בכלא כחצי שנה. משנות העשרים ועד 1946 עבד בעיריית תל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/moshe-peretz-portrait-tidhar.jpg",
+     "caption": "משה פרץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ]
+  },
+  {
+   "id": "zehavaperetz",
+   "name": "זהבה (אורו) פרץ לבית ברוך",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1944-09-05",
+   "deathHebrew": "י״ז באלול תש״ד",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mosheperetz"
+   ],
+   "children": [
+    "tzruyamed"
+   ],
+   "bio": "אמה של צרויה מדליה, בתו של שמואל ברוך. נפטרה בתל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
     }
    ]
   },
@@ -2975,16 +3763,28 @@
     "mosdisk",
     "chayasara"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "בת משה יהושע דיסקין. נולדה בי׳ בטבת תר״ל (14 בדצמבר 1869) ונפטרה בא׳ באדר ב׳ תשי״ד (6 במרץ 1954). ב־GraveZ נרשמה כבת משה יהושע; על המצבה בסנהדריה (לוח השם העליון שחוק): ״אמנו היקרה / אצילת הרוח / ועדינת הנפש / נולדה / בעשרה בטבת תר״ל / נפטרה / א׳ אדר ב׳ תשי״ד / ת.נ.צ.ב.ה״. המילה ״אמנו״ מעידה שהיו לה ילדים; שם נישואיה אינו על האבן.",
-   "note": null,
+   "spouses": [
+    "yitzhakyaakov"
+   ],
+   "children": [
+    "avrahamdiskinb"
+   ],
+   "bio": "בת משה יהושע דיסקין. נולדה בי׳ בטבת תר״ל (14 בדצמבר 1869) ונפטרה בא׳ באדר ב׳ תשי״ד (6 במרץ 1954). ב־GraveZ נרשמה כבת משה יהושע; על המצבה בסנהדריה (לוח השם העליון שחוק): ״אמנו היקרה / אצילת הרוח / ועדינת הנפש / נולדה / בעשרה בטבת תר״ל / נפטרה / א׳ אדר ב׳ תשי״ד / ת.נ.צ.ב.ה״. הערך של בנה אברהם בתדהר משלים את מה שחסר על האבן: הוא נולד בירושלים ב־1894 ״לאביו יעקב (בן ר׳ שמחה יאנובר) ולאמו פרידה בת ר׳ משה יאנובר״, כלומר פרידה נישאה לבן דודה, בנו של שמחה שלמה.",
+   "note": "תדהר כותב ״יעקב״ בלבד. זיהינו אותו עם יצחק יעקב, הבן היחיד של שמחה שלמה שידוע לנו ששמו מתאים; אין מקור שמזכיר את שני בני הזוג יחד בשמם המלא.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
     {
      "title": "GraveZ, מצבת פרידה דיסקין, סנהדריה",
      "url": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961 — אברהם דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+    },
+    {
+     "title": "מצבת יצחק יעקב יאניווער דיסקין, הר הזיתים",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
     }
    ],
    "images": [
@@ -2993,6 +3793,160 @@
      "caption": "מצבת פרידה דיסקין בסנהדריה, ירושלים",
      "credit": "צילום מ־GraveZ. לוח השם העליון שחוק; התאריכים י׳ בטבת תר״ל – א׳ אדר ב׳ תשי״ד קריאים. ב־GraveZ: בת משה יהושע.",
      "source": "https://gravez.me/en/deceased/6C27532E-1348-4318-B41A-C42CDA6E757C"
+    }
+   ]
+  },
+  {
+   "id": "avrahamdiskinb",
+   "name": "אברהם דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1894-12-07",
+   "birthHebrew": "ט׳ בכסלו תרנ״ה",
+   "death": null,
+   "deathHebrew": null,
+   "married": "1923",
+   "burial": null,
+   "parents": [
+    "yitzhakyaakov",
+    "fridadiskin"
+   ],
+   "spouses": [
+    "saradiskinpt"
+   ],
+   "children": [],
+   "bio": "בנם של יעקב ופרידה, ונכדם של שני האחים שמחה שלמה ומשה יהושע. נולד בירושלים. לפי תדהר עבד בנעוריו בסוכנות המסחרית של וילהלם גרוס בירושלים ובחיפה, שירת בצבא הבריטי ב־1916–1920, היה מבקר חשבונות בממשלת המנדט, ומ־1941 קצין ההערכה של מס ההכנסה בתל אביב. ב־1945 קיבל אות MBE. היה נשיא מועדון השחמט ״עמנואל לסקר״. נישא ב־1923 לשרה בת בנימין דיסקין מפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961 — אברהם דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-diskin-portrait-tidhar.jpg",
+     "caption": "אברהם דיסקין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+    }
+   ]
+  },
+  {
+   "id": "saradiskinpt",
+   "name": "שרה דיסקין לבית דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": "1923",
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [
+    "avrahamdiskinb"
+   ],
+   "children": [],
+   "bio": "בתם של בנימין דיסקין, ממשפחת המייסדים של פתח תקווה, וציטה לבית פרומקין. נישאה לאברהם דיסקין ב־1923. לא מצאנו קרבה בין משפחת דיסקין מגרודנה, משפחתה, לדיסקין־יאנובר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961 — אברהם דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+    }
+   ]
+  },
+  {
+   "id": "binyamindiskin",
+   "name": "בנימין דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1863",
+   "birthHebrew": "תרכ״ג",
+   "death": "1945",
+   "deathHebrew": "כ״ה בטבת תש״ה",
+   "married": null,
+   "burial": "פתח תקווה",
+   "parents": [],
+   "spouses": [
+    "tzitadiskin"
+   ],
+   "children": [
+    "saradiskinpt"
+   ],
+   "bio": "אביה של שרה. נולד בגרודנה, בנו של מרדכי דיסקין, ועלה עם הוריו בתרמ״ב. היה מראשוני פתח תקווה ומגבאי בית הכנסת הגדול ״בית יעקב״. נישא בירושלים בתרמ״ג לציטה בת ישראל דב פרומקין, עורך ״החבצלת״, ועבד בבית הדפוס שלו. פרומקין היה שותפו של ר׳ מיכל הכהן, סבה של רבקה כספי.",
+   "note": "תדהר רושם כ״ה בטבת תש״ה (7 בינואר 1945), אבל כ״ה בטבת חל ב־10 בינואר.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 373–374 — מיכל הכהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/binyamin-diskin-portrait-tidhar.jpg",
+     "caption": "בנימין דיסקין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "tzitadiskin",
+   "name": "ציטה דיסקין לבית פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1947-06-09",
+   "deathHebrew": "כ״א בסיוון תש״ז",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "binyamindiskin"
+   ],
+   "children": [
+    "saradiskinpt"
+   ],
+   "bio": "אמה של שרה ובתו של ישראל דב פרומקין, עורך ״החבצלת״ בירושלים. נפטרה בפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/tzita-diskin-portrait-tidhar.jpg",
+     "caption": "ציטה דיסקין לבית פרומקין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
     }
    ]
   },
@@ -4332,7 +5286,11 @@
    "spouses": [
     "yaakovmich"
    ],
-   "children": [],
+   "children": [
+    "amnonmich",
+    "yairmich",
+    "danyamich"
+   ],
    "bio": "בתם של זליג אריה וטובה רבינוביץ. נישאה לד״ר יעקב אליעזר מיכלין בתרפ״ה (1924/1925). נולדה ב־8 באוגוסט 1903 (ט״ו באב תרס״ג) ונפטרה ב־5 בפברואר 1966 (ט״ו בשבט תשכ״ו). ילדיהם: יאיר, אמנון ודניה. על מצבתה בנחלת יצחק: \"אסתר מיכלין / בת אריה זליג רבינוביץ / ט״ו באב תרס״ג / ט״ו בשבט תשכ״ו / תנצב״ה\".",
    "note": null,
    "unprovenGuess": null,
@@ -4906,10 +5864,10 @@
    "living": false,
    "birth": null,
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1895-08-07",
+   "deathHebrew": "י״ז באב תרנ״ה",
    "married": null,
-   "burial": null,
+   "burial": "הר הזיתים, פרושים, גוש ישן, חלקה יג, שורה 3, קבר 60",
    "parents": [
     "shaulkatzorin"
    ],
@@ -4922,8 +5880,8 @@
     "israelcohen",
     "minapapo"
    ],
-   "bio": "אשתו של ר׳ מיכל הכהן ואם ארבעת ילדיו. בת שאול קצורין ואחותו של אברהם קצורין. על מצבת בתה בדנה נכתב ״ילידת ציון בת ילידת ציון״, כלומר גם ליבה דבורה נולדה בארץ.",
-   "note": null,
+   "bio": "אשתו של ר׳ מיכל הכהן ואם ארבעת ילדיו. בת שאול קצורין ואחותו של אברהם קצורין. נולדה בירושלים. על מצבתה (כרטיס עיר דוד 40927): ״האשה החשובה והצנועה מ׳ ליבא דבורה בת ר׳ שאול שהיתה ילידת עיר הקודש נ׳ י״ז אב ש׳ תרנ״ה״.",
+   "note": "על המצבה אין שם משפחה ולא שם הבעל. הזיהוי נשען על צירוף של השם הנדיר, שם האב שאול, הלידה בירושלים (על מצבת בתה בדנה: ״ילידת ציון בת ילידת ציון״) והמקום: אותה חלקה שבה קבור ר׳ מיכל, שורה אחת ממנו.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -4942,6 +5900,10 @@
     {
      "title": "מאגר הקברים של הר הזיתים: באדאנה מיכלין",
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64254"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ליבא דבורה בת שאול",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=40927"
     }
    ]
   },
@@ -5042,15 +6004,15 @@
   },
   {
    "id": "minapapo",
-   "name": "מינה פאפו לבית הכהן",
+   "name": "מינה פאפו (פאפע) לבית הכהן",
    "sex": "f",
    "living": false,
    "birth": null,
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1943-12-29",
+   "deathHebrew": "ב׳ בטבת תש״ד",
    "married": null,
-   "burial": null,
+   "burial": "הר הזיתים, פרושים, גוש חדש, חלקה ג, שורה י, קבר 55",
    "parents": [
     "michelhakohen",
     "libadevora"
@@ -5059,7 +6021,7 @@
     "israelpapo"
    ],
    "children": [],
-   "bio": "בתם של ר׳ מיכל הכהן וליבה דבורה, אשת הרב ישראל יצחק פאפו.",
+   "bio": "בתם של ר׳ מיכל הכהן וליבה דבורה, אשת הרב ישראל יצחק פאפו. על מצבתה (כרטיס עיר דוד 72553): ״האשה הצדקנית מרת מינה ע״ה בת הרב מיכל הכהן אשת הרב ישראל יצחק פאפע הקדישה את כל כוחותיה החלשים לעזור לנצרכים נפטרה ב׳ טבת תש״ד… המצבה שוקמה ע״י הבת והנכדים בשנת תשכ״ט אחרי שחרור ירושלים״.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -5071,6 +6033,10 @@
     {
      "title": "ויקיפדיה, מיכל הכהן",
      "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%9B%D7%9C_%D7%94%D7%9B%D7%94%D7%9F"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: מינה פאפע",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72553"
     }
    ]
   },
@@ -5081,16 +6047,18 @@
    "living": false,
    "birth": null,
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1941-04-20",
+   "deathHebrew": "כ״ג בניסן תש״א",
    "married": null,
-   "burial": null,
-   "parents": [],
+   "burial": "הר הזיתים, פרושים, גוש חדש, חלקה ג, שורה י, קבר 56",
+   "parents": [
+    "netanelpapo"
+   ],
    "spouses": [
     "minapapo"
    ],
    "children": [],
-   "bio": "בעלה של מינה לבית הכהן, לפי תדהר.",
+   "bio": "בעלה של מינה לבית הכהן ובנו של הרב נתנאל חיים פאפע. על מצבתו (כרטיס עיר דוד 72556): ״איש תם וישר מופלא בתורה וירא טוב לה׳ ולאנשים ר׳ ישראל יצחק בן הרב הג׳ נתנאל חיים פאפע נפטר כ״ג ניסן תש״א״. נקבר לצד אשתו.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -5098,6 +6066,49 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 373–374 — מיכל הכהן",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ישראל יצחק פאפע",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72556"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: נתנאל חיים פאפע",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72520"
+    }
+   ]
+  },
+  {
+   "id": "netanelpapo",
+   "name": "הרב נתנאל חיים פאפע",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1905-12-26",
+   "deathHebrew": "כ״ח בכסלו תרס״ו",
+   "married": null,
+   "burial": "הר הזיתים, פרושים, גוש חדש, חלקה ג, שורה י, קבר 47",
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "israelpapo"
+   ],
+   "bio": "אביו של הרב ישראל יצחק. רב ומחבר ספרים מאנטיפוליה (אנטופול) שבפולסיה. על מצבתו (כרטיס עיר דוד 72520): ״הגאון הצדיק איש פעלים הר״ר נתנאל חיים בן הר״ר יצחק פאפע זצ״ל עלה לירושלים מאנטיפולע בשנת התרנ״ו נפ׳ כ״ח כסלו תרס״ו״. לפי ויקיפדיה שם אשתו היה חנה שושא.",
+   "note": "המקורות חלוקים: על המצבה, ששוקמה בידי הנכדים והנינים, אביו הוא יצחק ועלייתו ב־תרנ״ו; בוויקיפדיה אביו הוא משה נחמן ועלייתו ב־תרנ״א.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: נתנאל חיים פאפע",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72520"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ישראל יצחק פאפע",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72556"
+    },
+    {
+     "title": "ויקיפדיה, נתנאל חיים פאפע",
+     "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%A0%D7%90%D7%9C_%D7%97%D7%99%D7%99%D7%9D_%D7%A4%D7%90%D7%A4%D7%A2"
     }
    ]
   },
@@ -5275,9 +6286,17 @@
    "parents": [
     "shaulkatzorin"
    ],
-   "spouses": [],
-   "children": [],
-   "bio": "אחיה של ליבה דבורה הכהן. קבלן בניין, מבוני נחלת שבעה. ב־1896 עבר ליפו והקים בה טחנת קמח שהופעלה בסוסים, וב־1900 הביא מאנגליה מנוע נפט והיה לחלוץ הטחינה הממוכנת בארץ. בניו דב־בר, זלמן, מנחם ויצחק המשיכו את המפעל. על מצבתו (כרטיס עיר דוד 73142): ״ר׳ אברהם ב״ר שאול קצורין יליד ירושלים נ׳ י״ח אייר תרס״ה״.",
+   "spouses": [
+    "neshakatzorin"
+   ],
+   "children": [
+    "dovkatzorin",
+    "zalmankatzorin",
+    "estherkatzorin",
+    "menachemkatzorin",
+    "yitzhakkatzorin"
+   ],
+   "bio": "אחיה של ליבה דבורה הכהן. קבלן בניין, מבוני נחלת שבעה. ב־1896 עבר ליפו והקים בה טחנת קמח שהופעלה בסוסים, וב־1900 הביא מאנגליה מנוע נפט והיה לחלוץ הטחינה הממוכנת בארץ. בניו דב־בר, זלמן, מנחם ויצחק המשיכו את המפעל. נישא לנעשע לבית רוזמן. על מצבתו (כרטיס עיר דוד 73142): ״ר׳ אברהם ב״ר שאול קצורין יליד ירושלים נ׳ י״ח אייר תרס״ה״.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -5289,6 +6308,322 @@
     {
      "title": "מאגר הקברים של הר הזיתים: אברהם קצורין",
      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73142"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 176–177 — דב־בר קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/avraham-katzorin-portrait-tidhar.jpg",
+     "caption": "אברהם קצורין, ציור",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 173.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+    }
+   ]
+  },
+  {
+   "id": "neshakatzorin",
+   "name": "נעשע (נאשא) קצורין לבית רוזמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1938-11-22",
+   "deathHebrew": "כ״ח במרחשוון תרצ״ט",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, שורה 26, קבר 24",
+   "parents": [
+    "mosheyrozman"
+   ],
+   "spouses": [
+    "avrahamkatzorin"
+   ],
+   "children": [
+    "menachemkatzorin"
+   ],
+   "bio": "אשתו של אברהם קצורין, בתו של הדיין משה יוסף רוזמן מירושלים ואמו של מנחם. במאגר הקברים של הר הזיתים (כרטיס 44559) רשומה נאשא קצורין בת משה יוסף.",
+   "note": "תדהר כותב שהייתה אמו של מנחם. אין מקור שאומר אם הייתה גם אם הילדים הגדולים, ולכן בכרטיסיהם האם לא רשומה.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: נאשא קצורין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=44559"
+    }
+   ]
+  },
+  {
+   "id": "mosheyrozman",
+   "name": "הדיין משה יוסף רוזמן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "neshakatzorin"
+   ],
+   "bio": "אביה של נעשע קצורין. דיין בירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: נאשא קצורין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=44559"
+    }
+   ]
+  },
+  {
+   "id": "dovkatzorin",
+   "name": "דב־בר קצורין",
+   "sex": "m",
+   "living": false,
+   "birth": "1876",
+   "birthHebrew": "תרל״ו",
+   "death": "1911-12-14",
+   "deathHebrew": "כ״ג בכסלו תרע״ב",
+   "married": null,
+   "burial": "בית הקברות הישן, תל אביב",
+   "parents": [
+    "avrahamkatzorin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנו של אברהם קצורין. נולד בירושלים ועבר עם הוריו ליפו בתרנ״ו. הוא שהמריץ את אביו להחליף את הסוסים בטחנת הקמח במנוע נפט מאנגליה. אחרי מות אביו ניהל את הטחנה עם אחיו זלמן, וגידל איתו את האחים הקטנים מנחם ויצחק. נפטר בתל אביב, בן 35 בערך.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 176–177 — דב־בר קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 173 — אברהם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/dov-ber-katzorin-portrait-tidhar.jpg",
+     "caption": "דב־בר קצורין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 177.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/177"
+    }
+   ]
+  },
+  {
+   "id": "zalmankatzorin",
+   "name": "זלמן קצורין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamkatzorin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנו של אברהם קצורין. עבד עם אביו ועם אחיו דב־בר בטחנת הקמח ביפו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 173 — אברהם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 176–177 — דב־בר קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
+    }
+   ]
+  },
+  {
+   "id": "estherkatzorin",
+   "name": "אסתר שכטר לבית קצורין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamkatzorin"
+   ],
+   "spouses": [
+    "michaelshechter"
+   ],
+   "children": [],
+   "bio": "בתו של אברהם קצורין, אשת מיכאל שכטר. הערך של אביה בתדהר מזכיר רק את הבנים; היא נזכרת בערך של בעלה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 428 — מיכאל שכטר",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/428"
+    }
+   ]
+  },
+  {
+   "id": "michaelshechter",
+   "name": "מיכאל שכטר",
+   "sex": "m",
+   "living": false,
+   "birth": "1888",
+   "birthHebrew": "תרמ״ח",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "estherkatzorin"
+   ],
+   "children": [],
+   "bio": "בעלה של אסתר לבית קצורין. נולד בירושלים, בנו של ר׳ מרדכי שוחט. נישאו בתרס״ו (1905/1906). למד את מלאכת הטחינה אצל חותנו ביפו, עבד בטחנות ביוהנסבורג מתרע״ב ועד תרפ״א, והקים את טחנת שכטר בדרך פתח תקווה, הטחנה הראשונה בתל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 428 — מיכאל שכטר",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/428"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/michael-shechter-portrait-tidhar.jpg",
+     "caption": "מיכאל שכטר",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 428.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/428"
+    }
+   ]
+  },
+  {
+   "id": "menachemkatzorin",
+   "name": "מנחם קצורין",
+   "sex": "m",
+   "living": false,
+   "birth": "1897",
+   "birthHebrew": "א׳ באב תרנ״ז",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamkatzorin",
+    "neshakatzorin"
+   ],
+   "spouses": [
+    "shoshanakatzorin"
+   ],
+   "children": [],
+   "bio": "בנם של אברהם ונעשע קצורין. נולד ביפו ולמד בבית הספר של ״עזרה״ וברפואה בביירות. בגירוש יפו ותל אביב ב־1917 עזר כרוקח וחובש למגורשים בקלקיליה ובכפר סבא, ואחר כך היה טוחן מומחה בטחנת המשפחה. במלחמת העולם השנייה פיקח על הטחינה במחוז לוד. נישא ב־1914 לשושנה בת יהודה צבי רוזמן.",
+   "note": "תדהר רושם א׳ באב תרנ״ז (5 באוגוסט 1897), אבל א׳ באב חל ב־30 ביולי.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 173 — אברהם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/menachem-katzorin-portrait-tidhar.jpg",
+     "caption": "מנחם קצורין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 876.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/2/876"
+    }
+   ]
+  },
+  {
+   "id": "shoshanakatzorin",
+   "name": "שושנה קצורין לבית רוזמן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "menachemkatzorin"
+   ],
+   "children": [],
+   "bio": "אשתו של מנחם קצורין, בתו של יהודה צבי רוזמן מירושלים. נישאו ב־1914.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakkatzorin",
+   "name": "יצחק קצורין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "avrahamkatzorin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנו של אברהם קצורין. התייתם מאביו בילדותו וגדל אצל אחיו דב־בר וזלמן, ואחר כך הצטרף לטחנה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 173 — אברהם קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 176–177 — דב־בר קצורין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
     }
    ]
   },
@@ -12059,6 +13394,94 @@
   {
    "title": "ויקיפדיה, מיכל הכהן",
    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%99%D7%9B%D7%9C_%D7%94%D7%9B%D7%94%D7%9F"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 961 — אברהם דיסקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״א, עמ׳ 3860–3861 — נחום סנפירי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3860"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3550 — מניה כהן",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5168 — יפת יודילוביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ז׳, עמ׳ 2801–2802 — ירמיהו כהן",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/7/2801"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י׳, עמ׳ 3587–3588 — אסתר לאה שכביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 698–699 — משה שכביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5716 — פטירת משה מדליה",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5716"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 875–876 — מנחם קצורין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 176–177 — דב־בר קצורין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 428 — מיכאל שכטר",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/428"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 1055 — פטירת מרדכי כספי",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/1055"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: מינה פאפע",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72553"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: ישראל יצחק פאפע",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72556"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: נתנאל חיים פאפע",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72520"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: ליבא דבורה בת שאול",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=40927"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: נאשא קצורין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=44559"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: צבי אריה סופר",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=84057"
+  },
+  {
+   "title": "ויקיפדיה, נתנאל חיים פאפע",
+   "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%A0%D7%90%D7%9C_%D7%97%D7%99%D7%99%D7%9D_%D7%A4%D7%90%D7%A4%D7%A2"
   },
   {
    "title": "מרכז להיסטוריה יהודית, אוסף הרב פיליפ גודמן (P-862)",

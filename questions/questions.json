@@ -1422,6 +1422,11 @@
               "id": "yitzhakyaakov",
               "name": "יצחק יעקב יאניווער דיסקין",
               "tree": "kuker"
+            },
+            {
+              "id": "avrahamdiskinb",
+              "name": "אברהם דיסקין",
+              "tree": "kuker"
             }
           ],
           "images": [
@@ -1431,8 +1436,18 @@
               "credit": "GraveZ"
             }
           ],
-          "sources": [],
-          "status": "open"
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 961: אברהם דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 73467: יצחק יעקב דיסקין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
+            }
+          ],
+          "status": "answered",
+          "answer": "כן, לפי תדהר. אברהם דיסקין נולד בירושלים ב־7 בדצמבר 1894 ליעקב בן ר׳ שמחה יאנובר ולפרידה בת ר׳ משה יאנובר. פרידה נישאה אפוא לבן דודה. תדהר כותב רק ״יעקב״, וזיהינו אותו עם יצחק יעקב, בנו של שמחה שלמה."
         }
       ]
     },
