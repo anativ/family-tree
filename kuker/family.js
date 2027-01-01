@@ -68,6 +68,15 @@
   ancestors('toiba');
   ancestors('yaakovmich');
   ancestors('badanamich');
+  ancestors('michelhakohen');
+  ancestors('libadevora');
+  ancestors('eliezerhakohen');
+  ancestors('israeldatnuva');
+  ancestors('chaimmichel');
+  ancestors('shragamich');
+  ancestors('sheinatoiba');
+  ancestors('zeligaryeh');
+  ancestors('zeligmother');
   ancestors('miriamkamin');
   ancestors('yonatova');
   ancestors('mosheziv');
@@ -95,15 +104,13 @@
     const linkCouple = (a, b) => {
       if (!families.some(([pair]) => pair.includes(a) && pair.includes(b))) families.push([[a, b], []]);
     };
+    // A child belongs to both recorded parents, not only to the one it was reached through.
     const linkChild = (parent, child) => {
-      const alone = families.find(([pair]) => pair.length === 1 && pair[0] === parent);
-      if (alone) {
-        if (!alone[1].includes(child)) alone[1].push(child);
-        return;
-      }
-      if (!families.some(([pair, kids]) => pair.includes(parent) && kids.includes(child))) {
-        families.push([[parent], [child]]);
-      }
+      const parents = data[child].parents.includes(parent) ? data[child].parents : [parent];
+      if (families.some(([pair, kids]) => pair.includes(parent) && kids.includes(child))) return;
+      const same = families.find(([pair]) => pair.length === parents.length && parents.every(key => pair.includes(key)));
+      if (same) same[1].push(child);
+      else families.push([[...parents], [child]]);
     };
     for (let pass = 0; pass < 8; pass++) {
       let added = 0;

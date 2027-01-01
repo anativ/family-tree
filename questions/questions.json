@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2027-01-01",
   "groups": [
     {
       "id": "dain",
@@ -1513,6 +1513,65 @@
               "file": "bromberg-halpin/img/avraham-chaim-zilberman-portrait-tidhar.jpg",
               "alt": "דיוקנו של אברהם חיים זילברמן (כספי)",
               "credit": "אנציקלופדיה של תדהר"
+            }
+          ],
+          "sources": [],
+          "status": "open"
+        }
+      ]
+    },
+    {
+      "id": "hakohen-rabinowitz",
+      "family": "הכהן, מיכלין ורבינוביץ",
+      "tree": "kuker",
+      "side": "ענפי קרובים מצד משפחות כספי וקוקר, הצד של חגי",
+      "questions": [
+        {
+          "id": "hakohen-israel-wife",
+          "question": "מי הייתה אשתו של ר׳ ישראל הכהן מירושלים, אמה של רבקה כספי?",
+          "context": "ר׳ ישראל הכהן (1869–1936) היה בנו של ר׳ מיכל הכהן, ממייסדי נחלת שבעה. על מצבתו ועל מצבת בתו רבקה לא נזכר שם אשתו, וגם בתדהר לא מצאנו אותו.",
+          "people": [
+            {
+              "id": "israelcohen",
+              "name": "ר׳ ישראל הכהן",
+              "tree": "kuker"
+            },
+            {
+              "id": "rivkacaspi",
+              "name": "רבקה כספי לבית כהן",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 41756: ישראל הכהן",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=41756"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "rabinowitz-zelig-mother",
+          "question": "מה היה שמה של אמו של זליג אריה רבינוביץ, בתו של הרב טודרוס ליבוביץ?",
+          "context": "זליג אריה נולד בלידא ב־1875 לאברהם דוב, התייתם בילדותו ועלה לירושלים ב־1882 עם סבו מצד אמו, הרב טודרוס ליבוביץ, משגיח בישיבת ״עץ חיים״. שם האם לא מופיע במקורות שמצאנו.",
+          "people": [
+            {
+              "id": "zeligaryeh",
+              "name": "זליג אריה רבינוביץ",
+              "tree": "kuker"
+            },
+            {
+              "id": "todrosleib",
+              "name": "הרב טודרוס ליבוביץ",
+              "tree": "kuker"
+            }
+          ],
+          "images": [
+            {
+              "file": "kuker/img/zelig-aryeh-rabinowitz-portrait.jpg",
+              "alt": "דיוקנו של זליג אריה רבינוביץ",
+              "credit": "דיוקן ארכיוני"
             }
           ],
           "sources": [],

@@ -9683,9 +9683,13 @@
     "kdal"
    ],
    "stories": [
-    "אשתו של מרדכי כספי. בת ר׳ ישראל הכהן, נכדת הסופר מיכל כהן. על מצבתה (כרטיס עיר דוד 32214): ״פנ בת ירושלים רבקה כספי בת ר׳ ישראל הכהן אשת ר׳ מרדכי כספי ז״ל ט״ו חשון התרנ״ג י״א תשרי התשל״ה״."
+    "אשתו של מרדכי כספי. בתו של ר׳ ישראל הכהן (1869–1936) ונכדתו של הסופר ר׳ מיכל הכהן. על מצבתה (כרטיס עיר דוד 32214): ״פנ בת ירושלים רבקה כספי בת ר׳ ישראל הכהן אשת ר׳ מרדכי כספי ז״ל ט״ו חשון התרנ״ג י״א תשרי התשל״ה״."
    ],
    "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: ישראל הכהן",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=41756"
+    },
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 472 — מרדכי כספי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
@@ -10625,6 +10629,10 @@
    "name": "ר׳ מרדכי מדליה (״מרדכי לידער״)",
    "branch": "דיסקין־ינובר",
    "sex": "male",
+   "birth": "1857",
+   "birthPlace": "פופליאן, פלך קובנה",
+   "death": "20 ביולי 1906",
+   "deathPlace": "ירושלים",
    "inOriginalTree": false,
    "spouses": [
     "klmd"
@@ -10633,9 +10641,13 @@
     "kbty"
    ],
    "stories": [
-    "אביה של בתיה כספי לבית מדליה. לפי תדהר נקרא גם ״מרדכי לידער״."
+    "אביה של בתיה כספי לבית מדליה, בנם של דוד וינטה. לפי תדהר נקרא גם ״מרדכי לידער״. גדל בסיביר, שאליה הוגלה אביו, ועלה לארץ ב־1889. הקים טחנות קמח בלוד ובפלוג׳ה, ומשפחתו גרה ביפו ובגדרה."
    ],
    "sources": [
+    {
+     "title": "תדהר, כרך א׳, עמ׳ 411–412, מרדכי מדליה",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/411"
+    },
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ד׳, עמ׳ 1671 — (יצחק) מאיר כספי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/4/1671"
@@ -10651,6 +10663,10 @@
    "name": "ליבה מדליה לבית שעפרן",
    "branch": "דיסקין־ינובר",
    "sex": "female",
+   "birth": "1856",
+   "birthPlace": "הורקי, פלך מוהילב",
+   "death": "12 ביוני 1956",
+   "deathPlace": "גדרה",
    "inOriginalTree": false,
    "spouses": [
     "kmmd"
@@ -10659,9 +10675,17 @@
     "kbty"
    ],
    "stories": [
-    "אמה של בתיה כספי לבית מדליה. בת שרגא וריזה שעפרן, לפי תדהר."
+    "אמה של בתיה כספי לבית מדליה. בתם של שרגא פיבוש ורייזה שעפרן, לפי תדהר. עלתה בסוכות תר״ן (אוקטובר 1889) עם חמשת ילדיה ועם אביה, והתאלמנה ב־1906. נפטרה בגיל 99."
    ],
    "sources": [
+    {
+     "title": "תדהר, כרך א׳, עמ׳ 407, ליבה מדליה",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/407"
+    },
+    {
+     "title": "תדהר, כרך ח׳, עמ׳ 3191, פטירת ליבה מדליה",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3191"
+    },
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2637–2638 — משפחת יצחק מאיר כספי",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2637"
@@ -12452,6 +12476,9 @@
    "birthPlace": "ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "chbial"
+   ],
    "spouses": [
     "josjak"
    ],
@@ -12460,6 +12487,25 @@
    ],
    "stories": [
     "בת חיים ביאלר, ילידת ורשה (1893), אשתו של יוסף ברומברג ואמה של אלה. גרה בוורשה ונרצחה בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של פרניה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1897249"
+    }
+   ]
+  },
+  {
+   "id": "chbial",
+   "name": "חיים ביאלר",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "franjos"
+   ],
+   "stories": [
+    "אביה של פרניה ברומברג, מוורשה. שמו רשום בדף העד של בתו."
    ],
    "sources": [
     {
@@ -12554,6 +12600,10 @@
    "birthPlace": "חרקוב",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "avmend",
+    "lubamend"
+   ],
    "spouses": [
     "gusjak"
    ],
@@ -12567,6 +12617,80 @@
     {
      "title": "יד ושם: דף העד של בנימין מנדלסון",
      "url": "https://collections.yadvashem.org/he/names/1709703"
+    }
+   ]
+  },
+  {
+   "id": "avmend",
+   "name": "אברהם מנדלסון",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "lubamend"
+   ],
+   "children": [
+    "benmend",
+    "nachmend",
+    "alekmos",
+    "pawmend"
+   ],
+   "stories": [
+    "אביהם של בנימין, נחום, אלכסנדרה ופוול מנדלסון מחרקוב. ארבעת ילדיו נישאו לארבעה מילדיהם של יעקב ושרה ברומברג מקוטנו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של בנימין מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709703"
+    },
+    {
+     "title": "יד ושם: דף העד של נחום מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1729022"
+    },
+    {
+     "title": "יד ושם: דף העד של אלכסנדרה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881809"
+    },
+    {
+     "title": "יד ושם: דף העד של פוול מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1739615"
+    }
+   ]
+  },
+  {
+   "id": "lubamend",
+   "name": "לובה (ליבה) מנדלסון לבית אדם",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "avmend"
+   ],
+   "children": [
+    "benmend",
+    "nachmend",
+    "alekmos",
+    "pawmend"
+   ],
+   "stories": [
+    "אמם של בנימין, נחום, אלכסנדרה ופוול מנדלסון מחרקוב. שם נעוריה, אדם, רשום בדף העד של בתה אלכסנדרה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אלכסנדרה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1881809"
+    },
+    {
+     "title": "יד ושם: דף העד של פוול מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1739615"
+    },
+    {
+     "title": "יד ושם: דף העד של בנימין מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1709703"
+    },
+    {
+     "title": "יד ושם: דף העד של נחום מנדלסון",
+     "url": "https://collections.yadvashem.org/he/names/1729022"
     }
    ]
   },
@@ -12631,6 +12755,10 @@
    "birthPlace": "חרקוב",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "avmend",
+    "lubamend"
+   ],
    "spouses": [
     "liljak"
    ],
@@ -12712,6 +12840,9 @@
    "birthPlace": "קוטנו",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "aveis"
+   ],
    "spouses": [
     "guljak"
    ],
@@ -12720,6 +12851,25 @@
    ],
    "stories": [
     "בן אברהם אייזמן, יליד קוטנו (1893). היה סוחר, נישא לגולה (גולדה) ברומברג וגר בקוטנו. בזמן המלחמה שהה בוורשה ונרצח בשואה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של שמואל אייזמן",
+     "url": "https://collections.yadvashem.org/he/names/1856183"
+    }
+   ]
+  },
+  {
+   "id": "aveis",
+   "name": "אברהם אייזמן",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "children": [
+    "shmeis"
+   ],
+   "stories": [
+    "אביו של שמואל אייזמן מקוטנו. שמו רשום בדף העד של בנו."
    ],
    "sources": [
     {
@@ -12790,6 +12940,10 @@
    "deathPlace": "ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
    "spouses": [
     "avrjak"
    ],
@@ -12815,6 +12969,50 @@
      "caption": "דף העד של אידה ברומברג ביד ושם (#968019)",
      "credit": "יד ושם, דף עד שהגישה חנה אינטרטור לבית זילברינג, 12.04.1999.",
      "source": "https://collections.yadvashem.org/en/names/968019"
+    }
+   ]
+  },
+  {
+   "id": "brlicht",
+   "name": "ברכיהו ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "hanlicht"
+   ],
+   "children": [
+    "idaavr"
+   ],
+   "stories": [
+    "אביה של אידה ברומברג, מוורשה. שמו רשום בדף העד של בתו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אידה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911271"
+    }
+   ]
+  },
+  {
+   "id": "hanlicht",
+   "name": "חנה ליכטנברג",
+   "branch": "ברומברג, קנטור, פינקלשטיין וחרי",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "brlicht"
+   ],
+   "children": [
+    "idaavr"
+   ],
+   "stories": [
+    "אמה של אידה ברומברג, מוורשה. שמה רשום בדף העד של בתה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף העד של אידה ברומברג",
+     "url": "https://collections.yadvashem.org/he/names/1911271"
     }
    ]
   },
@@ -12879,6 +13077,10 @@
    "birthPlace": "חרקוב",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "avmend",
+    "lubamend"
+   ],
    "spouses": [
     "mosjak"
    ],
@@ -12956,6 +13158,10 @@
    "birthPlace": "חרקוב",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
+   "parents": [
+    "avmend",
+    "lubamend"
+   ],
    "spouses": [
     "chajak"
    ],
@@ -15428,6 +15634,43 @@
     "karolr"
    ],
    "children": []
+  },
+  {
+   "parents": [
+    "avmend",
+    "lubamend"
+   ],
+   "children": [
+    "benmend",
+    "nachmend",
+    "alekmos",
+    "pawmend"
+   ]
+  },
+  {
+   "parents": [
+    "aveis"
+   ],
+   "children": [
+    "shmeis"
+   ]
+  },
+  {
+   "parents": [
+    "chbial"
+   ],
+   "children": [
+    "franjos"
+   ]
+  },
+  {
+   "parents": [
+    "brlicht",
+    "hanlicht"
+   ],
+   "children": [
+    "idaavr"
+   ]
   },
   {
    "parents": [
