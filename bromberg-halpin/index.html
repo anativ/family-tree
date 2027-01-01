@@ -11,11 +11,11 @@
 <script src="../assets/tree.js?v=11"></script>
 <link rel="stylesheet" href="../assets/archive.css?v=2">
 <link rel="stylesheet" href="../assets/trees.css?v=3">
-<link rel="stylesheet" href="../assets/family.css?v=12">
+<link rel="stylesheet" href="../assets/family.css?v=13">
 <link rel="stylesheet" href="../assets/album.css?v=1">
 <script src="../assets/album.js?v=1"></script>
 <script src="../assets/family-view.js?v=11"></script>
-<script src="../assets/family.js?v=12"></script>
+<script src="../assets/family.js?v=13"></script>
 <style>
 .band h2{font-size:clamp(28px,4vw,40px)}
 .band h3,#dlg h3{font-size:22px}
@@ -203,7 +203,7 @@ dd button,.lnk{background:none;border:0;padding:4px 0;min-height:32px;text-decor
 </main>
 <dialog id="dlg" aria-labelledby="dn"></dialog>
 
-<script src="people.js?v=sprint5"></script><script src="stories.js?v=sprint5"></script><script src="docs.js"></script><script src="export.js?v=sprint5"></script>
+<script src="people.js?v=sprint6"></script><script src="stories.js?v=sprint5"></script><script src="docs.js"></script><script src="export.js?v=sprint5"></script>
 <script>
 {
 const $=i=>document.getElementById(i),P={};
@@ -213,18 +213,18 @@ const fate=n=>n.d=='H'?(n.n?'נספו בשואה':n.g=='f'?'נספתה בשוא�
 const y=s=>(s&&s.match(/\d{4}/)||[''])[0];
 const yr=n=>{const b=y(n.b),d=/לפני/.test(n.d)?'':y(n.d);if(n.d=='H')return `<small>${b?b+' · ':''}${n.n?'נספו':n.g=='f'?'נספתה':'נספה'}</small>`;return b||d?`<small dir="ltr">${b||'?'}${d?'–'+d:''}</small>`:''};
 
-// פריסה: צמתים {id,x,g} וקווים {g,xs:[הורים],ks:[ילדים],c,off,guess}
+// פריסה: צמתים {id,x,g} וקווים {pair:[הורים],kids:[ילדים],off,guess}
 const lay={};
 {const N=Object.entries(A).map(([id,[g,x]])=>({id,g,x})),E=[];
- for(const [a,b,ch,off=0,guess] of FAM){if(!A[a])continue;const k=ch.filter(i=>A[i]),two=b&&A[b];if(two||k.length)E.push({g:A[a][0],xs:two?[A[a][1],A[b][1]]:[A[a][1]],ks:k.map(i=>A[i][1]),c:P[a].f,off,guess,stub:A[a][0]==7})}
+ for(const [a,b,ch,off=0,guess] of FAM){if(!A[a])continue;const k=ch.filter(i=>A[i]),two=b&&A[b];if(two||k.length)E.push({pair:two?[a,b]:[a],kids:k,off,guess,stub:A[a][0]==7})}
  lay.main={N,E}}
 const build=(id,g,stop)=>{
  const fs=FAM.filter(f=>f[0]==id||f[1]==id),st=stop.includes(id),sp=fs.map(f=>f[0]==id?f[1]:f[0]).filter(Boolean),N=[],E=[],kx=[];let w=0;
- for(const f of fs)kx.push(st?[]:f[2].map(k=>{const t=build(k,g+1,stop);t.N.forEach(n=>N.push({...n,x:n.x+w}));t.E.forEach(e=>E.push({...e,xs:e.xs.map(v=>v+w),ks:e.ks.map(v=>v+w)}));const x=t.px+w;w+=t.w+.12;return x}));
+ for(const f of fs)kx.push(st?[]:f[2].map(k=>{const t=build(k,g+1,stop);t.N.forEach(n=>N.push({...n,x:n.x+w}));E.push(...t.E);const x=t.px+w;w+=t.w+.12;return x}));
  const row=sp.length==2?[sp[0],id,sp[1]]:[id,...sp],all=kx.flat(),mid=all.length?(Math.min(...all)+Math.max(...all))/2:(row.length-1)/2;
- let s=mid-(row.length-1)/2;if(s<0){N.forEach(n=>n.x-=s);E.forEach(e=>{e.xs=e.xs.map(v=>v-s);e.ks=e.ks.map(v=>v-s)});kx.forEach((k,i)=>kx[i]=k.map(v=>v-s));w-=s;s=0}
+ let s=mid-(row.length-1)/2;if(s<0){N.forEach(n=>n.x-=s);kx.forEach((k,i)=>kx[i]=k.map(v=>v-s));w-=s;s=0}
  row.forEach((r,i)=>N.push({id:r,g,x:s+i}));const px=s+row.indexOf(id);
- fs.forEach((f,i)=>{const o=f[0]==id?f[1]:f[0];if(o||kx[i].length)E.push({g,xs:o?[px,s+row.indexOf(o)]:[px],ks:kx[i],c:P[id].f})});
+ fs.forEach((f,i)=>{const o=f[0]==id?f[1]:f[0];if(o||kx[i].length)E.push({pair:o?[id,o]:[id],kids:st?[]:f[2]})});
  return{N,E,px,w:Math.max(w,s+row.length)}};
 for(const k in CH)if(k!='main')lay[k]=build(CH[k][1],0,CH[k][2]);
 

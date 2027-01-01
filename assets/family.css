@@ -22,6 +22,8 @@
   --sea: #e0ede9;
   --blue: #17658a;
   --red: #a0522d;
+  --up: var(--copper);
+  --down: var(--blue);
 }
 :root[data-theme=dark] {
   --paper: #10211e;
@@ -359,6 +361,46 @@ h3[tabindex]:focus { outline: none }
 .chapters .key { display: grid; border-top: 1px solid var(--edge); padding: 12px 14px; max-width: none; gap: 10px }
 .key span::before { display: inline-block; content: ''; width: 20px; border-top: 3px solid var(--copper); margin-inline-end: 6px; vertical-align: middle }
 .key span + span::before { border-top-style: dashed }
+
+/* The selected person's direct line: copper above, blue below. Side branches fade. */
+.links .up { stroke: var(--up); stroke-width: 3 }
+.links .down { stroke: var(--down); stroke-width: 3 }
+.person:not([aria-pressed=true]).up { border-color: var(--up); box-shadow: 0 0 0 1.5px var(--up) }
+.person:not([aria-pressed=true]).down { border-color: var(--down); box-shadow: 0 0 0 1.5px var(--down) }
+.tracing .links path:is(.up,.down) { stroke-width: 4.5 }
+.tracing .links path:not(.up,.down) { opacity: .28 }
+#tree.tracing .person:not(.up,.down,.mate,[aria-pressed=true],:hover,:focus-visible) { border-color: color-mix(in srgb,var(--edge) 60%,transparent); box-shadow: none; background: var(--canvas) }
+#tree.tracing .person:not(.up,.down,.mate,[aria-pressed=true],:hover,:focus-visible) > * { opacity: .38 }
+#tree .person > * { transition: opacity .2s }
+#navigator .up { fill: var(--up) }
+#navigator .down { fill: var(--down) }
+#overview { position: relative }
+.lineage {
+  position: absolute;
+  z-index: 2;
+  inset-inline-start: 16px;
+  top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px 14px;
+  max-width: calc(100% - 32px);
+  padding: 2px 14px;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--forest);
+  box-shadow: 0 4px 16px #0c413420;
+  font-size: 16px;
+  font-weight: 600;
+}
+.lineage span::before { content: ''; display: inline-block; width: 18px; height: 4px; border-radius: 2px; margin-inline-end: 7px; vertical-align: middle; background: var(--up) }
+.lineage .down::before { background: var(--down) }
+.lineage button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; color: var(--accent); font-weight: 650 }
+.lineage button .symbol { width: 17px; height: 17px }
+.lineage .tool { width: 36px; margin-inline-end: -8px }
+@media (max-width:760px) {
+  .lineage { inset-inline: 10px; top: auto; bottom: 74px; justify-content: space-between; gap: 2px 10px; font-size: 14px; flex-wrap: wrap; width: fit-content }
+}
 
 /* Person details */
 #card { min-width: 0 }
