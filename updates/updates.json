@@ -80,6 +80,104 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-jerusalem-findings",
+      "discoveredAt": "2027-01-01T16:55:59+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:55 (שעון ישראל)",
+      "title": "מקורות המחקר הירושלמי במאגר הממצאים",
+      "summary": "נוספו 13 ממצאים עם ציטוטים, תצלומים וקישורים למקורות. חמש שאלות חדשות ושלוש שאלות קיימות מרכזות את הסתירות בתאריכים ואת הזיהויים שעדיין טעונים בדיקה.",
+      "branches": [
+        "ברומברג־חלפין",
+        "קוקר"
+      ],
+      "items": [
+        {
+          "what": "מצבות האחים בהר הזיתים, משפחת כספי, שלט המשרד בירושלים והבדלי התאריכים במקורות.",
+          "person": "משפחות קוקר, דיסקין וכספי",
+          "kind": "source",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "שני קברים סמוכים והקשר בין קוקר לכספי",
+              "url": "../findings/index.html#jerusalem-diskin"
+            },
+            {
+              "title": "מרדכי ורבקה כספי וחמשת ילדיהם",
+              "url": "../findings/index.html#jerusalem-kaspi"
+            },
+            {
+              "title": "שלט המשרד של כספי, דיסקין וקפלן בבניין ג׳נרלי",
+              "url": "../findings/index.html#jerusalem-generali"
+            },
+            {
+              "title": "תאריך פטירתו של מרדכי כספי במצבה ובמקורות הכתובים",
+              "url": "../findings/index.html#jerusalem-kaspi-date"
+            }
+          ]
+        },
+        {
+          "what": "סבתא ונכדה בשם באדאנה, ילדי המדפיס והקשר בין רבקה כספי לד״ר יעקב מיכלין.",
+          "person": "משפחות כהן, פאפו ומיכלין",
+          "kind": "source",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "משפחת המדפיס מיכל הכהן בשני מפקדים",
+              "url": "../findings/index.html#jerusalem-cohen"
+            },
+            {
+              "title": "רבקה כספי וד״ר יעקב אליעזר מיכלין היו בני דודים",
+              "url": "../findings/index.html#jerusalem-michlin"
+            },
+            {
+              "title": "באדאנע מיאסווין ברשימת האלמנות של שנת 1855",
+              "url": "../findings/index.html#jerusalem-widow"
+            },
+            {
+              "title": "הבן הרביעי של מיכל וליבה והסתירה בשנת לידתו",
+              "url": "../findings/index.html#jerusalem-doctor"
+            }
+          ]
+        },
+        {
+          "what": "חמש בדיקות זיהוי במפקדי מונטיפיורי. בכל ממצא מופיעים פרטי השורה המקורית והסיבה לספק.",
+          "person": "משפחות דיסקין וקוקר",
+          "kind": "source",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "יעקב בן השש בבית אברהם ש״ץ בשנת 1855",
+              "url": "../findings/index.html#jerusalem-yaakov"
+            },
+            {
+              "title": "חזן בשם אברהם מיאנוב ברשימת בתי הכנסת משנת 1866",
+              "url": "../findings/index.html#jerusalem-cantor"
+            },
+            {
+              "title": "האם שמחה הגלף ושמחה הגבאי הם אותו אדם?",
+              "url": "../findings/index.html#jerusalem-simcha"
+            },
+            {
+              "title": "משה וחיה שרה מיאנוב במפקדי 1855 ו־1875",
+              "url": "../findings/index.html#jerusalem-moshe"
+            },
+            {
+              "title": "האם אברהם צבי החייט מדיליטין היה בן משפחת קוקר?",
+              "url": "../findings/index.html#jerusalem-tailor"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-jerusalem-cohen",
       "discoveredAt": "2027-01-01T16:49:57+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
