@@ -1,7 +1,7 @@
 // כל נתוני העץ כאובייקט אחד. הכפתור בעמוד מוריד אותו, ו־node export.js כותב אותו ל־data.json.
 // יש להריץ את הפקודה אחרי כל שינוי ב־people.js או ב־stories.js.
 function exportTree(){
- const BR={B:'ברומברג, קנטור, פינקלשטיין וחרי',R:'רובינשטיין ואורזל',L:'בלומנקופף',S:'שיין, פיזיץ ויפה',H:'חלפין, באומן וגלר',K:'קוקר ונתיב',D:'דיסקין־ינובר',G:'סגל ולוי'};
+ const BR={B:'ברומברג, קנטור, פינקלשטיין וחרי',R:'רובינשטיין ואורזל',L:'בלומנקופף',S:'שיין, פיזיץ ויפה',H:'חלפין, באומן וגלר',K:'קוקר ונתיב',D:'דיסקין־ינובר, כספי וכהן',G:'סגל ולוי'};
  const link=([title,url])=>url?{title,url}:{title};
  const person=([id,name,branch,sex,birth,death,x])=>{
   const own=FAM.filter(f=>f[0]==id||f[1]==id),up=FAM.find(f=>f[2].includes(id)),parents=up?[up[0],up[1]].filter(Boolean):[];

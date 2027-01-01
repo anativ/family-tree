@@ -166,6 +166,45 @@
   border: 0;
 }
 
+.tree-list {
+  display: grid;
+  gap: 56px;
+}
+
+.tree-block {
+  display: grid;
+  gap: 26px;
+  scroll-margin-top: 88px;
+}
+
+.tree-head {
+  display: grid;
+  gap: 8px;
+  padding: clamp(18px, 2.2vw, 28px);
+  border-radius: 22px;
+  background: var(--wash);
+}
+
+.tree-head h2 {
+  margin: 0;
+  font: 780 clamp(30px, 3.4vw, 44px)/1.1 var(--serif);
+  color: var(--forest);
+}
+
+.tree-head h2 .count {
+  font-size: .55em;
+  color: var(--muted);
+}
+
+.tree-head p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.family-chips[hidden] {
+  display: none;
+}
+
 .family-groups {
   display: grid;
   gap: 36px;
@@ -184,9 +223,9 @@
   border-bottom: 1px solid var(--edge);
 }
 
-.family-block h2 {
+.family-block h3 {
   margin: 0;
-  font: 750 clamp(26px, 2.8vw, 36px)/1.15 var(--serif);
+  font: 750 clamp(24px, 2.4vw, 30px)/1.15 var(--serif);
   color: var(--forest);
 }
 
@@ -230,9 +269,9 @@
   gap: 8px;
 }
 
-.question-card h3 {
+.question-card h4 {
   margin: 0;
-  font: 750 clamp(22px, 2.2vw, 28px)/1.25 var(--serif);
+  font: 750 clamp(20px, 2vw, 25px)/1.25 var(--serif);
   color: var(--forest);
 }
 
@@ -251,10 +290,10 @@
   gap: 8px;
 }
 
-.people-row h4,
-.sources-block h4,
-.answer-block h4,
-.images-grid h4 {
+.people-row h5,
+.sources-block h5,
+.answer-block h5,
+.images-grid h5 {
   margin: 0;
   font-size: 14px;
   font-weight: 750;
@@ -398,7 +437,7 @@
   content: "−";
 }
 
-.answered-fold .family-groups {
+.answered-fold .tree-list {
   margin-top: 12px;
 }
 
