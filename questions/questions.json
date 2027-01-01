@@ -1892,7 +1892,7 @@
         {
           "id": "diskin-avraham-death",
           "question": "מתי נפטר החזן ר׳ אברהם שמואל דיסקין־ינובר?",
-          "context": "לפי Geni הוא נפטר ב־11 באוקטובר 1862. אבל ברשימת בתי הכנסת בירושלים מ־1866 מופיע חזן בשם אברהם ש״ץ מיאנווע. אם זה אותו אדם, התאריך ב־Geni מוקדם מדי.",
+          "context": "אברהם ש״ץ מיאנווע מופיע ב־1855 בשערי ציון וב־1866 בבית יעקב. ב־Geni נרשם 11 באוקטובר 1862. נחוצים פנקס קבורה או רישום שכר של החזן כדי לקבוע אם זה אותו אדם.",
           "people": [
             {
               "id": "abdisk",
@@ -1913,6 +1913,14 @@
             {
               "title": "חזן בשם אברהם מיאנוב ברשימת בתי הכנסת משנת 1866",
               "url": "../findings/index.html#jerusalem-cantor"
+            },
+            {
+              "title": "אברהם ש״ץ מיאנווע, משערי ציון ב־1855 לחורבה ב־1866?",
+              "url": "../findings/index.html#diskin-shaarei-zion"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1855, רשימת בתי הכנסת, שערי ציון, עמודת החזן, רשומה 5062",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800028.pdf"
             }
           ],
           "status": "open"
@@ -1944,7 +1952,7 @@
         {
           "id": "diskin-moshe-1875",
           "question": "האם משה הכורך מ־1855 ומשה המלמד מ־1875 הם משה יהושע דיסקין?",
-          "context": "בשתי הרשומות שם האישה חיה שרה. שנת העלייה שונה בכל מקור. שמות הילדים עשויים להכריע את הזיהוי.",
+          "context": "ב־1866 נרשמו גם משה מלמד וחיה שרה עם שלוש בנות. הגיל, המוצא ושנת העלייה מקשים לחבר את שלושת משקי הבית. דרוש מקור שמציין גם שם משפחה.",
           "people": [
             {
               "id": "mosdisk",
@@ -1966,6 +1974,14 @@
             {
               "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 4231, שורה 23 (PDF)",
               "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980024.pdf"
+            },
+            {
+              "title": "משה המלמד, חיה שרה ושלוש בנות בירושלים ב־1866",
+              "url": "../findings/index.html#diskin-moshe-1866"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1866, כולל הוראדנא, שורה 25, רשומה 2111",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11910047.pdf"
             }
           ],
           "status": "open"
@@ -2140,7 +2156,7 @@
         {
           "id": "cohen-printer-birth",
           "question": "מתי והיכן נולד המדפיס מיכל הכהן?",
-          "context": "תדהר מציין את שנת 1834 ואת יאסווין. הגילים במפקדי 1855 ו־1875 אינם תואמים לשנה זו, ובמפקד המאוחר מופיעה קידאן.",
+          "context": "לפי גריבסקי ותדהר מיכל נולד בתקצ״ד. גילו של היתום בן הרב ליעזר ב־1849 מתאים בקירוב. ברישומי 1866 ו־1875 נכתבה קידאן, ובמפקד 1855 נכתבה יאסווין. דרוש רישום מליטא.",
           "people": [
             {
               "id": "michelhakohen",
@@ -2157,6 +2173,14 @@
             {
               "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 3706, שורה 21 (PDF)",
               "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+            },
+            {
+              "title": "מיכל בן הרב ליעזר ברשימת היתומים של ירושלים",
+              "url": "../findings/index.html#cohen-orphan-1849"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1849, יתומי הפרושים, טור ימני, שורה שנייה, רשומה 2018",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11780004.pdf"
             }
           ],
           "status": "open"
@@ -2164,7 +2188,7 @@
         {
           "id": "cohen-doctor-birth",
           "question": "באיזו שנה נולד ד״ר אליהו אליעזר שאול כהן?",
-          "context": "תדהר מציין באותו משפט את תרכ״ד ואת 1862. תרכ״ד חלה בשנים 1863–1864. רישום לידה או מסמך לימודים עשוי לפתור את הסתירה.",
+          "context": "הגיל של אליעזר במפקד 1866 מתאים לשנת 1859 אצל דוד הכהן. תדהר מציין תרכ״ד וגם 1862. מסמך לימודים מברלין או רישום לידה עם שם מלא יוכלו לאמת את הזיהוי.",
           "people": [
             {
               "id": "eliascohen",
@@ -2181,6 +2205,116 @@
             {
               "title": "דוד תדהר, כרך 11 עמ׳ 3777",
               "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3777"
+            },
+            {
+              "title": "אליעזר בן שבע בבית מיכל הכהן בשנת 1866",
+              "url": "../findings/index.html#cohen-eliezer-1866"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1866, כולל וילנא־סאמיט, שורה 37, רשומה 1757",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11920008b.pdf"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "cohen-third-sister",
+          "question": "האם למיכל הכהן הייתה אחות שלישית בשם שרה?",
+          "context": "גריבסקי ודוד הכהן מונים את עטיל ופאייע. תדהר מזכיר שלוש בנות. במפקד 1849 מופיעה שרה כבתה של באדאנע, בלי שם אב. דרוש מסמך המקשר אותה לרב אליעזר.",
+          "people": [
+            {
+              "id": "michelhakohen",
+              "name": "יצחק אליהו מיכל הכהן",
+              "tree": "kuker"
+            },
+            {
+              "id": "badanaelder",
+              "name": "באדאנה הכהן",
+              "tree": "kuker"
+            },
+            {
+              "id": "etelhakohen",
+              "name": "עטיל לבית הכהן",
+              "tree": "kuker"
+            },
+            {
+              "id": "fayehakohen",
+              "name": "פאייע לבית הכהן",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "עטיל ופאייע, אחיותיו של מיכל הכהן",
+              "url": "../findings/index.html#cohen-sisters"
+            },
+            {
+              "title": "פנחס גריבסקי, זכרון לחובבים הראשונים, הרב רבי מיכל הכהן והערה 59",
+              "url": "https://benyehuda.org/read/31468#הרברבימיכלהכהןזל59"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "cohen-leon-marriage",
+          "question": "מתי נישאו ד״ר אליהו כהן ושרה ליאון?",
+          "context": "דוד הכהן מציין 1894. תדהר מציין תרנ״ז (1897). כתובה או רישום נישואין יוכלו להכריע.",
+          "people": [
+            {
+              "id": "eliascohen",
+              "name": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+              "tree": "kuker"
+            },
+            {
+              "id": "sarahleon",
+              "name": "שרה כהן לבית ליאון",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "חמשת ילדיהם של ד״ר אליהו כהן ושרה לבית ליאון",
+              "url": "../findings/index.html#cohen-safed"
+            },
+            {
+              "title": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 115",
+              "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=4"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "cohen-neyrac-birth",
+          "question": "מתי נולד נפתלי כהן, הסופר פייר ניראק?",
+          "context": "דוד הכהן נוקב ב־1894, ואילו קטלוג ארכיון הארדנים ואנציקלופדיה יודאיקה מציינים 1898. כדאי לבדוק רישום לידה מצפת או תיק סטודנט לרפואה מביירות.",
+          "people": [
+            {
+              "id": "neyraccohen",
+              "name": "ד״ר נפתלי כהן (פייר ניראק)",
+              "tree": "kuker"
+            },
+            {
+              "id": "eliascohen",
+              "name": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+              "tree": "kuker"
+            },
+            {
+              "id": "sarahleon",
+              "name": "שרה כהן לבית ליאון",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "נפתלי כהן מצפת הוא הסופר הצרפתי פייר ניראק",
+              "url": "../findings/index.html#cohen-neyrac"
+            },
+            {
+              "title": "ארכיון מחוז הארדנים, אוסף 7J, פריט 7J 30, נפתלי כהן, 1933, עמ׳ 38",
+              "url": "https://archives.cd08.fr/image/880576/126484?crop=centre&download=1&force-inline=&format=pdf&realHeight=1754&realWidth=1240&region=full&size=!800%2C800#page=38"
             }
           ],
           "status": "open"
