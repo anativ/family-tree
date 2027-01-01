@@ -87,7 +87,9 @@
 
 1. ב־Cloudflare בוחרים Workers & Pages, יוצרים יישום מתוך ה־repository הזה בשם `family-tree-mcp`, וקובעים את `mcp` כתיקיית השורש. מאותו רגע כל מיזוג ל־`main` מפרסם גרסה חדשה עם הנתונים המעודכנים. אפשר גם לפרסם מהמחשב: `cd mcp && npm ci && npm run deploy`
 2. ב־Claude מוסיפים מחבר מותאם אישית עם הכתובת שהתקבלה ובסופה `/mcp`, בלי התחברות
+3. כותבים את הכתובת ב־`data-address` שב־`mcp/index.html`, והוראות החיבור לטלפון יופיעו בעמוד
 
+- `mcp/index.html`, `mcp/page.css`, `mcp/page.js`: עמוד ההסבר, https://anativ.github.io/family-tree/mcp/. מעמוד הבית יש אליו קישור ״חיבור ל־Claude (MCP)״
 - `mcp/tools.mjs`: הכלים וההנחיות ל־Claude
 - `mcp/archive.mjs`: טעינת הנתונים. האיחוד וחישוב הקרבה מגיעים מ־`explore/family.js`
 - `mcp/stdio.mjs`: השרת המקומי, `mcp/worker.mjs`: השרת ברשת

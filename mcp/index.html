@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>חיבור ל־Claude | שורשים</title>
+  <meta name="description" content="איך לחבר את Claude לארבעת עצי המשפחה ולשאול אותו על האנשים, הקשרים והמקורות.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="../assets/tree.svg">
+  <link rel="stylesheet" href="../assets/archive.css?v=2">
+  <link rel="stylesheet" href="page.css">
+  <script src="../assets/archive.js?v=3"></script>
+  <script defer src="page.js"></script>
+</head>
+<body class="tree-page media">
+<main class="shell">
+  <h1>לשאול את Claude על המשפחה</h1>
+  <p class="lead">החיבור נותן ל־Claude לחפש בארבעת העצים ולענות לפי מה שכתוב בהם, עם קישור לכרטיסים ולמקורות. הוא קורא בלבד ולא משנה דבר.</p>
+
+  <section aria-labelledby="ask">
+    <h2 id="ask">מה אפשר לשאול</h2>
+    <ul class="asks">
+      <li>איך אלון נתיב קשור לפייגה זיסל ברומברג?</li>
+      <li>מי מהמשפחה חי באוסטרוב מזובייצקה?</li>
+      <li>מי האבות של חגי נתיב, חמישה דורות אחורה?</li>
+      <li>אילו שאלות על משפחת דאין עדיין פתוחות?</li>
+    </ul>
+  </section>
+
+  <!-- אחרי שהשרת עולה לרשת, כותבים כאן את הכתובת שלו, כולל /mcp בסוף. עד אז מוצגת ההודעה שהחיבור לא פעיל. -->
+  <section id="online" data-address="" aria-labelledby="phone">
+    <h2 id="phone">בטלפון ובאתר claude.ai</h2>
+    <p class="waiting">החיבור הזה עדיין לא פעיל. בינתיים אפשר להתחבר מהמחשב.</p>
+    <div class="ready" hidden>
+      <ol>
+        <li>מעתיקים את הכתובת:<div class="code"><code id="address" dir="ltr"></code><button type="button" data-copy="address">העתקה</button></div></li>
+        <li>ב־Claude פותחים את הגדרות המחברים, בוחרים הוספת מחבר מותאם אישית ומדביקים את הכתובת. אין צורך בהתחברות.</li>
+        <li>בשיחה חדשה שואלים שאלה על המשפחה.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="computer">
+    <h2 id="computer">במחשב, עם Claude Code</h2>
+    <p>צריך להתקין לפני כן Claude Code, Git ו־Node 20 ומעלה.</p>
+    <ol>
+      <li>מריצים בטרמינל:<div class="code"><code id="commands" dir="ltr">git clone --depth 1 https://github.com/anativ/family-tree
+cd family-tree
+claude</code><button type="button" data-copy="commands">העתקה</button></div></li>
+      <li>Claude Code ישאל אם להפעיל את השרת <bdi>family-tree</bdi>. מאשרים.</li>
+      <li>שואלים שאלה על המשפחה.</li>
+    </ol>
+  </section>
+  <div id="copied" role="status"></div>
+</main>
+</body>
+</html>
