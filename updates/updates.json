@@ -80,6 +80,103 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-jerusalem-census",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "מהיתום מיכל בירושלים לסופר פייר ניראק בצרפת",
+      "summary": "לעץ המאוחד נוספו 11 קרובים. תשעה ממצאים מציגים את הסריקות, את העדויות המשפחתיות ואת הסתירות בין המקורות.",
+      "branches": [
+        "קוקר",
+        "ברומברג־חלפין"
+      ],
+      "items": [
+        {
+          "what": "במפקד 1849 נמצא יתום בשם מיכל בן הרב ליעזר. ברשומה מ־1866 מופיע ילד בשם אליעזר בן שבע. עדות המשפחה מזכירה את עטיל ופאייע, אחיותיו של מיכל.",
+          "person": "משפחת מיכל הכהן",
+          "kind": "source",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "מיכל הכהן וצאצאיו במחקר הירושלמי",
+              "url": "../jerusalem/#cohen-census"
+            },
+            {
+              "title": "מיכל בן הרב ליעזר ברשימת היתומים של ירושלים",
+              "url": "../findings/index.html#cohen-orphan-1849"
+            },
+            {
+              "title": "אליעזר בן שבע בבית מיכל הכהן בשנת 1866",
+              "url": "../findings/index.html#cohen-eliezer-1866"
+            },
+            {
+              "title": "עטיל ופאייע, אחיותיו של מיכל הכהן",
+              "url": "../findings/index.html#cohen-sisters"
+            }
+          ]
+        },
+        {
+          "what": "נוספו אביה של שרה וחמשת ילדיהם של בני הזוג. המקורות חלוקים בשאלת שנת הנישואין.",
+          "person": "אליהו ושרה כהן",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "חמשת ילדיהם של ד״ר אליהו כהן ושרה לבית ליאון",
+              "url": "../findings/index.html#cohen-safed"
+            }
+          ]
+        },
+        {
+          "what": "נוספו צילה, סימון ותקוה. בארכיון הצרפתי נמצא שם העט פייר ניראק לצד השם נפתלי כהן.",
+          "person": "נפתלי כהן ותקוה וינשטוק",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "נפתלי כהן מצפת הוא הסופר הצרפתי פייר ניראק",
+              "url": "../findings/index.html#cohen-neyrac"
+            },
+            {
+              "title": "מפריז לפתח תקווה בעקבות תקוה וינשטוק",
+              "url": "../findings/index.html#cohen-tikva"
+            }
+          ]
+        },
+        {
+          "what": "השוואת רשימות החזנים, רישום של משה וחיה שרה מ־1866 ועדות על הקבורה בהר הזיתים.",
+          "person": "משפחת דיסקין",
+          "kind": "source",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "אברהם ש״ץ מיאנווע, משערי ציון ב־1855 לחורבה ב־1866?",
+              "url": "../findings/index.html#diskin-shaarei-zion"
+            },
+            {
+              "title": "משה המלמד, חיה שרה ושלוש בנות בירושלים ב־1866",
+              "url": "../findings/index.html#diskin-moshe-1866"
+            },
+            {
+              "title": "מדוע אחיו של שמחה שלמה היה גם חותנו?",
+              "url": "../findings/index.html#diskin-brothers-burial"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-jerusalem-findings",
       "discoveredAt": "2027-01-01T16:55:59+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:55 (שעון ישראל)",

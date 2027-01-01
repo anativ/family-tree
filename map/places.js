@@ -3,6 +3,10 @@
 // PLACES: מזהה: [שם, קו רוחב, קו אורך, מדינה היום, הערה]
 //   הערה ״vague״: בעץ כתובה רק המדינה, והעיגול עומד באמצעה. ״near״: המיקום משוער.
 const PLACES = {
+ safed: ['צפת', 32.97, 35.49, 'ישראל'],
+ beirut: ['ביירות', 33.89, 35.50, 'לבנון'],
+ gespun: ['גספונסאר, מחוז הארדנים', 49.82, 4.83, 'צרפת'],
+ nouzon: ['נוזונוויל', 49.81, 4.74, 'צרפת'],
  // פולין של היום
  ostrow: ['אוסטרוב מזובייצקה', 52.80, 21.89, 'פולין'],
  warsaw: ['ורשה', 52.23, 21.01, 'פולין'],
@@ -288,7 +292,12 @@ const ROUTES = {
   michaldatnuva: 'dotnuva ?1750', eliezerhakohen: 'yasvin ?1834, jerusalem 1844', badanaelder: 'yasvin ?1834, jerusalem 1844',
   michelhakohen: 'yasvin 1834, jerusalem 1844', libadevora: 'jerusalem ?1845', shaulkatzorin: 'england ?1810, jerusalem ?1844',
   avrahamkatzorin: 'jerusalem 1844, jaffa 1896', israelcohen: 'jerusalem 1869', rivkacaspi: 'jerusalem 1892',
-  eliascohen: 'jerusalem *~1863, gaza ?1897, jerusalem ?1900, petahtikva ?1914',
+  eliascohen: 'jerusalem ~1859, gaza ?1894, jerusalem ?1896, safed ?1898, petahtikva ?1908',
+  etelhakohen: 'yasvin ?1844, jerusalem 1844', fayehakohen: 'yasvin ?1844, jerusalem 1844',
+  sarahleon: 'safed ?1898, petahtikva ?1908',
+  neyraccohen: 'safed ?1898, beirut ?1920, petahtikva ?1924, paris 1925, gespun ?1933, safed 1956, petahtikva 1956, nouzon 1960',
+  fridaelias: 'safed ~1899', benzionelias: 'safed ?1901, telaviv ?1950', nathanelias: 'safed ?1905', yosefelias: 'petahtikva ?1910',
+  tzilaeitingon: 'paris 1925, petahtikva ?1930', simoneneyrac: 'nouzon ?1935', tikvaw: 'paris 1925, petahtikva ?1930',
   netanelpapo: 'antopol ?1850, jerusalem ~1893', israelpapo: 'antopol *?1870, jerusalem ~1893', minapapo: 'jerusalem ?1875',
   neshakatzorin: 'jerusalem *?1875, jaffa 1897', mosheyrozman: 'jerusalem ?1875', dovkatzorin: 'jerusalem 1876, jaffa 1896',
   zalmankatzorin: 'jerusalem *?1880, jaffa ?1896', estherkatzorin: 'jerusalem *?1887, jaffa ?1896',
