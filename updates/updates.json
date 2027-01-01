@@ -80,6 +80,210 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-minsk-kaufman-miodowski",
+      "discoveredAt": "2027-01-01T16:33:15+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:33 (שעון ישראל)",
+      "title": "מינסק מזובייצקי: משפחות קויפמן ומיודובסקי",
+      "summary": "נוספו 27 אנשים, רובם בני משפחה שנרצחו בשואה, לפי ספר מינסק מזובייצקי ודפי עד ביד ושם. ביניהם שלושה מילדיהם של שלמה וגולדה מיודובסקי שלא היו בעץ.",
+      "branches": [
+        "קויפמן",
+        "מיודובסקי"
+      ],
+      "items": [
+        {
+          "what": "אברהם אליעזר קויפמן נפטר ב־28 באוקטובר 1930, ו׳ בחשוון תרצ״א, קרוב לגיל שמונים. היה שוחט במינסק יותר מחמישים שנה. אשתו שיינה פשה נפטרה שנים רבות לפניו.",
+          "person": "אברהם אליעזר קויפמן",
+          "branch": "קויפמן",
+          "kind": "fact",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 285, 346–347",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "שלושה ילדים נוספים של שלמה וגולדה מיודובסקי: אברהם מאטיס, שרה גוטמאכר ורבקה נחמה ברטשטיין, עם בני זוגם ועם חנה ופרידה, בנותיה של רבקה. את דפי העד מסרה אחותם בת שבע.",
+          "person": "אברהם מאטיס, שרה ורבקה מיודובסקי",
+          "branch": "מיודובסקי",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אברהם מאטיס מיודובסקי",
+              "url": "https://collections.yadvashem.org/he/names/979603"
+            },
+            {
+              "title": "יד ושם: שרה גוטמאכר",
+              "url": "https://collections.yadvashem.org/he/names/983053"
+            },
+            {
+              "title": "יד ושם: רבקה ברטשטיין",
+              "url": "https://collections.yadvashem.org/he/names/5630614"
+            },
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 589–590, 596",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "נוסף אביו של שלמה מיודובסקי, ר׳ דוד, שוחט בסייניצה ואב לעשרה בנים.",
+          "person": "ר׳ דוד מיודובסקי",
+          "branch": "מיודובסקי",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 354",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "יצחק (איצלה) קירשנבאום נפטר ב־1937. ספר מינסק כותב שהיה בן 107, וזה זיכרון ולא מסמך.",
+          "person": "יצחק קירשנבאום",
+          "branch": "מיודובסקי",
+          "kind": "fact",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 27, 354",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "משפחתו של גדל קויפמן: אשתו צלבה, ילדיהם יחיאל, יעקב, בנימין ורחל, נשות הבנים ושני נכדים, אברהם אליעזר ופולה.",
+          "person": "גדל קויפמן",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: גודל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/508031"
+            },
+            {
+              "title": "יד ושם: יחיאל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/1638471"
+            },
+            {
+              "title": "יד ושם: יעקב קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/1616379"
+            },
+            {
+              "title": "יד ושם: בנימין קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/739170"
+            },
+            {
+              "title": "יד ושם: רחל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/715119"
+            }
+          ]
+        },
+        {
+          "what": "משפחתו של מרדכי קויפמן מווישקוב: אשתו חנה רבקה וילדיהם לאה, ישראל ויעקב.",
+          "person": "מרדכי קויפמן",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: חנה רבקה קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/587751"
+            },
+            {
+              "title": "יד ושם: לאה קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/436909"
+            },
+            {
+              "title": "יד ושם: ישראל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/404898"
+            },
+            {
+              "title": "יד ושם: יעקב קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/404966"
+            }
+          ]
+        },
+        {
+          "what": "בעליהן של רבקה בריקס וחיה ויינגוט, אהרן בריקס ומשה ויינגוט, ובנותיה של רבקה פשה ורחל. שמות שאר ילדי בריקס שונים בין דפי העד לספר, ולכן הם כתובים רק בכרטיס.",
+          "person": "רבקה בריקס וחיה ויינגוט",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אהרן בריקס",
+              "url": "https://collections.yadvashem.org/he/names/352180"
+            },
+            {
+              "title": "יד ושם: פשה בריקס",
+              "url": "https://collections.yadvashem.org/he/names/697404"
+            },
+            {
+              "title": "יד ושם: משה ויינגוט",
+              "url": "https://collections.yadvashem.org/he/names/1132361"
+            },
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 589",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "המקורות חלוקים על צבי דוד קויפמן. ספר מינסק כותב שהייתה לו אישה וילדה ושנורה ברחובות העיר, ודף העד שמסר אחיו כותב שהיה רווק ונרצח בטרבלינקה.",
+          "person": "צבי דוד קויפמן",
+          "branch": "קויפמן",
+          "kind": "note",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 297, 600",
+              "url": "https://archive.org/details/nybc313893"
+            },
+            {
+              "title": "יד ושם: צבי דוד קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/691026"
+            }
+          ]
+        },
+        {
+          "what": "תצלום של משפחת ויינגוט עם רחל קויפמן־גרוסמן, ערב נסיעתה לארץ ב־1935 בערך.",
+          "person": "רחל גרוסמן",
+          "branch": "קויפמן",
+          "kind": "photo",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 347",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-bromberg-testimonies",
       "discoveredAt": "2027-01-01T16:28:11+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:28 (שעון ישראל)",
