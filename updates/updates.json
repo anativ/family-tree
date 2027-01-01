@@ -80,6 +80,75 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-dain-kokand",
+      "discoveredAt": "2027-01-01T16:41:14+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:41 (שעון ישראל)",
+      "title": "משפחת דאין בקוקנד, 1942",
+      "summary": "ארבעה כרטיסי פינוי מאותו בית בקוקנד מוסיפים לעץ את רחיל אברמובנה דאין, כנראה אשתו הראשונה של אוסקר. הקשר ביניהם לא הוכח.",
+      "branches": [
+        "דאין"
+      ],
+      "items": [
+        {
+          "what": "רחיל אברמובנה דאין מבלצי, ילידת 1913, כימאית באפייה, נרשמה עם מאיר, חווה ואוסקר באותה כתובת ובמספרים רצופים. היא רשומה כ״אישה״ מיד אחרי אוסקר. כנראה הייתה אשתו לפני פייגה, אך הכרטיס לא אומר של מי, ולכן הקשר מסומן בעץ כלא ודאי.",
+          "person": "רחיל דאין",
+          "branch": "דאין",
+          "kind": "person",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: רחיל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259818"
+            },
+            {
+              "title": "יד ושם: יחזקאל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259894"
+            },
+            {
+              "title": "יד ושם: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        },
+        {
+          "what": "לפני הפינוי ניגן אוסקר בפילהרמוניה הממלכתית של מולדביה, וב־1942 בתזמורת הג׳אז הממלכתית המולדבית.",
+          "person": "יחזקאל (אוסקר) דאין",
+          "branch": "דאין",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יחזקאל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259894"
+            }
+          ]
+        },
+        {
+          "what": "מאיר, חווה ואוסקר גרו ב־1942 ברחוב סטלין 146 בקוקנד. מאיר היה קופאי ומנהל חשבונות עם ותק של 43 שנה.",
+          "person": "מאיר וחווה דאין",
+          "branch": "דאין",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: מירון דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259817"
+            },
+            {
+              "title": "יד ושם: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-minsk-kaufman-miodowski",
       "discoveredAt": "2027-01-01T16:33:15+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:33 (שעון ישראל)",

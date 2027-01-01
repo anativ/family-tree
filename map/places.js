@@ -246,10 +246,11 @@ const ROUTES = {
  'dain-kogan': {
   yudko: 'balti *?1850', itsko: 'balti *?1850', koppel: 'balti *?1855', chayat: 'balti *?1860',
   chaskelk: 'balti *?1855',
-  haim: 'balti *?1860', meir: 'balti 1882, kokand 1942, chisinau 1963', hava: 'balti 1884, chisinau 1961', boris: 'balti *?1915',
+  haim: 'balti *?1860', meir: 'balti 1882, kokand 1942, chisinau 1963', hava: 'balti 1884, kokand 1942, chisinau 1961', boris: 'balti *?1915',
   jefim_charats: 'balti *?1910', nastia_charats: 'balti *?1910',
   oscar: 'balti 1912, chisinau 1925, bucharest 1930, brussels 1931, prague 1932, paris 1937, kokand 1941, chisinau 1944, chisinau 1984',
   feiga: 'balti 1912, berlin 1945, chisinau 1950, chisinau 1992',
+  rakhil_dain: 'balti *?1935, kokand 1942',
   natalia_dain: 'chisinau 1950',
   leahd: 'chisinau 1955, floresti 1981',
   shulp: 'vertiujeni 1948, floresti 1981',
