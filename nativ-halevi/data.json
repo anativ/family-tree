@@ -1161,7 +1161,7 @@
    "gender": "m",
    "label": "1888–1942",
    "generation": 1,
-   "about": "בנם של אברהם אליעזר ושיינה פשה קויפמן, אחיהם של גדל, מרדכי, יעקב אליאב, נחמה, רבקה, חיה ורחל, ואביהם של דבורה יהודית, ישראל, צבי דוד ויעקב. נולד ב־1888 במינסק מזובייצקי ושימש בה רב, שוחט ובודק. עבד בבית המטבחיים בעיר וגר ברחוב שייניצקה (Siennicka). נורה למוות במינסק מזובייצקי ביום הגירוש ב־1942.",
+   "about": "בנם של אברהם אליעזר ושיינה פשה קויפמן, אחיהם של גדל, מרדכי, יעקב אליאב, נחמה, רבקה, חיה ורחל, ואביהם של דבורה יהודית, ישראל, צבי דוד ויעקב. נולד ב־1888 במינסק מזובייצקי ושימש בה רב, שוחט ובודק. עבד בבית המטבחיים בעיר וגר ברחוב שייניצקה (Siennicka). נורה למוות במינסק מזובייצקי ביום הגירוש ב־1942. עמד בראש הישיבה במינסק. השאיר בכתב יד פירושים בהלכה ובדרש, ״לקוטי יצחק״, שלא נדפסו.",
    "facts": [
     {
      "name": "נולד",
@@ -3802,9 +3802,15 @@
    "id": "kaufmanGF",
    "name": "אברהם אליעזר קויפמן",
    "gender": "m",
+   "label": "1850 בערך – 28 באוקטובר 1930",
    "generation": 0,
-   "about": "אביהם של גדל, מרדכי, יצחק אייזיק, יעקב אליאב, נחמה, רבקה, חיה ורחל קויפמן ממינסק מזובייצקי. לפי זיכרונות בתו רחל היה שוחט ובודק.",
-   "facts": [],
+   "about": "אביהם של גדל, מרדכי, יצחק אייזיק, יעקב אליאב, נחמה, רבקה, חיה ורחל קויפמן ממינסק מזובייצקי. היה שוחט בקהילה יותר מחמישים שנה, ולפי נכדו חסיד נלהב של חצר סטריקוב. בתו כתבה שחלה למוחרת שמחת תורה ולא קם עוד, ושהמחותן, הרב חיים זליג רוטלביץ, הספיד אותו בחצר בית המדרש.",
+   "facts": [
+    {
+     "name": "נפטר",
+     "value": "28 באוקטובר 1930 (ו׳ בחשוון תרצ״א), קרוב לגיל שמונים"
+    }
+   ],
    "unverified": [],
    "photos": [],
    "parents": [],
@@ -3848,7 +3854,7 @@
    "name": "שיינה פשה קויפמן",
    "gender": "f",
    "generation": 0,
-   "about": "אמם של גדל, מרדכי, יצחק אייזיק, יעקב אליאב, נחמה, רבקה, חיה ורחל קויפמן ממינסק מזובייצקי (בדף של רחל ויסברג נרשמה כפשה שיינה).",
+   "about": "אמם של גדל, מרדכי, יצחק אייזיק, יעקב אליאב, נחמה, רבקה, חיה ורחל קויפמן ממינסק מזובייצקי (בדף של רחל ויסברג נרשמה כפשה שיינה). נפטרה שנים רבות לפני בעלה, כשבתה רחל הייתה עוד נערה. רחל זכרה שנהגה לחלק בשר לבתי עניים.",
    "facts": [],
    "unverified": [],
    "photos": [],
@@ -3913,7 +3919,8 @@
     }
    ],
    "unverified": [
-    "ייתכן שהיה אביו של דוד רוטלביץ (1896–1942), שנרצח בטרבלינקה — הקשר לא אומת."
+    "ייתכן שהיה אביו של דוד רוטלביץ (1896–1942), שנרצח בטרבלינקה — הקשר לא אומת.",
+    "חיזוק לקשר עם דוד רוטלביץ: בדף העד אביו הוא ״חיים זליג״, וברשימת הנרצחים בספר מינסק (עמ׳ 601) הוא רשום מיד אחרי הרב, עם אשתו חנה ובתם. הקרבה עצמה לא כתובה."
    ],
    "photos": [
     {
@@ -3946,6 +3953,10 @@
     },
     {
      "name": "דף העד של דוד רוטלביץ",
+     "url": "https://collections.yadvashem.org/he/names/1439479"
+    },
+    {
+     "name": "דף עד על דוד רוטלביץ",
      "url": "https://collections.yadvashem.org/he/names/1439479"
     }
    ],
@@ -4158,7 +4169,7 @@
    "gender": "m",
    "label": "1914–1942",
    "generation": 2,
-   "about": "בנם של יצחק אייזיק וחיה פרידה קויפמן. נולד במינסק מזובייצקי (1914 לפי אחיו יעקב, 1915 לפי גיסתו בת שבע) ועבד כסוחר. נרצח ב־1942. לפי יעקב בטרבלינקה, ולפי בת שבע במינסק מזובייצקי.",
+   "about": "בנם של יצחק אייזיק וחיה פרידה קויפמן. נולד במינסק מזובייצקי (1914 לפי אחיו יעקב, 1915 לפי גיסתו בת שבע) ועבד כסוחר. נרצח ב־1942. לפי יעקב בטרבלינקה, ולפי בת שבע במינסק מזובייצקי. ברשימת הנרצחים בספר מינסק הוא מופיע עם אישה וילדה קטנה, בלי שמותיהן, ואחיו יעקב כתב בספר שנורה ברחובות העיר. באותו עניין דף העד שמסר יעקב אומר שהיה רווק ושנרצח בטרבלינקה. הסתירה לא נפתרה.",
    "facts": [
     {
      "name": "נולד",
@@ -4383,7 +4394,7 @@
    "gender": "m",
    "label": "? – כסלו תר״ץ / דצמבר 1929",
    "generation": 1,
-   "about": "חסיד גור ממינסק מזובייצקי (\"שלמה׳לע דעמבער\"), אחד מעשרת בניו של ר׳ דוד שוחט מסיניצה; ניהל מאפייה וחנות. אביהם של ראובן, בת שבע ואיטה.",
+   "about": "חסיד גור ממינסק מזובייצקי (\"שלמה׳לע דעמבער\"), אחד מעשרת בניו של ר׳ דוד, השוחט מסייניצה. הכינוי ״דעמבער״ בא מחותנו, שישב בדמבה ויילקי. ניהל מאפייה וחנות. אביהם של אברהם מאטיס, רבקה נחמה, שרה, ראובן, איטה ובת שבע.",
    "facts": [
     {
      "name": "נפטר",
@@ -4407,14 +4418,19 @@
      "source": "https://archive.org/details/nybc313893"
     }
    ],
-   "parents": [],
+   "parents": [
+    "davidmiod"
+   ],
    "spouses": [
     "miodM"
    ],
    "children": [
+    "avrahammiod",
+    "rivkabrat",
+    "saragut",
     "mreuven",
-    "kbatsheva",
-    "kita"
+    "kita",
+    "kbatsheva"
    ],
    "stories": [],
    "links": [],
@@ -4431,7 +4447,7 @@
    "gender": "f",
    "label": "1875 או 1880 – 1942",
    "generation": 1,
-   "about": "בתם של יצחק (איצלה) ואיטה/יטה קירשנבאום מדםה ויילקי (Dębe Wielkie), אשתו של שלמה מיודובסקי ואמן של ראובן, בת שבע ואיטה. נורתה ברחוב במינסק מזובייצקי בעת הגירוש.",
+   "about": "בתם של יצחק (איצלה) ואיטה/יטה קירשנבאום מדםה ויילקי (Dębe Wielkie), אשתו של שלמה מיודובסקי ואמם של אברהם מאטיס, רבקה נחמה, שרה, ראובן, איטה ובת שבע. נורתה ברחוב במינסק מזובייצקי בעת הגירוש.",
    "facts": [
     {
      "name": "שם נעורים",
@@ -4460,9 +4476,12 @@
     "miodF"
    ],
    "children": [
+    "avrahammiod",
+    "rivkabrat",
+    "saragut",
     "mreuven",
-    "kbatsheva",
-    "kita"
+    "kita",
+    "kbatsheva"
    ],
    "stories": [],
    "links": [
@@ -4473,6 +4492,10 @@
     {
      "name": "דף עד ביד ושם 982687",
      "url": "https://collections.yadvashem.org/he/names/982687"
+    },
+    {
+     "name": "דף העד על בנה אברהם מאטיס",
+     "url": "https://collections.yadvashem.org/he/names/979603"
     }
    ],
    "sources": [
@@ -4490,9 +4513,15 @@
    "id": "kirshF",
    "name": "יצחק (איצלה) קירשנבאום",
    "gender": "m",
+   "label": "? – 1937",
    "generation": 0,
-   "about": "אביה של גולדה מיודובסקי לבית קירשנבאום, מדםה ויילקי (Dębe Wielkie).",
-   "facts": [],
+   "about": "אביה של גולדה מיודובסקי לבית קירשנבאום, מדםה ויילקי (Dębe Wielkie). היה חוכר עשיר בדמבה ויילקי, ועבר למינסק אחרי שירד מנכסיו. גולדה הייתה בתו היחידה. ספר מינסק מזובייצקי (עמ׳ 27) כותב שנפטר ב־1937 בגיל 107. זה זיכרון של אחד הכותבים ולא מסמך, וייתכן שהגיל מוגזם.",
+   "facts": [
+    {
+     "name": "נפטר",
+     "value": "1937"
+    }
+   ],
    "unverified": [],
    "photos": [],
    "parents": [],
@@ -4513,6 +4542,10 @@
     {
      "name": "דפי העד, מאגר השמות של יד ושם",
      "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
     }
    ]
   },
@@ -4610,22 +4643,43 @@
    "name": "גדל קויפמן",
    "gender": "m",
    "generation": 1,
-   "about": "הבן הבכור של אברהם אליעזר ושיינה פשה קויפמן; שוחט בסטניסלבוב (Stanisławów).",
-   "facts": [],
+   "about": "בנם של אברהם אליעזר ושיינה פשה קויפמן. אחותו רחל קראה לו בספר מינסק הבן הבכור והשוחט של סטניסלבוב, ואילו בדף העד שנמסר בשם רחל ויסברג הוא סוחר מוורשה, יליד 1895. במקום אחר בספר (עמ׳ 285) דווקא מרדכי הוא הבכור. הוא, אשתו וילדיהם נספו בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1895, לפי דף העד"
+    }
+   ],
    "unverified": [],
    "photos": [],
    "parents": [
     "kaufmanGF",
     "kaufmanGM"
    ],
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "tzalvakauf"
+   ],
+   "children": [
+    "yechielkauf",
+    "yaakovgkauf",
+    "binyaminkauf",
+    "rachelgkauf"
+   ],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף עד על גודל קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/508031"
+    }
+   ],
    "sources": [
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    },
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   },
@@ -4634,7 +4688,7 @@
    "name": "מרדכי קויפמן",
    "gender": "m",
    "generation": 1,
-   "about": "אחיו של יצחק אייזיק קויפמן, התגורר בווישקוב (Wyszków).",
+   "about": "אחיו של יצחק אייזיק קויפמן. התגורר בווישקוב (Wyszków), ולפי דפי העד גר אחר כך בוורשה. נספה בשואה עם אשתו וילדיו.",
    "facts": [],
    "unverified": [],
    "photos": [],
@@ -4642,14 +4696,29 @@
     "kaufmanGF",
     "kaufmanGM"
    ],
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "chanarkauf"
+   ],
+   "children": [
+    "leahkauf",
+    "israelkauf",
+    "yaakovmkauf"
+   ],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף עד על אשתו חנה רבקה",
+     "url": "https://collections.yadvashem.org/he/names/587751"
+    }
+   ],
    "sources": [
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    },
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   },
@@ -4738,7 +4807,9 @@
    "generation": 1,
    "about": "אחותו של יצחק אייזיק קויפמן (מוורשה); נרצחה עם משפחתה במינסק מזובייצקי בשואה.",
    "facts": [],
-   "unverified": [],
+   "unverified": [
+    "כנראה בעלה היה משה, ומרים קיצ׳קובסקי (ילידת ורשה 1917), אשתו של אחיינה יחיאל קויפמן, הייתה בתם. בדף העד של מרים הוריה הם משה ונחמה, והדף נמסר בשם רחל ויסברג, דודתה."
+   ],
    "photos": [],
    "parents": [
     "kaufmanGF",
@@ -4747,11 +4818,20 @@
    "spouses": [],
    "children": [],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף עד על מרים קויפמן לבית קיצ׳קובסקי",
+     "url": "https://collections.yadvashem.org/he/names/416728"
+    }
+   ],
    "sources": [
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    },
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   },
@@ -4760,22 +4840,41 @@
    "name": "רבקה בריקס לבית קויפמן",
    "gender": "f",
    "generation": 1,
-   "about": "אחותו של יצחק אייזיק קויפמן; נרצחה עם משפחתה במינסק מזובייצקי בשואה.",
-   "facts": [],
+   "about": "אחותו של יצחק אייזיק קויפמן, אשתו של אהרן בריקס. היא, בעלה וילדיהם נרצחו בשואה. ספר מינסק כולל אותם בין נרצחי העיר, ודפי העד כותבים שגרו בוורשה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1906, מינסק מזובייצקי"
+    }
+   ],
    "unverified": [],
    "photos": [],
    "parents": [
     "kaufmanGF",
     "kaufmanGM"
    ],
-   "spouses": [],
-   "children": [],
+   "spouses": [
+    "aharonbrix"
+   ],
+   "children": [
+    "peshabrix",
+    "rachelbrix"
+   ],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף עד על רבקה בריקס",
+     "url": "https://collections.yadvashem.org/he/names/5641631"
+    }
+   ],
    "sources": [
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    },
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   },
@@ -4784,22 +4883,38 @@
    "name": "חיה ויינגוט לבית קויפמן",
    "gender": "f",
    "generation": 1,
-   "about": "אחותו של יצחק אייזיק קויפמן; נרצחה עם משפחתה במינסק מזובייצקי בשואה.",
-   "facts": [],
+   "about": "אחותו של יצחק אייזיק קויפמן, אשתו של משה ויינגוט. נרצחה בשואה עם משפחתה, לפי ספר מינסק במינסק מזובייצקי. בדף העד נכתב שנולדה וגרה בוורשה. תצלום של משפחת ויינגוט עם אחותה רחל מופיע בכרטיס של רחל.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1905, לפי דף העד"
+    }
+   ],
    "unverified": [],
    "photos": [],
    "parents": [
     "kaufmanGF",
     "kaufmanGM"
    ],
-   "spouses": [],
+   "spouses": [
+    "mosheving"
+   ],
    "children": [],
    "stories": [],
-   "links": [],
+   "links": [
+    {
+     "name": "דף עד על חיה ויינגוט",
+     "url": "https://collections.yadvashem.org/he/names/394862"
+    }
+   ],
    "sources": [
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    },
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   },
@@ -4824,13 +4939,21 @@
      "value": "מציינת קרבה לרבנית רבקה רויזא אשלג ע״ה"
     }
    ],
-   "unverified": [],
+   "unverified": [
+    "כנראה היא ״רחל ויסברג״, שמסרה ליד ושם דפי עד על אחיה, אחיותיה וילדיהם וחתמה כאחותם. לא נמצא מסמך שבו רחל גרוסמן נקראת ויסברג."
+   ],
    "photos": [
     {
      "file": "img/rachel-grossman-kaufman-1981-gravestone-har-hamenuchot-gravez.jpg",
      "caption": "מצבת רחל גרוסמן לבית קויפמן בהר המנוחות, ירושלים",
      "credit": "Gravez",
      "source": "https://gravez.me/en/deceased/73EA16B0-AB3F-448C-B90D-C3B72320EAC4"
+    },
+    {
+     "file": "img/weingot-family-minsk-yizkor-p347.jpg",
+     "caption": "משפחת ויינגוט, ובמרכז יושבת רחל קויפמן־גרוסמן לפני נסיעתה לארץ, 1935 בערך. שמות האחרים לא נרשמו.",
+     "credit": "ספר מינסק מזובייצקי, עמ׳ 347",
+     "source": "https://archive.org/details/nybc313893"
     }
    ],
    "parents": [
@@ -4924,6 +5047,977 @@
     {
      "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
      "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "davidmiod",
+   "name": "ר׳ דוד מיודובסקי",
+   "gender": "m",
+   "generation": 0,
+   "about": "שוחט בסייניצה (Siennica). היו לו עשרה בנים, ורובם היו שוחטים בעיירות שונות בפולין. אביו של שלמה.",
+   "facts": [],
+   "unverified": [
+    "שני שוחטים נוספים שאביהם דוד היו כנראה בניו: אברהם מתתיהו מיודובסקי מסייניצה, יליד 1902, ושלום מידובסקי מקוסוב, יליד 1880, שילדיו נולדו בסייניצה."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "miodF"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על אברהם מתתיהו מיודובסקי",
+     "url": "https://collections.yadvashem.org/he/names/1520260"
+    },
+    {
+     "name": "דף עד על שלום מידובסקי",
+     "url": "https://collections.yadvashem.org/he/names/848003"
+    }
+   ],
+   "sources": [
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "avrahammiod",
+   "name": "אברהם מאטיס מיודובסקי",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם הבכור הידוע של שלמה וגולדה, סוחר. גר בסטניסלבוב; יד ושם מסמן את העיר שבגליציה, וייתכן שהכוונה לעיירה Stanisławów הסמוכה למינסק. נרצח בשואה. ברשימת הנרצחים בספר מינסק מופיעים לצידו ולצד אשתו גם דוד ויוסף, כנראה ילדיהם.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1899, מינסק מזובייצקי"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "miodF",
+    "miodM"
+   ],
+   "spouses": [
+    "chanaleahmiod"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה אחותו בת שבע",
+     "url": "https://collections.yadvashem.org/he/names/979603"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "chanaleahmiod",
+   "name": "חנה לאה מיודובסקי",
+   "gender": "f",
+   "generation": 2,
+   "about": "אשתו של אברהם מאטיס. נזכרת איתו ברשימת הנרצחים בספר מינסק מזובייצקי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "avrahammiod"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על בעלה",
+     "url": "https://collections.yadvashem.org/he/names/979603"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "saragut",
+   "name": "שרה גוטמאכר לבית מיודובסקי",
+   "gender": "f",
+   "label": "1901–1942",
+   "generation": 2,
+   "about": "בתם של שלמה וגולדה, חנוונית באוטווצק (Otwock). ברשימת הנרצחים בספר מינסק מופיעים עם בני הזוג גם מרים, שלמה דוד וחנה, כנראה ילדיהם.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1901, מינסק מזובייצקי"
+    },
+    {
+     "name": "נרצחה",
+     "value": "1942"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "miodF",
+    "miodM"
+   ],
+   "spouses": [
+    "berlgut"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה אחותה בת שבע",
+     "url": "https://collections.yadvashem.org/he/names/983053"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "berlgut",
+   "name": "ברל גוטמאכר",
+   "gender": "m",
+   "generation": 2,
+   "about": "בעלה של שרה לבית מיודובסקי. נזכר איתה ברשימת הנרצחים בספר מינסק מזובייצקי.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "saragut"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על אשתו",
+     "url": "https://collections.yadvashem.org/he/names/983053"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "rivkabrat",
+   "name": "רבקה נחמה ברטשטיין לבית מיודובסקי",
+   "gender": "f",
+   "label": "1900–1942",
+   "generation": 2,
+   "about": "בתם של שלמה וגולדה. ייצרה שמיכות וגרה בוורשה, ברחוב נובוליפיה 40.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1900, מינסק מזובייצקי"
+    },
+    {
+     "name": "נרצחה",
+     "value": "1942, טרבלינקה"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "miodF",
+    "miodM"
+   ],
+   "spouses": [
+    "shevachbrat"
+   ],
+   "children": [
+    "chanabrat",
+    "fridabrat"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד שמסרה אחותה בת שבע",
+     "url": "https://collections.yadvashem.org/he/names/5630614"
+    },
+    {
+     "name": "דף עד נוסף של בת שבע",
+     "url": "https://collections.yadvashem.org/he/names/1336111"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "shevachbrat",
+   "name": "שבח (סעוועק) ברטשטיין",
+   "gender": "m",
+   "generation": 2,
+   "about": "בעלה של רבקה נחמה לבית מיודובסקי. נזכר איתה ברשימת הנרצחים בספר מינסק מזובייצקי.",
+   "facts": [],
+   "unverified": [
+    "כנראה הוא שבח ברטשטיין מוורשה, יליד 1898, בנם של מרדכי וריזל, שהייתה לו חנות דגים ונספה בגטו ורשה. בדף העד ההוא שם האישה לא רשום."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "rivkabrat"
+   ],
+   "children": [
+    "chanabrat",
+    "fridabrat"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על אשתו",
+     "url": "https://collections.yadvashem.org/he/names/5630614"
+    },
+    {
+     "name": "דף עד על שבח ברטשטיין",
+     "url": "https://collections.yadvashem.org/he/names/1345536"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "chanabrat",
+   "name": "חנה ברטשטיין",
+   "gender": "f",
+   "generation": 3,
+   "about": "בתם של שבח ורבקה. נרצחה בשואה כילדה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "shevachbrat",
+    "rivkabrat"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "הרשומה ביד ושם",
+     "url": "https://collections.yadvashem.org/he/names/8206265"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "fridabrat",
+   "name": "פרידה ברטשטיין",
+   "gender": "f",
+   "generation": 3,
+   "about": "בתם של שבח ורבקה. נרצחה בשואה כילדה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "shevachbrat",
+    "rivkabrat"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "הרשומה ביד ושם",
+     "url": "https://collections.yadvashem.org/he/names/8206264"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "mosheving",
+   "name": "משה ויינגוט",
+   "gender": "m",
+   "generation": 1,
+   "about": "בעלה של חיה לבית קויפמן. נולד באוסטרולנקה וגר בוורשה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1902, אוסטרולנקה"
+    }
+   ],
+   "unverified": [
+    "כנראה הוא משה וינגורט, סוחר יליד אוסטרולנקה, בן 40 במותו בוורשה ב־1942, שהוריו דוד ישראל ורייזל שרה."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kchaya"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על משה ויינגוט",
+     "url": "https://collections.yadvashem.org/he/names/1132361"
+    },
+    {
+     "name": "דף עד על משה וינגורט",
+     "url": "https://collections.yadvashem.org/he/names/6708943"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "aharonbrix",
+   "name": "אהרן בריקס",
+   "gender": "m",
+   "generation": 1,
+   "about": "בעלה של רבקה לבית קויפמן, סוחר. בנם של אליעזר וחוה ליבע, שנזכרת גם היא ברשימת הנרצחים, כאלמנה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1898, מינסק מזובייצקי"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kbrix"
+   ],
+   "children": [
+    "peshabrix",
+    "rachelbrix"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על אהרן בריקס",
+     "url": "https://collections.yadvashem.org/he/names/352180"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "peshabrix",
+   "name": "פשה בריקס",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של אהרן ורבקה. נקראה כמו סבתה, שיינה פשה. נרצחה בשואה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1923, מינסק מזובייצקי"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "aharonbrix",
+    "kbrix"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על פשה בריקס",
+     "url": "https://collections.yadvashem.org/he/names/697404"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "rachelbrix",
+   "name": "רחל בריקס",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של אהרן ורבקה, בת 16 לפי דף העד. נרצחה בשואה. היו להם ילדים נוספים, והמקורות חלוקים בשמותיהם: בדפי העד מרים, אברהם ומשה, ובספר מינסק הערשל, לאה ווועלוול.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "aharonbrix",
+    "kbrix"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "הרשומה ביד ושם",
+     "url": "https://collections.yadvashem.org/he/names/8678524"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    },
+    {
+     "name": "ספר מינסק מזובייצקי (ירושלים, תשל״ז / 1977)",
+     "url": "https://archive.org/details/nybc313893"
+    }
+   ]
+  },
+  {
+   "id": "chanarkauf",
+   "name": "חנה רבקה קויפמן",
+   "gender": "f",
+   "generation": 1,
+   "about": "אשתו של מרדכי, ילידת וישקוב. נרצחה בשואה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1899, וישקוב"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kmord"
+   ],
+   "children": [
+    "leahkauf",
+    "israelkauf",
+    "yaakovmkauf"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על חנה רבקה קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/587751"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "leahkauf",
+   "name": "לאה קויפמן",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של מרדכי וחנה רבקה, נשואה. נרצחה בשואה. בדפי העד על ילדי מרדכי שם האם הוא שיינה פשה, שהוא שם סבתם, כנראה בטעות.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1920, וישקוב"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kmord",
+    "chanarkauf"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על לאה קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/436909"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "israelkauf",
+   "name": "ישראל קויפמן, בן מרדכי",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של מרדכי וחנה רבקה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1922, וישקוב"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kmord",
+    "chanarkauf"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על ישראל קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/404898"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "yaakovmkauf",
+   "name": "יעקב קויפמן, בן מרדכי",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של מרדכי וחנה רבקה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1923, וישקוב"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kmord",
+    "chanarkauf"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/404966"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "tzalvakauf",
+   "name": "צלבה קויפמן",
+   "gender": "f",
+   "generation": 1,
+   "about": "אשתו של גדל ואמם של יחיאל, יעקב, בנימין ורחל. כך שמה בדפי העד על ילדיה; בדף על גדל נרשם ״צלבי״ כשם נעוריה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "kgadl"
+   ],
+   "children": [
+    "yechielkauf",
+    "yaakovgkauf",
+    "binyaminkauf",
+    "rachelgkauf"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על בנה יחיאל",
+     "url": "https://collections.yadvashem.org/he/names/1638471"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "yechielkauf",
+   "name": "יחיאל קויפמן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של גדל וצלבה, סוחר ומנהל חברה בוורשה. נרצח בשואה עם אשתו ושני ילדיו.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1915"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kgadl",
+    "tzalvakauf"
+   ],
+   "spouses": [
+    "miriamkitz"
+   ],
+   "children": [
+    "avrahamekauf",
+    "polakauf"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על יחיאל קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/1638471"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "miriamkitz",
+   "name": "מרים קויפמן לבית קיצ׳קובסקי",
+   "gender": "f",
+   "generation": 2,
+   "about": "אשתו של יחיאל, בתם של משה ונחמה. נרצחה בשואה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1917, ורשה"
+    }
+   ],
+   "unverified": [
+    "כנראה הייתה גם בת דודתו של בעלה, בתה של נחמה קיצ׳קובסקי לבית קויפמן."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "yechielkauf"
+   ],
+   "children": [
+    "avrahamekauf",
+    "polakauf"
+   ],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על מרים קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/416728"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "avrahamekauf",
+   "name": "אברהם אליעזר קויפמן, הנין",
+   "gender": "m",
+   "generation": 3,
+   "about": "בנם של יחיאל ומרים. נקרא כשם סבו של אביו. נרצח בשואה כילד.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "yechielkauf",
+    "miriamkitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "הרשומה ביד ושם",
+     "url": "https://collections.yadvashem.org/he/names/8648351"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "polakauf",
+   "name": "פולה קויפמן",
+   "gender": "f",
+   "generation": 3,
+   "about": "בתם של יחיאל ומרים. נרצחה בשואה כילדה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "yechielkauf",
+    "miriamkitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "הרשומה ביד ושם",
+     "url": "https://collections.yadvashem.org/he/names/8648350"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "yaakovgkauf",
+   "name": "יעקב קויפמן, בן גדל",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של גדל וצלבה, סוחר בוורשה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1917, ורשה"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kgadl",
+    "tzalvakauf"
+   ],
+   "spouses": [
+    "esterkauf"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על יעקב קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/1616379"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "esterkauf",
+   "name": "אסתר קויפמן",
+   "gender": "f",
+   "generation": 2,
+   "about": "אשתו של יעקב בן גדל. נרצחה בשואה.",
+   "facts": [],
+   "unverified": [
+    "כנראה היא אסתר קויפמן מוורשה, ילידת 1918, שדף העד עליה נמסר בידי אותה דודה."
+   ],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "yaakovgkauf"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על בעלה",
+     "url": "https://collections.yadvashem.org/he/names/1616379"
+    },
+    {
+     "name": "דף עד על אסתר קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/508019"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "binyaminkauf",
+   "name": "בנימין קויפמן",
+   "gender": "m",
+   "generation": 2,
+   "about": "בנם של גדל וצלבה, סוחר בוורשה. נרצח בשואה.",
+   "facts": [
+    {
+     "name": "נולד",
+     "value": "1920, ורשה"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kgadl",
+    "tzalvakauf"
+   ],
+   "spouses": [
+    "miriambkauf"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על בנימין קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/739170"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "miriambkauf",
+   "name": "מרים קויפמן, אשת בנימין",
+   "gender": "f",
+   "generation": 2,
+   "about": "אשתו של בנימין בן גדל. שמה רשום בדף העד על בעלה.",
+   "facts": [],
+   "unverified": [],
+   "photos": [],
+   "parents": [],
+   "spouses": [
+    "binyaminkauf"
+   ],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף העד על בעלה",
+     "url": "https://collections.yadvashem.org/he/names/739170"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
+    }
+   ]
+  },
+  {
+   "id": "rachelgkauf",
+   "name": "רחל קויפמן, בת גדל",
+   "gender": "f",
+   "generation": 2,
+   "about": "בתם של גדל וצלבה, תלמידה בוורשה. נרצחה בשואה.",
+   "facts": [
+    {
+     "name": "נולדה",
+     "value": "1925, ורשה"
+    }
+   ],
+   "unverified": [],
+   "photos": [],
+   "parents": [
+    "kgadl",
+    "tzalvakauf"
+   ],
+   "spouses": [],
+   "children": [],
+   "stories": [],
+   "links": [
+    {
+     "name": "דף עד על רחל קויפמן",
+     "url": "https://collections.yadvashem.org/he/names/715119"
+    }
+   ],
+   "sources": [
+    {
+     "name": "דפי העד, מאגר השמות של יד ושם",
+     "url": "https://collections.yadvashem.org/he/names"
     }
    ]
   }
@@ -5040,14 +6134,113 @@
   },
   {
    "parents": [
+    "davidmiod"
+   ],
+   "children": [
+    "miodF"
+   ]
+  },
+  {
+   "parents": [
     "miodF",
     "miodM"
    ],
    "children": [
+    "avrahammiod",
+    "rivkabrat",
+    "saragut",
     "mreuven",
-    "kbatsheva",
-    "kita"
+    "kita",
+    "kbatsheva"
    ]
+  },
+  {
+   "parents": [
+    "avrahammiod",
+    "chanaleahmiod"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "berlgut",
+    "saragut"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "shevachbrat",
+    "rivkabrat"
+   ],
+   "children": [
+    "chanabrat",
+    "fridabrat"
+   ]
+  },
+  {
+   "parents": [
+    "mosheving",
+    "kchaya"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "aharonbrix",
+    "kbrix"
+   ],
+   "children": [
+    "peshabrix",
+    "rachelbrix"
+   ]
+  },
+  {
+   "parents": [
+    "kmord",
+    "chanarkauf"
+   ],
+   "children": [
+    "leahkauf",
+    "israelkauf",
+    "yaakovmkauf"
+   ]
+  },
+  {
+   "parents": [
+    "kgadl",
+    "tzalvakauf"
+   ],
+   "children": [
+    "yechielkauf",
+    "yaakovgkauf",
+    "binyaminkauf",
+    "rachelgkauf"
+   ]
+  },
+  {
+   "parents": [
+    "yechielkauf",
+    "miriamkitz"
+   ],
+   "children": [
+    "avrahamekauf",
+    "polakauf"
+   ]
+  },
+  {
+   "parents": [
+    "yaakovgkauf",
+    "esterkauf"
+   ],
+   "children": []
+  },
+  {
+   "parents": [
+    "binyaminkauf",
+    "miriambkauf"
+   ],
+   "children": []
   },
   {
    "parents": [

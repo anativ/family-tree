@@ -20,7 +20,7 @@
   const peopleHtml = people => {
     if (!people?.length) return '';
     return `<div class="people-row">
-      <h4>אנשים קשורים</h4>
+      <h5>אנשים קשורים</h5>
       <ul class="people-list">${people.map(p => {
         const href = personHref(p);
         const name = escape(p.name || p.id || '');
@@ -34,7 +34,7 @@
   const imagesHtml = images => {
     if (!images?.length) return '';
     return `<div class="images-grid">
-      <h4>תצלומים ומסמכים</h4>
+      <h5>תצלומים ומסמכים</h5>
       <div class="images-row">${images.map(image => {
         const src = assetUrl(image.file);
         const alt = escape(image.alt || '');
@@ -52,7 +52,7 @@
   const sourcesHtml = sources => {
     if (!sources?.length) return '';
     return `<div class="sources-block">
-      <h4>מקורות</h4>
+      <h5>מקורות</h5>
       <ul class="sources-list">${sources.map(s => s.url
         ? `<li><a href="${escape(s.url)}" target="_blank" rel="noopener">${escape(s.title || s.url)}</a></li>`
         : `<li><span>${escape(s.title || '')}</span></li>`
@@ -63,7 +63,7 @@
   const answerHtml = q => {
     if (!q.answer) return '';
     return `<div class="answer-block">
-      <h4>תשובה</h4>
+      <h5>תשובה</h5>
       <p class="answer">${escape(q.answer)}</p>
     </div>`;
   };
@@ -71,7 +71,7 @@
   const questionHtml = q => `
     <article class="question-card" id="${escape(q.id)}" data-status="${escape(q.status || 'open')}">
       <header>
-        <h3>${escape(q.question)}</h3>
+        <h4>${escape(q.question)}</h4>
       </header>
       ${q.context ? `<p class="context">${escape(q.context)}</p>` : ''}
       ${answerHtml(q)}
@@ -80,16 +80,12 @@
       ${sourcesHtml(q.sources)}
     </article>`;
 
-  const groupHtml = (group, questions) => {
+  const groupHtml = (group, questions, suffix = '') => {
     if (!questions.length) return '';
-    const treeLink = group.tree
-      ? `<a class="family-tree-link" href="../${escape(group.tree)}/index.html">לעץ ${escape(group.family)}</a>`
-      : '';
-    return `<section class="family-block" id="${escape(group.id)}" data-family="${escape(group.id)}">
+    return `<section class="family-block" id="${escape(group.id)}${suffix}" data-family="${escape(group.id)}">
       <header>
-        <h2>${escape(group.family)}</h2>
+        <h3>${escape(group.family)}</h3>
         ${group.side ? `<p class="family-side">${escape(group.side)}</p>` : ''}
-        ${treeLink}
       </header>
       <div class="question-list">${questions.map(questionHtml).join('')}</div>
     </section>`;
@@ -106,6 +102,7 @@
   ].filter(Boolean).join(' ').toLowerCase();
 
   let data = null;
+  let activeTree = 'all';
   let activeFamily = 'all';
   let query = '';
 
@@ -120,6 +117,7 @@
   );
 
   const filtered = items => items.filter(({ group, question }) => {
+    if (activeTree !== 'all' && group.tree !== activeTree) return false;
     if (activeFamily !== 'all' && group.id !== activeFamily) return false;
     if (!query) return true;
     return searchable(group, question).includes(query);
@@ -134,21 +132,36 @@
     return [...map.values()];
   };
 
+  // העצים לפי הסדר ב־questions.json, וכל עץ עם המשפחות שלו, כדי שיהיה ברור את מי לשאול.
+  const treesHtml = (items, suffix = '') => data.trees.map(tree => {
+    const groups = byGroup(items.filter(({ group }) => group.tree === tree.id));
+    if (!groups.length) return '';
+    const n = groups.reduce((sum, g) => sum + g.questions.length, 0);
+    return `<section class="tree-block" id="tree-${escape(tree.id)}${suffix}">
+      <header class="tree-head">
+        <h2>${escape(tree.name)} <span class="count">${n}</span></h2>
+        <p><b>את מי לשאול:</b> ${escape(tree.ask)}</p>
+        <a class="family-tree-link" href="../${escape(tree.id)}/index.html">לעץ ${escape(tree.name)}</a>
+      </header>
+      <div class="family-groups">${groups.map(({ group, questions }) => groupHtml(group, questions, suffix)).join('')}</div>
+    </section>`;
+  }).join('');
+
+  const chip = (kind, id, label, count, active) => `
+      <button type="button" class="chip" data-${kind}="${escape(id)}" aria-pressed="${active === id}">
+        ${escape(label)}<span class="count">${count}</span>
+      </button>`;
+
   const renderChips = () => {
-    const chips = document.getElementById('family-chips');
-    const open = openQuestions(data.groups || []);
-    const counts = new Map();
-    for (const { group } of open) counts.set(group.id, (counts.get(group.id) || 0) + 1);
-    const total = open.length;
-    const options = [
-      { id: 'all', label: 'הכול', count: total },
-      ...(data.groups || []).map(g => ({ id: g.id, label: g.family, count: counts.get(g.id) || 0 }))
-        .filter(o => o.count > 0 || activeFamily === o.id)
-    ];
-    chips.innerHTML = options.map(o => `
-      <button type="button" class="chip" data-family="${escape(o.id)}" aria-pressed="${activeFamily === o.id}">
-        ${escape(o.label)}<span class="count">${o.count}</span>
-      </button>`).join('');
+    const open = openQuestions(data.groups);
+    const count = test => open.filter(({ group }) => test(group)).length;
+    document.getElementById('tree-chips').innerHTML = chip('tree', 'all', 'כל העצים', open.length, activeTree)
+      + data.trees.map(t => chip('tree', t.id, t.name, count(g => g.tree === t.id), activeTree)).join('');
+    const families = document.getElementById('family-chips');
+    families.hidden = activeTree === 'all';
+    families.innerHTML = families.hidden ? '' : chip('family', 'all', 'כל המשפחות', count(g => g.tree === activeTree), activeFamily)
+      + data.groups.filter(g => g.tree === activeTree && count(x => x === g))
+        .map(g => chip('family', g.id, g.family, count(x => x === g), activeFamily)).join('');
   };
 
   const render = () => {
@@ -162,17 +175,15 @@
 
     renderChips();
 
-    const openGrouped = byGroup(openItems);
-    groupsEl.innerHTML = openGrouped.length
-      ? openGrouped.map(({ group, questions }) => groupHtml(group, questions)).join('')
+    groupsEl.innerHTML = openItems.length
+      ? treesHtml(openItems)
       : '<p class="empty">לא נמצאו שאלות פתוחות לסינון הזה.</p>';
 
     if (answeredItems.length) {
       answeredSection.hidden = false;
       const n = answeredItems.length;
       answeredSummary.textContent = n === 1 ? 'שאלה אחת שנענתה' : `${n} שאלות שנענו`;
-      answeredGroups.innerHTML = byGroup(answeredItems)
-        .map(({ group, questions }) => groupHtml(group, questions)).join('');
+      answeredGroups.innerHTML = treesHtml(answeredItems, '-answered');
     } else {
       answeredSection.hidden = true;
       answeredGroups.innerHTML = '';
@@ -216,6 +227,13 @@
         const button = e.target.closest('[data-family]');
         if (!button) return;
         activeFamily = button.dataset.family;
+        render();
+      });
+      document.getElementById('tree-chips').addEventListener('click', e => {
+        const button = e.target.closest('[data-tree]');
+        if (!button) return;
+        activeTree = button.dataset.tree;
+        activeFamily = 'all';
         render();
       });
 

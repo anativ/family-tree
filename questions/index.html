@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>שאלות פתוחות | שורשים</title>
-  <meta name="description" content="שאלות גנאלוגיות פתוחות לפי משפחה: מה עוד לא ידוע, מי קשור, ואילו מסמכים או תצלומים יכולים לעזור.">
+  <meta name="description" content="שאלות גנאלוגיות פתוחות לפי עץ משפחה: מה עוד לא ידוע, מי קשור, ואילו מסמכים או תצלומים יכולים לעזור.">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <link rel="icon" href="../assets/tree.svg">
   <link rel="stylesheet" href="../assets/archive.css?v=2">
@@ -15,13 +15,13 @@
 <main class="shell">
   <section class="questions-hero" aria-labelledby="questions-title">
     <h1 id="questions-title">שאלות פתוחות</h1>
-    <p class="lead">כאן מרוכזות שאלות גנאלוגיות שעדיין מחכות לתשובה, לפי משפחה. אם אתם יודעים משהו, או שיש בידיכם מסמך, מכתב או תצלום — שתפו את אלון. כל רמז עוזר.</p>
+    <p class="lead">כאן מרוכזות שאלות גנאלוגיות שעדיין מחכות לתשובה, מחולקות לפי עצים. בראש כל עץ כתוב את מי כדאי לשאול. אם אתם יודעים משהו, או שיש בידיכם מסמך, מכתב או תצלום — שתפו את אלון. כל רמז עוזר.</p>
     <div class="questions-meta" aria-live="polite">
       <span id="question-count">…</span>
       <span>עדכון אחרון: <strong id="latest-stamp">…</strong></span>
     </div>
     <nav class="questions-jump" aria-label="ניווט בעמוד">
-      <a href="#filters">סינון לפי משפחה</a>
+      <a href="#filters">סינון לפי עץ</a>
       <a href="#open-list">רשימת השאלות</a>
       <a href="../updates/index.html">עדכונים ושינויים בעץ</a>
       <a href="../findings/index.html">ממצאי מחקר כלליים</a>
@@ -31,10 +31,11 @@
   <section id="filters" class="filters-section" aria-labelledby="filters-title">
     <header class="section-head">
       <h2 id="filters-title">סינון וחיפוש</h2>
-      <p class="section-lead">בחרו משפחה, או חפשו בשם, בשאלה או בהקשר.</p>
+      <p class="section-lead">בחרו עץ ואחר כך משפחה, או חפשו בשם, בשאלה או בהקשר.</p>
     </header>
     <div class="filter-bar">
-      <div id="family-chips" class="family-chips" role="group" aria-label="סינון לפי משפחה"></div>
+      <div id="tree-chips" class="family-chips" role="group" aria-label="סינון לפי עץ"></div>
+      <div id="family-chips" class="family-chips" role="group" aria-label="סינון לפי משפחה" hidden></div>
       <label class="search-box">
         <span class="visually-hidden">חיפוש בשאלות</span>
         <input type="search" id="question-search" autocomplete="off" placeholder="חיפוש בשאלות…" enterkeyhint="search">
@@ -44,10 +45,10 @@
 
   <section id="open-list" class="questions-section" aria-labelledby="open-title">
     <header class="section-head">
-      <h2 id="open-title">שאלות פתוחות לפי משפחה</h2>
+      <h2 id="open-title">שאלות פתוחות לפי עץ</h2>
       <p class="section-lead">כל שאלה כוללת הקשר, קישורים לאנשים בעצים, תצלומים ומקורות כשיש.</p>
     </header>
-    <div id="groups" class="family-groups" aria-live="polite"></div>
+    <div id="groups" class="tree-list" aria-live="polite"></div>
   </section>
 
   <section id="answered" class="answered-section" hidden>
@@ -55,7 +56,7 @@
       <summary>
         <span id="answered-summary">שאלות שנענו</span>
       </summary>
-      <div id="answered-groups" class="family-groups"></div>
+      <div id="answered-groups" class="tree-list"></div>
     </details>
   </section>
 </main>

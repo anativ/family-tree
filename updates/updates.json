@@ -120,7 +120,7 @@
           "sources": [
             {
               "title": "ישראל כהן",
-              "url": "../kuker/#ykoh"
+              "url": "../kuker/#israelcohen"
             },
             {
               "title": "מפקד 1875, שורה 21",
@@ -144,6 +144,1242 @@
             {
               "title": "מיכל הכהן",
               "url": "../bromberg-halpin/#mprint"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-orzel-rubinstein-holcman",
+      "discoveredAt": "2027-01-01T16:47:18+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:47 (שעון ישראל)",
+      "title": "אורזל, רובינשטיין ובלומנקופף: דפי עד ביד ושם",
+      "summary": "דפי עד שמסרו קרובי משפחה מוסיפים 14 אנשים לעץ, ומבררים היכן ומתי נספו בני משפחות אורזל ורובינשטיין.",
+      "branches": [
+        "רובינשטיין ואורזל",
+        "בלומנקופף"
+      ],
+      "items": [
+        {
+          "what": "ינקל־מאיר וחוה אורזל וילדיהם אסתר והייניק נרצחו בטרבלינקה ב־1942. הם גרו בוורשה, ברחוב שווינטוירסקה 18. דף העד נותן לינקל־מאיר שנת לידה 1880, ומסמכי המשפחה 1887.",
+          "person": "משפחת אורזל",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יעקב מאיר אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3619194"
+            },
+            {
+              "title": "יד ושם: חוה אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3604901"
+            },
+            {
+              "title": "יד ושם: אסתר אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3604957"
+            },
+            {
+              "title": "יד ושם: הייניק אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3609216"
+            }
+          ]
+        },
+        {
+          "what": "מרדכי ברמן, אביה של חוה, נולד ב־1863, היה בעל בית חרושת במיינדזיז׳ץ ונספה בוורשה ב־1941. נוספו הוריו משה ופרל, ובתו חיה בורנשטיין.",
+          "person": "מרדכי ברמן",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: מרדכי ברמן",
+              "url": "https://collections.yadvashem.org/en/names/3604894"
+            },
+            {
+              "title": "יד ושם: חיה בורנשטיין",
+              "url": "https://collections.yadvashem.org/en/names/3604897"
+            }
+          ]
+        },
+        {
+          "what": "מאיר־וולף רובינשטיין נספה באוטווצק ואשתו גיטלה במיידאנק, שניהם ב־1942. נוספו הוריה של גיטלה, שמאי נטע ואדיל פינקלשטיין, ואחותה לאה פרוכטגרטן.",
+          "person": "מאיר־וולף וגיטלה רובינשטיין",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: זאב רובינשטיין",
+              "url": "https://collections.yadvashem.org/en/names/1649185"
+            },
+            {
+              "title": "יד ושם: גיטל רובינשטיין",
+              "url": "https://collections.yadvashem.org/en/names/3890635"
+            },
+            {
+              "title": "יד ושם: לאה פרוכטגרטן",
+              "url": "https://collections.yadvashem.org/en/names/853436"
+            }
+          ]
+        },
+        {
+          "what": "הוריה של אירנה בלומנקופף היו שיה־העשל ושרה־פרלה הולצמן מלובלין, שנספו בגטו ורשה. נוספו גם הוריהם של שניהם, ואחיה ואחותה של אירנה.",
+          "person": "אירנה בלומנקופף לבית הולצמן",
+          "branch": "בלומנקופף",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אירנה־יהודית בלומנקופף",
+              "url": "https://collections.yadvashem.org/en/names/2038470"
+            },
+            {
+              "title": "יד ושם: שיה הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/620959"
+            },
+            {
+              "title": "יד ושם: שרה־פרלה הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/643133"
+            },
+            {
+              "title": "יד ושם: מקס הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/643838"
+            },
+            {
+              "title": "יד ושם: אטל גילברד",
+              "url": "https://collections.yadvashem.org/en/names/1094432"
+            }
+          ]
+        },
+        {
+          "what": "וולף בלומנקופף נולד בוורשה ב־30 באפריל 1939.",
+          "person": "וולף בלומנקופף",
+          "branch": "בלומנקופף",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אירנה־יהודית בלומנקופף",
+              "url": "https://collections.yadvashem.org/en/names/2038470"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-dain-kokand",
+      "discoveredAt": "2027-01-01T16:41:14+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:41 (שעון ישראל)",
+      "title": "משפחת דאין בקוקנד, 1942",
+      "summary": "ארבעה כרטיסי פינוי מאותו בית בקוקנד מוסיפים לעץ את רחיל אברמובנה דאין, כנראה אשתו הראשונה של אוסקר. הקשר ביניהם לא הוכח.",
+      "branches": [
+        "דאין"
+      ],
+      "items": [
+        {
+          "what": "רחיל אברמובנה דאין מבלצי, ילידת 1913, כימאית באפייה, נרשמה עם מאיר, חווה ואוסקר באותה כתובת ובמספרים רצופים. היא רשומה כ״אישה״ מיד אחרי אוסקר. כנראה הייתה אשתו לפני פייגה, אך הכרטיס לא אומר של מי, ולכן הקשר מסומן בעץ כלא ודאי.",
+          "person": "רחיל דאין",
+          "branch": "דאין",
+          "kind": "person",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: רחיל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259818"
+            },
+            {
+              "title": "יד ושם: יחזקאל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259894"
+            },
+            {
+              "title": "יד ושם: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        },
+        {
+          "what": "לפני הפינוי ניגן אוסקר בפילהרמוניה הממלכתית של מולדביה, וב־1942 בתזמורת הג׳אז הממלכתית המולדבית.",
+          "person": "יחזקאל (אוסקר) דאין",
+          "branch": "דאין",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יחזקאל דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259894"
+            }
+          ]
+        },
+        {
+          "what": "מאיר, חווה ואוסקר גרו ב־1942 ברחוב סטלין 146 בקוקנד. מאיר היה קופאי ומנהל חשבונות עם ותק של 43 שנה.",
+          "person": "מאיר וחווה דאין",
+          "branch": "דאין",
+          "kind": "fact",
+          "trees": [
+            "dain-kogan"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: מירון דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259817"
+            },
+            {
+              "title": "יד ושם: חווה דאין",
+              "url": "https://collections.yadvashem.org/en/names/11259885"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-minsk-kaufman-miodowski",
+      "discoveredAt": "2027-01-01T16:33:15+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:33 (שעון ישראל)",
+      "title": "מינסק מזובייצקי: משפחות קויפמן ומיודובסקי",
+      "summary": "נוספו 27 אנשים, רובם בני משפחה שנרצחו בשואה, לפי ספר מינסק מזובייצקי ודפי עד ביד ושם. ביניהם שלושה מילדיהם של שלמה וגולדה מיודובסקי שלא היו בעץ.",
+      "branches": [
+        "קויפמן",
+        "מיודובסקי"
+      ],
+      "items": [
+        {
+          "what": "אברהם אליעזר קויפמן נפטר ב־28 באוקטובר 1930, ו׳ בחשוון תרצ״א, קרוב לגיל שמונים. היה שוחט במינסק יותר מחמישים שנה. אשתו שיינה פשה נפטרה שנים רבות לפניו.",
+          "person": "אברהם אליעזר קויפמן",
+          "branch": "קויפמן",
+          "kind": "fact",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 285, 346–347",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "שלושה ילדים נוספים של שלמה וגולדה מיודובסקי: אברהם מאטיס, שרה גוטמאכר ורבקה נחמה ברטשטיין, עם בני זוגם ועם חנה ופרידה, בנותיה של רבקה. את דפי העד מסרה אחותם בת שבע.",
+          "person": "אברהם מאטיס, שרה ורבקה מיודובסקי",
+          "branch": "מיודובסקי",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אברהם מאטיס מיודובסקי",
+              "url": "https://collections.yadvashem.org/he/names/979603"
+            },
+            {
+              "title": "יד ושם: שרה גוטמאכר",
+              "url": "https://collections.yadvashem.org/he/names/983053"
+            },
+            {
+              "title": "יד ושם: רבקה ברטשטיין",
+              "url": "https://collections.yadvashem.org/he/names/5630614"
+            },
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 589–590, 596",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "נוסף אביו של שלמה מיודובסקי, ר׳ דוד, שוחט בסייניצה ואב לעשרה בנים.",
+          "person": "ר׳ דוד מיודובסקי",
+          "branch": "מיודובסקי",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 354",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "יצחק (איצלה) קירשנבאום נפטר ב־1937. ספר מינסק כותב שהיה בן 107, וזה זיכרון ולא מסמך.",
+          "person": "יצחק קירשנבאום",
+          "branch": "מיודובסקי",
+          "kind": "fact",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 27, 354",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "משפחתו של גדל קויפמן: אשתו צלבה, ילדיהם יחיאל, יעקב, בנימין ורחל, נשות הבנים ושני נכדים, אברהם אליעזר ופולה.",
+          "person": "גדל קויפמן",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: גודל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/508031"
+            },
+            {
+              "title": "יד ושם: יחיאל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/1638471"
+            },
+            {
+              "title": "יד ושם: יעקב קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/1616379"
+            },
+            {
+              "title": "יד ושם: בנימין קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/739170"
+            },
+            {
+              "title": "יד ושם: רחל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/715119"
+            }
+          ]
+        },
+        {
+          "what": "משפחתו של מרדכי קויפמן מווישקוב: אשתו חנה רבקה וילדיהם לאה, ישראל ויעקב.",
+          "person": "מרדכי קויפמן",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: חנה רבקה קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/587751"
+            },
+            {
+              "title": "יד ושם: לאה קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/436909"
+            },
+            {
+              "title": "יד ושם: ישראל קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/404898"
+            },
+            {
+              "title": "יד ושם: יעקב קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/404966"
+            }
+          ]
+        },
+        {
+          "what": "בעליהן של רבקה בריקס וחיה ויינגוט, אהרן בריקס ומשה ויינגוט, ובנותיה של רבקה פשה ורחל. שמות שאר ילדי בריקס שונים בין דפי העד לספר, ולכן הם כתובים רק בכרטיס.",
+          "person": "רבקה בריקס וחיה ויינגוט",
+          "branch": "קויפמן",
+          "kind": "person",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אהרן בריקס",
+              "url": "https://collections.yadvashem.org/he/names/352180"
+            },
+            {
+              "title": "יד ושם: פשה בריקס",
+              "url": "https://collections.yadvashem.org/he/names/697404"
+            },
+            {
+              "title": "יד ושם: משה ויינגוט",
+              "url": "https://collections.yadvashem.org/he/names/1132361"
+            },
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 589",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        },
+        {
+          "what": "המקורות חלוקים על צבי דוד קויפמן. ספר מינסק כותב שהייתה לו אישה וילדה ושנורה ברחובות העיר, ודף העד שמסר אחיו כותב שהיה רווק ונרצח בטרבלינקה.",
+          "person": "צבי דוד קויפמן",
+          "branch": "קויפמן",
+          "kind": "note",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 297, 600",
+              "url": "https://archive.org/details/nybc313893"
+            },
+            {
+              "title": "יד ושם: צבי דוד קויפמן",
+              "url": "https://collections.yadvashem.org/he/names/691026"
+            }
+          ]
+        },
+        {
+          "what": "תצלום של משפחת ויינגוט עם רחל קויפמן־גרוסמן, ערב נסיעתה לארץ ב־1935 בערך.",
+          "person": "רחל גרוסמן",
+          "branch": "קויפמן",
+          "kind": "photo",
+          "trees": [
+            "nativ-halevi"
+          ],
+          "sources": [
+            {
+              "title": "ספר מינסק מזובייצקי, 1977, עמ׳ 347",
+              "url": "https://archive.org/details/nybc313893"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-bromberg-testimonies",
+      "discoveredAt": "2027-01-01T16:28:11+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:28 (שעון ישראל)",
+      "title": "דפי עד וספר הזיכרון של רמברטוב: פינקלשטיין, קנטור, שיין וליכטנברג",
+      "summary": "נוספו 24 אנשים ממשפחות שיין, אולריך, אייזמן וליכטנברג, ונמצאו תאריכים ומקומות מותם של בני פינקלשטיין וקנטור. נפתרה השאלה על אידה ברומברג.",
+      "branches": [
+        "ברומברג",
+        "שיין"
+      ],
+      "items": [
+        {
+          "what": "אתל פינקלשטיין, ילדיה אברהם, שכנא, משה, פייגה, צביה ולאה, וחתנה בערל ברומברג נרצחו בטרבלינקה ב־20 באוגוסט 1942, ז׳ באלול תש״ב.",
+          "person": "אתל פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 106",
+              "url": "https://archive.org/details/nybc313961/page/n125/mode/1up"
+            },
+            {
+              "title": "יד ושם: אטל פינקלשטיין",
+              "url": "https://collections.yadvashem.org/en/names/15301656"
+            },
+            {
+              "title": "יד ושם: בערל ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/12584583"
+            }
+          ]
+        },
+        {
+          "what": "מקום מותו של יהושע פינקלשטיין שנוי במחלוקת. אלמנתו, גיסתו ועמ׳ 382 בספר הזיכרון כותבים מיידאנק, ועמ׳ 106 באותו ספר כותב טרבלינקה. שתי הגרסאות כתובות בכרטיס.",
+          "person": "יהושע פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 382",
+              "url": "https://archive.org/details/nybc313961/page/n401/mode/1up"
+            },
+            {
+              "title": "יד ושם: יהושע פינקלשטיין",
+              "url": "https://collections.yadvashem.org/en/names/15298415"
+            }
+          ]
+        },
+        {
+          "what": "חנוך פינקלשטיין היה סוחר עצים וראש קהילת רמברטוב. נוספו דיוקנו ותצלום משפחתי שבו שמות המצולמים לא נרשמו.",
+          "person": "חנוך פינקלשטיין",
+          "branch": "ברומברג",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: עמ׳ 105",
+              "url": "https://archive.org/details/nybc313961/page/n124/mode/1up"
+            },
+            {
+              "title": "ספר הזיכרון לרמברטוב, 1974: דף ההנצחה של המשפחה",
+              "url": "https://archive.org/details/nybc313961/page/n22/mode/1up"
+            }
+          ]
+        },
+        {
+          "what": "כרטסת העיר ביאלה פודלסקה נותנת תאריכי לידה לראובן־דוד קנטור (15 בנובמבר 1889), לשפרה (19 באוקטובר 1913) ולרפאל־פישל (23 באפריל 1922), וכותבת ששלושתם גורשו לגטו מיינדזיז׳ץ ב־26 בספטמבר 1942. גם אשתו של ראובן־דוד נרצחה.",
+          "person": "ראובן־דוד קנטור",
+          "branch": "ברומברג",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: ראובן דוד קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975227"
+            },
+            {
+              "title": "יד ושם: שפרה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975235"
+            },
+            {
+              "title": "יד ושם: רפאל פישל קנטור",
+              "url": "https://collections.yadvashem.org/en/names/10975255"
+            },
+            {
+              "title": "יד ושם: אשתו של דוד קנטור, לבית זוסמן",
+              "url": "https://collections.yadvashem.org/en/names/5576084"
+            }
+          ]
+        },
+        {
+          "what": "טוביה קנטור, יליד שדלץ, ואשתו חוה נרצחו בטרבלינקה ב־1942. נוסף אביה, אפרים פרייז׳רוביץ׳.",
+          "person": "טוביה וחוה קנטור",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: טוביה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/3995666"
+            },
+            {
+              "title": "יד ושם: חוה קנטור",
+              "url": "https://collections.yadvashem.org/en/names/3995667"
+            }
+          ]
+        },
+        {
+          "what": "תוקן שמו של אבי משפחת שיין מאליעזר לישראל מרדכי. ארבעה דפי עד, המצבה של זלאטא וזיכרון המשפחה מסכימים, ורק ב־Geni הוא אליעזר.",
+          "person": "ישראל מרדכי שיין",
+          "branch": "שיין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אסתר וולובלסקי לבית שיין",
+              "url": "https://collections.yadvashem.org/en/names/881717"
+            },
+            {
+              "title": "יד ושם: שיינדל ברג לבית שיין",
+              "url": "https://collections.yadvashem.org/en/names/1993081"
+            }
+          ]
+        },
+        {
+          "what": "שלוש אחיות של זלאטא שלא היו בעץ ונספו בשואה: שיינדל ברג, טילה למדן והודס וישגרד. נוספו גם מאיר ברג ורחל, אשתו של אברהם בער שיין.",
+          "person": "שיינדל, טילה והודס לבית שיין",
+          "branch": "שיין",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: שיינדל ברג",
+              "url": "https://collections.yadvashem.org/en/names/1993081"
+            },
+            {
+              "title": "יד ושם: טילה למדן",
+              "url": "https://collections.yadvashem.org/en/names/473849"
+            },
+            {
+              "title": "יד ושם: הודס וישגרד",
+              "url": "https://collections.yadvashem.org/en/names/1548839"
+            },
+            {
+              "title": "יד ושם: יצחק שיין",
+              "url": "https://collections.yadvashem.org/en/names/17482423"
+            }
+          ]
+        },
+        {
+          "what": "יעקב וולובלסקי, בעלה של אסתר לבית שיין, עם תצלום מטופס תעודת הזהות שמולא לו בבריסק בנובמבר 1941. הזיהוי נשען על שמו, שם אשתו, העיר ושמות הוריו; שנת הלידה היא 1881 במסמך אחד ו־1883 באחר.",
+          "person": "יעקב וולובלסקי",
+          "branch": "שיין",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יעקב וולובלסקי",
+              "url": "https://collections.yadvashem.org/en/names/13654943"
+            },
+            {
+              "title": "יד ושם: אסתר וולובלסקי",
+              "url": "https://collections.yadvashem.org/en/names/881717"
+            }
+          ]
+        },
+        {
+          "what": "רוחלה גולדה אולריך נולדה באוסטרוב ב־1885 ונספתה בוורשה ב־1943, וכך גם ילדיה משה וטולה. בנה אדם מסר את דפי העד.",
+          "person": "רוחלה גולדה אולריך",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: רוחלה גולדה אולריך",
+              "url": "https://collections.yadvashem.org/en/names/1809467"
+            },
+            {
+              "title": "יד ושם: משה אולריך",
+              "url": "https://collections.yadvashem.org/en/names/1772352"
+            },
+            {
+              "title": "יד ושם: טולה צוויבאום",
+              "url": "https://collections.yadvashem.org/en/names/1809569"
+            }
+          ]
+        },
+        {
+          "what": "אידה ברומברג מדף העד משנת 1999 היא אידה שבעץ. נוספו אחיותיה ואחיה גולדה, נפתלי, יעקב ולובה ומשפחותיהם, ותצלום של איזידור זילברינג.",
+          "person": "אידה ברומברג לבית ליכטנברג",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אידה ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/968019"
+            },
+            {
+              "title": "יד ושם: חנה (הנקה) ברומברג",
+              "url": "https://collections.yadvashem.org/en/names/969420"
+            },
+            {
+              "title": "יד ושם: נפתלי ליכטנברג",
+              "url": "https://collections.yadvashem.org/en/names/4402542"
+            },
+            {
+              "title": "יד ושם: איזידור זילברינג",
+              "url": "https://collections.yadvashem.org/en/names/13543537"
+            }
+          ]
+        },
+        {
+          "what": "אמו של שמואל אייזמן, גולדה, ואחיו לאון עם אשתו שיינדל, שנספו בלודז׳ ב־1942.",
+          "person": "משפחת אייזמן",
+          "branch": "ברומברג",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: שמואל אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/1288183"
+            },
+            {
+              "title": "יד ושם: לאון אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/1288152"
+            },
+            {
+              "title": "יד ושם: שיינדל אייזמן",
+              "url": "https://collections.yadvashem.org/en/names/15757812"
+            }
+          ]
+        },
+        {
+          "what": "דף ביד ושם רושם את חיים חרי כניצול, בלי לציין מי מסר את המידע. נוספו גם פרטים על שמואל שיינגרוס ואחיו מיילך ועל אשר־דוד חרי.",
+          "person": "משפחת חרי",
+          "branch": "ברומברג",
+          "kind": "note",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: חיים חרי",
+              "url": "https://collections.yadvashem.org/en/names/5593059"
+            },
+            {
+              "title": "יד ושם: שמואל שיינגרוס",
+              "url": "https://collections.yadvashem.org/en/names/5581024"
+            },
+            {
+              "title": "יד ושם: אשר דוד חרי",
+              "url": "https://collections.yadvashem.org/en/names/5581025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-frida-diskin-medalia-katzorin",
+      "discoveredAt": "2027-01-01T16:13:47+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:13 (שעון ישראל)",
+      "title": "נפתרה השאלה על פרידה דיסקין, והתמלאו ענפי מדליה, קצורין ופאפע",
+      "summary": "פרידה דיסקין נישאה לבן דודה יעקב, ובנם הוא אברהם דיסקין. נוספו 35 אנשים, רובם ממשפחות ילדיהם של מרדכי וליבה מדליה וממשפחת אברהם קצורין, ונמצאו המצבות של ליבה דבורה הכהן ושל מינה וישראל יצחק פאפע.",
+      "branches": [
+        "דיסקין־יאנובר",
+        "קוקר"
+      ],
+      "items": [
+        {
+          "what": "תדהר כותב שאברהם דיסקין, יליד ירושלים 1894, היה בנם של יעקב בן ר׳ שמחה יאנובר ופרידה בת ר׳ משה יאנובר. פרידה נישאה אפוא לבן דודה, בנו של שמחה שלמה. הזיהוי של ״יעקב״ עם יצחק יעקב הוא שלנו, וזה כתוב בכרטיס.",
+          "person": "פרידה דיסקין",
+          "branch": "דיסקין־יאנובר",
+          "kind": "fact",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 961: אברהם דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 73467: יצחק יעקב דיסקין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73467"
+            }
+          ]
+        },
+        {
+          "what": "אברהם דיסקין, אשתו שרה והוריה בנימין דיסקין, מראשוני פתח תקווה, וציטה, בתו של ישראל דב פרומקין עורך ״החבצלת״. לא נמצאה קרבה בין שתי משפחות דיסקין. נוסף גם נחום סנפירי, בעלה של שרה בת אלתר דיסקין.",
+          "person": "אברהם דיסקין",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 961: אברהם דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 511: בנימין דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 11, עמ׳ 3860: נחום סנפירי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3860"
+            }
+          ]
+        },
+        {
+          "what": "מניה כהן לבית מדליה (1878–1956), שני בעליה, יהודה לייב ברניצקי ומנחם כהן, וששת ילדיה. הבת הבכורה יהודית נולדה אחרי מות אביה ונקראה על שמו.",
+          "person": "מניה כהן",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 10, עמ׳ 3550: מניה כהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 6, עמ׳ 2677: מנחם כהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 7, עמ׳ 2801: ירמיהו כהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/7/2801"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 17, עמ׳ 5168: יפת יודילוביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5168"
+            }
+          ]
+        },
+        {
+          "what": "אסתר לאה שכביץ לבית מדליה, שנולדה באירקוצק ב־1887, בעלה משה, הוריו יעקב ורחל וארבעת ילדיהם. תדהר כותב שבני הזוג נישאו בחופזה ב־1908 והפליגו לאזור איזמיר מחשש לגאולת דם.",
+          "person": "אסתר לאה שכביץ",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 10, עמ׳ 3587: אסתר לאה שכביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3587"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 698: משה שכביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/698"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 388: יעקב הכהן שכביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+            }
+          ]
+        },
+        {
+          "what": "משה מדליה נפטר בגדרה ב־11 ביולי 1970. נוספו אשתו צרויה והוריה, משה פרץ, מוכתר גדרה ובאר טוביה, וזהבה.",
+          "person": "משה מדליה",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 19, עמ׳ 5716: פטירת משה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5716"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 6, עמ׳ 2645: משה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2645"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 380: משה פרץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+            }
+          ]
+        },
+        {
+          "what": "מצבתה של ליבה דבורה הכהן, שנפטרה בי״ז באב תרנ״ה (7 באוגוסט 1895). על האבן אין שם משפחה; הזיהוי נשען על השם, שם האב שאול, הלידה בירושלים ומקום הקבר, שורה אחת מבעלה.",
+          "person": "ליבה דבורה הכהן",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 40927: ליבא דבורה בת שאול",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=40927"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 39341: יחיאל מיכל הכהן",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=39341"
+            }
+          ]
+        },
+        {
+          "what": "מינה פאפו (פאפע) נפטרה בב׳ בטבת תש״ד ובעלה ישראל יצחק בכ״ג בניסן תש״א. נוסף אביו, הרב נתנאל חיים פאפע מאנטופול. המצבה וויקיפדיה חלוקות על שם אביו ועל שנת עלייתו, ושתי הגרסאות כתובות בכרטיס.",
+          "person": "מינה וישראל יצחק פאפו",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 72553: מינה פאפע",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72553"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 72556: ישראל יצחק פאפע",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72556"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 72520: נתנאל חיים פאפע",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72520"
+            }
+          ]
+        },
+        {
+          "what": "משפחתו של אברהם קצורין: אשתו נעשע לבית רוזמן וחמשת ילדיו, דב־בר, זלמן, אסתר, מנחם ויצחק. נעשע מוכחת כאמו של מנחם בלבד, ולכן אצל האחרים האם לא רשומה.",
+          "person": "אברהם קצורין",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 875: מנחם קצורין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/875"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 176: דב־בר קצורין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/176"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 428: מיכאל שכטר",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/428"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 44559: נאשא קצורין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=44559"
+            }
+          ]
+        },
+        {
+          "what": "לצבי אריה סופר נוסף תאריך פטירה, ז׳ בתשרי תרנ״ד (17 בספטמבר 1893), לפי מצבה שסביר מאוד שהיא שלו. אצל מרדכי כספי נרשמה גרסה שלישית של תאריך הפטירה, ה׳ באלול תש״ז.",
+          "person": "צבי אריה סופר ומרדכי כספי",
+          "branch": "דיסקין־יאנובר",
+          "kind": "fact",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 84057: צבי אריה סופר",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=84057"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 714: אברהם חיים זילברמן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/714"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 1055: פטירת מרדכי כספי",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/1055"
+            }
+          ]
+        },
+        {
+          "what": "ארבע־עשרה תמונות מאנציקלופדיית תדהר, ובהן מניה כהן, אסתר לאה ומשה שכביץ, משה מדליה, אברהם דיסקין וציור של אברהם קצורין.",
+          "person": "תמונות",
+          "branch": "דיסקין־יאנובר",
+          "kind": "photo",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 10, עמ׳ 3550: מניה כהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3550"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 10, עמ׳ 3588: אסתר לאה שכביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/10/3588"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 6, עמ׳ 2645: משה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2645"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 2, עמ׳ 961: אברהם דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/2/961"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 173: אברהם קצורין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+            }
+          ]
+        },
+        {
+          "what": "בעץ המלא של משפחת קוקר כל משפחה מסודרת עכשיו יחד, בני זוג זה ליד זה, והקווים של משפחות שונות לא עולים זה על זה.",
+          "person": "העץ המלא",
+          "branch": "קוקר",
+          "kind": "note",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "עץ משפחת קוקר",
+              "url": "../kuker/index.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-hakohen-michlin-medalia",
+      "discoveredAt": "2027-01-01T16:04:26+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:04 (שעון ישראל)",
+      "title": "ר׳ מיכל הכהן מחבר את ענפי מיכלין וכספי, ו־57 אנשים נוספים לעצים",
+      "summary": "אבי בדנה מיכלין וסבה של רבקה כספי הם אותו אדם: ר׳ מיכל הכהן, ממייסדי נחלת שבעה ומעורכי ״הלבנון״. נוספו אבותיו עד ליטא של המאה ה־18, משפחות קצורין, מיכלין, גולדין, מדליה ושעפרן, וגם הורים שכבר נזכרו בכרטיסי ילדיהם ולא היו בעץ.",
+      "branches": [
+        "קוקר",
+        "דיסקין־יאנובר",
+        "ברומברג־חלפין"
+      ],
+      "items": [
+        {
+          "what": "ר׳ מיכל הכהן (1834–1914) הוא גם אביה של בדנה מיכלין וגם סבה של רבקה כספי, ולכן ד״ר יעקב מיכלין ורבקה כספי היו בני דודים. הקשר עולה מהערכים בתדהר וממצבות בתו בדנה ובנו ישראל. לפי המצבה נפטר בכ״ה באלול תרע״ד, ולפי תדהר יום קודם.",
+          "person": "ר׳ מיכל הכהן",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 373: מיכל הכהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 39341: יחיאל מיכל הכהן",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=39341"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 41756: ישראל הכהן",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=41756"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 64254: באדאנה מיכלין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64254"
+            }
+          ]
+        },
+        {
+          "what": "שלושה דורות לפני ר׳ מיכל: אביו הרב אליעזר מיאסווין, שעלה לירושלים ב־1844 ונפטר בה כעבור חודשיים, סבו הרב ישראל, ואבי סבו הרב מיכל מדאטנווא. תדהר כותב שהרב מיכל היה רבו של הגאון מווילנה; לא מצאנו לכך מקור נוסף.",
+          "person": "הרב אליעזר הכהן",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 373: מיכל הכהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+            }
+          ]
+        },
+        {
+          "what": "אשתו של ר׳ מיכל, ליבה דבורה לבית קצורין, וילדיהם ד״ר אליאס כהן, ישראל ומינה פאפו. נוספו גם אביה שאול קצורין ואחיה אברהם (1844–1905), מבוני נחלת שבעה, שהקים ביפו טחנת קמח.",
+          "person": "ליבה דבורה הכהן",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 373: מיכל הכהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 173: אברהם קצורין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/173"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 73142: אברהם קצורין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73142"
+            }
+          ]
+        },
+        {
+          "what": "משפחת מיכלין מחסלביץ: שרגא פיבוש, שנדר ב־1875 לעלות אם ביתו יינצל משרפה, אשתו שיינה טויבה לבית גולדין, אמו פראדל, ובתו גינעשא. נוספו הורי שיינה טויבה, הרב יעקב הכהן גולדין וזיסל, וילדיו של חיים מיכל: בנימין, רחל קפלן ואהובה פגי.",
+          "person": "ר׳ שרגא פיבוש מיכלין",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 376: חיים מיכל מיכלין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/376"
+            }
+          ]
+        },
+        {
+          "what": "תאריכים לחיים מיכל ולבדנה מיכלין. אצל חיים מיכל המקורות חלוקים: בתדהר 1867 – ט״ו באב תרצ״ז, ועל המצבה כ״ט בשבט תרכ״ו – י״ט באב תרצ״ז. שתי הגרסאות כתובות בכרטיס.",
+          "person": "ר׳ חיים מיכל מיכלין",
+          "branch": "קוקר",
+          "kind": "fact",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 376: חיים מיכל מיכלין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/376"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 64252: חיים מיכל מיכלין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64252"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 64254: באדאנה מיכלין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64254"
+            }
+          ]
+        },
+        {
+          "what": "הוריה של בתיה כספי: מרדכי מדליה (1857–1906) וליבה לבית שעפרן (1856–1956). נוספו שמונת ילדיהם האחרים, דוד וינטה מדליה, אברהם יצחק מדליה, ושרגא פיבוש ורייזה שעפרן. שרגא פיבוש והנכד יהודה לייב נהרגו בשרפה בטחנת הקמח בפלוג׳ה.",
+          "person": "מרדכי וליבה מדליה",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker",
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 411: מרדכי מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/411"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 407: ליבה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/407"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 8, עמ׳ 3191: ליבה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/8/3191"
+            }
+          ]
+        },
+        {
+          "what": "הוריו וסבו של זליג אריה רבינוביץ: אביו אברהם דוב מלידא, אמו, ששמה לא ידוע לנו, ואביה הרב טודרוס ליבוביץ, שעלה עם נכדו ב־1882.",
+          "person": "זליג אריה רבינוביץ",
+          "branch": "קוקר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 482–483 — זליג אריה רבינוביץ",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/482"
+            },
+            {
+              "title": "הכרטיס של זליג אריה רבינוביץ",
+              "url": "../kuker/index.html#zeligaryeh"
+            }
+          ]
+        },
+        {
+          "what": "שמעון נצלר, אביה של פרומה רייזל דיסקין. השם בתדהר תואם את הכתוב על מצבתה, ״ב״ר שמעון״.",
+          "person": "שמעון נצלר",
+          "branch": "דיסקין־יאנובר",
+          "kind": "person",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 11, עמ׳ 3793: דיסקין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 50620: פרומה ריזיל דיסקין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50620"
+            }
+          ]
+        },
+        {
+          "what": "הורים ששמותיהם כבר היו כתובים בכרטיסי ילדיהם קיבלו כרטיס משלהם: בור, שטרן, גלוברמן, צימינסקי, שלייפר וגודמן בעץ קוקר. זו השלמה של העץ ולא ממצא חדש.",
+          "person": "הורים בעץ קוקר",
+          "branch": "קוקר",
+          "kind": "note",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "הכרטיס של נחמה קוקר",
+              "url": "../kuker/index.html#nechama"
+            },
+            {
+              "title": "הכרטיס של חיה דבורה קוקר",
+              "url": "../kuker/index.html#hdevora"
+            },
+            {
+              "title": "הכרטיס של יפה קוקר",
+              "url": "../kuker/index.html#yafa"
+            },
+            {
+              "title": "הכרטיס של זהבה קוקר",
+              "url": "../kuker/index.html#zahavag"
+            },
+            {
+              "title": "הכרטיס של דב שלייפר",
+              "url": "../kuker/index.html#berla"
+            },
+            {
+              "title": "הכרטיס של הרב פיליפ גודמן",
+              "url": "../kuker/index.html#philipgoodman"
+            }
+          ]
+        },
+        {
+          "what": "גם בעץ ברומברג נוספו הורים שנזכרו בדפי העד של ילדיהם: אברהם ולובה מנדלסון, שארבעת ילדיהם נישאו לארבעה מילדי יעקב ושרה ברומברג מקוטנו, אברהם אייזמן, חיים ביאלר, וברכיהו וחנה ליכטנברג.",
+          "person": "אברהם ולובה מנדלסון",
+          "branch": "ברומברג־חלפין",
+          "kind": "note",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "הכרטיס של אברהם מנדלסון",
+              "url": "../bromberg-halpin/index.html#avmend"
+            },
+            {
+              "title": "הכרטיס של בנימין מנדלסון",
+              "url": "../bromberg-halpin/index.html#benmend"
+            },
+            {
+              "title": "הכרטיס של אידה ברומברג",
+              "url": "../bromberg-halpin/index.html#idaavr"
+            }
+          ]
+        },
+        {
+          "what": "דיוקנאות של ר׳ מיכל הכהן, חיים מיכל מיכלין, מרדכי מדליה וליבה מדליה, ותצלום מצבתה של בדנה מיכלין.",
+          "person": "ארבעה דיוקנאות ומצבה",
+          "branch": "קוקר",
+          "kind": "photo",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 373: מיכל הכהן",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 376: חיים מיכל מיכלין",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/376"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 411: מרדכי מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/411"
+            },
+            {
+              "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך 1, עמ׳ 407: ליבה מדליה",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/1/407"
+            },
+            {
+              "title": "מאגר הקברים של הר הזיתים, כרטיס 64254: באדאנה מיכלין",
+              "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64254"
+            }
+          ]
+        },
+        {
+          "what": "המפה הורחבה במסלולים של האנשים החדשים, ובהם יאסווין, דאטנווא, חסלביץ, הורקי, לידא ומרינסק שבסיביר. נוספו שתי שאלות פתוחות: מי הייתה אמה של רבקה כספי, ומה היה שם אמו של זליג אריה רבינוביץ.",
+          "person": "המפה והשאלות הפתוחות",
+          "branch": "קוקר",
+          "kind": "note",
+          "trees": [
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "המפה",
+              "url": "../map/index.html"
+            },
+            {
+              "title": "השאלות הפתוחות",
+              "url": "../questions/index.html"
             }
           ]
         }
