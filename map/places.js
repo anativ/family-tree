@@ -172,6 +172,8 @@ const ROUTES = {
   felk: 'poland *1909, bronx *?1940', morr: 'bronx *?1940', saun: 'bronx *?1940', will: 'bronx 1943, lajolla 1992',
   // דיסקין וסגל
   kydk: 'lithuania ~1740, jerusalem ?1790', kavs: 'yanov 1805, jerusalem 1852', ksst: 'yanov *?1815, jerusalem 1852',
+  mprint: 'jerusalem 1855, jerusalem 1875', libak: 'jerusalem 1855, jerusalem 1875', badel: 'jerusalem 1855',
+  ykoh: 'jerusalem 1875', badk: 'jerusalem 1875', minak: 'jerusalem 1875',
   kmyd: 'yanov *1834, jerusalem 1852', kssd: 'yanov 1846, jerusalem 1852', kyak: 'yanov *1849, jerusalem 1852',
   kcdn: 'jerusalem *?1865', khfe: 'jerusalem ~1862', kyyt: 'jerusalem ?1890', kyyd: 'jerusalem ?1870', kalt: 'jerusalem ?1875',
   kacs: 'odesa ?1870, jerusalem ~1900', kvtr: 'odesa ?1870, jerusalem ~1900', kelk: 'odesa *1878, jerusalem ?1900',

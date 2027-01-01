@@ -38,6 +38,20 @@ const SAME = [
  ['kuker/frida', 'bromberg-halpin/kfra'],
  ['kuker/bilha', 'bromberg-halpin/kblh'],
  ['kuker/shulamit', 'bromberg-halpin/kshl'],
+ // משפחת מיכל הכהן
+ ['bromberg-halpin/ykoh', 'kuker/ykoh'],
+ ['bromberg-halpin/mprint', 'kuker/michelhakohen'],
+ ['bromberg-halpin/libak', 'kuker/libak'],
+ ['bromberg-halpin/minak', 'kuker/minak'],
+ ['bromberg-halpin/papok', 'kuker/papok'],
+ ['bromberg-halpin/badk', 'kuker/badanamich'],
+ ['bromberg-halpin/hmich', 'kuker/chaimmichel'],
+ ['bromberg-halpin/drk', 'kuker/drk'],
+ ['bromberg-halpin/sark', 'kuker/sark'],
+ ['bromberg-halpin/elkoh', 'kuker/elkoh'],
+ ['bromberg-halpin/badel', 'kuker/badel'],
+ ['bromberg-halpin/yelder', 'kuker/yelder'],
+ ['bromberg-halpin/melder', 'kuker/melder'],
  // דיסקין וסגל
  ['bromberg-halpin/kydk', 'kuker/yaacovdisk'],
  ['bromberg-halpin/kavs', 'kuker/abdisk'],
@@ -116,6 +130,8 @@ const JOINT = 'kuker/hagi';
 
 // הפנים בתוך התצלומים: קובץ, מרכז הפנים באחוזים, והגדלה ביחס לרוחב התצלום.
 const FACES = {
+ 'kuker/mordechaicaspi': ['bromberg-halpin/img/mordechai-kaspi.jpg', 50, 46, 1.38],
+ 'bromberg-halpin/mprint': ['bromberg-halpin/img/michal-hacohen.jpg', 50, 44, 1.23],
  'bromberg-halpin/rabai': ['bromberg-halpin/img/rabbi-bromberg-tidhar-5152.png', 52, 55, 2.34],
  'bromberg-halpin/fz': ['bromberg-halpin/img/feiga-zissel-bromberg.jpg', 50, 40, 1.2],
  'bromberg-halpin/jak': ['bromberg-halpin/img/feiga-yakov.jpg', 66, 22, 3.23],

@@ -80,6 +80,76 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-jerusalem-cohen",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "שני ענפים בירושלים — קוקר, כספי ומשפחת מיכל הכהן",
+      "summary": "נוספו עשרה אנשים לעץ המאוחד ושלושה תצלומים. מפקד 1875 קושר את ישראל כהן, אביה של רבקה כספי, לאחותו בדנה מיכלין.",
+      "branches": [
+        "ברומברג־חלפין",
+        "קוקר"
+      ],
+      "items": [
+        {
+          "what": "תרשים הקרבה דרך האחים שמחה שלמה ומשה יהושע דיסקין, קישורים למפקדים ושאלות על זיהוי החזן.",
+          "person": "חיים דן קוקר ומרדכי כספי",
+          "kind": "source",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "למחקר ולתצלומים",
+              "url": "../jerusalem/"
+            },
+            {
+              "title": "הקרבה בעץ המאוחד",
+              "url": "../explore/#kuker/hd~kuker/mordechaicaspi"
+            }
+          ]
+        },
+        {
+          "what": "משפחת המדפיס מיכל הכהן מחברת בין ענף מיכלין לענף כספי. נוספו הוריו של מיכל, אשתו ליבה דבורה וקרובים נוספים.",
+          "person": "ישראל כהן",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "ישראל כהן",
+              "url": "../kuker/#ykoh"
+            },
+            {
+              "title": "מפקד 1875, שורה 21",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+            }
+          ]
+        },
+        {
+          "what": "דיוקנאות של מרדכי כספי ומיכל הכהן ותצלום שלט המשרד כספי, דיסקין וקפלן בבניין ג׳נרלי.",
+          "person": "מרדכי כספי ומיכל הכהן",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin",
+            "kuker"
+          ],
+          "sources": [
+            {
+              "title": "מרדכי כספי",
+              "url": "../kuker/#mordechaicaspi"
+            },
+            {
+              "title": "מיכל הכהן",
+              "url": "../bromberg-halpin/#mprint"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-aharon-leib-bromberg-recording",
       "discoveredAt": "2026-12-31T13:20:53+02:00",
       "discoveredAtDisplay": "31 בדצמבר 2026, 13:20 (שעון ישראל)",
