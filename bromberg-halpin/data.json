@@ -7117,7 +7117,10 @@
    "sex": "male",
    "birth": "1887",
    "birthPlace": "טרספול (Terespol)",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב שווינטוירסקה 18",
    "inOriginalTree": false,
    "parents": [
     "chl",
@@ -7131,7 +7134,8 @@
     "hei"
    ],
    "stories": [
-    "נולד ב־1887, השנה שבה איבדו הוריו שני בנים. נישא ב־1914 במיינדז׳יז׳ץ פודלסקי לחוה ברמן. נספה עם אשתו חיה ושני ילדיהם, אסתר והייניק."
+    "נולד ב־1887, השנה שבה איבדו הוריו שני בנים. נישא ב־1914 במיינדז׳יז׳ץ פודלסקי לחוה ברמן. נספה עם אשתו חיה ושני ילדיהם, אסתר והייניק.",
+    "מתווך וחבר ״הציונים הכלליים״. בדף העד שמסר אחיין של אשתו כתוב שנולד ב־1880. מסמכי המשפחה נותנים 1887."
    ],
    "sources": [
     {
@@ -7140,6 +7144,10 @@
     {
      "title": "JRI-Poland, מיינדז׳יז׳ץ פודלסקי, נישואין 1914 רשומה מס׳ 19: ינקל מאיר אורזל וחוה ברמן",
      "url": "https://jri-poland.org/town/miedzyrzec-podlaski/"
+    },
+    {
+     "title": "יד ושם: דף עד על יעקב מאיר אורזל",
+     "url": "https://collections.yadvashem.org/en/names/3619194"
     }
    ]
   },
@@ -7149,7 +7157,11 @@
    "branch": "רובינשטיין ואורזל",
    "sex": "female",
    "birth": "1887 בערך",
+   "birthPlace": "מיינדזיז׳ץ פודלסקי",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב שווינטוירסקה 18",
    "inOriginalTree": false,
    "parents": [
     "mordb",
@@ -7163,7 +7175,8 @@
     "hei"
    ],
    "stories": [
-    "ברישום הנישואין ממיינדז׳יז׳ץ פודלסקי, 1914 רשומה מס׳ 19, נכתב שמה חוה ברמן, בת 26, בת מרדכי ורבקה לבית פרלמן. נישאה לינקל מאיר אורזל מטרספול."
+    "ברישום הנישואין ממיינדז׳יז׳ץ פודלסקי, 1914 רשומה מס׳ 19, נכתב שמה חוה ברמן, בת 26, בת מרדכי ורבקה לבית פרלמן. נישאה לינקל מאיר אורזל מטרספול.",
+    "לפי דף העד נולדה ב־1888 ונרצחה בטרבלינקה עם בעלה ועם שני ילדיהם."
    ],
    "sources": [
     {
@@ -7172,6 +7185,10 @@
     {
      "title": "JRI-Poland, מיינדז׳יז׳ץ פודלסקי, נישואין 1914 רשומה מס׳ 19: ינקל מאיר אורזל וחוה ברמן",
      "url": "https://jri-poland.org/town/miedzyrzec-podlaski/"
+    },
+    {
+     "title": "יד ושם: דף עד על חוה אורזל לבית ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604901"
     }
    ]
   },
@@ -7180,20 +7197,35 @@
    "name": "מרדכי ברמן",
    "branch": "רובינשטיין ואורזל",
    "sex": "male",
+   "birth": "1863",
+   "death": "1941",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "מיינדזיז׳ץ פודלסקי",
    "inOriginalTree": false,
+   "parents": [
+    "mosheberm",
+    "perelberm"
+   ],
    "spouses": [
     "rywb"
    ],
    "children": [
+    "chayaborn",
     "chb2"
    ],
    "stories": [
-    "אביה של חיה (חוה) ברמן, לפי רישום הנישואין מ־1914 במיינדז׳יז׳ץ פודלסקי."
+    "אביה של חיה (חוה) ברמן, לפי רישום הנישואין מ־1914 במיינדז׳יז׳ץ פודלסקי.",
+    "היה בעל בית חרושת במיינדזיז׳ץ. את דף העד מסר נכדו."
    ],
    "sources": [
     {
      "title": "JRI-Poland, מיינדז׳יז׳ץ פודלסקי, נישואין 1914 רשומה מס׳ 19: ינקל מאיר אורזל וחוה ברמן",
      "url": "https://jri-poland.org/town/miedzyrzec-podlaski/"
+    },
+    {
+     "title": "יד ושם: דף עד על מרדכי ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604894"
     }
    ]
   },
@@ -7207,15 +7239,21 @@
     "mordb"
    ],
    "children": [
+    "chayaborn",
     "chb2"
    ],
    "stories": [
-    "אמה של חיה (חוה) ברמן. ברישום הנישואין מ־1914 נכתב שם נעוריה פרלמן."
+    "אמה של חיה (חוה) ברמן. ברישום הנישואין מ־1914 נכתב שם נעוריה פרלמן.",
+    "בדף העד על בתה חוה שם נעוריה כתוב בכתב יד ונראה כמו ״מנפרל״. ברישום הנישואין, שהוא המקור הקדום יותר, כתוב פרלמן."
    ],
    "sources": [
     {
      "title": "JRI-Poland, מיינדז׳יז׳ץ פודלסקי, נישואין 1914 רשומה מס׳ 19: ינקל מאיר אורזל וחוה ברמן",
      "url": "https://jri-poland.org/town/miedzyrzec-podlaski/"
+    },
+    {
+     "title": "יד ושם: דף עד על חוה אורזל לבית ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604901"
     }
    ]
   },
@@ -7225,15 +7263,26 @@
    "branch": "רובינשטיין ואורזל",
    "sex": "female",
    "birth": "1915",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב שווינטוירסקה 18",
    "inOriginalTree": false,
    "parents": [
     "jme",
     "chb2"
    ],
+   "stories": [
+    "סטודנטית, חברת ״השומר הצעיר״ בוורשה."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על אסתר אורזל",
+     "url": "https://collections.yadvashem.org/en/names/3604957"
     }
    ]
   },
@@ -7243,15 +7292,26 @@
    "branch": "רובינשטיין ואורזל",
    "sex": "male",
    "birth": "1924",
+   "birthPlace": "ורשה",
+   "death": "1942",
+   "deathPlace": "טרבלינקה",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב שווינטוירסקה 18",
    "inOriginalTree": false,
    "parents": [
     "jme",
     "chb2"
    ],
+   "stories": [
+    "תלמיד, חבר ״הנוער הציוני״."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על הייניק אורזל",
+     "url": "https://collections.yadvashem.org/en/names/3609216"
     }
    ]
   },
@@ -7316,7 +7376,11 @@
    "branch": "רובינשטיין ואורזל",
    "sex": "male",
    "birth": "1861",
+   "birthPlace": "טרספול",
+   "death": "1942",
+   "deathPlace": "אוטווצק",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה",
    "inOriginalTree": false,
    "parents": [
     "chan",
@@ -7337,12 +7401,17 @@
     "jack"
    ],
    "stories": [
-    "היה בן 78 בערך כשפרצה המלחמה, ונספה עם אשתו גיטלה.",
+    "היה סוחר וקבלן בוורשה. בזמן המלחמה היה באוטווצק ונספה שם ב־1942. אשתו גיטלה נרצחה באותה שנה.",
+    "בדף העד שמסר אחיין של אשתו כתוב שנולד ב־1860. מסמכי המשפחה נותנים 1861.",
     "מתשעת בניו נפטרו שלושה בילדותם, שניים היגרו לארצות הברית וגורלם של ארבעה לא ידוע."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על זאב רובינשטיין",
+     "url": "https://collections.yadvashem.org/en/names/1649185"
     }
    ]
   },
@@ -7352,8 +7421,16 @@
    "branch": "רובינשטיין ואורזל",
    "sex": "female",
    "birth": "1863 בערך",
+   "birthPlace": "בורקה, פולין",
+   "death": "1942",
+   "deathPlace": "מיידאנק",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה",
    "inOriginalTree": false,
+   "parents": [
+    "shamaifink",
+    "adilfink"
+   ],
    "spouses": [
     "mw"
    ],
@@ -7368,9 +7445,16 @@
     "men2",
     "jack"
    ],
+   "stories": [
+    "בתם של שמאי נטע ואדיל פינקלשטיין. בנה שמה־נוטה נקרא כנראה על שם אביה. לפי דף העד נולדה ב־1860."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על גיטל רובינשטיין לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/3890635"
     }
    ]
   },
@@ -7816,17 +7900,31 @@
    "branch": "בלומנקופף",
    "sex": "female",
    "birth": "1910 בערך",
+   "birthPlace": "ורשה",
+   "deathPlace": "גטו ורשה",
    "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב נובוליפיה 40א",
    "inOriginalTree": false,
+   "parents": [
+    "szyjahol",
+    "suraphol"
+   ],
    "spouses": [
     "abb"
    ],
    "children": [
     "wolb"
    ],
+   "stories": [
+    "בתם של שיה־העשל ושרה־פרלה הולצמן. את דף העד מסרה אחותה."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על אירנה־יהודית בלומנקופף לבית הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/2038470"
     }
    ]
   },
@@ -7835,7 +7933,8 @@
    "name": "וולף בלומנקופף",
    "branch": "בלומנקופף",
    "sex": "male",
-   "birth": "1939",
+   "birth": "30 באפריל 1939",
+   "birthPlace": "ורשה",
    "fate": "murdered in the Holocaust",
    "inOriginalTree": false,
    "parents": [
@@ -7843,11 +7942,19 @@
     "iren"
    ],
    "stories": [
-    "נולד ב־1939, שנת פרוץ המלחמה. נקרא כנראה על שם סבו חיים־וולף."
+    "נולד בוורשה ארבעה חודשים לפני פרוץ המלחמה. בבית קראו לו ווֹבק. נקרא כנראה על שם סבו חיים־וולף."
    ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על אירנה־יהודית בלומנקופף לבית הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/2038470"
+    },
+    {
+     "title": "יד ושם: הרשומה של וולף בלומנקופף",
+     "url": "https://collections.yadvashem.org/en/names/8690508"
     }
    ]
   },
@@ -8290,9 +8397,16 @@
    "stories": [
     "אחד מחמישה בני דודים בשם נוחים, על שם הסב המשותף."
    ],
+   "unverified": [
+    "ייתכן שהם נחום (נתן, ״נוניק״) בלומנקופף מוורשה ואשתו פרל־פולה לבית קפרמן, ששתי אחיותיה מסרו עליהם דפי עד. גם להם היו בת, ובן בשם שמואל. אבל שנות הלידה של הילדים אינן מתאימות, שם הבת שונה, והורי הבעל לא רשומים."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על נתן (נוניק) בלומנקופף",
+     "url": "https://collections.yadvashem.org/en/names/13908668"
     }
    ]
   },
@@ -8311,9 +8425,16 @@
     "estb",
     "shmb"
    ],
+   "unverified": [
+    "ייתכן שהם נחום (נתן, ״נוניק״) בלומנקופף מוורשה ואשתו פרל־פולה לבית קפרמן, ששתי אחיותיה מסרו עליהם דפי עד. גם להם היו בת, ובן בשם שמואל. אבל שנות הלידה של הילדים אינן מתאימות, שם הבת שונה, והורי הבעל לא רשומים."
+   ],
    "sources": [
     {
      "title": "מסמכי המשפחה"
+    },
+    {
+     "title": "יד ושם: דף עד על פרל־פולה בלומנקופף לבית קפרמן",
+     "url": "https://collections.yadvashem.org/en/names/910500"
     }
    ]
   },
@@ -15139,6 +15260,363 @@
      "url": "https://collections.yadvashem.org/en/names/4402544"
     }
    ]
+  },
+  {
+   "id": "mosheberm",
+   "name": "משה ברמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "perelberm"
+   ],
+   "children": [
+    "mordb"
+   ],
+   "stories": [
+    "אביו של מרדכי ברמן. שמו רשום בדף העד על בנו."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על מרדכי ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604894"
+    }
+   ]
+  },
+  {
+   "id": "perelberm",
+   "name": "פרל ברמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "mosheberm"
+   ],
+   "children": [
+    "mordb"
+   ],
+   "stories": [
+    "אמו של מרדכי ברמן. שמה רשום בדף העד על בנה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על מרדכי ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604894"
+    }
+   ]
+  },
+  {
+   "id": "chayaborn",
+   "name": "חיה בורנשטיין לבית ברמן",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1882",
+   "birthPlace": "מיינדזיז׳ץ פודלסקי",
+   "deathPlace": "מיינדזיז׳ץ פודלסקי",
+   "fate": "murdered in the Holocaust",
+   "lived": "מיינדזיז׳ץ פודלסקי",
+   "inOriginalTree": false,
+   "parents": [
+    "mordb",
+    "rywb"
+   ],
+   "stories": [
+    "אחותה הגדולה של חוה אורזל. הייתה נשואה; שם בעלה הפרטי לא רשום."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על חיה בורנשטיין לבית ברמן",
+     "url": "https://collections.yadvashem.org/en/names/3604897"
+    }
+   ]
+  },
+  {
+   "id": "shamaifink",
+   "name": "שמאי נטע פינקלשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "adilfink"
+   ],
+   "children": [
+    "leahfrucht",
+    "gitf"
+   ],
+   "stories": [
+    "אביהן של גיטלה רובינשטיין ולאה פרוכטגרטן. לא נמצא קשר למשפחת פינקלשטיין מרמברטוב."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על גיטל רובינשטיין לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/3890635"
+    },
+    {
+     "title": "יד ושם: דף עד על לאה פרוכטגרטן לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/853436"
+    }
+   ]
+  },
+  {
+   "id": "adilfink",
+   "name": "אדיל פינקלשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "shamaifink"
+   ],
+   "children": [
+    "leahfrucht",
+    "gitf"
+   ],
+   "stories": [
+    "אמן של גיטלה רובינשטיין ולאה פרוכטגרטן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על גיטל רובינשטיין לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/3890635"
+    },
+    {
+     "title": "יד ושם: דף עד על לאה פרוכטגרטן לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/853436"
+    }
+   ]
+  },
+  {
+   "id": "leahfrucht",
+   "name": "לאה פרוכטגרטן לבית פינקלשטיין",
+   "branch": "רובינשטיין ואורזל",
+   "sex": "female",
+   "birth": "1855",
+   "birthPlace": "בורקה, פולין",
+   "death": "1940",
+   "deathPlace": "אוטווצק",
+   "fate": "murdered in the Holocaust",
+   "lived": "אוטווצק",
+   "inOriginalTree": false,
+   "parents": [
+    "shamaifink",
+    "adilfink"
+   ],
+   "stories": [
+    "אחותה של גיטלה רובינשטיין ואלמנתו של יחזקאל פרוכטגרטן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על לאה פרוכטגרטן לבית פינקלשטיין",
+     "url": "https://collections.yadvashem.org/en/names/853436"
+    }
+   ]
+  },
+  {
+   "id": "szyjahol",
+   "name": "שיה־העשל הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birthPlace": "לובלין",
+   "deathPlace": "גטו ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב נובוליפיה 40א",
+   "inOriginalTree": false,
+   "parents": [
+    "majerhol",
+    "jehudishol"
+   ],
+   "spouses": [
+    "suraphol"
+   ],
+   "children": [
+    "maxhol",
+    "etelgielb",
+    "iren"
+   ],
+   "stories": [
+    "אביה של אירנה בלומנקופף. לפני המלחמה גר בנובוליפיה 50."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שיה הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/620959"
+    },
+    {
+     "title": "יד ושם: דף עד על אירנה־יהודית בלומנקופף לבית הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/2038470"
+    }
+   ]
+  },
+  {
+   "id": "suraphol",
+   "name": "שרה־פרלה הולצמן לבית פרידמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birthPlace": "לובלין",
+   "deathPlace": "גטו ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה, רחוב נובוליפיה 40א",
+   "inOriginalTree": false,
+   "parents": [
+    "dovfryd",
+    "etelfryd"
+   ],
+   "spouses": [
+    "szyjahol"
+   ],
+   "children": [
+    "maxhol",
+    "etelgielb",
+    "iren"
+   ],
+   "stories": [
+    "אמה של אירנה בלומנקופף."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שרה־פרלה הולצמן לבית פרידמן",
+     "url": "https://collections.yadvashem.org/en/names/643133"
+    },
+    {
+     "title": "יד ושם: דף עד על אירנה־יהודית בלומנקופף לבית הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/2038470"
+    }
+   ]
+  },
+  {
+   "id": "majerhol",
+   "name": "מאיר הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "jehudishol"
+   ],
+   "children": [
+    "szyjahol"
+   ],
+   "stories": [
+    "אביו של שיה־העשל הולצמן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שיה הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/620959"
+    }
+   ]
+  },
+  {
+   "id": "jehudishol",
+   "name": "יהודית הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "majerhol"
+   ],
+   "children": [
+    "szyjahol"
+   ],
+   "stories": [
+    "אמו של שיה־העשל הולצמן. נכדתה אירנה־יהודית נקראה כנראה על שמה."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שיה הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/620959"
+    }
+   ]
+  },
+  {
+   "id": "dovfryd",
+   "name": "דב־בר פרידמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "inOriginalTree": false,
+   "spouses": [
+    "etelfryd"
+   ],
+   "children": [
+    "suraphol"
+   ],
+   "stories": [
+    "אביה של שרה־פרלה הולצמן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שרה־פרלה הולצמן לבית פרידמן",
+     "url": "https://collections.yadvashem.org/en/names/643133"
+    }
+   ]
+  },
+  {
+   "id": "etelfryd",
+   "name": "אטל פרידמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "inOriginalTree": false,
+   "spouses": [
+    "dovfryd"
+   ],
+   "children": [
+    "suraphol"
+   ],
+   "stories": [
+    "אמה של שרה־פרלה הולצמן."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על שרה־פרלה הולצמן לבית פרידמן",
+     "url": "https://collections.yadvashem.org/en/names/643133"
+    }
+   ]
+  },
+  {
+   "id": "maxhol",
+   "name": "מקס־מאיר הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "male",
+   "birthPlace": "לובלין",
+   "deathPlace": "ורשה",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה",
+   "inOriginalTree": false,
+   "parents": [
+    "szyjahol",
+    "suraphol"
+   ],
+   "stories": [
+    "אחיה של אירנה בלומנקופף. היה נשוי לאסתר־אדז׳יה לבית גסטל."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על מקס הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/643838"
+    }
+   ]
+  },
+  {
+   "id": "etelgielb",
+   "name": "אטל־אדז׳יה גילברד לבית הולצמן",
+   "branch": "בלומנקופף",
+   "sex": "female",
+   "birthPlace": "ורשה",
+   "death": "27 באוקטובר 1942",
+   "fate": "murdered in the Holocaust",
+   "lived": "ורשה",
+   "inOriginalTree": false,
+   "parents": [
+    "szyjahol",
+    "suraphol"
+   ],
+   "stories": [
+    "אחותה של אירנה בלומנקופף ואשתו של נתן גילברד. בזמן המלחמה הייתה בוויז׳בניק. מקום מותה לא ידוע."
+   ],
+   "sources": [
+    {
+     "title": "יד ושם: דף עד על אטל גילברד לבית הולצמן",
+     "url": "https://collections.yadvashem.org/en/names/1094432"
+    }
+   ]
   }
  ],
  "families": [
@@ -15919,10 +16397,20 @@
   },
   {
    "parents": [
+    "mosheberm",
+    "perelberm"
+   ],
+   "children": [
+    "mordb"
+   ]
+  },
+  {
+   "parents": [
     "mordb",
     "rywb"
    ],
    "children": [
+    "chayaborn",
     "chb2"
    ]
   },
@@ -16037,6 +16525,16 @@
   },
   {
    "parents": [
+    "shamaifink",
+    "adilfink"
+   ],
+   "children": [
+    "leahfrucht",
+    "gitf"
+   ]
+  },
+  {
+   "parents": [
     "mw",
     "gitf"
    ],
@@ -16085,6 +16583,35 @@
     "fajb",
     "mosb",
     "davb"
+   ]
+  },
+  {
+   "parents": [
+    "majerhol",
+    "jehudishol"
+   ],
+   "children": [
+    "szyjahol"
+   ]
+  },
+  {
+   "parents": [
+    "dovfryd",
+    "etelfryd"
+   ],
+   "children": [
+    "suraphol"
+   ]
+  },
+  {
+   "parents": [
+    "szyjahol",
+    "suraphol"
+   ],
+   "children": [
+    "maxhol",
+    "etelgielb",
+    "iren"
    ]
   },
   {

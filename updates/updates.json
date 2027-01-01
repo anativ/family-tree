@@ -80,6 +80,134 @@
   ],
   "updates": [
     {
+      "id": "2027-01-01-orzel-rubinstein-holcman",
+      "discoveredAt": "2027-01-01T16:47:18+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:47 (שעון ישראל)",
+      "title": "אורזל, רובינשטיין ובלומנקופף: דפי עד ביד ושם",
+      "summary": "דפי עד שמסרו קרובי משפחה מוסיפים 14 אנשים לעץ, ומבררים היכן ומתי נספו בני משפחות אורזל ורובינשטיין.",
+      "branches": [
+        "רובינשטיין ואורזל",
+        "בלומנקופף"
+      ],
+      "items": [
+        {
+          "what": "ינקל־מאיר וחוה אורזל וילדיהם אסתר והייניק נרצחו בטרבלינקה ב־1942. הם גרו בוורשה, ברחוב שווינטוירסקה 18. דף העד נותן לינקל־מאיר שנת לידה 1880, ומסמכי המשפחה 1887.",
+          "person": "משפחת אורזל",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: יעקב מאיר אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3619194"
+            },
+            {
+              "title": "יד ושם: חוה אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3604901"
+            },
+            {
+              "title": "יד ושם: אסתר אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3604957"
+            },
+            {
+              "title": "יד ושם: הייניק אורזל",
+              "url": "https://collections.yadvashem.org/en/names/3609216"
+            }
+          ]
+        },
+        {
+          "what": "מרדכי ברמן, אביה של חוה, נולד ב־1863, היה בעל בית חרושת במיינדזיז׳ץ ונספה בוורשה ב־1941. נוספו הוריו משה ופרל, ובתו חיה בורנשטיין.",
+          "person": "מרדכי ברמן",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: מרדכי ברמן",
+              "url": "https://collections.yadvashem.org/en/names/3604894"
+            },
+            {
+              "title": "יד ושם: חיה בורנשטיין",
+              "url": "https://collections.yadvashem.org/en/names/3604897"
+            }
+          ]
+        },
+        {
+          "what": "מאיר־וולף רובינשטיין נספה באוטווצק ואשתו גיטלה במיידאנק, שניהם ב־1942. נוספו הוריה של גיטלה, שמאי נטע ואדיל פינקלשטיין, ואחותה לאה פרוכטגרטן.",
+          "person": "מאיר־וולף וגיטלה רובינשטיין",
+          "branch": "רובינשטיין ואורזל",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: זאב רובינשטיין",
+              "url": "https://collections.yadvashem.org/en/names/1649185"
+            },
+            {
+              "title": "יד ושם: גיטל רובינשטיין",
+              "url": "https://collections.yadvashem.org/en/names/3890635"
+            },
+            {
+              "title": "יד ושם: לאה פרוכטגרטן",
+              "url": "https://collections.yadvashem.org/en/names/853436"
+            }
+          ]
+        },
+        {
+          "what": "הוריה של אירנה בלומנקופף היו שיה־העשל ושרה־פרלה הולצמן מלובלין, שנספו בגטו ורשה. נוספו גם הוריהם של שניהם, ואחיה ואחותה של אירנה.",
+          "person": "אירנה בלומנקופף לבית הולצמן",
+          "branch": "בלומנקופף",
+          "kind": "person",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אירנה־יהודית בלומנקופף",
+              "url": "https://collections.yadvashem.org/en/names/2038470"
+            },
+            {
+              "title": "יד ושם: שיה הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/620959"
+            },
+            {
+              "title": "יד ושם: שרה־פרלה הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/643133"
+            },
+            {
+              "title": "יד ושם: מקס הולצמן",
+              "url": "https://collections.yadvashem.org/en/names/643838"
+            },
+            {
+              "title": "יד ושם: אטל גילברד",
+              "url": "https://collections.yadvashem.org/en/names/1094432"
+            }
+          ]
+        },
+        {
+          "what": "וולף בלומנקופף נולד בוורשה ב־30 באפריל 1939.",
+          "person": "וולף בלומנקופף",
+          "branch": "בלומנקופף",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "יד ושם: אירנה־יהודית בלומנקופף",
+              "url": "https://collections.yadvashem.org/en/names/2038470"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-dain-kokand",
       "discoveredAt": "2027-01-01T16:41:14+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:41 (שעון ישראל)",
