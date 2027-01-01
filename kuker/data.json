@@ -1940,7 +1940,10 @@
    "deathHebrew": "כ״ט באייר תש״ב",
    "married": "1901",
    "burial": "ראשון לציון",
-   "parents": [],
+   "parents": [
+    "yehoshuacohenby",
+    "rizacohen"
+   ],
    "spouses": [
     "maniamed"
    ],
@@ -2348,12 +2351,17 @@
    "deathHebrew": "ט״ו בטבת תרצ״ג",
    "married": null,
    "burial": "גדרה",
-   "parents": [],
+   "parents": [
+    "nachumshk"
+   ],
    "spouses": [
     "rachelshkavitz"
    ],
    "children": [
-    "mosheshkavitz"
+    "mosheshkavitz",
+    "shoshanashk",
+    "mordechaishkav",
+    "chaimshk"
    ],
    "bio": "אביו של משה. נולד בחרקוב, בנו של ר׳ נחום הכהן, ממשפחה המתייחסת על הש״ך. למד בישיבת וולוז׳ין, שם נודע כעילוי, ואחר כך כימיה בברלין, וייסד בחרקוב בית חרושת לסבון. עלה לגדרה ב־1893. נפטר בחיפה ונקבר בגדרה.",
    "note": null,
@@ -2381,12 +2389,17 @@
    "deathHebrew": null,
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "tzvilevi"
+   ],
    "spouses": [
     "yaakovshkavitz"
    ],
    "children": [
-    "mosheshkavitz"
+    "mosheshkavitz",
+    "shoshanashk",
+    "mordechaishkav",
+    "chaimshk"
    ],
    "bio": "אמו של משה שכביץ, בתו של ר׳ צבי הלוי לוי. הצטרפה אל בעלה בגדרה ב־1896.",
    "note": null,
@@ -2682,7 +2695,10 @@
    "deathHebrew": null,
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "chaimperetz",
+    "loniaperetz"
+   ],
    "spouses": [
     "zehavaperetz"
    ],
@@ -2719,7 +2735,9 @@
    "deathHebrew": "י״ז באלול תש״ד",
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "shmuelbaruch"
+   ],
    "spouses": [
     "mosheperetz"
    ],
@@ -2932,21 +2950,23 @@
    "name": "יהודה לייב שכטר",
    "sex": "m",
    "living": false,
-   "birth": null,
+   "birth": "1886",
    "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "death": "1940-05-07",
+   "deathHebrew": "כ״ט בניסן ת״ש",
    "married": null,
-   "burial": null,
-   "parents": [],
+   "burial": "הר הזיתים, כולל גליציה, חלקה ב׳, שורה 12, קבר 29",
+   "parents": [
+    "yaakovgschechter"
+   ],
    "spouses": [
     "chayasaraschechter"
    ],
    "children": [
     "gittacaspi"
    ],
-   "bio": "אביה של גיטה כספי לבית שכטר. שמו נחקק על מצבת בתו בסנהדריה.",
-   "note": null,
+   "bio": "אביה של גיטה כספי לבית שכטר. מדפיס בירושלים ובעל דפוס ״הספר״. על מצבתו: ״בן הרב המקובל ר׳ יעקב גדליה״, ומסורת שלפיה הוא מצאצאי המהר״ל מפראג.",
+   "note": "שנת הלידה חושבה מהמצבה: נפטר ״בשנת 54 לחייו״.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -2957,6 +2977,10 @@
     {
      "title": "BillionGraves, מצבת גיטה כספי, סנהדריה (#23167386)",
      "url": "https://billiongraves.com/grave/Gitta-Caspi/23167386"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: יהודה לייב שכטר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50020"
     }
    ]
   },
@@ -3997,12 +4021,21 @@
    "deathHebrew": "כ״ה בטבת תש״ה",
    "married": null,
    "burial": "פתח תקווה",
-   "parents": [],
+   "parents": [
+    "mordechaidiskin",
+    "dinadiskin"
+   ],
    "spouses": [
     "tzitadiskin"
    ],
    "children": [
-    "saradiskinpt"
+    "saradiskinpt",
+    "moshediskinpt",
+    "yitzhakdiskinpt",
+    "minagoldberg",
+    "alexdiskinpt",
+    "yosefdiskinpt",
+    "yaakovdiskinpt"
    ],
    "bio": "אביה של שרה. נולד בגרודנה, בנו של מרדכי דיסקין, ועלה עם הוריו בתרמ״ב. היה מראשוני פתח תקווה ומגבאי בית הכנסת הגדול ״בית יעקב״. נישא בירושלים בתרמ״ג לציטה בת ישראל דב פרומקין, עורך ״החבצלת״, ועבד בבית הדפוס שלו. פרומקין היה שותפו של ר׳ מיכל הכהן, סבה של רבקה כספי.",
    "note": "תדהר רושם כ״ה בטבת תש״ה (7 בינואר 1945), אבל כ״ה בטבת חל ב־10 בינואר.",
@@ -4016,6 +4049,10 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 373–374 — מיכל הכהן",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439–440 — מרדכי דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
     }
    ],
    "images": [
@@ -4038,12 +4075,21 @@
    "deathHebrew": "כ״א בסיוון תש״ז",
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "israelfrumkin",
+    "mindelfrumkin"
+   ],
    "spouses": [
     "binyamindiskin"
    ],
    "children": [
-    "saradiskinpt"
+    "saradiskinpt",
+    "moshediskinpt",
+    "yitzhakdiskinpt",
+    "minagoldberg",
+    "alexdiskinpt",
+    "yosefdiskinpt",
+    "yaakovdiskinpt"
    ],
    "bio": "אמה של שרה ובתו של ישראל דב פרומקין, עורך ״החבצלת״ בירושלים. נפטרה בפתח תקווה.",
    "note": null,
@@ -4053,6 +4099,10 @@
     {
      "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
      "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
     }
    ],
    "images": [
@@ -4404,9 +4454,11 @@
    ],
    "children": [
     "elkazlot",
-    "hrivka"
+    "hrivka",
+    "elisegal",
+    "yomtovsegal"
    ],
-   "bio": "אביהן של חיה רבקה קוקר ושל אלקה זלוטניק. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. בנם של יהודה יום־טוב הלוי סגל ושרה רבקה לבית גוטמן־הלר. נפטר ב־23 בדצמבר 1915 בירושלים.",
+   "bio": "אביהם של חיה רבקה קוקר, אלקה זלוטניק, אליהו ויום טוב גוטמן. על מצבת חיה רבקה נכתב ״בת ר׳ אהרן חיים זצ״ל״. בנם של יהודה יום־טוב הלוי סגל ושרה רבקה לבית גוטמן־הלר. נפטר ב־23 בדצמבר 1915 בירושלים.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -4434,6 +4486,10 @@
     {
      "title": "Geni, שרה רבקה סגל לבית גוטמן־הלר",
      "url": "https://www.geni.com/people/x/6000000065224514975"
+    },
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
     }
    ]
   },
@@ -4488,7 +4544,9 @@
    ],
    "children": [
     "elkazlot",
-    "hrivka"
+    "hrivka",
+    "elisegal",
+    "yomtovsegal"
    ],
    "bio": "אמה של חיה רבקה. בדוח שמה ויטה רחל. על המצבה בהר הזיתים נכתב ויטא רחל בת יוסף. נפטרה ב־4 בדצמבר 1939 בירושלים.",
    "note": null,
@@ -7667,7 +7725,8 @@
    "married": null,
    "burial": "בית העלמין סגולה, פתח תקווה, חלקה ז, שורה יד/א, מקום 13",
    "parents": [
-    "betzalelkamin"
+    "betzalelkamin",
+    "hanakamin"
    ],
    "spouses": [
     "avrahamdovrab"
@@ -7681,6 +7740,10 @@
     {
      "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
      "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
     }
    ],
    "images": [
@@ -7697,18 +7760,30 @@
    "name": "בצלאל אברהם קמיניץ",
    "sex": "m",
    "living": false,
-   "birth": null,
-   "birthHebrew": null,
-   "death": null,
-   "deathHebrew": null,
+   "birth": "1867-01-17",
+   "birthHebrew": "י״א בשבט תרכ״ז",
+   "death": "1915-03-08",
+   "deathHebrew": "כ״ב באדר תרע״ה",
    "married": null,
-   "burial": null,
-   "parents": [],
-   "spouses": [],
-   "children": [
-    "miriamkamin"
+   "burial": "בית הקברות הישן בתל אביב (טרומפלדור)",
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
    ],
-   "bio": "אביה של מרים (מריקה) רבינוביץ לבית קמיניץ. שמו נזכר על מצבת בתו בסגולה.",
+   "spouses": [
+    "hanakamin"
+   ],
+   "children": [
+    "miriamkamin",
+    "chaimkamin",
+    "leahassa",
+    "tziporafried",
+    "davidkamin",
+    "yaakovkamin",
+    "yosefkamin",
+    "yitzhakkamin"
+   ],
+   "bio": "אביה של מרים (מריקה) רבינוביץ. נולד בירושלים ופתח ביפו את מלון קמיניץ, שבו נפגשו עולים, תיירים וראשי חובבי ציון. גם הרצל ומלוויו התארחו בו ב־1898. בימי ״הפתקה האדומה״ עזר לעולים להיכנס לארץ. שמו נזכר גם על מצבת בתו בסגולה.",
    "note": null,
    "unprovenGuess": null,
    "stories": [],
@@ -7716,6 +7791,22 @@
     {
      "title": "GraveZ, מצבת מרים (מריקה) רבינוביץ, סגולה",
      "url": "https://gravez.me/en/deceased/4077729A-D371-448C-A137-E1901E71DE74"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5391 — חיים (שארל) קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5391"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/betzalel-kaminitz-portrait-tidhar.jpg",
+     "caption": "בצלאל אברהם קמיניץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
     }
    ]
   },
@@ -8164,7 +8255,7 @@
     "bilha",
     "shulamit"
    ],
-   "bio": "בתם של חיים אהרן וויטה רחל סגל. על מצבתה נכתב ״בת ר׳ אהרן חיים זצ״ל״. נולדה בעיירה קטנה ליד אודסה, עלתה בגיל 12 ונישאה בגיל 20. אם לשמונה. אחותה אלקה זלוטניק.",
+   "bio": "בתם של חיים אהרן וויטה רחל סגל. על מצבתה נכתב ״בת ר׳ אהרן חיים זצ״ל״. נולדה בעיירה קטנה ליד אודסה, עלתה בגיל 12 ונישאה בגיל 20. אם לשמונה. אחותה אלקה זלוטניק. אחיה היו אליהו סגל, המדפיס מירושלים, ויום טוב גוטמן סגל. לפי עץ משפחת סגל נפטרה בגיל 73 ונקברה ליד אליהו ואשתו נחמה.",
    "note": "ב־Geni שנת הלידה היא 1890.",
    "unprovenGuess": null,
    "stories": [
@@ -8399,7 +8490,10 @@
    "deathHebrew": null,
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "tzvizstern",
+    "rivkastern"
+   ],
    "spouses": [
     "chavastern"
    ],
@@ -8407,7 +8501,7 @@
     "hdevora"
    ],
    "bio": "אביה של חיה דבורה קוקר, מדלוגושודלה שבפולין. שמו כתוב גם על מצבת בתו.",
-   "note": null,
+   "note": "ההורים נקבעו לפי דפי עד ביד ושם. נכדתו רשמה שם את אריה לייבל שטרן, בנם של צבי זלמן ורבקה, כאחי סבה.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -8422,6 +8516,10 @@
     {
      "title": "GraveZ, מצבת יוסף וחיה דבורה קוקר, קריית שאול",
      "url": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
+    },
+    {
+     "title": "יד ושם: אריה לייבל שטרן, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/3962673"
     }
    ]
   },
@@ -8436,7 +8534,10 @@
    "deathHebrew": null,
    "married": null,
    "burial": null,
-   "parents": [],
+   "parents": [
+    "yaakovshech",
+    "rachelshech"
+   ],
    "spouses": [
     "yaakovkstern"
    ],
@@ -8444,7 +8545,7 @@
     "hdevora"
    ],
    "bio": "אמה של חיה דבורה קוקר.",
-   "note": null,
+   "note": "ההורים נקבעו לפי דפי עד ביד ושם. נכדתה רשמה שם את דב בעריש שצ׳יחה, בנם של יעקב ורחל, כאחי סבתה.",
    "unprovenGuess": null,
    "stories": [],
    "sources": [
@@ -8459,6 +8560,10 @@
     {
      "title": "GraveZ, מצבת יוסף וחיה דבורה קוקר, קריית שאול",
      "url": "https://gravez.me/en/deceased/D35997CF-AC16-4AE0-BFAD-F508B9EF834C"
+    },
+    {
+     "title": "יד ושם: דב בעריש שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/13986990"
     }
    ]
   },
@@ -13245,6 +13350,4512 @@
      "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
     }
    ]
+  },
+  {
+   "id": "elisegal",
+   "name": "אליהו סגל",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": "גבעת שאול, ירושלים, גוש ז׳ חלקה ב׳",
+   "parents": [
+    "ahseg",
+    "vitaseg"
+   ],
+   "spouses": [
+    "nechamasegal"
+   ],
+   "children": [
+    "yitzhaksegal",
+    "aharonsegal",
+    "leahsafrai",
+    "shoshanaglosser",
+    "vitarosenblat"
+   ],
+   "bio": "אחיה של חיה רבקה קוקר, בנם של חיים אהרן ווידה רחל. ספר משפחת שבדרון מכנה אותו ״ר׳ אליהו סג״ל המדפיס בירושלים״. קבור ליד אשתו נחמה, ולפי עץ משפחת סגל גם אחותו חיה רבקה קבורה לידם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    },
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "nechamasegal",
+   "name": "נחמה סגל לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": "1895-10-24",
+   "birthHebrew": "ו׳ בחשוון תרנ״ו",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": "גבעת שאול, ירושלים, גוש ז׳ חלקה ב׳",
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [
+    "elisegal"
+   ],
+   "children": [
+    "yitzhaksegal",
+    "aharonsegal",
+    "leahsafrai",
+    "shoshanaglosser",
+    "vitarosenblat"
+   ],
+   "bio": "אשתו של אליהו סגל, בתו של ר׳ יצחק שבדרון ונכדתו של המהרש״ם מברז׳אן. אביה רשם בכתב ידו שנולדה בפרשת נח תרנ״ו. התייתמה מאמה כשהייתה בת שנתיים וגדלה אצל סבתה שיינדל בטלומטש.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+     "url": "http://www.segal.co.il/shvadron2.pdf"
+    },
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yitzhaksegal",
+   "name": "יצחק סגל",
+   "sex": "m",
+   "living": false,
+   "birth": "1923",
+   "birthHebrew": null,
+   "death": "2011-09-29",
+   "deathHebrew": "א׳ בתשרי תשע״ב",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "elisegal",
+    "nechamasegal"
+   ],
+   "spouses": [
+    "shoshsegal"
+   ],
+   "children": [
+    "orsegal"
+   ],
+   "bio": "בנם הבכור של אליהו ונחמה סגל. באצ״ל נקרא ״ירחמיאל״ והשתתף במבצע ״קדם״. נפטר בתל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "אתר משפחת סגל, יצחק סגל",
+     "url": "http://www.segal.co.il/itzhak%20segal/ythak_segal.htm"
+    },
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shoshsegal",
+   "name": "שושנה סגל לבית האוסקינד",
+   "sex": "f",
+   "living": true,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yitzhaksegal"
+   ],
+   "children": [
+    "orsegal"
+   ],
+   "bio": "אשתו של יצחק סגל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "orsegal",
+   "name": "אור סגל",
+   "sex": "m",
+   "living": false,
+   "birth": "1950",
+   "birthHebrew": null,
+   "death": "2009-01-12",
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhaksegal",
+    "shoshsegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של יצחק ושושנה סגל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "אתר משפחת סגל, בני המשפחה",
+     "url": "http://www.segal.co.il/family.htm"
+    },
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "aharonsegal",
+   "name": "אהרון סגל",
+   "sex": "m",
+   "living": true,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "elisegal",
+    "nechamasegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של אליהו ונחמה סגל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "leahsafrai",
+   "name": "לאה ספראי לבית סגל",
+   "sex": "f",
+   "living": true,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "elisegal",
+    "nechamasegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אליהו ונחמה סגל, אלמנתו של טוביה ספראי.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shoshanaglosser",
+   "name": "שושנה גלוסר לבית סגל",
+   "sex": "f",
+   "living": true,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "elisegal",
+    "nechamasegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אליהו ונחמה סגל, אלמנתו של וולף גלוסר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "vitarosenblat",
+   "name": "ויטה רוזנבלט לבית סגל",
+   "sex": "f",
+   "living": true,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "elisegal",
+    "nechamasegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אליהו ונחמה סגל, אשת צבי רוזנבלט.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yomtovsegal",
+   "name": "יום טוב גוטמן סגל",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "ahseg",
+    "vitaseg"
+   ],
+   "spouses": [
+    "sarahsegal"
+   ],
+   "children": [
+    "chaimaharonseg",
+    "estherneiss",
+    "shmuelsegal"
+   ],
+   "bio": "אחיה של חיה רבקה קוקר, לפי עץ משפחת סגל־קוקר. ״ירד למצרים בזמן הגיוס״.",
+   "note": "מופיע רק בעץ המשפחה של שיר סגל. לא מצאנו עליו מסמך נוסף.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sarahsegal",
+   "name": "שרה סגל",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yomtovsegal"
+   ],
+   "children": [
+    "chaimaharonseg",
+    "estherneiss",
+    "shmuelsegal"
+   ],
+   "bio": "אשתו של יום טוב גוטמן סגל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chaimaharonseg",
+   "name": "חיים אהרון סגל",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yomtovsegal",
+    "sarahsegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של יום טוב גוטמן ושרה סגל, בעלה של שושנה לבית לנדו. שמו הראשון היה אהרון, והשם חיים נוסף לו אחרי מחלה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "estherneiss",
+   "name": "אסתר נייס לבית סגל",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yomtovsegal",
+    "sarahsegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של יום טוב גוטמן ושרה סגל, אשת משה נייס.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shmuelsegal",
+   "name": "שמואל סגל",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yomtovsegal",
+    "sarahsegal"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של יום טוב גוטמן ושרה סגל, בעלה של יפה לבית רכס.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "עץ משפחת סגל קוקר מאת שיר סגל, עדכון מ־2019",
+     "url": "http://www.segal.co.il/segal-kuker%20family%20tree.pdf"
+    }
+   ]
+  },
+  {
+   "id": "maharsham",
+   "name": "המהרש״ם מברז׳אן — ר׳ שלום מרדכי הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1835-04-26",
+   "birthHebrew": "כ״ז בניסן תקצ״ה",
+   "death": "1911-02-14",
+   "deathHebrew": "ט״ז בשבט תרע״א",
+   "married": null,
+   "burial": "ברז׳אן",
+   "parents": [],
+   "spouses": [
+    "yentapepper"
+   ],
+   "children": [
+    "yitzhakshv"
+   ],
+   "bio": "מגדולי הפוסקים בגליציה ורבה של ברז׳אן. סבה של נחמה סגל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקיפדיה, שלום מרדכי הכהן שבדרון (המהרש״ם)",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%94%D7%9B%D7%94%D7%9F_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+     "url": "http://www.segal.co.il/shvadron2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yentapepper",
+   "name": "ינטא שבדרון לבית פפר",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1902-05-17",
+   "deathHebrew": "י׳ באייר תרס״ב",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "maharsham"
+   ],
+   "children": [
+    "yitzhakshv"
+   ],
+   "bio": "אשתו של המהרש״ם ואמו של ר׳ יצחק, בתם של אברהם יקיר וחנה שרה פפר. ר׳ יצחק כתב: ״ובשנת תרס״ב יו״ד לחודש אייר נפטרה אמי הרבנית הצדיקת מרת יענטא״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+     "url": "http://www.segal.co.il/shvadron2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakshv",
+   "name": "ר׳ יצחק הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1856",
+   "birthHebrew": "תרט״ז",
+   "death": "1919-11-12",
+   "deathHebrew": "י״ט בחשוון תר״פ",
+   "married": null,
+   "burial": "הר הזיתים",
+   "parents": [
+    "maharsham",
+    "yentapepper"
+   ],
+   "spouses": [
+    "chayaleahshv",
+    "fridashv"
+   ],
+   "children": [
+    "nechamasegal",
+    "chanafeldman",
+    "dvorashv",
+    "yosefshv",
+    "moshehshv",
+    "mendelshv",
+    "yehudashv",
+    "aharonshv",
+    "yakirshv",
+    "gadshv",
+    "esthershv",
+    "yaakovshv",
+    "yehuditklein",
+    "chaimshv",
+    "eliyahushv",
+    "shalomshv",
+    "chayaprum",
+    "sarahneumann"
+   ],
+   "bio": "אב בית דין של חצמר, בנו של המהרש״ם ואביה של נחמה סגל. מאשתו הראשונה, חיה לאה, נולדו לו אחד־עשר ילדים, ושניים מהם מתו צעירים. הוא רשם בכתב ידו את תאריכי הלידה שלהם. התאלמן ב־1898, עלה לירושלים ב־1903, נישא לפריידה לאה, ונולדו להם שבעה ילדים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+     "url": "http://www.segal.co.il/shvadron2.pdf"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ר׳ חיים הכהן שבדרון, עם פרטי קבורת אביו ר׳ יצחק",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72083"
+    },
+    {
+     "title": "ויקיפדיה, שלום מרדכי הכהן שבדרון (המהרש״ם)",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%94%D7%9B%D7%94%D7%9F_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+    }
+   ]
+  },
+  {
+   "id": "chayaleahshv",
+   "name": "חיה לאה (בבצ׳י) שבדרון לבית ויינטרויב",
+   "sex": "f",
+   "living": false,
+   "birth": "1857",
+   "birthHebrew": null,
+   "death": "1898-02-11",
+   "deathHebrew": "י״ט בשבט תרנ״ח",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovweint",
+    "shindelweint"
+   ],
+   "spouses": [
+    "yitzhakshv"
+   ],
+   "children": [
+    "nechamasegal",
+    "chanafeldman",
+    "dvorashv",
+    "yosefshv",
+    "moshehshv",
+    "mendelshv",
+    "yehudashv",
+    "aharonshv",
+    "yakirshv",
+    "gadshv",
+    "esthershv"
+   ],
+   "bio": "אשתו הראשונה של ר׳ יצחק שבדרון ואמה של נחמה, בתם של יעקב נטע ושינדל מטלומטש. ברישומי הלידה של דבורה (1879) ושל יוסף (1881) שמה Babci Weintraub: לפי המסורת קראו לה ״סבתא׳לה״ כנגד עין הרע. נפטרה בת 41 בערך.",
+   "note": "שנת הלידה חושבה מהגיל בפטירה.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yaakovweint",
+   "name": "ר׳ יעקב נטע ויינטרויב",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "shindelweint"
+   ],
+   "children": [
+    "chayaleahshv"
+   ],
+   "bio": "אביה של חיה לאה שבדרון. לפי ספר משפחת שבדרון היה בעל אחוזות בסביבת טלומטש.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shindelweint",
+   "name": "שינדל ויינטרויב",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yaakovweint"
+   ],
+   "children": [
+    "chayaleahshv"
+   ],
+   "bio": "אמה של חיה לאה שבדרון. אחרי מות בתה גידלה את נכדיה הצעירים, ובהם נחמה, עד שחלקם עלו עם אביהם לירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "fridashv",
+   "name": "פריידה לאה שבדרון לבית שיפמן",
+   "sex": "f",
+   "living": false,
+   "birth": "1885",
+   "birthHebrew": "תרמ״ה",
+   "death": "1962-01-15",
+   "deathHebrew": "י׳ בשבט תשכ״ב",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yitzhakshv"
+   ],
+   "children": [
+    "yaakovshv",
+    "yehuditklein",
+    "chaimshv",
+    "eliyahushv",
+    "shalomshv",
+    "chayaprum",
+    "sarahneumann"
+   ],
+   "bio": "אשתו השנייה של ר׳ יצחק שבדרון, בתם של שלמה שיפמן וחיה חנה. נישאו בירושלים. גידלה גם ארבעה מילדיו הראשונים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+     "url": "http://www.segal.co.il/shvadron2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chanafeldman",
+   "name": "חנה (חנצ׳ה) פלדמן לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": "1877-04-26",
+   "birthHebrew": "י״ג באייר תרל״ז",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [
+    "mosheyfeldman"
+   ],
+   "children": [
+    "chaimfeldman",
+    "yentastroli",
+    "sheindelfried"
+   ],
+   "bio": "בתם הבכורה של ר׳ יצחק וחיה לאה, אשת הרב משה ישראל פלדמן מדרגומירשט.",
+   "note": "המקורות חלוקים על פטירתה. בספר משפחת שבדרון כתוב תרצ״ב (1932), ואילו ברשימה שביד ושם היא נכללת בין הנרצחים. אביה כתב שנולדה ביום שני, אבל י״ג באייר תרל״ז חל ביום חמישי.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "יד ושם: חנצה פלדמן, דרגומירשט",
+     "url": "https://collections.yadvashem.org/he/names/11661677"
+    }
+   ]
+  },
+  {
+   "id": "mosheyfeldman",
+   "name": "הרב משה ישראל פלדמן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1944-05",
+   "deathHebrew": "כ״ו באייר תש״ד",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chanafeldman"
+   ],
+   "children": [
+    "chaimfeldman",
+    "yentastroli",
+    "sheindelfried"
+   ],
+   "bio": "בעלה של חנה לבית שבדרון ואב בית דין של דרגומירשט שבמרמורש. נרצח באושוויץ עם ילדיו ומשפחותיהם.",
+   "note": "שנת הלידה שונה מדף לדף ביד ושם: 1875, 1877 או 1880.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרב משה ישראל פלדמן, דרגומירשט",
+     "url": "https://collections.yadvashem.org/he/names/9567565"
+    },
+    {
+     "title": "יד ושם: הרב משה ישראל פלדמן, בעלה של חנצה לבית שבדרון",
+     "url": "https://collections.yadvashem.org/he/names/12841517"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chaimfeldman",
+   "name": "הרב חיים פלדמן",
+   "sex": "m",
+   "living": false,
+   "birth": "1900",
+   "birthHebrew": null,
+   "death": "1944",
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheyfeldman",
+    "chanafeldman"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של הרב משה ישראל וחנה. נישא לדבורה, בת ר׳ שלמה הלר, ראב״ד סיגט. נרצח באושוויץ.",
+   "note": "בדף עד אחר שנת הלידה היא 1895.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרב חיים פלדמן",
+     "url": "https://collections.yadvashem.org/he/names/1627399"
+    },
+    {
+     "title": "יד ושם: חיים פלדמן, סיגט",
+     "url": "https://collections.yadvashem.org/he/names/774192"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yentastroli",
+   "name": "יענטא שטרולי לבית פלדמן",
+   "sex": "f",
+   "living": false,
+   "birth": "1905",
+   "birthHebrew": null,
+   "death": "1944",
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheyfeldman",
+    "chanafeldman"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של הרב משה ישראל וחנה, אשת ר׳ משה שטרולי. נרצחה באושוויץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: יענטא שטרולי",
+     "url": "https://collections.yadvashem.org/he/names/14410311"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sheindelfried",
+   "name": "שיינדל לאה פרידלנדר לבית פלדמן",
+   "sex": "f",
+   "living": false,
+   "birth": "1910-01-05",
+   "birthHebrew": null,
+   "death": "1944",
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mosheyfeldman",
+    "chanafeldman"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של הרב משה ישראל וחנה, אשת ר׳ משה פרידלנדר מבורגו־פרונד. נולדה בברז׳אן ונקראה על שם סבתה הגדולה מטלומטש. נרצחה באושוויץ עם ילדיה הפעוטים, יצחק חיים וחנצה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: שיינדל לאה לבית פלדמן",
+     "url": "https://collections.yadvashem.org/he/names/1643169"
+    },
+    {
+     "title": "יד ושם: יצחק חיים פרידלנדר",
+     "url": "https://collections.yadvashem.org/he/names/8676335"
+    },
+    {
+     "title": "יד ושם: חנצה פרידלנדר",
+     "url": "https://collections.yadvashem.org/he/names/8676336"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "dvorashv",
+   "name": "דבורה שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": "1879-07-20",
+   "birthHebrew": "כ״ט בתמוז תרל״ט",
+   "death": "1888-12-28",
+   "deathHebrew": "כ״ד בטבת תרמ״ט",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של ר׳ יצחק וחיה לאה. מתה בגיל תשע. אביה כתב: ״בשנת תרמ״ט כ״ד טבת מתה עלי בתי דבורה בת עשרה שנים״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yosefshv",
+   "name": "ר׳ יוסף הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1881-02-10",
+   "birthHebrew": "י״א באדר א׳ תרמ״א",
+   "death": "1956-10-20",
+   "deathHebrew": "ט״ו בחשוון תשי״ז",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. חי בפרוביז׳נה. אשתו רייזא, בת ר׳ יצחק ואסתר גיטל גוטספלד. נפטר בהרצליה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "moshehshv",
+   "name": "הרב משה הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1883-11-02",
+   "birthHebrew": "ב׳ בחשוון תרמ״ד",
+   "death": "1915-10-10",
+   "deathHebrew": "ב׳ בחשוון תרע״ו",
+   "married": null,
+   "burial": "בית הקברות המרכזי, וינה",
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. אשתו חווה, בת למשפחת מיקולינצר מאולסקו. נפטר בווינה בגיל 31.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mendelshv",
+   "name": "ר׳ מנחם מענדיל הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1885-11-07",
+   "birthHebrew": "כ״ט בחשוון תרמ״ו",
+   "death": "1958-02-27",
+   "deathHebrew": "ז׳ באדר תשי״ח",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. עלה לירושלים עם אביו ב־1903 ונישא לחנה, בת ר׳ אשר דליאון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yehudashv",
+   "name": "יהודא שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1887-06-11",
+   "birthHebrew": "י״ט בסיוון תרמ״ז",
+   "death": "1887-08-14",
+   "deathHebrew": "כ״ד באב תרמ״ז",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. מת בגיל 65 יום.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "aharonshv",
+   "name": "אהרן הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1888-12-13",
+   "birthHebrew": "ט׳ בטבת תרמ״ט",
+   "death": "1907-04-26",
+   "deathHebrew": "י״ב באייר תרס״ז",
+   "married": null,
+   "burial": "טלומטש",
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. מת בגיל 18 ונקבר בטלומטש.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yakirshv",
+   "name": "ר׳ אברהם יקיר הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1890-03-20",
+   "birthHebrew": "כ״ח באדר תר״נ",
+   "death": "1976-05-23",
+   "deathHebrew": "כ״ג באייר תשל״ו",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. אשתו שיינה יפה (״סבתא גילי״), בת ר׳ שמשון גוטפריד.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gadshv",
+   "name": "ר׳ גד (גודל) הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": "1891-12-06",
+   "birthHebrew": "ה׳ בכסלו תרנ״ב",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק וחיה לאה. חי בצ׳ורטקוב, ונרצח בשואה עם אשתו יוכבד לבית אוירבך. שמו ברשימת הנרצחים בספר הזיכרון של צ׳ורטקוב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "יד ושם: גודל שבדרון, צ׳ורטקוב",
+     "url": "https://collections.yadvashem.org/he/names/7123473"
+    }
+   ]
+  },
+  {
+   "id": "esthershv",
+   "name": "אסתר טאבא ליברמן לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": "1894-03-20",
+   "birthHebrew": "י״ב באדר ב׳ תרנ״ד",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "chayaleahshv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של ר׳ יצחק וחיה לאה, אשת ר׳ ליב ליברמן מירושלים. נפטרה בי״ח בחשוון, אבל השנה לא נרשמה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yaakovshv",
+   "name": "יעקב שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק ופריידה לאה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "yehuditklein",
+   "name": "יהודית קליין לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של ר׳ יצחק ופריידה לאה, אשת שמעון קליין.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chaimshv",
+   "name": "ר׳ חיים הכהן שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": "הר הזיתים",
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק ופריידה לאה, בעלה של יפה לבית רוזנר. על מצבתו בהר הזיתים כתובים תאריך הפטירה של אביו ומקום קבורתו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ר׳ חיים הכהן שבדרון, עם פרטי קבורת אביו ר׳ יצחק",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72083"
+    }
+   ]
+  },
+  {
+   "id": "eliyahushv",
+   "name": "אליהו שבדרון",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ר׳ יצחק ופריידה לאה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "shalomshv",
+   "name": "הרב שלום מרדכי הכהן שבדרון (״המגיד הירושלמי״)",
+   "sex": "m",
+   "living": false,
+   "birth": "1912",
+   "birthHebrew": "תרע״ב",
+   "death": "1997-12-21",
+   "deathHebrew": "כ״ב בכסלו תשנ״ח",
+   "married": null,
+   "burial": "הר הזיתים",
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [
+    "leahshv"
+   ],
+   "children": [],
+   "bio": "דרשן נודע, בנם של ר׳ יצחק ופריידה לאה ואחיה למחצה של נחמה סגל. נולד בירושלים, התייתם מאביו בילדותו וגדל בבית היתומים דיסקין. גר בשערי חסד וההדיר את כתבי סבו, המהרש״ם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקיפדיה, שלום שבדרון",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "leahshv",
+   "name": "לאה שבדרון לבית אוירבך",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "shalomshv"
+   ],
+   "children": [],
+   "bio": "אשתו של הרב שלום שבדרון, בתו של הרב חיים יהודה לייב אוירבך ואחותו של הרב שלמה זלמן אוירבך.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקיפדיה, שלום שבדרון",
+     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+    },
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chayaprum",
+   "name": "חיה פרום לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של ר׳ יצחק ופריידה לאה, אשת יעקב פרום.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "sarahneumann",
+   "name": "שרה נוימן לבית שבדרון",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yitzhakshv",
+    "fridashv"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של ר׳ יצחק ופריידה לאה, אשת משה נוימן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ספר משפחת שבדרון",
+     "url": "http://www.segal.co.il/SHVADRON.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hanakamin",
+   "name": "חנה גרינה קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1917-12-23",
+   "deathHebrew": "ח׳ בטבת תרע״ח",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "betzalelkamin"
+   ],
+   "children": [
+    "miriamkamin",
+    "chaimkamin",
+    "leahassa",
+    "tziporafried",
+    "davidkamin",
+    "yaakovkamin",
+    "yosefkamin",
+    "yitzhakkamin"
+   ],
+   "bio": "אמה של מרים רבינוביץ, בתו של משה ליב הלוי מפינסק. עלתה בילדותה עם אמה. ניהלה עם בעלה את מלון קמיניץ ביפו והייתה פעילה במוסדות הנשים לעזרת חולים. נפטרה בתל אביב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5391 — חיים (שארל) קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5391"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/hana-grina-kaminitz-portrait-tidhar.jpg",
+     "caption": "חנה גרינה קמיניץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "chaimkamin",
+   "name": "חיים (שארל) קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1884",
+   "birthHebrew": "תרמ״ד",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בצלאל אברהם וחנה גרינה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5391 — חיים (שארל) קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5391"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "leahassa",
+   "name": "לאה אסא לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של בצלאל אברהם וחנה גרינה, אשת אלברט אסא.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "tziporafried",
+   "name": "צפורה פרידמן לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של בצלאל אברהם וחנה גרינה. אשת אליעזר מרדכי פרידמן, מחלוצי תעשיית היין בפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "davidkamin",
+   "name": "דוד ששון קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1892-06-04",
+   "birthHebrew": "תרנ״ב",
+   "death": "1968-05-08",
+   "deathHebrew": "י׳ באייר תשכ״ח",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בצלאל אברהם וחנה גרינה. נולד ביפו ונפטר בניו יורק. אשתו אדלה, בת אהרן רודף.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5657 — דוד קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5657"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "yaakovkamin",
+   "name": "יעקב מנחם (ג׳ק) קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1898",
+   "birthHebrew": "תרנ״ח",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בצלאל אברהם וחנה גרינה. נולד ביפו והיגר לניו יורק ב־1920. אשתו איידה לבית הלרמן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5452 — יעקב מנחם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5452"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "yosefkamin",
+   "name": "יוסף מנשה קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1899-01-05",
+   "birthHebrew": "תרנ״ט",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בצלאל אברהם וחנה גרינה. נולד ביפו והיה נוטריון ומזכיר בית המשפט המחוזי ביפו. ב־1931 נישא ליונה לבית פלמן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5236 — יוסף מנשה קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5236"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakkamin",
+   "name": "יצחק קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "betzalelkamin",
+    "hanakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בצלאל אברהם וחנה גרינה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+    }
+   ]
+  },
+  {
+   "id": "lipmankamin",
+   "name": "אליעזר ליפמן (בוים) קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1845-01-15",
+   "birthHebrew": "ז׳ בשבט תר״ה",
+   "death": "1915-12-16",
+   "deathHebrew": "ט׳ בטבת תרע״ו",
+   "married": null,
+   "burial": "ירושלים",
+   "parents": [
+    "mendelboim",
+    "tzipaboim"
+   ],
+   "spouses": [
+    "saradinakamin"
+   ],
+   "children": [
+    "betzalelkamin",
+    "markuskamin",
+    "esthercohenr",
+    "goldaichilov",
+    "minakolman",
+    "fridarothsch"
+   ],
+   "bio": "סבה של מרים רבינוביץ. היה מזכיר כולל הורודנא ומזכיר ועד המתיישבים הראשונים של פתח תקווה. ב־1883 ייסד את מלון קמיניץ בירושלים, המלון היהודי המודרני הראשון בעיר. בין אורחיו היו הרצל והברון רוטשילד. נפטר ביפו ונקבר בירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560–561 — מנחם מנדל מקמיניץ (בוים)",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/eliezer-lipman-kaminitz-portrait-tidhar.jpg",
+     "caption": "אליעזר ליפמן קמיניץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "saradinakamin",
+   "name": "שרה דינה קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1911-05-01",
+   "deathHebrew": "ג׳ באייר תרע״א",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "lipmankamin"
+   ],
+   "children": [
+    "betzalelkamin",
+    "markuskamin",
+    "esthercohenr",
+    "goldaichilov",
+    "minakolman",
+    "fridarothsch"
+   ],
+   "bio": "אשתו של אליעזר ליפמן ואמו של בצלאל אברהם, בת ר׳ חיים. נפטרה בירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5414–5416 — מרדכי אהרן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5414"
+    }
+   ]
+  },
+  {
+   "id": "markuskamin",
+   "name": "מרדכי אהרן (מרקוס) קמיניץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1872-02-24",
+   "birthHebrew": "תרל״ב",
+   "death": "1942-01-30",
+   "deathHebrew": "י״ב בשבט תש״ב",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיו של בצלאל אברהם. נולד בעיר העתיקה בירושלים ועזר לאביו להקים את המלון. נישא למלכה לבית וינשטיין ואחר כך לרבקה לבית גדליה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5414–5416 — מרדכי אהרן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5414"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "esthercohenr",
+   "name": "אסתר כהן־רייס לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": "1895",
+   "burial": null,
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
+   ],
+   "spouses": [
+    "efraimcohenr"
+   ],
+   "children": [],
+   "bio": "אחותו של בצלאל אברהם, אשת אפרים כהן־רייס.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1154 — אפרים כהן־רייס",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1154"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "efraimcohenr",
+   "name": "אפרים כהן־רייס",
+   "sex": "m",
+   "living": false,
+   "birth": "1863-05-14",
+   "birthHebrew": "כ״ה באייר תרכ״ג",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "aryeleibcohen"
+   ],
+   "spouses": [
+    "esthercohenr"
+   ],
+   "children": [],
+   "bio": "בעלה של אסתר לבית קמיניץ ומנהל מוסדות החינוך של חברת ״עזרה״ בארץ. נולד בירושלים, בנו של ר׳ אריה ליב מווילקובישק. אחותו בילה נישאה לישראל דב פרומקין, ולכן הוא מקשר בין משפחות קמיניץ ופרומקין.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1154 — אפרים כהן־רייס",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1154"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "goldaichilov",
+   "name": "גולדה איכילוב לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של בצלאל אברהם, אשת יצחק איכילוב.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "minakolman",
+   "name": "מינה קולמן לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של בצלאל אברהם, אשת מקס קולמן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "fridarothsch",
+   "name": "פרידה רוטשילד לבית קמיניץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "lipmankamin",
+    "saradinakamin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של בצלאל אברהם. אשת יוליוס רוטשילד, ממורי בצלאל בשנותיו הראשונות.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+    }
+   ]
+  },
+  {
+   "id": "mendelboim",
+   "name": "מנחם מנדל בוים (״מקמיניץ״)",
+   "sex": "m",
+   "living": false,
+   "birth": "1800",
+   "birthHebrew": null,
+   "death": "1873-05-10",
+   "deathHebrew": "י״ג באייר תרל״ג",
+   "married": null,
+   "burial": "ירושלים",
+   "parents": [
+    "aharonboim"
+   ],
+   "spouses": [
+    "tzipaboim"
+   ],
+   "children": [
+    "lipmankamin"
+   ],
+   "bio": "סבו של בצלאל אברהם ומחבר הספר ״קורות העתים״. נולד בבריסק, התגורר בקמיניץ שבליטא והגיע עם משפחתו לחיפה ב־1833. התיישב תחילה בצפת, ואחר כך הקים בירושלים את המלון הראשון בעיר. שם משפחתו היה בוים, והשם קמיניץ דבק במשפחה בגלל העיירה.",
+   "note": "תדהר מציין ששנת הלידה משוערת.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560–561 — מנחם מנדל מקמיניץ (בוים)",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/menachem-mendel-boim-portrait-tidhar.jpg",
+     "caption": "מנחם מנדל בוים מקמיניץ",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+    }
+   ]
+  },
+  {
+   "id": "tzipaboim",
+   "name": "ציפה בוים",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1882-11-26",
+   "deathHebrew": "ט״ו בכסלו תרמ״ג",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mendelboim"
+   ],
+   "children": [
+    "lipmankamin"
+   ],
+   "bio": "אשתו של מנחם מנדל, בת ר׳ אורי ליפא מקמיניץ דליטא. המשיכה לנהל את המלון אחרי מות בעלה. נפטרה בירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560–561 — מנחם מנדל מקמיניץ (בוים)",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+    }
+   ]
+  },
+  {
+   "id": "aharonboim",
+   "name": "ר׳ אהרן בוים",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "mendelboim"
+   ],
+   "bio": "אביו של מנחם מנדל ומחבר הספר ״סייג לתורה״, שנדפס בלבוב בתק״ע (1810).",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560–561 — מנחם מנדל מקמיניץ (בוים)",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+    }
+   ]
+  },
+  {
+   "id": "israelfrumkin",
+   "name": "ישראל דב פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1850-10-29",
+   "birthHebrew": "כ״ג בחשוון תרי״א",
+   "death": "1914-05-10",
+   "deathHebrew": "י״ד באייר תרע״ד",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ג, קבר 94",
+   "parents": [
+    "senderfrumkin"
+   ],
+   "spouses": [
+    "mindelfrumkin",
+    "bilafrumkin"
+   ],
+   "children": [
+    "tzitadiskin",
+    "avrahamfrumkin",
+    "sararafael",
+    "frumahirsch",
+    "zalmanfrumkin",
+    "gadfrumkin",
+    "yitzhakfrumkin",
+    "rozakipnis",
+    "esterfrumkin"
+   ],
+   "bio": "אביה של ציטה דיסקין ועורך ״החבצלת״ בירושלים. נולד בדוברובנה שבפלך מוהילב. אחרי פטירת אשתו מינדל נישא לבילה, אחותו של אפרים כהן־רייס.",
+   "note": "המקורות חלוקים על אמו. תדהר כותב שהייתה בתו של האדמו״ר אהרן מסטרוסליה, ובוויקיפדיה שמה מרישה רבקה לבית קישין.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5489 — השלמה לערך ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5489"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ישראל דובער פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34238"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/israel-dov-frumkin-portrait-tidhar.jpg",
+     "caption": "ישראל דב פרומקין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "mindelfrumkin",
+   "name": "מינדל פרומקין לבית ב״ק",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelbak",
+    "reizelbak"
+   ],
+   "spouses": [
+    "israelfrumkin"
+   ],
+   "children": [
+    "tzitadiskin",
+    "avrahamfrumkin",
+    "sararafael",
+    "frumahirsch"
+   ],
+   "bio": "אמה של ציטה דיסקין, בתם של ישראל ב״ק ורייזל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 59–60 — ישראל ב״ק",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/59"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "bilafrumkin",
+   "name": "בילה פרומקין לבית הכהן",
+   "sex": "f",
+   "living": false,
+   "birth": "1855",
+   "birthHebrew": "תרט״ו",
+   "death": "1933-05-24",
+   "deathHebrew": "כ״ח באייר תרצ״ג",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ח, קבר 43",
+   "parents": [
+    "aryeleibcohen"
+   ],
+   "spouses": [
+    "israelfrumkin"
+   ],
+   "children": [
+    "zalmanfrumkin",
+    "gadfrumkin",
+    "yitzhakfrumkin",
+    "rozakipnis",
+    "esterfrumkin"
+   ],
+   "bio": "אשתו השנייה של ישראל דב, בת ר׳ אריה ליב הכהן ואחותו של אפרים כהן־רייס. לפי המצבה נולדה בירושלים בתרט״ו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: בילה פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34368"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1154 — אפרים כהן־רייס",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1154"
+    }
+   ]
+  },
+  {
+   "id": "aryeleibcohen",
+   "name": "ר׳ אריה ליב הכהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "efraimcohenr",
+    "bilafrumkin"
+   ],
+   "bio": "אביהם של אפרים כהן־רייס ושל בילה פרומקין. היה מנכבדי כולל סובאלק ולומז׳ה ויצא לאירופה כשליח למען מוסדות ירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1154 — אפרים כהן־רייס",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1154"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: בילה פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34368"
+    }
+   ]
+  },
+  {
+   "id": "avrahamfrumkin",
+   "name": "אברהם פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "mindelfrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של ציטה דיסקין, סופר ועיתונאי.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "sararafael",
+   "name": "שרה רפאלוביץ לבית פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "mindelfrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה של ציטה דיסקין, אשת הרב ישעיהו רפאלוביץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "frumahirsch",
+   "name": "פרומה הירשנזון לבית פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "mindelfrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה של ציטה דיסקין, אשת אריה הירשנזון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "zalmanfrumkin",
+   "name": "זלמן פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "bilafrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ישראל דב ובילה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5489 — השלמה לערך ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5489"
+    }
+   ]
+  },
+  {
+   "id": "gadfrumkin",
+   "name": "גד פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1887-08-02",
+   "birthHebrew": null,
+   "death": "1960-03-10",
+   "deathHebrew": null,
+   "married": null,
+   "burial": "סנהדריה, ירושלים",
+   "parents": [
+    "israelfrumkin",
+    "bilafrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה למחצה של ציטה דיסקין. היה שופט בית המשפט העליון בתקופת המנדט. אשתו חנה, בתו של אהרן אייזנברג.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "ויקיפדיה, גד פרומקין",
+     "url": "https://he.wikipedia.org/wiki/%D7%92%D7%93_%D7%A4%D7%A8%D7%95%D7%9E%D7%A7%D7%99%D7%9F"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakfrumkin",
+   "name": "יצחק פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1898-05-08",
+   "birthHebrew": "תרנ״ח",
+   "death": "1965-07-18",
+   "deathHebrew": "י״ח בתמוז תשכ״ה",
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "bilafrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה למחצה של ציטה דיסקין ורשם הקרקעות הממשלתי בירושלים. נפטר בלונדון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5399 — יצחק פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5399"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "rozakipnis",
+   "name": "רוזה קיפניס לבית פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelfrumkin",
+    "bilafrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה למחצה של ציטה דיסקין, אשת ישראל קיפניס.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "esterfrumkin",
+   "name": "אסתר דאבע פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1924-09-03",
+   "deathHebrew": "ד׳ באלול תרפ״ד",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ח, קבר 42",
+   "parents": [
+    "israelfrumkin",
+    "bilafrumkin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה למחצה של ציטה דיסקין. הובאה לקבורה בהר הזיתים בי״ט בתשרי תרפ״ה, ליד הקבר שבו נקברה אחר כך אמה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: אסתר דאבע פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34367"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "senderfrumkin",
+   "name": "אלכסנדר סנדר פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1876-06-10",
+   "deathHebrew": "י״ט בסיוון תרל״ו, מוצאי שבת",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ז, קבר 88",
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "israelfrumkin",
+    "aryetzvifrum"
+   ],
+   "bio": "סבה של ציטה דיסקין. על מצבתו הוא מכונה ״הרב החסיד המפורסם רב פעלים״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: אלכסנדר סנדר פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34310"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+    }
+   ]
+  },
+  {
+   "id": "aryetzvifrum",
+   "name": "אריה צבי פרומקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1906-08-14",
+   "deathHebrew": "כ״ג באב תרס״ו",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ד, קבר 6",
+   "parents": [
+    "senderfrumkin"
+   ],
+   "spouses": [
+    "rivkafrumkin"
+   ],
+   "children": [],
+   "bio": "אחיו של ישראל דב. על מצבתו: ״ארי׳ צבי בה״ר החסיד אלכסנדר סנדר מדובראונע״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: אריה צבי פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34253"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5700 — משפחת קזרנובסקי ופרומקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5700"
+    }
+   ]
+  },
+  {
+   "id": "rivkafrumkin",
+   "name": "רבקה פרומקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1907-02-05",
+   "deathHebrew": "כ״א בשבט תרס״ז",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ב׳, שורה כ״ד, קבר 10",
+   "parents": [],
+   "spouses": [
+    "aryetzvifrum"
+   ],
+   "children": [],
+   "bio": "אשתו של אריה צבי, בת ר׳ מנחם מן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: רבקה פרומקין",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34257"
+    }
+   ]
+  },
+  {
+   "id": "israelbak",
+   "name": "ישראל ב״ק",
+   "sex": "m",
+   "living": false,
+   "birth": "1792",
+   "birthHebrew": null,
+   "death": "1874-11-09",
+   "deathHebrew": "ערב ראש חודש כסלו תרל״ה",
+   "married": null,
+   "burial": "הר הזיתים, חסידים, ווהלין ישן, חלקה ג׳, שורה י״ח, קבר 51",
+   "parents": [],
+   "spouses": [
+    "reizelbak"
+   ],
+   "children": [
+    "mindelfrumkin",
+    "pinablum"
+   ],
+   "bio": "סבה של ציטה דיסקין מצד אמה. מדפיס שחידש את הדפוס העברי בצפת ואחר כך בירושלים.",
+   "note": "תדהר רושם שנפטר בא׳ בכסלו. על המצבה כתוב ערב ראש חודש.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 59–60 — ישראל ב״ק",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/59"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: ישראל ב״ק",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=68925"
+    }
+   ]
+  },
+  {
+   "id": "reizelbak",
+   "name": "רייזל ב״ק",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "israelbak"
+   ],
+   "children": [
+    "mindelfrumkin",
+    "pinablum"
+   ],
+   "bio": "אשתו השנייה של ישראל ב״ק ואמה של מינדל. לפי תדהר הייתה יתומה צעירה שעלתה עם משפחתו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 59–60 — ישראל ב״ק",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/59"
+    }
+   ]
+  },
+  {
+   "id": "pinablum",
+   "name": "פינה בלומנפלד לבית ב״ק",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "israelbak",
+    "reizelbak"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה של מינדל, אשת ר׳ יהודה בלומנפלד.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 59–60 — ישראל ב״ק",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/59"
+    }
+   ]
+  },
+  {
+   "id": "mordechaidiskin",
+   "name": "מרדכי דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1839",
+   "birthHebrew": "תקצ״ט",
+   "death": "1914-08-19",
+   "deathHebrew": "כ״ז באב תרע״ד",
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "dinadiskin"
+   ],
+   "children": [
+    "binyamindiskin",
+    "chanasalomon"
+   ],
+   "bio": "אביו של בנימין דיסקין וממייסדי פתח תקווה. גידל ירקות בגרודנה ועלה עם משפחתו ב־1882. כתב את ״ישוב הארץ״ ואת זיכרונותיו, ״מאמר מרדכי״. נפטר בפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439–440 — מרדכי דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ],
+   "images": [
+    {
+     "file": "img/mordechai-diskin-portrait-tidhar.jpg",
+     "caption": "מרדכי דיסקין",
+     "credit": "דוד תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439.",
+     "source": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
+    }
+   ]
+  },
+  {
+   "id": "dinadiskin",
+   "name": "דינה דיסקין לבית הכהן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1923-02-12",
+   "deathHebrew": "כ״ו בשבט תרפ״ג",
+   "married": "1856",
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "mordechaidiskin"
+   ],
+   "children": [
+    "binyamindiskin",
+    "chanasalomon"
+   ],
+   "bio": "אמו של בנימין דיסקין, בת ר׳ בנימין מאיר הכהן. בגרודנה מכרה בחנותה את הירקות שגידל בעלה. נפטרה בפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439–440 — מרדכי דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "chanasalomon",
+   "name": "חנה פרל סלומון לבית דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "mordechaidiskin",
+    "dinadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של בנימין דיסקין, אשת אריה ליב, בנו של יואל משה סלומון.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439–440 — מרדכי דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
+    }
+   ]
+  },
+  {
+   "id": "moshediskinpt",
+   "name": "משה דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של שרה, בנם של בנימין וציטה דיסקין מפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakdiskinpt",
+   "name": "יצחק דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": "1888-02-28",
+   "birthHebrew": "ט״ז באדר תרמ״ח",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של שרה. נולד בירושלים, גדל בפתח תקווה והיה ממייסדי מכבי במושבה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 276 — יצחק דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/276"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "minagoldberg",
+   "name": "מינה גולדברג לבית דיסקין",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותה של שרה, אשת המדפיס דוד גולדברג.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט׳, עמ׳ 3315 — דוד גולדברג",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/9/3315"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "alexdiskinpt",
+   "name": "אלכסנדר דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של שרה, בנם של בנימין וציטה דיסקין מפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "yosefdiskinpt",
+   "name": "יוסף דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של שרה, בנם של בנימין וציטה דיסקין מפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "yaakovdiskinpt",
+   "name": "יעקב דיסקין",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyamindiskin",
+    "tzitadiskin"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיה של שרה, בנם של בנימין וציטה דיסקין מפתח תקווה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 511 — בנימין דיסקין",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/511"
+    }
+   ]
+  },
+  {
+   "id": "yaakovgschechter",
+   "name": "הרב יעקב גדליה שכטר",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": "1914-10-14",
+   "deathHebrew": "כ״ד בתשרי תרע״ה",
+   "married": null,
+   "burial": "הר הזיתים, כולל גליציה, חלקה ב׳, שורה 13, קבר 39",
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "yehudaleibschechter"
+   ],
+   "bio": "סבה של גיטה כספי, בן ר׳ דוד. על מצבתו: ״הרב המקובל בקי בנגלה ובנסתר״.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "מאגר הקברים של הר הזיתים: הרב יעקב גדליה שכטר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50324"
+    },
+    {
+     "title": "מאגר הקברים של הר הזיתים: יהודה לייב שכטר",
+     "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50020"
+    }
+   ]
+  },
+  {
+   "id": "tzvizstern",
+   "name": "צבי (הרש) זלמן שטרן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "rivkastern"
+   ],
+   "children": [
+    "yaakovkstern",
+    "sheinewrona",
+    "moshestern",
+    "aryelstern",
+    "dinaeizen"
+   ],
+   "bio": "סבה של חיה דבורה קוקר, מדלוגושודלה. שמו ושם אשתו רבקה כתובים בדפי העד על ילדיהם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: אריה לייבל שטרן, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/3962673"
+    },
+    {
+     "title": "יד ושם: מרים שיינה ורונה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/1497241"
+    }
+   ]
+  },
+  {
+   "id": "rivkastern",
+   "name": "רבקה שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "tzvizstern"
+   ],
+   "children": [
+    "yaakovkstern",
+    "sheinewrona",
+    "moshestern",
+    "aryelstern",
+    "dinaeizen"
+   ],
+   "bio": "סבתה של חיה דבורה קוקר.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: אריה לייבל שטרן, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/3962673"
+    },
+    {
+     "title": "יד ושם: מרים שיינה ורונה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/1497241"
+    }
+   ]
+  },
+  {
+   "id": "sheinewrona",
+   "name": "שיינה מרים ורונה לבית שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1884",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "tzvizstern",
+    "rivkastern"
+   ],
+   "spouses": [
+    "naftaliwrona"
+   ],
+   "children": [
+    "rachelwrona"
+   ],
+   "bio": "אחותו של יעקב קופל. נולדה בדלוגושודלה וחיה בלומז׳ה. נרצחה בשואה.",
+   "note": "בדף עד אחר שנת הלידה היא 1882.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: מרים שיינה ורונה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/1497241"
+    },
+    {
+     "title": "יד ושם: שיינה מרים ורונה, לומז׳ה",
+     "url": "https://collections.yadvashem.org/he/names/338564"
+    }
+   ]
+  },
+  {
+   "id": "naftaliwrona",
+   "name": "הרש נפתלי ורונה",
+   "sex": "m",
+   "living": false,
+   "birth": "1882",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "sheinewrona"
+   ],
+   "children": [
+    "rachelwrona"
+   ],
+   "bio": "בעלה של שיינה מרים, סוחר מלומז׳ה, בנו של יחזקאל. נרצח בשואה.",
+   "note": "בדף עד אחר שנת הלידה היא 1895.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרש נפתלי ורונה, לומז׳ה",
+     "url": "https://collections.yadvashem.org/he/names/834464"
+    },
+    {
+     "title": "יד ושם: נפתלי ורונה",
+     "url": "https://collections.yadvashem.org/he/names/1977470"
+    }
+   ]
+  },
+  {
+   "id": "rachelwrona",
+   "name": "רחל ורונה",
+   "sex": "f",
+   "living": false,
+   "birth": "1904",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "naftaliwrona",
+    "sheinewrona"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של נפתלי ושיינה מרים, מורה. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: רחל ורונה",
+     "url": "https://collections.yadvashem.org/he/names/1987584"
+    }
+   ]
+  },
+  {
+   "id": "moshestern",
+   "name": "משה שטרן",
+   "sex": "m",
+   "living": false,
+   "birth": "1890",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "tzvizstern",
+    "rivkastern"
+   ],
+   "spouses": [
+    "esterdstern"
+   ],
+   "children": [
+    "shimonstern",
+    "hershzstern",
+    "sarastern",
+    "feigastern"
+   ],
+   "bio": "אחיו של יעקב קופל, סוחר. נרצח בוורשה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: משה שטרן",
+     "url": "https://collections.yadvashem.org/he/names/1655932"
+    }
+   ]
+  },
+  {
+   "id": "esterdstern",
+   "name": "אסתר דינה שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1895",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "moshestern"
+   ],
+   "children": [
+    "shimonstern",
+    "hershzstern",
+    "sarastern",
+    "feigastern"
+   ],
+   "bio": "אשתו של משה שטרן. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: אסתר דינה שטרן, ורשה",
+     "url": "https://collections.yadvashem.org/he/names/500799"
+    }
+   ]
+  },
+  {
+   "id": "shimonstern",
+   "name": "שמעון שטרן",
+   "sex": "m",
+   "living": false,
+   "birth": "1912",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "moshestern",
+    "esterdstern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של משה ואסתר דינה, סוחר. נרצח בשואה.",
+   "note": "בדף עד אחר שנת הלידה היא 1913.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: שמעון שטרן, פלצוביזנה",
+     "url": "https://collections.yadvashem.org/he/names/811496"
+    },
+    {
+     "title": "יד ושם: שמעון שטרן, ורשה",
+     "url": "https://collections.yadvashem.org/he/names/500993"
+    }
+   ]
+  },
+  {
+   "id": "hershzstern",
+   "name": "הרש זלמן שטרן",
+   "sex": "m",
+   "living": false,
+   "birth": "1920",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "moshestern",
+    "esterdstern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של משה ואסתר דינה, נקרא על שם סבו. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרש זלמן שטרן, ורשה",
+     "url": "https://collections.yadvashem.org/he/names/577697"
+    }
+   ]
+  },
+  {
+   "id": "sarastern",
+   "name": "שרה שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1922",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "moshestern",
+    "esterdstern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של משה ואסתר דינה. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: שרה שטרן, ורשה",
+     "url": "https://collections.yadvashem.org/he/names/761007"
+    }
+   ]
+  },
+  {
+   "id": "feigastern",
+   "name": "פייגה שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1934",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "moshestern",
+    "esterdstern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של משה ואסתר דינה. נרצחה בשואה בילדותה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: פייגה שטרן, ורשה",
+     "url": "https://collections.yadvashem.org/he/names/580071"
+    }
+   ]
+  },
+  {
+   "id": "aryelstern",
+   "name": "אריה לייבל שטרן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "tzvizstern",
+    "rivkastern"
+   ],
+   "spouses": [
+    "chawastern"
+   ],
+   "children": [
+    "rachelstern"
+   ],
+   "bio": "אחיו של יעקב קופל. נולד בדלוגושודלה וחי ביאדוב. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: אריה לייבל שטרן, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/3962673"
+    }
+   ]
+  },
+  {
+   "id": "chawastern",
+   "name": "חווה שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1894",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "aryelstern"
+   ],
+   "children": [
+    "rachelstern"
+   ],
+   "bio": "אשתו של אריה לייבל, בת ישראל יצחק. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: חווה שטרן, יאדוב",
+     "url": "https://collections.yadvashem.org/he/names/502099"
+    }
+   ]
+  },
+  {
+   "id": "rachelstern",
+   "name": "רחל שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": "1912",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "aryelstern",
+    "chawastern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של אריה לייבל וחווה. נרצחה בשואה.",
+   "note": "בדף עד אחר נכתב שנולדה ב־1916 בידוובנה.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: רחל שטרן, יאדוב",
+     "url": "https://collections.yadvashem.org/he/names/566715"
+    },
+    {
+     "title": "יד ושם: רחל שטרן, ידוובנה",
+     "url": "https://collections.yadvashem.org/he/names/760844"
+    }
+   ]
+  },
+  {
+   "id": "dinaeizen",
+   "name": "דינה אייזנפלד לבית שטרן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "tzvizstern",
+    "rivkastern"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של יעקב קופל. מסרה ליד ושם דפי עד על אחיה ועל בני משפחותיהם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: משה שטרן",
+     "url": "https://collections.yadvashem.org/he/names/1655932"
+    },
+    {
+     "title": "יד ושם: מרים שיינה ורונה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/1497241"
+    }
+   ]
+  },
+  {
+   "id": "yaakovshech",
+   "name": "יעקב שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "rachelshech"
+   ],
+   "children": [
+    "chavastern",
+    "yeshayahushech",
+    "davidshech",
+    "dovbshech"
+   ],
+   "bio": "סבה של חיה דבורה קוקר מצד אמה. שמו ושם אשתו רחל כתובים בדפי העד על ילדיהם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דב בעריש שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/13986990"
+    },
+    {
+     "title": "יד ושם: דוד שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/498928"
+    }
+   ]
+  },
+  {
+   "id": "rachelshech",
+   "name": "רחל שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yaakovshech"
+   ],
+   "children": [
+    "chavastern",
+    "yeshayahushech",
+    "davidshech",
+    "dovbshech"
+   ],
+   "bio": "סבתה של חיה דבורה קוקר מצד אמה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דב בעריש שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/13986990"
+    },
+    {
+     "title": "יד ושם: דוד שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/498928"
+    }
+   ]
+  },
+  {
+   "id": "yeshayahushech",
+   "name": "ישעיהו שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1875",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovshech",
+    "rachelshech"
+   ],
+   "spouses": [
+    "saragshech"
+   ],
+   "children": [
+    "binyaminshech",
+    "chanaszaf",
+    "hersh08shech",
+    "esterrshech"
+   ],
+   "bio": "אחיה של חווה שטרן. נולד בלודז׳ וחי בדלוגושודלה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: ישעיהו שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/1368982"
+    },
+    {
+     "title": "יד ושם: ישעיהו (שייע) שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/3942455"
+    }
+   ]
+  },
+  {
+   "id": "saragshech",
+   "name": "שרה גיטל שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yeshayahushech"
+   ],
+   "children": [
+    "binyaminshech",
+    "chanaszaf",
+    "hersh08shech",
+    "esterrshech"
+   ],
+   "bio": "אשתו של ישעיהו.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: בנימין שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/528749"
+    },
+    {
+     "title": "יד ושם: הרש שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/485315"
+    }
+   ]
+  },
+  {
+   "id": "binyaminshech",
+   "name": "בנימין שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yeshayahushech",
+    "saragshech"
+   ],
+   "spouses": [
+    "reizlshech"
+   ],
+   "children": [
+    "hersh22shech",
+    "chaimshech",
+    "gitelshech"
+   ],
+   "bio": "בנם של ישעיהו ושרה גיטל, ספר. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: בנימין שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/528749"
+    },
+    {
+     "title": "יד ושם: בנימין שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/3930573"
+    }
+   ]
+  },
+  {
+   "id": "reizlshech",
+   "name": "רייזל (שושנה) שצ׳יחה לבית גולדברג",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "binyaminshech"
+   ],
+   "children": [
+    "hersh22shech",
+    "chaimshech",
+    "gitelshech"
+   ],
+   "bio": "אשתו של בנימין. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: בנימין שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/528749"
+    },
+    {
+     "title": "יד ושם: שושנה רייזל שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/3931727"
+    }
+   ]
+  },
+  {
+   "id": "hersh22shech",
+   "name": "הרש שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1922",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyaminshech",
+    "reizlshech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בנימין ורייזל. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרש שצ׳יחה, יליד 1922",
+     "url": "https://collections.yadvashem.org/he/names/1996519"
+    }
+   ]
+  },
+  {
+   "id": "chaimshech",
+   "name": "חיים שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1925",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyaminshech",
+    "reizlshech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של בנימין ורייזל. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: חיים שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/531266"
+    }
+   ]
+  },
+  {
+   "id": "gitelshech",
+   "name": "גיטל שרה שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "binyaminshech",
+    "reizlshech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של בנימין ורייזל. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: גיטל שרה שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/564411"
+    }
+   ]
+  },
+  {
+   "id": "chanaszaf",
+   "name": "חנה שפרנוביץ לבית שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": "1898",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yeshayahushech",
+    "saragshech"
+   ],
+   "spouses": [
+    "fiszelszaf"
+   ],
+   "children": [
+    "yitzhakszaf",
+    "gitelszaf"
+   ],
+   "bio": "בתו של ישעיהו. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: חנה שפרנוביץ",
+     "url": "https://collections.yadvashem.org/he/names/3941356"
+    },
+    {
+     "title": "יד ושם: חנה שפרנוביץ, ילידת 1898",
+     "url": "https://collections.yadvashem.org/he/names/497554"
+    }
+   ]
+  },
+  {
+   "id": "fiszelszaf",
+   "name": "פישל שפרנוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1895",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chanaszaf"
+   ],
+   "children": [
+    "yitzhakszaf",
+    "gitelszaf"
+   ],
+   "bio": "בעלה של חנה לבית שצ׳יחה, סוחר. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: פישל שפרנוביץ, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/484002"
+    }
+   ]
+  },
+  {
+   "id": "yitzhakszaf",
+   "name": "יצחק שפרנוביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1925",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "fiszelszaf",
+    "chanaszaf"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של פישל וחנה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: יצחק שפרנוביץ",
+     "url": "https://collections.yadvashem.org/he/names/1648091"
+    }
+   ]
+  },
+  {
+   "id": "gitelszaf",
+   "name": "גיטל שרה שפרנוביץ",
+   "sex": "f",
+   "living": false,
+   "birth": "1930",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "fiszelszaf",
+    "chanaszaf"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של פישל וחנה. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: גיטל שרה שפרנוביץ",
+     "url": "https://collections.yadvashem.org/he/names/483561"
+    }
+   ]
+  },
+  {
+   "id": "hersh08shech",
+   "name": "הרש שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1908",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yeshayahushech",
+    "saragshech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של ישעיהו ושרה גיטל. היה נשוי. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: הרש שצ׳יחה, דלוגושודלה",
+     "url": "https://collections.yadvashem.org/he/names/485315"
+    }
+   ]
+  },
+  {
+   "id": "esterrshech",
+   "name": "אסתר רחל לבית שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yeshayahushech",
+    "saragshech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתו של ישעיהו. הייתה נשואה, ושם בעלה לא נרשם. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: אסתר רחל לבית שצ׳יחה",
+     "url": "https://collections.yadvashem.org/he/names/3943629"
+    }
+   ]
+  },
+  {
+   "id": "davidshech",
+   "name": "דוד (דובצ׳ה) שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1882",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovshech",
+    "rachelshech"
+   ],
+   "spouses": [
+    "feigershech"
+   ],
+   "children": [
+    "israelyshech",
+    "yaakov10shech",
+    "chayashech"
+   ],
+   "bio": "אחיה של חווה שטרן. נולד בלודז׳ וחי בלומז׳ה ובביאליסטוק. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דוד שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/498928"
+    },
+    {
+     "title": "יד ושם: דוד (דובצ׳ה) שצ׳יחה, לומז׳ה",
+     "url": "https://collections.yadvashem.org/he/names/13988350"
+    }
+   ]
+  },
+  {
+   "id": "feigershech",
+   "name": "פייגה רחל שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "davidshech"
+   ],
+   "children": [
+    "israelyshech",
+    "yaakov10shech",
+    "chayashech"
+   ],
+   "bio": "אשתו של דוד.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דוד שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/498928"
+    },
+    {
+     "title": "יד ושם: ישראל יצחק שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/564399"
+    }
+   ]
+  },
+  {
+   "id": "israelyshech",
+   "name": "ישראל יצחק שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1908",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "davidshech",
+    "feigershech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של דוד ופייגה רחל. נולד בלומז׳ה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: ישראל יצחק שצ׳יחה, ביאליסטוק",
+     "url": "https://collections.yadvashem.org/he/names/564399"
+    }
+   ]
+  },
+  {
+   "id": "yaakov10shech",
+   "name": "יעקב שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": "1910",
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "davidshech",
+    "feigershech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של דוד ופייגה רחל. נולד בלומז׳ה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: יעקב שצ׳יחה, יליד 1910",
+     "url": "https://collections.yadvashem.org/he/names/531825"
+    }
+   ]
+  },
+  {
+   "id": "chayashech",
+   "name": "חיה שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "davidshech",
+    "feigershech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתו של דוד. נרצחה בשואה בנעוריה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: חיה שצ׳יחה, לומז׳ה",
+     "url": "https://collections.yadvashem.org/he/names/13988370"
+    }
+   ]
+  },
+  {
+   "id": "dovbshech",
+   "name": "דב בעריש שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovshech",
+    "rachelshech"
+   ],
+   "spouses": [
+    "mashashech"
+   ],
+   "children": [
+    "yaakovlshech",
+    "israellshech",
+    "dvoralshech"
+   ],
+   "bio": "אחיה של חווה שטרן. חי בלודז׳ ונרצח שם.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דב בעריש שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/13986990"
+    }
+   ]
+  },
+  {
+   "id": "mashashech",
+   "name": "מאשה שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "dovbshech"
+   ],
+   "children": [
+    "yaakovlshech",
+    "israellshech",
+    "dvoralshech"
+   ],
+   "bio": "אשתו של דב בעריש.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: ישראל שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/564394"
+    }
+   ]
+  },
+  {
+   "id": "yaakovlshech",
+   "name": "יעקב שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "dovbshech",
+    "mashashech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של דב בעריש ומאשה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: יעקב שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/564387"
+    }
+   ]
+  },
+  {
+   "id": "israellshech",
+   "name": "ישראל שצ׳יחה",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "dovbshech",
+    "mashashech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בנם של דב בעריש ומאשה. נרצח בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: ישראל שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/564394"
+    }
+   ]
+  },
+  {
+   "id": "dvoralshech",
+   "name": "דבורה שצ׳יחה",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "dovbshech",
+    "mashashech"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "בתם של דב בעריש ומאשה. נרצחה בשואה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "יד ושם: דבורה שצ׳יחה, לודז׳",
+     "url": "https://collections.yadvashem.org/he/names/524225"
+    }
+   ]
+  },
+  {
+   "id": "nachumshk",
+   "name": "ר׳ נחום הכהן שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "yaakovshkavitz"
+   ],
+   "bio": "אביו של יעקב. המשפחה מתייחסת על הש״ך, ר׳ שבתי כהן.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    }
+   ]
+  },
+  {
+   "id": "tzvilevi",
+   "name": "ר׳ צבי הלוי לוי",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "rachelshkavitz"
+   ],
+   "bio": "אביה של רחל שכביץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1522 — מרדכי שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1522"
+    }
+   ]
+  },
+  {
+   "id": "shoshanashk",
+   "name": "שושנה שכביץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovshkavitz",
+    "rachelshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחותו של משה, בתם של יעקב ורחל.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    }
+   ]
+  },
+  {
+   "id": "mordechaishkav",
+   "name": "מרדכי שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1878-03-20",
+   "birthHebrew": "ט״ו באדר תרל״ח",
+   "death": "1944-10-02",
+   "deathHebrew": "ט״ו בתשרי תש״ה",
+   "married": null,
+   "burial": "גדרה",
+   "parents": [
+    "yaakovshkavitz",
+    "rachelshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיו הבכור של משה. נולד בחרקוב, עלה עם אביו לגדרה ב־1893 והיה מוכתר המושבה. אשתו צפורה, בת יהודה לב רמברג.",
+   "note": "תרל״ח הייתה שנה מעוברת ותדהר אינו מציין איזה אדר. אם נולד באדר א׳, התאריך הוא 18 בפברואר 1878.",
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1522 — מרדכי שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1522"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    }
+   ]
+  },
+  {
+   "id": "chaimshk",
+   "name": "חיים עובדיה שכביץ",
+   "sex": "m",
+   "living": false,
+   "birth": "1888-07-19",
+   "birthHebrew": "י״א באב תרמ״ח",
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [
+    "yaakovshkavitz",
+    "rachelshkavitz"
+   ],
+   "spouses": [],
+   "children": [],
+   "bio": "אחיו הצעיר של משה. נולד ברומני שבפלך פולטבה, עלה עם המשפחה לגדרה ב־1896 וניהל סניף בנק ברחובות.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 760 — חיים עובדיה שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/2/760"
+    },
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 388–389 — יעקב הכהן שכביץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/388"
+    }
+   ]
+  },
+  {
+   "id": "chaimperetz",
+   "name": "חיים פרץ",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "loniaperetz"
+   ],
+   "children": [
+    "mosheperetz"
+   ],
+   "bio": "אביו של משה פרץ, מירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ]
+  },
+  {
+   "id": "loniaperetz",
+   "name": "לוניה פרץ",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "chaimperetz"
+   ],
+   "children": [
+    "mosheperetz"
+   ],
+   "bio": "אמו של משה פרץ, מירושלים.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ]
+  },
+  {
+   "id": "shmuelbaruch",
+   "name": "שמואל ברוך",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [],
+   "children": [
+    "zehavaperetz"
+   ],
+   "bio": "אביה של זהבה פרץ.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 380 — משה פרץ",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/1/380"
+    }
+   ]
+  },
+  {
+   "id": "yehoshuacohenby",
+   "name": "יהושע כהן",
+   "sex": "m",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "rizacohen"
+   ],
+   "children": [
+    "menachemcohenrl"
+   ],
+   "bio": "אביו של מנחם. עלה עם משפחתו מביחוב ב־1891 והתיישב בגדרה.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
+  },
+  {
+   "id": "rizacohen",
+   "name": "ריזע (שושנה) כהן",
+   "sex": "f",
+   "living": false,
+   "birth": null,
+   "birthHebrew": null,
+   "death": null,
+   "deathHebrew": null,
+   "married": null,
+   "burial": null,
+   "parents": [],
+   "spouses": [
+    "yehoshuacohenby"
+   ],
+   "children": [
+    "menachemcohenrl"
+   ],
+   "bio": "אמו של מנחם. עלתה עם משפחתה ב־1891.",
+   "note": null,
+   "unprovenGuess": null,
+   "stories": [],
+   "sources": [
+    {
+     "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ו׳, עמ׳ 2677 — מנחם כהן",
+     "url": "https://www.tidhar.tourolib.org/tidhar/view/6/2677"
+    }
+   ]
   }
  ],
  "stories": [
@@ -14477,6 +19088,354 @@
   {
    "title": "Jewish Publication Society / ביוגרפיה של הרב פיליפ גודמן",
    "url": null
+  },
+  {
+   "title": "ספר משפחת שבדרון",
+   "url": "http://www.segal.co.il/SHVADRON.pdf"
+  },
+  {
+   "title": "אהל שם לדורות משפחות שבדרון, מהדורה מורחבת",
+   "url": "http://www.segal.co.il/shvadron2.pdf"
+  },
+  {
+   "title": "ענף משפחת סגל מאת שיר סגל, עדכון מ־2019",
+   "url": "http://www.segal.co.il/segal%20family%20tree.pdf"
+  },
+  {
+   "title": "אתר משפחת סגל, יצחק סגל",
+   "url": "http://www.segal.co.il/itzhak%20segal/ythak_segal.htm"
+  },
+  {
+   "title": "אתר משפחת סגל, בני המשפחה",
+   "url": "http://www.segal.co.il/family.htm"
+  },
+  {
+   "title": "ויקיפדיה, שלום מרדכי הכהן שבדרון (המהרש״ם)",
+   "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%94%D7%9B%D7%94%D7%9F_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+  },
+  {
+   "title": "ויקיפדיה, שלום שבדרון",
+   "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%95%D7%9D_%D7%A9%D7%91%D7%93%D7%A8%D7%95%D7%9F"
+  },
+  {
+   "title": "ויקיפדיה, גד פרומקין",
+   "url": "https://he.wikipedia.org/wiki/%D7%92%D7%93_%D7%A4%D7%A8%D7%95%D7%9E%D7%A7%D7%99%D7%9F"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: ר׳ חיים הכהן שבדרון, עם פרטי קבורת אביו ר׳ יצחק",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=72083"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 507 — בצלאל אברהם קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/507"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1200–1201 — אליעזר ליפמן קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1200"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 560–561 — מנחם מנדל מקמיניץ (בוים)",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/560"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5414–5416 — מרדכי אהרן קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5414"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5391 — חיים (שארל) קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5391"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5657 — דוד קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5657"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5452 — יעקב מנחם קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5452"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ז, עמ׳ 5236 — יוסף מנשה קמיניץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/17/5236"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1154 — אפרים כהן־רייס",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1154"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 489–491 — ישראל דב פרומקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/489"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5489 — השלמה לערך ישראל דב פרומקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5489"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 59–60 — ישראל ב״ק",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/59"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ט, עמ׳ 5700 — משפחת קזרנובסקי ופרומקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/19/5700"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך י״ח, עמ׳ 5399 — יצחק פרומקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/18/5399"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: ישראל דובער פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34238"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: ישראל ב״ק",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=68925"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: אלכסנדר סנדר פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34310"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: אריה צבי פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34253"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: רבקה פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34257"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: בילה פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34368"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: אסתר דאבע פרומקין",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=34367"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 439–440 — מרדכי דיסקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/439"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך א׳, עמ׳ 276 — יצחק דיסקין",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/1/276"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ט׳, עמ׳ 3315 — דוד גולדברג",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/9/3315"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: יהודה לייב שכטר",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50020"
+  },
+  {
+   "title": "מאגר הקברים של הר הזיתים: הרב יעקב גדליה שכטר",
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=50324"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ג׳, עמ׳ 1522 — מרדכי שכביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1522"
+  },
+  {
+   "title": "תדהר, אנציקלופדיה לחלוצי הישוב ובוניו, כרך ב׳, עמ׳ 760 — חיים עובדיה שכביץ",
+   "url": "https://www.tidhar.tourolib.org/tidhar/view/2/760"
+  },
+  {
+   "title": "יד ושם: חנצה פלדמן, דרגומירשט",
+   "url": "https://collections.yadvashem.org/he/names/11661677"
+  },
+  {
+   "title": "יד ושם: הרב משה ישראל פלדמן, דרגומירשט",
+   "url": "https://collections.yadvashem.org/he/names/9567565"
+  },
+  {
+   "title": "יד ושם: הרב משה ישראל פלדמן, בעלה של חנצה לבית שבדרון",
+   "url": "https://collections.yadvashem.org/he/names/12841517"
+  },
+  {
+   "title": "יד ושם: הרב חיים פלדמן",
+   "url": "https://collections.yadvashem.org/he/names/1627399"
+  },
+  {
+   "title": "יד ושם: חיים פלדמן, סיגט",
+   "url": "https://collections.yadvashem.org/he/names/774192"
+  },
+  {
+   "title": "יד ושם: יענטא שטרולי",
+   "url": "https://collections.yadvashem.org/he/names/14410311"
+  },
+  {
+   "title": "יד ושם: שיינדל לאה לבית פלדמן",
+   "url": "https://collections.yadvashem.org/he/names/1643169"
+  },
+  {
+   "title": "יד ושם: יצחק חיים פרידלנדר",
+   "url": "https://collections.yadvashem.org/he/names/8676335"
+  },
+  {
+   "title": "יד ושם: חנצה פרידלנדר",
+   "url": "https://collections.yadvashem.org/he/names/8676336"
+  },
+  {
+   "title": "יד ושם: גודל שבדרון, צ׳ורטקוב",
+   "url": "https://collections.yadvashem.org/he/names/7123473"
+  },
+  {
+   "title": "יד ושם: אריה לייבל שטרן, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/3962673"
+  },
+  {
+   "title": "יד ושם: מרים שיינה ורונה, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/1497241"
+  },
+  {
+   "title": "יד ושם: שיינה מרים ורונה, לומז׳ה",
+   "url": "https://collections.yadvashem.org/he/names/338564"
+  },
+  {
+   "title": "יד ושם: הרש נפתלי ורונה, לומז׳ה",
+   "url": "https://collections.yadvashem.org/he/names/834464"
+  },
+  {
+   "title": "יד ושם: נפתלי ורונה",
+   "url": "https://collections.yadvashem.org/he/names/1977470"
+  },
+  {
+   "title": "יד ושם: רחל ורונה",
+   "url": "https://collections.yadvashem.org/he/names/1987584"
+  },
+  {
+   "title": "יד ושם: משה שטרן",
+   "url": "https://collections.yadvashem.org/he/names/1655932"
+  },
+  {
+   "title": "יד ושם: אסתר דינה שטרן, ורשה",
+   "url": "https://collections.yadvashem.org/he/names/500799"
+  },
+  {
+   "title": "יד ושם: שמעון שטרן, פלצוביזנה",
+   "url": "https://collections.yadvashem.org/he/names/811496"
+  },
+  {
+   "title": "יד ושם: שמעון שטרן, ורשה",
+   "url": "https://collections.yadvashem.org/he/names/500993"
+  },
+  {
+   "title": "יד ושם: הרש זלמן שטרן, ורשה",
+   "url": "https://collections.yadvashem.org/he/names/577697"
+  },
+  {
+   "title": "יד ושם: שרה שטרן, ורשה",
+   "url": "https://collections.yadvashem.org/he/names/761007"
+  },
+  {
+   "title": "יד ושם: פייגה שטרן, ורשה",
+   "url": "https://collections.yadvashem.org/he/names/580071"
+  },
+  {
+   "title": "יד ושם: חווה שטרן, יאדוב",
+   "url": "https://collections.yadvashem.org/he/names/502099"
+  },
+  {
+   "title": "יד ושם: רחל שטרן, יאדוב",
+   "url": "https://collections.yadvashem.org/he/names/566715"
+  },
+  {
+   "title": "יד ושם: רחל שטרן, ידוובנה",
+   "url": "https://collections.yadvashem.org/he/names/760844"
+  },
+  {
+   "title": "יד ושם: דב בעריש שצ׳יחה, לודז׳",
+   "url": "https://collections.yadvashem.org/he/names/13986990"
+  },
+  {
+   "title": "יד ושם: דוד שצ׳יחה, ביאליסטוק",
+   "url": "https://collections.yadvashem.org/he/names/498928"
+  },
+  {
+   "title": "יד ושם: ישעיהו שצ׳יחה, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/1368982"
+  },
+  {
+   "title": "יד ושם: ישעיהו (שייע) שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/3942455"
+  },
+  {
+   "title": "יד ושם: בנימין שצ׳יחה, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/528749"
+  },
+  {
+   "title": "יד ושם: הרש שצ׳יחה, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/485315"
+  },
+  {
+   "title": "יד ושם: בנימין שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/3930573"
+  },
+  {
+   "title": "יד ושם: שושנה רייזל שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/3931727"
+  },
+  {
+   "title": "יד ושם: הרש שצ׳יחה, יליד 1922",
+   "url": "https://collections.yadvashem.org/he/names/1996519"
+  },
+  {
+   "title": "יד ושם: חיים שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/531266"
+  },
+  {
+   "title": "יד ושם: גיטל שרה שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/564411"
+  },
+  {
+   "title": "יד ושם: חנה שפרנוביץ",
+   "url": "https://collections.yadvashem.org/he/names/3941356"
+  },
+  {
+   "title": "יד ושם: חנה שפרנוביץ, ילידת 1898",
+   "url": "https://collections.yadvashem.org/he/names/497554"
+  },
+  {
+   "title": "יד ושם: פישל שפרנוביץ, דלוגושודלה",
+   "url": "https://collections.yadvashem.org/he/names/484002"
+  },
+  {
+   "title": "יד ושם: יצחק שפרנוביץ",
+   "url": "https://collections.yadvashem.org/he/names/1648091"
+  },
+  {
+   "title": "יד ושם: גיטל שרה שפרנוביץ",
+   "url": "https://collections.yadvashem.org/he/names/483561"
+  },
+  {
+   "title": "יד ושם: אסתר רחל לבית שצ׳יחה",
+   "url": "https://collections.yadvashem.org/he/names/3943629"
+  },
+  {
+   "title": "יד ושם: דוד (דובצ׳ה) שצ׳יחה, לומז׳ה",
+   "url": "https://collections.yadvashem.org/he/names/13988350"
+  },
+  {
+   "title": "יד ושם: ישראל יצחק שצ׳יחה, ביאליסטוק",
+   "url": "https://collections.yadvashem.org/he/names/564399"
+  },
+  {
+   "title": "יד ושם: יעקב שצ׳יחה, יליד 1910",
+   "url": "https://collections.yadvashem.org/he/names/531825"
+  },
+  {
+   "title": "יד ושם: חיה שצ׳יחה, לומז׳ה",
+   "url": "https://collections.yadvashem.org/he/names/13988370"
+  },
+  {
+   "title": "יד ושם: ישראל שצ׳יחה, לודז׳",
+   "url": "https://collections.yadvashem.org/he/names/564394"
+  },
+  {
+   "title": "יד ושם: יעקב שצ׳יחה, לודז׳",
+   "url": "https://collections.yadvashem.org/he/names/564387"
+  },
+  {
+   "title": "יד ושם: דבורה שצ׳יחה, לודז׳",
+   "url": "https://collections.yadvashem.org/he/names/524225"
   }
  ]
 }

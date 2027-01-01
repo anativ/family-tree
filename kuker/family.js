@@ -166,7 +166,9 @@
       for (const id of ready()) {
         const pair = [id, ...data[id].spouses.filter(placed)];
         const kids = data[id].children.filter(key => !placed(key));
-        added += settle(side(kids, people[id].r + 1, new Set()), pair.reduce((sum, key) => sum + people[key].x, 0) / pair.length);
+        const middle = pair.reduce((sum, key) => sum + people[key].x, 0) / pair.length;
+        // Each child's household takes its own closest spot; one long row would only fit far away.
+        for (const key of kids) if (!placed(key)) added += settle(side([key], people[id].r + 1, new Set()), middle);
       }
       if (!added) break;
     }
@@ -236,7 +238,7 @@
   FamilyTree({people,families,stories,sources:SRC,open:OPEN.map(([title,value])=>[title,text(value)])},{
     first:'israel', file, filename:'kuker-family-tree.json', storyMarks:true,
     branches:[['avz','אברהם צבי ורחל'],['israel','ישראל קוקר'],['shlomo','שלמה קוקר'],['shimon','שמעון חיים קוקר'],
-      ['hd','חיים דן קוקר'],['simdisk','דיסקין ויאניווער'],['vitaseg','משפחת סגל'],['azn','נתיב'],['hedvar','רמון'],['gadi','נוה'],['ora','רואה'],['bilha','בן־דוד'],['shulamit','שלייפר'],['esthermich','מיכלין'],['michelhakohen','משפחת מיכל הכהן'],['mordechaicaspi','כספי']],
+      ['hd','חיים דן קוקר'],['simdisk','דיסקין ויאניווער'],['vitaseg','משפחת סגל'],['azn','נתיב'],['hedvar','רמון'],['gadi','נוה'],['ora','רואה'],['bilha','בן־דוד'],['shulamit','שלייפר'],['esthermich','מיכלין'],['michelhakohen','משפחת מיכל הכהן'],['mordechaicaspi','כספי'],['yitzhakshv','שבדרון'],['lipmankamin','קמיניץ'],['israelfrumkin','פרומקין'],['yaakovkstern','שטרן ושצ׳יחה']],
     links:[['stories','סיפורים','book'],['open-questions','שאלות פתוחות','layers'],['sources','מקורות','link']],
     key:'<div><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg>סיפור משפחתי</div>',
     searchHint:id=>people[id].y || (data[id].parents.length?'הורה: '+people[data[id].parents[0]].n:'')

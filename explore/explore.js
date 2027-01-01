@@ -44,7 +44,7 @@ function face(p, size) {
 // הקשר אל מי שבחר ״זה אני״
 const toMe = p => { if (!me || p.id === me) return p.id === me ? 'זה המקום שלכם' : ''; const k = kin(me, p.id); return k?.term ? k.term + ' שלכם' : ''; };
 // סב רחוק או צאצא רחוק: כמה דורות מפרידים
-const far = k => !k?.term || Math.min(k.u, k.d) || Math.max(k.u, k.d) < 4 ? '' : `, ${Math.max(k.u, k.d)} דורות ${k.u ? 'אחורה' : 'קדימה'}`;
+const far = k => !k?.term || k.u == null || Math.min(k.u, k.d) || Math.max(k.u, k.d) < 4 ? '' : `, ${Math.max(k.u, k.d)} דורות ${k.u ? 'אחורה' : 'קדימה'}`;
 const fate = p => p.holocaust ? he(p, 'נספה בשואה', 'נספתה בשואה') : '';
 const lifeLine = p => fate(p) || p.life;
 
