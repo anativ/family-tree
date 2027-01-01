@@ -1789,6 +1789,10 @@
             {
               "title": "שני ענפים בירושלים",
               "url": "../jerusalem/"
+            },
+            {
+              "title": "האם אברהם צבי החייט מדיליטין היה בן משפחת קוקר?",
+              "url": "../findings/index.html#jerusalem-tailor"
             }
           ],
           "status": "open"
@@ -1877,6 +1881,10 @@
             {
               "title": "שני ענפים בירושלים",
               "url": "../jerusalem/"
+            },
+            {
+              "title": "יעקב בן השש בבית אברהם ש״ץ בשנת 1855",
+              "url": "../findings/index.html#jerusalem-yaakov"
             }
           ],
           "status": "open"
@@ -1901,6 +1909,63 @@
             {
               "title": "שני ענפים בירושלים",
               "url": "../jerusalem/"
+            },
+            {
+              "title": "חזן בשם אברהם מיאנוב ברשימת בתי הכנסת משנת 1866",
+              "url": "../findings/index.html#jerusalem-cantor"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "diskin-simcha-1875",
+          "question": "האם שמחה שנרשם עם ביילא ב־1875 הוא שמחה שלמה יאניווער?",
+          "context": "יש לבדוק את שמות בני הבית מול רישומי נישואין ולידות. במפקד 1866 נרשמה רוידא דינה, ושנת העלייה שונה.",
+          "people": [
+            {
+              "id": "simdisk",
+              "name": "שמחה שלמה יאניווער דיסקין",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "האם שמחה הגלף ושמחה הגבאי הם אותו אדם?",
+              "url": "../findings/index.html#jerusalem-simcha"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 4260, שורה 22 (PDF)",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980025.pdf"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "diskin-moshe-1875",
+          "question": "האם משה הכורך מ־1855 ומשה המלמד מ־1875 הם משה יהושע דיסקין?",
+          "context": "בשתי הרשומות שם האישה חיה שרה. שנת העלייה שונה בכל מקור. שמות הילדים עשויים להכריע את הזיהוי.",
+          "people": [
+            {
+              "id": "mosdisk",
+              "name": "משה יהושע יאניווער דיסקין",
+              "tree": "kuker"
+            },
+            {
+              "id": "chayasara",
+              "name": "חיה שרה דיסקין יאנובר",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "משה וחיה שרה מיאנוב במפקדי 1855 ו־1875",
+              "url": "../findings/index.html#jerusalem-moshe"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 4231, שורה 23 (PDF)",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980024.pdf"
             }
           ],
           "status": "open"
@@ -1988,6 +2053,30 @@
           ],
           "sources": [],
           "status": "open"
+        },
+        {
+          "id": "caspi-death-1947",
+          "question": "מהו יום פטירתו של מרדכי כספי באלול תש״ז?",
+          "context": "על המצבה כתוב ז׳ באלול. בכרטיס הקבר נכתב ו׳ באלול וסמילנסקי מזכיר גם ה׳ באלול. דרושה תעודת פטירה.",
+          "people": [
+            {
+              "id": "mordechaicaspi",
+              "name": "מרדכי כספי (זילברמן)",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "תאריך פטירתו של מרדכי כספי במצבה ובמקורות הכתובים",
+              "url": "../findings/index.html#jerusalem-kaspi-date"
+            },
+            {
+              "title": "GraveZ, מצבת מרדכי כספי, הר הזיתים",
+              "url": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F"
+            }
+          ],
+          "status": "open"
         }
       ]
     },
@@ -2046,6 +2135,54 @@
             }
           ],
           "sources": [],
+          "status": "open"
+        },
+        {
+          "id": "cohen-printer-birth",
+          "question": "מתי והיכן נולד המדפיס מיכל הכהן?",
+          "context": "תדהר מציין את שנת 1834 ואת יאסווין. הגילים במפקדי 1855 ו־1875 אינם תואמים לשנה זו, ובמפקד המאוחר מופיעה קידאן.",
+          "people": [
+            {
+              "id": "michelhakohen",
+              "name": "יצחק אליהו מיכל הכהן",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "משפחת המדפיס מיכל הכהן בשני מפקדים",
+              "url": "../findings/index.html#jerusalem-cohen"
+            },
+            {
+              "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 3706, שורה 21 (PDF)",
+              "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+            }
+          ],
+          "status": "open"
+        },
+        {
+          "id": "cohen-doctor-birth",
+          "question": "באיזו שנה נולד ד״ר אליהו אליעזר שאול כהן?",
+          "context": "תדהר מציין באותו משפט את תרכ״ד ואת 1862. תרכ״ד חלה בשנים 1863–1864. רישום לידה או מסמך לימודים עשוי לפתור את הסתירה.",
+          "people": [
+            {
+              "id": "eliascohen",
+              "name": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+              "tree": "kuker"
+            }
+          ],
+          "images": [],
+          "sources": [
+            {
+              "title": "הבן הרביעי של מיכל וליבה והסתירה בשנת לידתו",
+              "url": "../findings/index.html#jerusalem-doctor"
+            },
+            {
+              "title": "דוד תדהר, כרך 11 עמ׳ 3777",
+              "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3777"
+            }
+          ],
           "status": "open"
         }
       ]

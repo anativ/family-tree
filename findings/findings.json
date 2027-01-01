@@ -2,6 +2,739 @@
   "timezone": "Asia/Jerusalem",
   "findings": [
     {
+      "id": "jerusalem-diskin",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "שני קברים סמוכים והקשר בין קוקר לכספי",
+      "description": "חיים דן קוקר ומרדכי כספי היו בני דודים מדרגה שנייה. אמו של חיים דן, חנה בריינה, הייתה בתו של שמחה שלמה. אמו של מרדכי, נחמה רבקה, הייתה בתו של משה יהושע. שני האחים קבורים בהר הזיתים בגוש חדש, חלקה ג׳, שורה י״ד, בקברים 42 ו־43.",
+      "source": {
+        "title": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+      },
+      "foundHow": {
+        "text": "השווינו את שמות האבות ואת שנות העלייה על שתי המצבות. מצבת חנה בריינה והערך על מרדכי אצל תדהר קושרים את הבנות לאבותיהן.",
+        "quote": "ר׳ שמחה שלמה ב״ר אברהם יאניווער בא לארץ בשנת תרי״ג",
+        "note": "גם על מצבת משה יהושע נזכרים אביו אברהם ושנת תרי״ג. את השם חנה בריינה קראנו על מצבתה. ב־Geni מופיע השם חיה בריינה."
+      },
+      "related": [
+        {
+          "label": "תרשים הקרבה, התצלומים וכל 22 הכרטיסים",
+          "url": "../jerusalem/"
+        },
+        {
+          "label": "מסלול הקרבה בעץ המאוחד",
+          "url": "../explore/#kuker/hd~kuker/mordechaicaspi"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: בריינה קוקר",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35956"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 472",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+        },
+        {
+          "label": "ר׳ אברהם שמואל דיסקין־ינובר (ש״ץ)",
+          "url": "../bromberg-halpin/index.html#kavs"
+        },
+        {
+          "label": "שמחה שלמה דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kssd"
+        },
+        {
+          "label": "משה יהושע דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kmyd"
+        },
+        {
+          "label": "חנה בריינה קוקר לבית דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kbrk"
+        },
+        {
+          "label": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+          "url": "../bromberg-halpin/index.html#knrz"
+        },
+        {
+          "label": "חיים דן קוקר",
+          "url": "../kuker/index.html#hd"
+        },
+        {
+          "label": "מרדכי כספי (זילברמן)",
+          "url": "../bromberg-halpin/index.html#kmrc"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "קוקר",
+        "כספי",
+        "דיסקין",
+        "יאנובר",
+        "מצבות"
+      ]
+    },
+    {
+      "id": "jerusalem-kaspi",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "מרדכי ורבקה כספי וחמשת ילדיהם",
+      "description": "מרדכי היה בנם של אברהם חיים זילברמן ונחמה רבקה לבית יאנובר. בתרע״א נשא את רבקה בת ישראל כהן. תדהר מונה את שני בניהם ואת שלוש בנותיהם.",
+      "image": {
+        "file": "../bromberg-halpin/img/mordechai-kaspi.jpg",
+        "alt": "מרדכי כספי בשנות העשרים של המאה ה־20",
+        "caption": "מרדכי כספי בשנות העשרים של המאה ה־20 · הארכיון הציוני, עיבוד תמר הירדני · רישיון ייחוס"
+      },
+      "source": {
+        "title": "דוד תדהר, כרך 1 עמ׳ 473",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/1/473"
+      },
+      "foundHow": {
+        "text": "קראנו את המשך הערך על מרדכי בעמוד הבא. השווינו את שמות הוריו ואת מספר הילדים לתיאור של דוד סמילנסקי.",
+        "quote": "יגאל, מיכאל (עו״ד), חיה, אראלה, דליה",
+        "note": "בעמוד 472 מזהה תדהר את אמו של מרדכי כבתו של משה יהושע יאנובר (דיסקין)."
+      },
+      "related": [
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 472",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+        },
+        {
+          "label": "דוד סמילנסקי, מרדכי כספי, פרויקט בן־יהודה",
+          "url": "https://benyehuda.org/read/44176"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: רבקה כספי",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32214"
+        },
+        {
+          "label": "מקור התצלום ופרטי הייחוס",
+          "url": "https://he.wikipedia.org/wiki/קובץ:Mordechai_Kaspi.jpg"
+        },
+        {
+          "label": "אברהם חיים זילברמן (כספי)",
+          "url": "../bromberg-halpin/index.html#kacz"
+        },
+        {
+          "label": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+          "url": "../bromberg-halpin/index.html#knrz"
+        },
+        {
+          "label": "מרדכי כספי (זילברמן)",
+          "url": "../bromberg-halpin/index.html#kmrc"
+        },
+        {
+          "label": "רבקה כספי לבית כהן",
+          "url": "../bromberg-halpin/index.html#kriv"
+        },
+        {
+          "label": "יגאל חי כספי",
+          "url": "../bromberg-halpin/index.html#kyig"
+        },
+        {
+          "label": "עו״ד מיכאל כספי",
+          "url": "../bromberg-halpin/index.html#kmik"
+        },
+        {
+          "label": "חיה כספי",
+          "url": "../bromberg-halpin/index.html#kchc"
+        },
+        {
+          "label": "אראלה כספי",
+          "url": "../bromberg-halpin/index.html#kara"
+        },
+        {
+          "label": "דליה כספי",
+          "url": "../bromberg-halpin/index.html#kdal"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כספי",
+        "זילברמן",
+        "כהן",
+        "תדהר"
+      ]
+    },
+    {
+      "id": "jerusalem-generali",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "שלט המשרד של כספי, דיסקין וקפלן בבניין ג׳נרלי",
+      "description": "בתצלום של מרכז ירושלים מהשנים 1940–1946 אפשר לקרוא את שמות השותפים בשלט העליון על חזית בניין ג׳נרלי.",
+      "image": {
+        "file": "../bromberg-halpin/img/generali.jpg",
+        "alt": "בניין ג׳נרלי בירושלים בשנים 1940–1946. על השלט העליון מופיע שם המשרד כספי, דיסקין וקפלן.",
+        "caption": "בניין ג׳נרלי בירושלים בשנים 1940–1946. על השלט העליון מופיע שם המשרד כספי, דיסקין וקפלן. · Matson Photo Service · ספריית הקונגרס, matpc.20998 · חיתוך מוויקישיתוף, נחלת הכלל"
+      },
+      "source": {
+        "title": "אוסף מטסון, ספריית הקונגרס, matpc.20998, פרט מהתצלום בוויקישיתוף",
+        "url": "https://commons.wikimedia.org/wiki/File:Newer_Jerusalem_streets._1940-1946._matpc.20998_(cropped).jpg"
+      },
+      "foundHow": {
+        "text": "השווינו את הכיתוב מתחת למנורה לשם המשרד בביוגרפיה של מרדכי כספי.",
+        "quote": "כספי דיסקין וקפלן",
+        "note": "התצלום מתעד את שם המשרד ואת מקומו. השלט לבדו אינו מעיד על קרבה משפחתית בין השותפים."
+      },
+      "related": [
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 472",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+        },
+        {
+          "label": "דוד סמילנסקי, מרדכי כספי, פרויקט בן־יהודה",
+          "url": "https://benyehuda.org/read/44176"
+        },
+        {
+          "label": "מרדכי כספי (זילברמן)",
+          "url": "../bromberg-halpin/index.html#kmrc"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כספי",
+        "דיסקין",
+        "קפלן",
+        "ג׳נרלי",
+        "תצלום"
+      ]
+    },
+    {
+      "id": "jerusalem-kaspi-date",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "תאריך פטירתו של מרדכי כספי במצבה ובמקורות הכתובים",
+      "description": "על המצבה בהר הזיתים מופיע ז׳ באלול תש״ז. בכרטיס הקבר של עיר דוד נרשם ו׳ באלול, ובמאמר של סמילנסקי מופיעים ה׳ וגם ו׳ באלול.",
+      "image": {
+        "file": "../bromberg-halpin/img/mordechai-caspi-gravestone-gravez.jpg",
+        "alt": "מצבת מרדכי כספי בהר הזיתים",
+        "caption": "מצבת מרדכי כספי בהר הזיתים · צילום מ־GraveZ. על האבן: בן ר׳ אברהם חיים, י״א ניסן תרמ״ה – ז׳ אלול תש״ז."
+      },
+      "source": {
+        "title": "GraveZ, מצבת מרדכי כספי, הר הזיתים",
+        "url": "https://gravez.me/en/deceased/AA5840CD-33B8-4E4D-8F8E-F754BBE8D23F"
+      },
+      "foundHow": {
+        "text": "בדקנו את תצלום המצבה מול כרטיס הקבר ומול שתי ההופעות של התאריך במאמר.",
+        "quote": "ז׳ אלול התש״ז",
+        "note": "בעץ מופיע התאריך שעל המצבה. דרושה תעודת פטירה כדי להכריע בין התאריכים."
+      },
+      "related": [
+        {
+          "label": "מאגר הקברים של הר הזיתים: מרדכי כספי",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32197"
+        },
+        {
+          "label": "דוד סמילנסקי, מרדכי כספי, פרויקט בן־יהודה",
+          "url": "https://benyehuda.org/read/44176"
+        },
+        {
+          "label": "מרדכי כספי (זילברמן)",
+          "url": "../bromberg-halpin/index.html#kmrc"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#caspi-death-1947"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כספי",
+        "מצבה",
+        "תאריך"
+      ]
+    },
+    {
+      "id": "jerusalem-cohen",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "משפחת המדפיס מיכל הכהן בשני מפקדים",
+      "description": "ב־1855 נרשמו מיכל הכהן וליבא. ב־1875 מופיעים מיכל כהן המדפיס, אשתו ליבא ושלושה ילדים. תדהר מזהה את אשתו כליבה דבורה בת שאול קצורין ואת בתם מינה כאשת הרב ישראל יצחק פאפו.",
+      "image": {
+        "file": "../bromberg-halpin/img/michal-hacohen.jpg",
+        "alt": "מיכל הכהן, המדפיס הירושלמי",
+        "caption": "מיכל הכהן, המדפיס הירושלמי · אוסף המשפחה · ויקישיתוף, נחלת הכלל"
+      },
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 3706, שורה 21 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את שמות בני הזוג בשתי הסריקות ואת שמות הילדים לרשימה אצל תדהר.",
+        "quote": "ישראל מינא באדאנא",
+        "note": "גילו של מיכל במפקדים, 18 ואחר כך 35, אינו תואם לשנת הלידה 1834 אצל תדהר. במפקד 1875 נרשמה קידאן ובביוגרפיה יאסווין."
+      },
+      "related": [
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1459, שורה 10 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800014.pdf"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 373",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 374",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/374"
+        },
+        {
+          "label": "מקור התצלום ופרטי הייחוס",
+          "url": "https://commons.wikimedia.org/wiki/File:מיכל_הכהן.jpg"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../bromberg-halpin/index.html#mprint"
+        },
+        {
+          "label": "ליבה דבורה הכהן לבית קצורין",
+          "url": "../bromberg-halpin/index.html#libak"
+        },
+        {
+          "label": "ישראל כהן",
+          "url": "../bromberg-halpin/index.html#ykoh"
+        },
+        {
+          "label": "מינה פאפו לבית כהן",
+          "url": "../bromberg-halpin/index.html#minak"
+        },
+        {
+          "label": "הרב ישראל יצחק פאפו",
+          "url": "../bromberg-halpin/index.html#papok"
+        },
+        {
+          "label": "בדנה (באדאנא) מיכלין לבית כהן",
+          "url": "../bromberg-halpin/index.html#badk"
+        },
+        {
+          "label": "ד״ר אליהו אליעזר שאול כהן",
+          "url": "../bromberg-halpin/index.html#drk"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#cohen-printer-birth"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כהן",
+        "מונטיפיורי",
+        "פאפו",
+        "דפוס"
+      ]
+    },
+    {
+      "id": "jerusalem-michlin",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "רבקה כספי וד״ר יעקב אליעזר מיכלין היו בני דודים",
+      "description": "ישראל כהן, אביה של רבקה, ובדנה, אמו של יעקב אליעזר, היו אח ואחות. שניהם נרשמו בבית המדפיס מיכל כהן וליבא עם אחותם מינה.",
+      "source": {
+        "title": "מאגר הקברים של הר הזיתים: רבקה כספי",
+        "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=32214"
+      },
+      "foundHow": {
+        "text": "את שם אביה של רבקה קראנו על מצבתה. ברשימת הילדים של מיכל הכהן מצאנו את בדנה, אשת חיים מיכל מיכלין. בערך על ד״ר מיכלין מופיעים שמות הוריו.",
+        "quote": "רבקה כספי בת ר׳ ישראל הכהן",
+        "note": "באדאנא במפקד 1875 היא בדנה מיכלין. גם סבתה מצד אביה נשאה שם דומה."
+      },
+      "related": [
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1875, רשומה 3706, שורה 21 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 374",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/374"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 356",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/356"
+        },
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 472",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/472"
+        },
+        {
+          "label": "מצבת בדנה מיכלין בהר הזיתים",
+          "url": "../kuker/img/badana-michlin-gravestone-mount-of-olives.jpg"
+        },
+        {
+          "label": "מסלול הקרבה בעץ המאוחד",
+          "url": "../explore/#kuker/rivkacaspi~kuker/yaakovmich"
+        },
+        {
+          "label": "רבקה כספי לבית כהן",
+          "url": "../bromberg-halpin/index.html#kriv"
+        },
+        {
+          "label": "ישראל כהן",
+          "url": "../bromberg-halpin/index.html#ykoh"
+        },
+        {
+          "label": "בדנה (באדאנא) מיכלין לבית כהן",
+          "url": "../bromberg-halpin/index.html#badk"
+        },
+        {
+          "label": "חיים מיכל מיכלין",
+          "url": "../bromberg-halpin/index.html#hmich"
+        },
+        {
+          "label": "ד״ר יעקב אליעזר מיכלין",
+          "url": "../kuker/index.html#yaakovmich"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כספי",
+        "מיכלין",
+        "כהן"
+      ]
+    },
+    {
+      "id": "jerusalem-widow",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "באדאנע מיאסווין ברשימת האלמנות של שנת 1855",
+      "description": "באדאנע, בת 48 מיאסווין, נרשמה בירושלים כאלמנת הרב אליעזר הכהן. השמות והעיירה תואמים לתיאור הורי המדפיס מיכל הכהן אצל תדהר.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1638, שורה 22 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800021.pdf"
+      },
+      "foundHow": {
+        "text": "חיפשנו ברשימת האלמנות את שם אמו של מיכל והשווינו את שם בעלה ואת מקום המוצא לביוגרפיה.",
+        "quote": "הרב ר׳ אליעזר הכהן ז״ל",
+        "note": "תדהר מתאר את אליעזר כ״בן הרב ישראל בן הרב מיכל מדאטנווא״. הקשר לשני הדורות הקדומים נשען על מקור זה בלבד."
+      },
+      "related": [
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 373",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1459, שורה 10 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800014.pdf"
+        },
+        {
+          "label": "באדאנה הכהן",
+          "url": "../bromberg-halpin/index.html#badel"
+        },
+        {
+          "label": "הרב אליעזר הכהן",
+          "url": "../bromberg-halpin/index.html#elkoh"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../bromberg-halpin/index.html#mprint"
+        },
+        {
+          "label": "הרב ישראל, אביו של אליעזר הכהן",
+          "url": "../bromberg-halpin/index.html#yelder"
+        },
+        {
+          "label": "הרב מיכל מדאטנווא",
+          "url": "../bromberg-halpin/index.html#melder"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כהן",
+        "יאסווין",
+        "מונטיפיורי"
+      ]
+    },
+    {
+      "id": "jerusalem-doctor",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "הבן הרביעי של מיכל וליבה והסתירה בשנת לידתו",
+      "description": "תדהר מונה גם את ד״ר אליהו אליעזר שאול כהן, שנודע בשם ד״ר אליאס כהן. הוא אינו מופיע לצד אחיו במפקד 1875. לפי תדהר, הוא נשא את שרה לבית ליאון בתרנ״ז (1897).",
+      "source": {
+        "title": "דוד תדהר, כרך 11 עמ׳ 3777",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3777"
+      },
+      "foundHow": {
+        "text": "הצלבנו את רשימת ילדי המדפיס עם הערך על הרופא ובדקנו את שתי השנים המופיעות בו.",
+        "quote": "נולד בירושלים בשנת תרכ״ד (1862)",
+        "note": "תרכ״ד חלה בשנים 1863–1864. שנת הלידה נותרה פתוחה."
+      },
+      "related": [
+        {
+          "label": "דוד תדהר, כרך 1 עמ׳ 374",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/374"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1875, רשומה 3706, שורה 21 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+        },
+        {
+          "label": "ד״ר אליהו אליעזר שאול כהן",
+          "url": "../bromberg-halpin/index.html#drk"
+        },
+        {
+          "label": "שרה כהן לבית ליאון",
+          "url": "../bromberg-halpin/index.html#sark"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../bromberg-halpin/index.html#mprint"
+        },
+        {
+          "label": "ליבה דבורה הכהן לבית קצורין",
+          "url": "../bromberg-halpin/index.html#libak"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#cohen-doctor-birth"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "כהן",
+        "ליאון",
+        "רפואה",
+        "תדהר"
+      ]
+    },
+    {
+      "id": "jerusalem-yaakov",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "יעקב בן השש בבית אברהם ש״ץ בשנת 1855",
+      "description": "במפקד ירושלים נרשמו אברהם ש״ץ בן 50 מיאנוב, שרה שטעשע, שמחה בן עשר ויעקב בן שש. אם הזיהוי בעץ נכון, יעקב נולד בסביבות 1849 והיה אחיהם של שמחה שלמה ומשה יהושע.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1503, שורה 4 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800016.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את שם החזן, העיירה ושמות בני הבית לרישומי משפחת דיסקין ולמצבות בהר הזיתים.",
+        "quote": "אברהם ש״ץ",
+        "note": "שם המשפחה חסר. שנת העלייה במפקד היא תרי״ב, ועל שתי המצבות כתוב תרי״ג. אין בידינו רישום המשך ודאי ליעקב."
+      },
+      "related": [
+        {
+          "label": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "label": "Geni, יעקב דיסקין",
+          "url": "https://www.geni.com/people/Yaacov-Diskin/6000000001495627056"
+        },
+        {
+          "label": "ר׳ אברהם שמואל דיסקין־ינובר (ש״ץ)",
+          "url": "../bromberg-halpin/index.html#kavs"
+        },
+        {
+          "label": "שרה סטאשה (שטעשע) דיסקין יאנובר",
+          "url": "../bromberg-halpin/index.html#ksst"
+        },
+        {
+          "label": "שמחה שלמה דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kssd"
+        },
+        {
+          "label": "יעקב דיסקין יאנובר",
+          "url": "../bromberg-halpin/index.html#kyak"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#diskin-yaakov-1849"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "דיסקין",
+        "יאנובר",
+        "מונטיפיורי",
+        "זיהוי־מסופק"
+      ]
+    },
+    {
+      "id": "jerusalem-cantor",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "חזן בשם אברהם מיאנוב ברשימת בתי הכנסת משנת 1866",
+      "description": "ברשימת בתי הכנסת בירושלים מופיע אברהם ש״ץ מיאנווע בעמודת החזן של בית יעקב, החורבה. ב־Geni מופיע 11 באוקטובר 1862 כתאריך פטירתו של אברהם שמואל דיסקין.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1866, רשומה 7042, שורה 1 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11920012.pdf"
+      },
+      "foundHow": {
+        "text": "בדקנו את עמודת החזן בשורה הראשונה מול השם והמוצא של אברהם במפקד 1855.",
+        "quote": "אברהם ש״ץ מיאנווע",
+        "note": "אם שני הרישומים מתייחסים לאותו חזן והרשימה משקפת את שנת 1866, תאריך הפטירה ב־Geni מוקדם מדי."
+      },
+      "related": [
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1503, שורה 4 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800016.pdf"
+        },
+        {
+          "label": "Geni, אברהם שמואל דיסקין יאנובר ש״ץ",
+          "url": "https://www.geni.com/people/Avraham-Shmuel-Diskin-Janower-Shatz/6000000024757459833"
+        },
+        {
+          "label": "ר׳ אברהם שמואל דיסקין־ינובר (ש״ץ)",
+          "url": "../bromberg-halpin/index.html#kavs"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#diskin-avraham-death"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "דיסקין",
+        "יאנובר",
+        "החורבה",
+        "מונטיפיורי",
+        "זיהוי־מסופק"
+      ]
+    },
+    {
+      "id": "jerusalem-simcha",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "האם שמחה הגלף ושמחה הגבאי הם אותו אדם?",
+      "description": "ב־1866 נרשם שמחה, גלף בן 22, עם אשתו רוידא דינה. ב־1875 נרשם שמחה מיאניווע, בן 35, עם ביילא ושלושה ילדים. ברשומה נפרדת מאותה שנה מופיע שמחה ייאניווער כגבאי אור תורה.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 4260, שורה 22 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980025.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את משק הבית לרשומה 2133 משנת 1866, לרשומת הגבאי 9141 ולמצבת שמחה שלמה.",
+        "quote": "אברהם גיטל יעקב",
+        "note": "שמות הילדים מופיעים ברשומה 4260 בלבד מבין הרשומות שהשווינו. הגיל ושנת העלייה תרי״ז מקשים על הזיהוי. במפקד 1866 ועל המצבה מופיעה שנת תרי״ג."
+      },
+      "related": [
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1866, רשומה 2133, שורה 18 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11910048.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי 1875, רשומה 9141: שמחה ייאניווער, גבאי בית מדרש אור תורה במנחם ציון",
+          "url": "https://www.montefioreendowment.org.uk/census-search/?view=9141"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: שמחה שלמה יאניווער",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+        },
+        {
+          "label": "שמחה שלמה דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kssd"
+        },
+        {
+          "label": "חיה דינה (רוידא דינה) דיסקין",
+          "url": "../bromberg-halpin/index.html#kcdn"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#diskin-simcha-1875"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "דיסקין",
+        "יאנובר",
+        "מונטיפיורי",
+        "זיהוי־מסופק"
+      ]
+    },
+    {
+      "id": "jerusalem-moshe",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "משה וחיה שרה מיאנוב במפקדי 1855 ו־1875",
+      "description": "ב־1855 נרשם משה כורך, כבן 25, לצד חיה שרה. ב־1875 נרשם משה מלמד בן 45 מיאניווע עם חיה שרה וחמישה ילדים. שמות הילדים חסרים בשורה זו.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 4231, שורה 23 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980024.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את העיירה, שם האישה והגיל לרשומת 1855. העיסוק בהוראה מתאים לתיאורו של משה יהושע.",
+        "quote": "מו״ה משה כורך",
+        "note": "הציטוט מרשומת 1855. שם המשפחה חסר ושנות העלייה שונות. ב־1855 נרשמה תרי״ב, ב־1875 תר״ט ועל המצבה תרי״ג. הגילים מצביעים על לידה בסביבות 1830, לעומת 1834 בקירוב בעץ. הזיהוי טעון אימות."
+      },
+      "related": [
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1533, שורה 9 (PDF)",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800017.pdf"
+        },
+        {
+          "label": "מאגר הקברים של הר הזיתים: משה יהושע יאניווער",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "label": "דוד תדהר, כרך 11 עמ׳ 3793",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3793"
+        },
+        {
+          "label": "משה יהושע דיסקין־ינובר",
+          "url": "../bromberg-halpin/index.html#kmyd"
+        },
+        {
+          "label": "חיה שרה דיסקין יאנובר",
+          "url": "../bromberg-halpin/index.html#kchs"
+        },
+        {
+          "label": "נחמה רבקה זילברמן לבית יאנובר־דיסקין",
+          "url": "../bromberg-halpin/index.html#knrz"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#diskin-moshe-1875"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "דיסקין",
+        "יאנובר",
+        "מונטיפיורי",
+        "זיהוי־מסופק"
+      ]
+    },
+    {
+      "id": "jerusalem-tailor",
+      "discoveredAt": "2027-01-01T16:49:57+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
+      "title": "האם אברהם צבי החייט מדיליטין היה בן משפחת קוקר?",
+      "description": "במפקד ירושלים מ־1875 נרשם חייט בן 35 בשם אברהם צבי מדיליטין. באותה שורה נרשמו אשתו דינה ובניו משה ומנחם.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1875, רשומה 5041, שורה 4 (PDF)",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/12000049.pdf"
+      },
+      "foundHow": {
+        "text": "חיפשנו את השם אברהם צבי ואת העיירה דלטין בכתיבים שונים ובדקנו מי נרשם עמו.",
+        "quote": "אברהם צבי",
+        "note": "שם המשפחה אינו מופיע. רחל וישראל, המוכרים ממשפחת קוקר, אינם ברשומה. השם והעיירה לבדם אינם מספיקים לקביעת זהות."
+      },
+      "related": [
+        {
+          "label": "אברהם צבי קוקר",
+          "url": "../kuker/index.html#avz"
+        },
+        {
+          "label": "אברהם צבי (הרש) קוקר",
+          "url": "../bromberg-halpin/index.html#kavh"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/index.html#kuker-1875-dina"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "קוקר",
+        "דלטין",
+        "מונטיפיורי",
+        "זיהוי־מסופק"
+      ]
+    },
+    {
       "id": "hava-dain-charats-gravestone-holocaust",
       "discoveredAt": "2026-12-28T23:25:00+02:00",
       "discoveredAtDisplay": "28 בדצמבר 2026, 23:25 (שעון ישראל)",
