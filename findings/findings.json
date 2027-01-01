@@ -2,6 +2,546 @@
   "timezone": "Asia/Jerusalem",
   "findings": [
     {
+      "id": "cohen-eliezer-1866",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "אליעזר בן שבע בבית מיכל הכהן בשנת 1866",
+      "description": "במפקד ירושלים נרשמו מיכל בן 30, דבורה ושני ילדים. את שם הבן ואת גילו אפשר לקרוא בשורה 37. בכתב היד מופיע גם הכינוי הכהן, שאינו מופיע לצד מיכל במפתח האנגלי.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1866, כולל וילנא־סאמיט, שורה 37, רשומה 1757",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11920008b.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את הסריקה למפתח ולרשימות המשפחה מ־1855 ומ־1875. שנת העלייה תר״ה מתאימה לרשומת 1855. העיירה קידאן מתאימה לרשומת 1875.",
+        "quote": "אליעזר 7",
+        "note": "אם זהו הבן הבכור, ד״ר אליהו אליעזר שאול כהן, גילו מתאים ללידה בסביבות 1859. גם דוד הכהן מציין 1859. תדהר מציין תרכ״ד (1862). אין כאן תעודת לידה. המפתח קורא את שם הבת בת השנתיים באסלונא, ולכן גם זיהויה עם בדנה אינו ודאי."
+      },
+      "related": [
+        {
+          "label": "מפתח מפקד מונטיפיורי, 1866, רשומה 1757, מיכל ודבורה",
+          "url": "https://www.montefioreendowment.org.uk/census-search/?view=1757"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, מיכל הכהן וליבא, רשומה 1459, שורה 10",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800014.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1875, מיכל כהן המדפיס ומשפחתו, רשומה 3706, שורה 21",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+        },
+        {
+          "label": "תצלום מיכל וליבה דבורה יחד, קשר 45, עמ׳ 112",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=1"
+        },
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 114",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=3"
+        },
+        {
+          "label": "דוד תדהר, ד״ר אליהו אליעזר שאול כהן, כרך 11, עמ׳ 3777",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3777"
+        },
+        {
+          "label": "מיכל הכהן וצאצאיו במחקר הירושלמי",
+          "url": "../jerusalem/#cohen-census"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../kuker/index.html#michelhakohen"
+        },
+        {
+          "label": "ליבה דבורה הכהן לבית קצורין",
+          "url": "../kuker/index.html#libadevora"
+        },
+        {
+          "label": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+          "url": "../kuker/index.html#eliascohen"
+        },
+        {
+          "label": "בדנה (באדאנה) מיכלין לבית הכהן",
+          "url": "../kuker/index.html#badanamich"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#cohen-doctor-birth"
+        }
+      ],
+      "tags": [
+        "ירושלים",
+        "הכהן",
+        "מונטיפיורי",
+        "רפואה"
+      ]
+    },
+    {
+      "id": "cohen-orphan-1849",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "מיכל בן הרב ליעזר ברשימת היתומים של ירושלים",
+      "description": "בשורה השנייה בטור הימני מופיע מיכל בן 16. במפתח יש שם פרטי בלבד. בסריקה עצמה אפשר לקרוא גם את שם אביו.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1849, יתומי הפרושים, טור ימני, שורה שנייה, רשומה 2018",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11780004.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את השורה ברשימת יתומי הפרושים לדברי גריבסקי. לדבריו הרב אליעזר נפטר בג׳ בכסלו תר״ה, זמן קצר לאחר שהגיע לירושלים.",
+        "quote": "יתום מיכל בן הרב ר׳ ליעזר",
+        "note": "גיל 16 בשנת 1849 מתאים בקירוב לשנת הלידה תקצ״ד. המפתח מתעתק את המקום כייאסמין באוקראינה, ואילו הביוגרפיות מציינות יאסווין בליטא. שם המשפחה חסר."
+      },
+      "related": [
+        {
+          "label": "פנחס גריבסקי, זכרון לחובבים הראשונים, הרב רבי מיכל הכהן והערה 59",
+          "url": "https://benyehuda.org/read/31468#הרברבימיכלהכהןזל59"
+        },
+        {
+          "label": "דוד תדהר, מיכל הכהן, הוריו ומוצאו, כרך 1, עמ׳ 373",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, מיכל הכהן וליבא, רשומה 1459, שורה 10",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800014.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1866, כולל וילנא־סאמיט, שורה 37, רשומה 1757",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11920008b.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1875, מיכל כהן המדפיס ומשפחתו, רשומה 3706, שורה 21",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11970034.pdf"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../kuker/index.html#michelhakohen"
+        },
+        {
+          "label": "הרב אליעזר הכהן",
+          "url": "../kuker/index.html#eliezerhakohen"
+        },
+        {
+          "label": "באדאנה הכהן",
+          "url": "../kuker/index.html#badanaelder"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#cohen-printer-birth"
+        }
+      ],
+      "tags": [
+        "מונטיפיורי",
+        "פרושים",
+        "ירושלים",
+        "הכהן"
+      ]
+    },
+    {
+      "id": "cohen-sisters",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "עטיל ופאייע, אחיותיו של מיכל הכהן",
+      "description": "גריבסקי מציין את שמות שתי הבנות שעלו עם הרב אליעזר, באדאנה ובנם מיכל לירושלים ב־1844. במאמרו של דוד הכהן נקראות האחיות עטל ופאיה־רבקה.",
+      "source": {
+        "title": "פנחס גריבסקי, זכרון לחובבים הראשונים, הרב רבי מיכל הכהן והערה 59",
+        "url": "https://benyehuda.org/read/31468#הרברבימיכלהכהןזל59"
+      },
+      "foundHow": {
+        "text": "בהערה 59 מציין גריבסקי שחתנו של מיכל, חיים מיכל מיכלין, מסר לו את רוב חומרי הפרק. השווינו את הרשימה לתדהר ולמפקד האלמנות.",
+        "quote": "ובנותיו מ׳ פאייע ומ׳ עטיל",
+        "note": "תדהר מונה שלוש בנות בלי לציין שמות. ב־1849 מופיעה אלמנה בשם באדאנע עם בתה שרה. שם הבעל חסר. אין די ראיות כדי לצרף את שרה כאחות נוספת."
+      },
+      "related": [
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 112",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=1"
+        },
+        {
+          "label": "דוד תדהר, מיכל הכהן, הוריו ומוצאו, כרך 1, עמ׳ 373",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/1/373"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1849, אלמנות הפרושים, ראש הטור השמאלי, רשומה 1991",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11780003.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1855, באדאנע, אלמנת הרב אליעזר הכהן, רשומה 1638, שורה 22",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800021.pdf"
+        },
+        {
+          "label": "עטיל לבית הכהן",
+          "url": "../kuker/index.html#etelhakohen"
+        },
+        {
+          "label": "פאייע לבית הכהן",
+          "url": "../kuker/index.html#fayehakohen"
+        },
+        {
+          "label": "הרב אליעזר הכהן",
+          "url": "../kuker/index.html#eliezerhakohen"
+        },
+        {
+          "label": "באדאנה הכהן",
+          "url": "../kuker/index.html#badanaelder"
+        },
+        {
+          "label": "יצחק אליהו מיכל הכהן",
+          "url": "../kuker/index.html#michelhakohen"
+        },
+        {
+          "label": "ר׳ חיים מיכל מיכלין",
+          "url": "../kuker/index.html#chaimmichel"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#cohen-third-sister"
+        }
+      ],
+      "tags": [
+        "הכהן",
+        "מיכלין",
+        "ליטא",
+        "ירושלים"
+      ]
+    },
+    {
+      "id": "cohen-safed",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "חמשת ילדיהם של ד״ר אליהו כהן ושרה לבית ליאון",
+      "description": "דוד הכהן מזהה את שרה כבת נפתלי ליאון. בצפת נולדו לבני הזוג נפתלי, פרידה, בן ציון ונתן. בנם הצעיר יוסף נולד בפתח תקווה.",
+      "source": {
+        "title": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 115",
+        "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=4"
+      },
+      "foundHow": {
+        "text": "השווינו את רשימת ארבעת הבנים אצל תדהר למאמר בכתב העת קשר. בעמוד הבא מזכיר המחבר שוב את פרידה כאחות נפתלי ומציין שנפטרה ב־1943 בגיל 44.",
+        "quote": "בצפת נולדו לו ארבעה ילדים",
+        "note": "דוד הכהן מציין נישואין ב־1894 ומעבר לפתח תקווה ב־1908. תדהר מציין 1897 ו־1914 בהתאמה. הארכיון לתולדות פתח תקוה מציין אף הוא את 1908 כשנת תחילת עבודתו של הרופא במושבה."
+      },
+      "related": [
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 116",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=5"
+        },
+        {
+          "label": "דוד תדהר, ד״ר אליהו אליעזר שאול כהן, כרך 11, עמ׳ 3777",
+          "url": "https://www.tidhar.tourolib.org/tidhar/view/11/3777"
+        },
+        {
+          "label": "הארכיון לתולדות פתח תקוה, ריאיון עם נכדו של ד״ר כהן, 25 ביוני 2021",
+          "url": "https://ptarchive.wordpress.com/2021/06/25/ראיון-עם-השופט-בדימוס-אליעזר-כהן/"
+        },
+        {
+          "label": "נפתלי ליאון",
+          "url": "../kuker/index.html#naftalileon"
+        },
+        {
+          "label": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+          "url": "../kuker/index.html#eliascohen"
+        },
+        {
+          "label": "שרה כהן לבית ליאון",
+          "url": "../kuker/index.html#sarahleon"
+        },
+        {
+          "label": "ד״ר נפתלי כהן (פייר ניראק)",
+          "url": "../kuker/index.html#neyraccohen"
+        },
+        {
+          "label": "פרידה כהן",
+          "url": "../kuker/index.html#fridaelias"
+        },
+        {
+          "label": "בן ציון כהן",
+          "url": "../kuker/index.html#benzionelias"
+        },
+        {
+          "label": "נתן כהן",
+          "url": "../kuker/index.html#nathanelias"
+        },
+        {
+          "label": "יוסף כהן",
+          "url": "../kuker/index.html#yosefelias"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#cohen-leon-marriage"
+        }
+      ],
+      "tags": [
+        "כהן",
+        "ליאון",
+        "צפת",
+        "פתח־תקווה"
+      ]
+    },
+    {
+      "id": "cohen-neyrac",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "נפתלי כהן מצפת הוא הסופר הצרפתי פייר ניראק",
+      "description": "ארכיון מחוז הארדנים מתאר פריט בחתימת נפתלי כהן משנת 1933. תיאור הפריט מציין את עבודתו כרופא בגספונסאר ואת שם העט שלו. ב־1956 חזר לביקור בצפת ולן בבית שבו גדל.",
+      "source": {
+        "title": "ארכיון מחוז הארדנים, אוסף 7J, פריט 7J 30, נפתלי כהן, 1933, עמ׳ 38",
+        "url": "https://archives.cd08.fr/image/880576/126484?crop=centre&download=1&force-inline=&format=pdf&realHeight=1754&realWidth=1240&region=full&size=!800%2C800#page=38"
+      },
+      "foundHow": {
+        "text": "חיפשנו את שם העט הצרפתי לצד שם המשפחה כהן. ברשומה 7J 30 מופיעים שני השמות יחד. תיאור הביקור בצפת מופיע אצל דוד הכהן.",
+        "quote": "romancier sous le pseudonyme de Pierre Neyrac",
+        "note": "הקטלוג הצרפתי ואנציקלופדיה יודאיקה נוקבים ב־1898. דוד הכהן מציין 1894. שנת הלידה נשארה פתוחה. המקורות מסכימים שנפתלי נפטר ב־1960."
+      },
+      "related": [
+        {
+          "label": "אנציקלופדיה יודאיקה, פייר ניראק, הספרייה היהודית הווירטואלית",
+          "url": "https://jewishvirtuallibrary.org/neyrac-pierre"
+        },
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 115",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=4"
+        },
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 116",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=5"
+        },
+        {
+          "label": "חדשות בן עזר, גיליון 1674, הקשר בין משפחות כהן ומיכלין",
+          "url": "https://hbe.mifgash.com/hbe/1674"
+        },
+        {
+          "label": "ד״ר נפתלי כהן (פייר ניראק)",
+          "url": "../kuker/index.html#neyraccohen"
+        },
+        {
+          "label": "ד״ר אליהו אליעזר שאול כהן (ד״ר אליאס כהן)",
+          "url": "../kuker/index.html#eliascohen"
+        },
+        {
+          "label": "נתן כהן",
+          "url": "../kuker/index.html#nathanelias"
+        },
+        {
+          "label": "סימון, אשת נפתלי כהן",
+          "url": "../kuker/index.html#simoneneyrac"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#cohen-neyrac-birth"
+        }
+      ],
+      "tags": [
+        "כהן",
+        "צפת",
+        "צרפת",
+        "ספרות",
+        "רפואה"
+      ]
+    },
+    {
+      "id": "cohen-tikva",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "מפריז לפתח תקווה בעקבות תקוה וינשטוק",
+      "description": "תקוה נולדה בפריז ב־1925 לנפתלי כהן ולצילה לבית אטינגון. אחרי פרידת הוריה שבה עם אמה לפתח תקווה. לימים כתבה את ״בעקבות האב האבוד״ על היחסים עם אביה.",
+      "source": {
+        "title": "לקסיקון הספרות העברית החדשה, תקוה וינשטוק",
+        "url": "https://benyehuda.org/lexicon/01467.php"
+      },
+      "foundHow": {
+        "text": "השם בלידה ושמות שני ההורים בלקסיקון הספרות מקשרים את העיתונאית למשפחה. עדות ממשפחת מיכלין מזהה את אביה כבן דודו של ד״ר יעקב מיכלין.",
+        "quote": "תקוה נאדיה כהן",
+        "note": "הקשר עובר דרך ד״ר אליהו כהן ואחותו בדנה מיכלין. סיפור המשפחה מופיע גם בכרטיס של נפתלי בעץ קוקר."
+      },
+      "related": [
+        {
+          "label": "נפתלי ויעקב בעץ המאוחד",
+          "url": "../explore/#kuker/neyraccohen~kuker/yaakovmich"
+        },
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 115",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=4"
+        },
+        {
+          "label": "דוד הכהן, מיכל הכהן, המייסד הפחות ידוע של הלבנון, קשר 45, סתיו 2013, עמ׳ 116",
+          "url": "https://dacenter.tau.ac.il/sites/abraham.tau.ac.il/files/media_server/daniel%20abraham/kesher/45/45_docu.pdf#page=5"
+        },
+        {
+          "label": "חדשות בן עזר, גיליון 1674, הקשר בין משפחות כהן ומיכלין",
+          "url": "https://hbe.mifgash.com/hbe/1674"
+        },
+        {
+          "label": "מודעות האבל על תקוה וינשטוק לוריא, דצמבר 2022",
+          "url": "https://avelim.co.il/תקוה-וינשטוק-לוריא-זל/"
+        },
+        {
+          "label": "תקוה וינשטוק לוריא לבית כהן",
+          "url": "../kuker/index.html#tikvaw"
+        },
+        {
+          "label": "צילה לבית אטינגון",
+          "url": "../kuker/index.html#tzilaeitingon"
+        },
+        {
+          "label": "ד״ר נפתלי כהן (פייר ניראק)",
+          "url": "../kuker/index.html#neyraccohen"
+        },
+        {
+          "label": "ד״ר יעקב אליעזר מיכלין",
+          "url": "../kuker/index.html#yaakovmich"
+        }
+      ],
+      "tags": [
+        "כהן",
+        "מיכלין",
+        "פריז",
+        "עיתונות"
+      ]
+    },
+    {
+      "id": "diskin-shaarei-zion",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "אברהם ש״ץ מיאנווע, משערי ציון ב־1855 לחורבה ב־1866?",
+      "description": "ברשימת בתי הכנסת מ־1855 מופיע אברהם ש״ץ בעמודת החזן של שערי ציון. בשורה שמתחת לשמו מופיע גם שם העיירה. אותו צירוף נרשם ב־1866 בבית הכנסת בית יעקב שבחורבה.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1855, רשימת בתי הכנסת, שערי ציון, עמודת החזן, רשומה 5062",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800028.pdf"
+      },
+      "foundHow": {
+        "text": "השווינו את עמודות החזן בשתי הסריקות לרשומה של אברהם ושרה מ־1855. במפתח 1866 יש גם רישום של חזן בן 66 בשם אברהם ואשתו שרה, ברשומה 2064.",
+        "quote": "אברהם ש״ץ מיאנווע",
+        "note": "ברשומה 2064 מקום המוצא ושנת העלייה שונים. הקישור לסריקה שלה אינו זמין, ולכן ההשוואה אליה נסמכת על המפתח בלבד. שתי רשימות בתי הכנסת אינן כוללות שם משפחה. מועד הפטירה ב־Geni נותר בספק."
+      },
+      "related": [
+        {
+          "label": "סריקת מונטיפיורי 1855, 11800016.pdf",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800016.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1866, בית הכנסת בית יעקב, עמודת החזן, רשומה 7042, שורה 1",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11920012.pdf"
+        },
+        {
+          "label": "מפתח מפקד מונטיפיורי, 1866, רשומה 2064, אברהם החזן ושרה",
+          "url": "https://www.montefioreendowment.org.uk/census-search/?view=2064"
+        },
+        {
+          "label": "הקשר הרב־דורי, סיפורו של גביע, שמחה שלמה דיסקין ויומן ההלוויות",
+          "url": "https://www.ravdori.co.il/stories/סיפורו-של-גביע/"
+        },
+        {
+          "label": "אברהם שמואל דיסקין יאנובר (ש״ץ)",
+          "url": "../kuker/index.html#abdisk"
+        },
+        {
+          "label": "שרה סטאשה (שטעשע) דיסקין יאנובר",
+          "url": "../kuker/index.html#saradisk"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#diskin-avraham-death"
+        }
+      ],
+      "tags": [
+        "דיסקין",
+        "יאנובר",
+        "ירושלים",
+        "חזנות",
+        "מונטיפיורי"
+      ]
+    },
+    {
+      "id": "diskin-moshe-1866",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "משה המלמד, חיה שרה ושלוש בנות בירושלים ב־1866",
+      "description": "ברשומה 2111 נזכר משה בן 30, מלמד, עם חיה שרה ושלוש בנות. במפתח מופיעים השמות פיגא, חנה פייגל ונעחא. ב־1875 נרשמו משה מלמד בן 45 וחיה שרה עם חמישה ילדים ללא שמות.",
+      "source": {
+        "title": "מפקד מונטיפיורי, ירושלים 1866, כולל הוראדנא, שורה 25, רשומה 2111",
+        "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11910047.pdf"
+      },
+      "foundHow": {
+        "text": "בדקנו אם הרשומה מ־1866 יכולה לחבר בין משה הכורך מ־1855 למשה המלמד מ־1875. השווינו את המקצוע, העיירה, הגיל ושם האישה.",
+        "quote": "חנה פייגל",
+        "note": "פער של 15 שנה בגיל בשני מפקדים המרוחקים תשע שנים, וגם ההבדלים במקום המוצא ובשנת העלייה, מקשים על הזיהוי. לא ייחסנו את שלוש הבנות למשה יהושע על סמך שורה זו."
+      },
+      "related": [
+        {
+          "label": "סריקת מונטיפיורי 1855, 11800017.pdf",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800017.pdf"
+        },
+        {
+          "label": "מפקד מונטיפיורי, ירושלים 1875, כולל הוראדנא, שורה 23, רשומה 4231",
+          "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11980024.pdf"
+        },
+        {
+          "label": "הקשר הרב־דורי, סיפורו של גביע, שמחה שלמה דיסקין ויומן ההלוויות",
+          "url": "https://www.ravdori.co.il/stories/סיפורו-של-גביע/"
+        },
+        {
+          "label": "משה יהושע יאניווער דיסקין",
+          "url": "../kuker/index.html#mosdisk"
+        },
+        {
+          "label": "חיה שרה דיסקין יאנובר",
+          "url": "../kuker/index.html#chayasara"
+        },
+        {
+          "label": "חנה פייגה דיסקין יאנובר",
+          "url": "../kuker/index.html#hannafeiga"
+        },
+        {
+          "label": "לשאלה הפתוחה",
+          "url": "../questions/#diskin-moshe-1875"
+        }
+      ],
+      "tags": [
+        "דיסקין",
+        "מונטיפיורי",
+        "ירושלים"
+      ]
+    },
+    {
+      "id": "diskin-brothers-burial",
+      "discoveredAt": "2027-01-01T17:07:38+02:00",
+      "discoveredAtDisplay": "1 בינואר 2027, 17:07 (שעון ישראל)",
+      "title": "מדוע אחיו של שמחה שלמה היה גם חותנו?",
+      "description": "שמחה שלמה נישא בשנית לחנה פייגה, בת אחיו משה יהושע. בעדות המשפחתית על הגביע שעיטר שמחה מובא קטע מיומן ההלוויות המתאר את הקשר הכפול.",
+      "source": {
+        "title": "הקשר הרב־דורי, סיפורו של גביע, שמחה שלמה דיסקין ויומן ההלוויות",
+        "url": "https://www.ravdori.co.il/stories/סיפורו-של-גביע/"
+      },
+      "foundHow": {
+        "text": "השווינו את הציטוט בעדות למקומות הקבורה בהר הזיתים. שני האחים קבורים זה ליד זה, בקברים 42 ו־43.",
+        "quote": "מונח אצל אחיו שהי׳ (שהיה) חמיו",
+        "note": "הציטוט לפי העדות שפורסמה באתר הקשר הרב־דורי. יומן ההלוויות עצמו לא נבדק."
+      },
+      "related": [
+        {
+          "label": "מצבת שמחה שלמה יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73367"
+        },
+        {
+          "label": "מצבת משה יהושע יאניווער, הר הזיתים",
+          "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73369"
+        },
+        {
+          "label": "שמחה שלמה יאניווער דיסקין",
+          "url": "../kuker/index.html#simdisk"
+        },
+        {
+          "label": "משה יהושע יאניווער דיסקין",
+          "url": "../kuker/index.html#mosdisk"
+        },
+        {
+          "label": "חנה פייגה דיסקין יאנובר",
+          "url": "../kuker/index.html#hannafeiga"
+        }
+      ],
+      "tags": [
+        "דיסקין",
+        "הר־הזיתים",
+        "נישואין"
+      ]
+    },
+    {
       "id": "jerusalem-diskin",
       "discoveredAt": "2027-01-01T16:49:57+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
@@ -18,7 +558,7 @@
       },
       "related": [
         {
-          "label": "תרשים הקרבה, התצלומים וכל 22 הכרטיסים",
+          "label": "תרשים הקרבה, התצלומים וכרטיסי המשפחה",
           "url": "../jerusalem/"
         },
         {
@@ -267,6 +807,10 @@
       },
       "related": [
         {
+          "label": "מיכל בן הרב ליעזר ברשימת היתומים של ירושלים",
+          "url": "../findings/index.html#cohen-orphan-1849"
+        },
+        {
           "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1459, שורה 10 (PDF)",
           "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800014.pdf"
         },
@@ -404,7 +948,7 @@
       "foundHow": {
         "text": "חיפשנו ברשימת האלמנות את שם אמו של מיכל והשווינו את שם בעלה ואת מקום המוצא לביוגרפיה.",
         "quote": "הרב ר׳ אליעזר הכהן ז״ל",
-        "note": "תדהר מתאר את אליעזר כ״בן הרב ישראל בן הרב מיכל מדאטנווא״. הקשר לשני הדורות הקדומים נשען על מקור זה בלבד."
+        "note": "תדהר מתאר את אליעזר כ״בן הרב ישראל בן הרב מיכל מדאטנווא״. בהמשך מצאנו גם אצל גריבסקי את אותה שושלת."
       },
       "related": [
         {
@@ -434,6 +978,10 @@
         {
           "label": "הרב מיכל מדאטנווא",
           "url": "../bromberg-halpin/index.html#melder"
+        },
+        {
+          "label": "פנחס גריבסקי, זכרון לחובבים הראשונים, הרב רבי מיכל הכהן והערה 59",
+          "url": "https://benyehuda.org/read/31468#הרברבימיכלהכהןזל59"
         }
       ],
       "tags": [
@@ -447,7 +995,7 @@
       "id": "jerusalem-doctor",
       "discoveredAt": "2027-01-01T16:49:57+02:00",
       "discoveredAtDisplay": "1 בינואר 2027, 16:49 (שעון ישראל)",
-      "title": "הבן הרביעי של מיכל וליבה והסתירה בשנת לידתו",
+      "title": "הבן שאינו מופיע במפקד 1875 והסתירה בשנת לידתו",
       "description": "תדהר מונה גם את ד״ר אליהו אליעזר שאול כהן, שנודע בשם ד״ר אליאס כהן. הוא אינו מופיע לצד אחיו במפקד 1875. לפי תדהר, הוא נשא את שרה לבית ליאון בתרנ״ז (1897).",
       "source": {
         "title": "דוד תדהר, כרך 11 עמ׳ 3777",
@@ -459,6 +1007,10 @@
         "note": "תרכ״ד חלה בשנים 1863–1864. שנת הלידה נותרה פתוחה."
       },
       "related": [
+        {
+          "label": "אליעזר בן שבע בבית מיכל הכהן בשנת 1866",
+          "url": "../findings/index.html#cohen-eliezer-1866"
+        },
         {
           "label": "דוד תדהר, כרך 1 עמ׳ 374",
           "url": "https://www.tidhar.tourolib.org/tidhar/view/1/374"
@@ -570,6 +1122,10 @@
       },
       "related": [
         {
+          "label": "אברהם ש״ץ מיאנווע, משערי ציון ב־1855 לחורבה ב־1866?",
+          "url": "../findings/index.html#diskin-shaarei-zion"
+        },
+        {
           "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1503, שורה 4 (PDF)",
           "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800016.pdf"
         },
@@ -660,6 +1216,10 @@
         "note": "הציטוט מרשומת 1855. שם המשפחה חסר ושנות העלייה שונות. ב־1855 נרשמה תרי״ב, ב־1875 תר״ט ועל המצבה תרי״ג. הגילים מצביעים על לידה בסביבות 1830, לעומת 1834 בקירוב בעץ. הזיהוי טעון אימות."
       },
       "related": [
+        {
+          "label": "משה המלמד, חיה שרה ושלוש בנות בירושלים ב־1866",
+          "url": "../findings/index.html#diskin-moshe-1866"
+        },
         {
           "label": "מפקד מונטיפיורי, ירושלים 1855, רשומה 1533, שורה 9 (PDF)",
           "url": "https://www.montefioreendowment.org.uk/wp-content/uploads/scans/11800017.pdf"
