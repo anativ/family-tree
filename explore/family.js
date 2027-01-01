@@ -173,3 +173,9 @@ const Family = (() => {
 
  return {people, get, load, kin, step, siblings, he, yearOf};
 })();
+
+// שרת ה־MCP שבתיקייה mcp/ משתמש באותו איחוד ובאותו חישוב קרבה.
+if (typeof module !== 'undefined') {
+ Object.assign(globalThis, require('./links.js'));
+ module.exports = {Family, TREES};
+}

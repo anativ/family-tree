@@ -179,3 +179,5 @@ const FACES = {
  'dain-kogan/oscar': ['dain-kogan/oscar.jpg', 55, 40, 1.1],
  'nativ-halevi/pnina': ['nativ-halevi/img/pnina.jpg', 40, 28, 2],
 };
+
+if (typeof module !== 'undefined') module.exports = {SAME, JOINT, FACES};
