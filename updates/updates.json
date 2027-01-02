@@ -80,6 +80,65 @@
   ],
   "updates": [
     {
+      "id": "2027-01-02-aharon-leib-bromberg-idf-documents",
+      "discoveredAt": "2027-01-02T14:20:40+02:00",
+      "discoveredAtDisplay": "2 בינואר 2027, 14:20 (שעון ישראל)",
+      "title": "מסמכי צה״ל המקוריים של אהרון לייב ברומברג",
+      "summary": "לכרטיס של אהרון לייב ברומברג נוספו תעודת החייל המקורית שלו עם תצלומו והכרטיס האישי שלו בצה״ל, וכן הפרטים שנקראו מהם. מקור: מסמכים שמסר אלון מהארכיון המשפחתי ב־2 בינואר 2027.",
+      "source": "מסמכים שמסר אלון מהארכיון המשפחתי",
+      "branches": [
+        "ברומברג־חלפין"
+      ],
+      "items": [
+        {
+          "what": "נוספו צילומי תעודת החייל והכרטיס האישי בצה״ל לגלריית התצלומים והמסמכים, עם קישורים לקובצי PDF. מקור: מסמכים שמסר אלון מהארכיון המשפחתי.",
+          "person": "אהרון לייב ברומברג",
+          "branch": "ברומברג־חלפין",
+          "kind": "photo",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "הכרטיס של אהרון לייב ברומברג",
+              "url": "../bromberg-halpin/index.html#al"
+            },
+            {
+              "title": "תעודת החייל המקורית — מסמך שמסר אלון מהארכיון המשפחתי",
+              "url": "../bromberg-halpin/img/aharon-leib-bromberg-idf-soldier-card.jpg"
+            },
+            {
+              "title": "הכרטיס האישי בצה״ל — מסמך שמסר אלון מהארכיון המשפחתי",
+              "url": "../bromberg-halpin/img/aharon-leib-bromberg-idf-personal-card.jpg"
+            }
+          ]
+        },
+        {
+          "what": "נוספו פרטים מהמסמכים: חיול ב־24.11.1950, מספר אישי 638441, פרטי לידה, משפחה, מראה ושפות. נוסף גם רישום על מעמד מילואים עד 31.10.1959 ושחרור מ־1.11.1959, לפי אישור צה״ל מ־2.1.2024.",
+          "person": "אהרון לייב ברומברג",
+          "branch": "ברומברג־חלפין",
+          "kind": "fact",
+          "trees": [
+            "bromberg-halpin"
+          ],
+          "sources": [
+            {
+              "title": "הכרטיס של אהרון לייב ברומברג",
+              "url": "../bromberg-halpin/index.html#al"
+            },
+            {
+              "title": "תעודת החייל המקורית — מסמך שמסר אלון מהארכיון המשפחתי",
+              "url": "../bromberg-halpin/img/aharon-leib-bromberg-idf-soldier-card.jpg"
+            },
+            {
+              "title": "הכרטיס האישי בצה״ל — מסמך שמסר אלון מהארכיון המשפחתי",
+              "url": "../bromberg-halpin/img/aharon-leib-bromberg-idf-personal-card.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-02-ida-kogan-khava-kharats",
       "discoveredAt": "2027-01-02T10:33:48+02:00",
       "discoveredAtDisplay": "2 בינואר 2027, 10:33 (שעון ישראל)",
